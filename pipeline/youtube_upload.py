@@ -118,7 +118,8 @@ def main():
         print(f"video: {video} ({video.stat().st_size / 1e6:.1f} MB)")
         return
     res = upload(video, body, access_token())
-    rec = {"video_id": res["id"], "url": f"https://youtube.com/shorts/{res['id']}",
+    link = "https://youtu.be/" if meta.get("format") == "long" else "https://youtube.com/shorts/"
+    rec = {"video_id": res["id"], "url": link + res["id"],
            "publish_at": a.publish_at, "uploaded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "privacy": res["status"]["privacyStatus"]}
     (d / "upload.json").write_text(json.dumps(rec, indent=2) + "\n")

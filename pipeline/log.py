@@ -131,7 +131,8 @@ def append_published(short_dir, upload=None, meta=None):
     if any(r.get("video_id") == upload["video_id"] for r in read_jsonl(PUBLISHED)):
         return None
     when = upload.get("publish_at") or upload.get("uploaded_at")
-    series = norm_series(meta.get("series"))
+    # a long-form episode names its show ("This Week in Space"), which is not one of the six Short series
+    series = meta.get("series") if meta.get("format") == "long" else norm_series(meta.get("series"))
     br = {}
     try:
         br = json.loads((d / "out" / "build_report.json").read_text())
