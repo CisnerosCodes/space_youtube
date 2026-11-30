@@ -207,7 +207,10 @@
      { "text": "It never hits the ground", "on": [0, 344], "at": "never#1", "prefer": ["left", "right", "below"] }
     ],
     "camera": [
-     { "at": 940, "zoom": 2.3, "center": [40, -300], "screen": [1100, 420] },
+     { "at": 940, "zoom": 2.0, "center": [40, -300], "screen": [1100, 420] },
+     { "at": "Drop#1", "zoom": 2.6, "center": [36, -296], "screen": [1080, 420], "frames": 24 },
+     { "at": "Throw", "zoom": 2.3, "center": [70, -290], "screen": [1060, 420], "frames": 24 },
+     { "at": "It#6", "zoom": 1.9, "center": [70, -290], "screen": [1100, 420], "frames": 30 },
      { "at": "Newton", "zoom": 1.5, "center": "cannon", "screen": [1050, 330], "frames": 50 },
      { "at": "Imagine", "zoom": 1.75, "center": "cannon", "screen": [980, 330], "frames": 50 },
      { "at": "Fire", "zoom": 1.3, "center": [120, -250], "screen": [1100, 400], "frames": 30 },
