@@ -4,9 +4,10 @@ longer than 3 s"), run on the rendered video.
 
 usage: python3 pipeline/engine/tools/rhythm.py <video.mp4> [--json out/rhythm.json] [--threshold 0.45]
                                                 [--max-hold 3.0] [--loop]
+  Shorts: --loop (the default limit, 3 s). Long-form chapters: --max-hold 6 (a visual change every 3 to 5 s).
 
 How it measures (the house way, as lab/ultra/anime/tools/pse.py does for motion):
-  * frames are decoded at 108 x 192, gray; the motion of a frame is the mean absolute difference from the
+  * frames are decoded at a tenth of the frame (108 x 192 for a Short, 192 x 108 for the long format), gray; the motion of a frame is the mean absolute difference from the
     frame before it (0..255);
   * the motion energy of each 0.5 s window is the mean of its frames' motion;
   * a window is static when its energy is under the threshold; the longest run of static windows is the
@@ -30,7 +31,8 @@ ap.add_argument('--max-hold', type=float, default=3.0); ap.add_argument('--windo
 ap.add_argument('--loop', action='store_true', help='the video loops: a hold may run from the end into the start')
 a = ap.parse_args()
 
-W, H = 108, 192
+_wh = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0:s=x', a.video], capture_output=True, text=True, check=True).stdout.strip().split('x')
+W, H = (192, 108) if int(_wh[0]) > int(_wh[1]) else (108, 192)      # a tenth of the frame: 9:16 Shorts, 16:9 long format
 fps_s = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=r_frame_rate', '-of', 'csv=p=0', a.video], capture_output=True, text=True, check=True).stdout.strip()
 num, den = (fps_s.split('/') + ['1'])[:2]
 fps = float(num) / float(den)

@@ -120,13 +120,13 @@ const UPPER = ['armL', 'armR', 'shoulderDy', 'tilt', 'headDx', 'headDy', 'lean',
 //   clip?(lt) -> [rects to hide him behind], shutter?(lt) -> frames, end?: root }.
 // Travel moves own the root; gestures only pose. Times are seconds, lt = time since the move began.
 const MOVES = {};
-const offX = (side, k) => (side === 'left' ? -330 * k - 60 : 1080 + 330 * k + 60);
+const offX = (side, k, fw = 1080) => (side === 'left' ? -330 * k - 60 : fw + 330 * k + 60);   // fw: the frame width (1080 for a Short)
 const sideDir = (side) => (side === 'left' ? -1 : 1);
 
 // ---- entrances and exits -------------------------------------------------
 // Slide in on a thruster skid board, skid to a stop leaning back, rock forward, kick the board away.
-MOVES['enter:skid'] = (a, { k }) => {
-  const to = a.to, from = a.from ?? 'left', x0 = offX(from, k), dir = Math.sign(to[0] - x0) || 1;
+MOVES['enter:skid'] = (a, { k, actor }) => {
+  const to = a.to, from = a.from ?? 'left', x0 = offX(from, k, actor?.fw), dir = Math.sign(to[0] - x0) || 1;
   const T = a.slide ?? 0.95, dur = a.dur ?? T + 0.5, lift = 30 * k;
   const X = (lt) => x0 + (to[0] - x0) * EASE.out(lt / T);
   const speed = (lt) => Math.abs(X(lt + 1 / 60) - X(lt - 1 / 60)) * 30;    // px / s
@@ -188,10 +188,10 @@ MOVES['enter:drop'] = (a, { k }) => {
 };
 
 // Zero-g float in: drifts in along a curve, slowly tumbling, then catches himself upright.
-MOVES['enter:float'] = (a, { k }) => {
+MOVES['enter:float'] = (a, { k, actor }) => {
   const to = a.to, from = a.from ?? 'left', dur = a.dur ?? 2.2, spin = a.spin ?? -1;
   const Cend = [to[0], to[1] - (FEET - CENTER) * k];
-  const C0 = [offX(from, k), Cend[1] - 260];
+  const C0 = [offX(from, k, actor?.fw), Cend[1] - 260];
   const ctrl = [lerp(C0[0], Cend[0], 0.55), Cend[1] - 260];
   const catchAt = dur * 0.62;
   const rotA = (lt) => spin * 360 * (1 - EASE.out(lt / catchAt)) + (from === 'left' ? 0 : 0);
@@ -244,10 +244,10 @@ MOVES['enter:pop'] = (a, { k }) => {
 };
 
 // Zip out with anticipation and a speed smear.
-MOVES['exit:zip'] = (a, { from, k }) => {
+MOVES['exit:zip'] = (a, { from, k, actor }) => {
   const side = a.to ?? 'right', dir = side === 'left' ? -1 : side === 'up' ? 0 : 1, up = side === 'up';
   const A = 0.22, Z = 0.26, dur = a.dur ?? A + Z;
-  const far = up ? [from.x, -1400 * k - 200] : [dir > 0 ? 1080 + 900 * k + 300 : -900 * k - 300, from.y - 40 * k];
+  const far = up ? [from.x, -1400 * k - 200] : [dir > 0 ? (actor?.fw ?? 1080) + 900 * k + 300 : -900 * k - 300, from.y - 40 * k];
   const P = (lt) => { const u = EASE.exit(win(lt, A, A + Z)); return [lerp(from.x, far[0], u), lerp(from.y, far[1], u)]; };
   const sp = (lt) => dist(P(lt - 1 / 60), P(lt + 1 / 60)) * 30;
   const ang = up ? -90 : dir > 0 ? 0 : 180;
@@ -267,9 +267,9 @@ MOVES['exit:zip'] = (a, { from, k }) => {
   };
 };
 // Float out: drift away with a slow tumble.
-MOVES['exit:float'] = (a, { from, k }) => {
+MOVES['exit:float'] = (a, { from, k, actor }) => {
   const side = a.to ?? 'right', dur = a.dur ?? 1.6, spin = a.spin ?? 0.6;
-  const C0 = rootPt(from, [0, CENTER]), C1 = [side === 'left' ? -500 * k - 100 : 1080 + 500 * k + 100, C0[1] - 300];
+  const C0 = rootPt(from, [0, CENTER]), C1 = [side === 'left' ? -500 * k - 100 : (actor?.fw ?? 1080) + 500 * k + 100, C0[1] - 300];
   const ctrl = [lerp(C0[0], C1[0], 0.3), C0[1] - 220];
   return {
     dur,
@@ -278,7 +278,7 @@ MOVES['exit:float'] = (a, { from, k }) => {
   };
 };
 // Jet out: launches off the top or a side with the jet pack.
-MOVES['exit:jet'] = (a, ctx) => MOVES.fly({ ...a, to: a.to === 'left' ? [-400, ctx.from.y - 500] : a.to === 'up' ? [ctx.from.x + 80, -700] : [1500, ctx.from.y - 500], land: false }, ctx);
+MOVES['exit:jet'] = (a, ctx) => MOVES.fly({ ...a, to: a.to === 'left' ? [-400, ctx.from.y - 500] : a.to === 'up' ? [ctx.from.x + 80, -700] : [(ctx.actor?.fw ?? 1080) + 420, ctx.from.y - 500], land: false }, ctx);
 // Yanked up and out on a tether line.
 MOVES['exit:tether'] = (a, { from, k }) => {
   const A = 0.3, dur = a.dur ?? 0.75, anchorX = from.x + GRIP[0] * k;
@@ -486,10 +486,11 @@ MOVES.skid = (a, ctx) => {
 
 // Fourth-wall aside: he comes right up to the lens (large, low in the frame), half-lidded and smug, and may
 // tap the glass; then he snaps back to where he was. a: { hold (s), to: [x, y], close (the close-up scale), tap (count), back (s) }
-MOVES.aside = (a, { from, k }) => {
+MOVES.aside = (a, { from, k, actor }) => {
   const hold = a.hold ?? 2, IN = 0.2, OUT = a.back ?? 0.14, dur = IN + hold + OUT;
   const K1 = a.close ?? 0.95, to = a.to ?? [770, 1640];
-  const off = from.x < -200 || from.x > 1280 || from.y > 2300 || from.y < 0;
+  const fw = actor?.fw ?? 1080, fh = actor?.fh ?? 1920;
+  const off = from.x < -200 || from.x > fw + 200 || from.y > fh + 380 || from.y < 0;
   const home = off ? { x: to[0] + 80, y: to[1] + 900, k, rot: 0 } : from;
   const u = (lt) => (lt < IN ? spring(lt, 0.62, 3.4) * EASE.out(lt / IN) : 1 - EASE.exit(win(lt, IN + hold, dur)));
   const taps = a.tap === false ? 0 : (a.tap ?? 2), tap0 = IN + 0.35, tapT = 0.3;
@@ -742,6 +743,7 @@ export class Actor {
     this.k = o.scale ?? 0.4; this.seed = o.seed ?? 1; this.fps = o.fps ?? FPS;
     this.start = o.start ?? [-400, 1200];
     this.safe = o.safe ?? [40, 200, 900, 1300];
+    this.fw = o.frame?.[0] ?? 1080; this.fh = o.frame?.[1] ?? 1920;      // the frame (1080 x 1920 unless the page says otherwise)
     this.avoid = o.avoid ?? [];
     this.lag = (o.lag ?? 3) / this.fps;
     this.idleOn = o.idle !== false;
@@ -965,7 +967,7 @@ export class Actor {
   // SVG <g> in frame pixels: world extras (ropes, echo ring, speed lines) behind the cat, then the cat.
   render(t, opt = {}) {
     const { R, s } = this.stateAt(t);
-    if (R.x < -2000 || R.x > 3080 || R.y < -2600 || R.y > 4500) return '';
+    if (R.x < -2000 || R.x > this.fw + 2000 || R.y < -2600 || R.y > this.fh + 2580) return '';
     const kp = keyPoints(s), I = { root: R, pawR: rootPt(R, bodyXfPt(s, kp.pawR)), pawL: rootPt(R, bodyXfPt(s, kp.pawL)) };
     let world = '', clip = null;
     const e = this._rootEntry(t);

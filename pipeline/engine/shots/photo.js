@@ -25,7 +25,7 @@ E.SHOTS.photo = (spec, b) => {
   // loop ending: the push starts when the picture returns (frames before 0) and runs through the loop point
   const LOOP = { ret: 0, headFrom: -1e9 };
   let hPx = 120;
-  const base = (c) => frameCam(P, c.focus ?? P.focus, frameX[c.frame ?? spec.frame ?? 'center'] ?? 540, frameY[c.y ?? spec.y ?? 'center'] ?? 760, c.fill ?? spec.fill ?? null, c.zoom ?? spec.zoom ?? 1);
+  const base = (c) => frameCam(P, c.focus ?? P.focus, frameX[c.frame ?? spec.frame ?? 'center'] ?? L.cx, frameY[c.y ?? spec.y ?? 'center'] ?? L.cy, c.fill ?? spec.fill ?? null, c.zoom ?? spec.zoom ?? 1);
   const cam0 = base({});
   const camKeyed = camKeys.map((c) => base(c));
   const span = [b.T0, b.end];
@@ -43,9 +43,9 @@ E.SHOTS.photo = (spec, b) => {
   function layout() {
     if (P.kind !== 'graphic') buildLayers(P, spec);
     if (heads.length) {
-      const maxW = L.textX1 - L.giantX - 28;
+      const maxW = Math.min(L.headMaxW ?? 1e9, L.textX1 - L.giantX - 28);       // long format: the headline keeps to the left half
       const w100 = Math.max(...heads.map((h) => headlineWidth(h.t, 100)));
-      hPx = Math.floor(Math.min(spec.headline_size ?? 230, (100 * maxW) / w100));
+      hPx = Math.floor(Math.min(spec.headline_size ?? (E.LONG ? 150 : 230), (100 * maxW) / w100));
     }
   }
   const headTop = (i) => topY + 14 + i * (CAP.headline * hPx + 40);
@@ -79,7 +79,7 @@ E.SHOTS.photo = (spec, b) => {
   const subjRect = (f) => {
     const c = cam(f), fc = (camKeys.length && f >= camKeys[camKeys.length - 1].f ? camKeys[camKeys.length - 1].focus : null) ?? P.focus ?? [0.3, 0.3, 0.4, 0.4];
     const [x0, y0] = photoPt(P, c, fc[0], fc[1]), [x1, y1] = photoPt(P, c, fc[0] + fc[2], fc[1] + fc[3]);
-    const r = [Math.max(0, x0), Math.max(0, y0), Math.min(1080, x1) - Math.max(0, x0), Math.min(1920, y1) - Math.max(0, y0)];
+    const r = [Math.max(0, x0), Math.max(0, y0), Math.min(E.WID, x1) - Math.max(0, x0), Math.min(E.HEI, y1) - Math.max(0, y0)];
     return r;
   };
   const headRect = () => (heads.length ? [L.giantX, topY, L.textX1 - L.giantX, headTop(heads.length) - topY] : null);
@@ -115,12 +115,13 @@ E.SHOTS.lens = (spec, b) => {
   const P = IMG[spec.image];
   const hasChip = !!b.spec.chip;
   const num = spec.number ? NumberBlock({ exit_at: b.next ? b.T1 : null, ...spec.number }, b, { top: hasChip ? L.giantTopChip : L.giantTop, frame0: b.i === 0 }) : null;
-  const st = { x: 540, y: 760, r: 300 };
+  const st = { x: L.cx, y: L.cy, r: 300 };
   function layout() {
-    const top = num ? num.st.bottom + 40 : L.contentTop + 20, bot = L.contentBottom - 10;
-    st.r = spec.r ?? Math.min(330, (bot - top) / 2);
+    // short: the lens sits under the number. long: beside it (the number keeps the left column, the lens the right)
+    const top = num && !E.LONG ? num.st.bottom + 40 : L.contentTop + 20, bot = L.contentBottom - 10;
+    st.r = spec.r ?? Math.min(L.lensR, (bot - top) / 2);
     st.y = (top + bot) / 2;
-    st.x = { left: 80 + st.r, center: 540, right: 1000 - st.r }[spec.side ?? 'left'];
+    st.x = { left: L.textX0 + st.r, center: L.cx, right: (E.LONG ? L.textX1 - 40 : 1000) - st.r }[spec.side ?? (E.LONG && num ? 'right' : 'left')];
     if (P.kind !== 'graphic') E.buildLayers(P, spec);
   }
   // the lens grows out of the dot on its way in (iris or morph) and shrinks into it on the way out
@@ -128,7 +129,7 @@ E.SHOTS.lens = (spec, b) => {
     let { x, y, r } = st;
     const pi = E.pIn(b, f);
     if (pi < 1 && b.prev && (b.tr.type === 'iris' || b.tr.type === 'morph')) {
-      const from = b.prev.shot.dotOut?.(f) ?? [540, 760], u = enter(clamp01((pi - 0.3) / 0.7));
+      const from = b.prev.shot.dotOut?.(f) ?? [L.cx, L.cy], u = enter(clamp01((pi - 0.3) / 0.7));
       x = lerp(from[0], x, u); y = lerp(from[1], y, u); r = lerp(11, r, u);
     }
     const po = E.pOut(b, f);

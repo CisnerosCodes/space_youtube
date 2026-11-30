@@ -1,14 +1,19 @@
 {
- "built": "2026-11-30T09:57:11.870Z",
+ "built": "2026-11-30T10:15:10.552Z",
  "shortDir": "shorts/2026-11-30-iss-falling",
  "style": "classic",
+ "format": "short",
+ "size": [
+  1080,
+  1920
+ ],
  "ending": "loop",
  "series": "HOW DOES THAT WORK",
  "seriesColor": "#F5B83D",
  "bed": "bedA_pluck",
  "frames": 1200,
  "seconds": 40,
- "buildSeconds": 20.8,
+ "buildSeconds": 20.6,
  "hook": {
   "type": "reveal",
   "text": "The space station is falling right now",
@@ -56,6 +61,7 @@
   "firstFrameMotion": 0.939,
   "pictureHoldMaxS": 0.77,
   "pictureHoldAtFrame": 110,
+  "pictureHoldLimitS": 3,
   "stillThreshold": 0.03,
   "meanPictureMotion": 1.929,
   "reveals": [

@@ -2,11 +2,12 @@
 // sample count per frame and the slowest beats (render time per Short comes mostly from these).
 import { pathToFileURL } from 'node:url';
 import path from 'node:path';
-import { launch } from '../lib/browser.mjs';
+import { launch, fitViewport } from '../lib/browser.mjs';
 const [dir, step = '10'] = process.argv.slice(2);
 const b = await launch();
 const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
 await p.goto(pathToFileURL(path.resolve(dir, 'anim.html')).href + '?t=0', { waitUntil: 'load' });
+await p.evaluate(async () => { await window.__ready; }); await fitViewport(p);
 const rows = await p.evaluate(async (step) => {
   await window.__ready;
   const out = [];

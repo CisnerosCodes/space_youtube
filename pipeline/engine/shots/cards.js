@@ -7,7 +7,7 @@ E.SHOTS.fact = (spec, b) => {
   const { A, Ao, C, L, k, slam, line, drawHeadline, drawMono, headlineWidth, CAP } = E;
   const lines = spec.lines.map((q, i) => ({ ...q, f: Ao(q.at, b.w + i * 10) }));
   const byF = Ao(spec.by_at, lines[lines.length - 1].f + 8);
-  const st = { top: (b.spec.chip ? L.giantTopChip : L.contentTop) + 30, px: 88, pitch: 100, x: 116 };
+  const st = { top: (b.spec.chip ? L.giantTopChip : L.contentTop) + 30, px: 88, pitch: 100, x: L.textX0 + 36 };
   const art = spec.art ? E.SHOTS.diagram({ ...spec.art }, b) : null;
   function layout() {
     const w100 = Math.max(...lines.map((q) => headlineWidth(q.text, 100)));
@@ -18,7 +18,7 @@ E.SHOTS.fact = (spec, b) => {
   }
   function draw(g, f) {
     const shown = lines.filter((q) => f >= q.f);
-    if (shown.length) line(g, [[86, st.top - 8], [86, st.top + shown.length * st.pitch - 22]], 6);
+    if (shown.length) line(g, [[L.textX0 + 6, st.top - 8], [L.textX0 + 6, st.top + shown.length * st.pitch - 22]], 6);
     lines.forEach((q, i) => {
       if (f < q.f) return;
       const top = st.top + i * st.pitch, cy = top + (CAP.headline * st.px) / 2, sc = slam(f - q.f);
@@ -30,10 +30,10 @@ E.SHOTS.fact = (spec, b) => {
     if (spec.by && f >= byF) drawMono(g, spec.by, st.x - 12, st.top + lines.length * st.pitch, { color: C.paper });
     art?.draw(g, f);
   }
-  const rect = () => [80, st.top - 10, L.textX1 - 80, st.bottom - st.top + 10];
+  const rect = () => [L.textX0, st.top - 10, L.textX1 - L.textX0, st.bottom - st.top + 10];
   return {
     layout, draw, drawsIn: true,
-    dotIn: (f) => art?.dotIn(f) ?? [86, st.top], dotOut: (f) => art?.dotOut(f) ?? [86, st.top], dot: (f) => art?.dot(f) ?? null,
+    dotIn: (f) => art?.dotIn(f) ?? [L.textX0 + 6, st.top], dotOut: (f) => art?.dotOut(f) ?? [L.textX0 + 6, st.top], dot: (f) => art?.dot(f) ?? null,
     credit: () => (b.spec.source ? `Source: ${b.spec.source}` : null),
     subjects: (f) => [rect(), ...(art ? art.subjects(f) : [])],
     anchors: (f) => ({ ...(art ? art.anchors(f) : {}), quote: rect() }),

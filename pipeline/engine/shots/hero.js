@@ -6,7 +6,8 @@
 // small overshoot; one continuous camera; nothing is drawn that the shot list did not give.
 E.H = (() => {
   const { C, sp, k, enter, move, clamp, clamp01, lerp, elerp, track, drawMono, monoWidth, FONT, mctx } = E;
-  const STAGE = { x0: 0, x1: 1080, y0: 300, y1: 1150, cx: 540, cy: 725, tx0: 80, tx1: 900 };
+  // short: x 0 to 1080, y 300 to 1150 (text x 80 to 900). long: x 0 to 1920, y 140 to 790 (text x 96 to 1824)
+  const STAGE = { x0: 0, x1: E.WID, y0: E.L.stageY0, y1: E.L.stageY1, cx: E.L.cx, cy: E.LONG ? 465 : 725, tx0: E.L.textX0, tx1: E.L.textX1 };
   const W = { hero: 8, line: 6, thin: 4, hair: 3 };
   const col = (name, dflt = C.amber) => ({ amber: C.amber, paper: C.paper, muted: C.muted, series: C.series, second: C.second, ink: C.ink, fill: C.fill, fill2: C.fill2 }[name] ?? dflt);
   // 0 -> 1 with a small overshoot (the house "settle"): df frames since the start
@@ -141,7 +142,7 @@ E.H = (() => {
   // a photo inside a circle (the "lens"): the asset's focus box fills the circle; an amber ring around it
   function lens(g, P, x, y, r, o = {}) {
     if (track(g, x, y)) return;
-    if (x + r < 0 || x - r > 1080 || y + r < 0 || y - r > 1920) return;       // out of frame: nothing is drawn, no credit is owed
+    if (x + r < 0 || x - r > E.WID || y + r < 0 || y - r > E.HEI) return;       // out of frame: nothing is drawn, no credit is owed
     if (r < 6) { E.dot(g, x, y, Math.max(2, r), C.amber); return; }
     g.save(); g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fillStyle = C.ink; g.fill(); g.clip();
     const cam = E.frameCam(P, o.focus ?? P.focus, x, y, o.fill ?? 0.95, 1, r * 2, r * 2, false);

@@ -14,7 +14,9 @@ E.SHOTS.graph = (spec, b) => {
   const f0 = Ao(spec.from_at, defAt + 10), f1 = Ao(spec.until, b.end - 10);
   const U = (f) => clamp01((f - f0) / Math.max(1, f1 - f0));
   // panels: the diagram above, the graph below
-  const D = { x0: 80, x1: 1000, y0: ST.y0 + 30, y1: ST.y0 + 380 }, G = { x0: 150, x1: 960, y0: ST.y0 + 470, y1: ST.y1 - 64 };
+  // short: the diagram above the graph. long: side by side (the diagram on the left, the graph on the right)
+  const D = E.LONG ? { x0: 96, x1: 900, y0: ST.y0 + 60, y1: ST.y1 - 80 } : { x0: 80, x1: 1000, y0: ST.y0 + 30, y1: ST.y0 + 380 };
+  const G = E.LONG ? { x0: 1040, x1: 1800, y0: ST.y0 + 110, y1: ST.y1 - 70 } : { x0: 150, x1: 960, y0: ST.y0 + 470, y1: ST.y1 - 64 };
   // ---- the curve y(u), sampled; and what the diagram shows at u
   const N = 240, ys = [];
   let diagram;
@@ -73,7 +75,7 @@ E.SHOTS.graph = (spec, b) => {
     }
     if (ui > 0.7) {
       if (spec.y_label) drawMono(g, spec.y_label, G.x0 - 70, G.y0 - 62, { px: 26, kind: 'label', padX: 10, padY: 5, color: C.muted });
-      if (spec.x_label) drawMono(g, spec.x_label, 900 - monoWidth(spec.x_label, 26, 'label') - 20, G.y1 + 12, { px: 26, kind: 'label', padX: 10, padY: 5, color: C.muted });
+      if (spec.x_label) drawMono(g, spec.x_label, (E.LONG ? G.x1 : 900) - monoWidth(spec.x_label, 26, 'label') - 20, G.y1 + 12, { px: 26, kind: 'label', padX: 10, padY: 5, color: C.muted });
     }
     const u = U(f);
     if (f >= f0 && !g.__probe) {
@@ -81,7 +83,7 @@ E.SHOTS.graph = (spec, b) => {
       H.stroke(g, pts, H.W.hero, C.amber);
       // the link between the two: a thin dashed line from the thing above to the point being drawn
       const dh = diagram.head(f), gh = head(f);
-      if (u < 1) H.stroke(g, [[dh[0], D.y1 + 10], [gh[0], gh[1] - 20]], H.W.hair, C.muted, { dash: [8, 10], cap: 'butt' });
+      if (u < 1) H.stroke(g, E.LONG ? [[dh[0] + 60, dh[1]], [gh[0] - 24, gh[1]]] : [[dh[0], D.y1 + 10], [gh[0], gh[1] - 20]], H.W.hair, C.muted, { dash: [8, 10], cap: 'butt' });
     }
     const gh = f >= f0 ? head(f) : [GX(0), GY(ys[0])];
     if (ui > 0.5) { H.disc(g, gh[0], gh[1], 17, C.ink, null); dot(g, gh[0], gh[1], 12, C.amber); } else track(g, gh[0], gh[1]);

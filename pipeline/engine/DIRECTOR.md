@@ -45,7 +45,7 @@ RHYTHM AND LOOP RULES (Shorts, 30-45 s)
   "stress": ["falling.", "90", "never", "17,500"], "assets": { ... }, "beats": [ ... ], "cat": { ... } }
 ```
 
-- **`ending`**: `"loop"` for every new Short (it is the default when the last beat is not a NEXT card). `"next"` is the old NEXT card ending, kept for the older Shorts.
+- **`ending`**: `"loop"` for every new Short (it is the default when the last beat is not a NEXT card). `"next"` is the old NEXT card ending, kept for the older Shorts. `"cut"` is for long-form chapters only (`"format": "long"`, see A10).
 - **`series`**: `LAUNCH DAY`, `JUST DISCOVERED`, `HOW DOES THAT WORK`, `BY THE NUMBERS`, `WHAT IF`, `SPACE HISTORY`. Each has one flat series color (flame, ice, amber, lime, violet, sand) that the engine uses for the kicker mark, the accent word of the hook and secondary diagram strokes. Amber stays the brand accent for captions and key numbers. You never pick colors by hex.
 - **`hook`**: `type` is `question`, `number`, `midthought` or `reveal` (rule 2); `text` is the on-screen text hook, 4 to 8 words (6 to 8 is the target) that open a question, never a label (rule 3). `lines` (optional) splits the same words into 1 to 4 headline lines, with `*word*` for the accent; without it the engine balances the lines. The build report records the hook type and text, and the publish gate refuses a Short that repeats the previous Short's hook type.
 - **`facts`**: the fact table. Every number on screen (labels, values, counters, signs, the next event's date) must appear in the narration or in this file.
@@ -225,6 +225,18 @@ Starfields or particles, nebula gradients, glow, added lens flares, HUD rings, f
 7. Rhythm: `python3 pipeline/engine/tools/rhythm.py <short>/out/final.mp4 --loop --json <short>/out/rhythm.json` (exit 1 when the picture holds still for more than 3 s).
 8. The loop (rule 10): `python3 -I pipeline/engine/tools/loop_join.py <short>/out/final.mp4 <short>/out/loop_join.png` and look at it; then play the last 3 s into the first 3 s. If the join is audible or visible, re-edit.
 9. A contact sheet of the final video, then delete the intermediates (`out/video.mp4`, `out/mix.m4a`, `out/stills/`, `out/build/`).
+
+## A10. Long format (a chapter of a long-form video)
+
+A long-form video is a set of chapters (`pipeline/LONGFORM.md`). You direct each chapter exactly like a Short, from its own script, fact table, captions and images, with `"format": "long"` and `"ending": "cut"` at the top of its shot list. The frame is 1920 x 1080, and it is a landscape layout, not a stretched phone frame.
+
+- **The zones:** kicker top left; photos fill the whole 16:9 frame; diagrams use the stage (y 140 to 790), usually the right two thirds or the centre, with the cat beside them; a giant number or a headline keeps to the left half, and a lens sits beside the number; captions are one or two lines along the lower third (smaller than in a Short, up to 8 words a line); the credit slot is bottom left. Text stays inside x 96 to 1824, y 54 to 1026.
+- **Use the width.** In `orbit`, place the camera with `"screen": [x, y]` in landscape pixels: the whole orbit sits well at `[1130, 470]` with zoom 0.88, leaving the left third to the cat; put a `lens` at about `[560, 455]` with the planet moved right. A `gauge` takes `"side": "right"` (the rail right of centre, the giant value to its left) or `"left"`. A `graph` puts its small diagram on the left and the line on the right. A `cutaway` body sits a third of the way in, its labels beside it.
+- **The cat is the host.** He stays the same pixel size as in a Short, so he reads smaller: scale 0.28 to 0.36, on the caption floor, usually on the side the diagram leaves free (`"to": "left"`). An `"opening"` is optional. The aside works as in a Short and counts against the same gap.
+- **Ending `"cut"`:** no loop beat and no NEXT card. The chapter ends 0.3 s after its last word, on its last picture; end the script on the line that pulls into the next chapter. The first beat need not be a `hook`.
+- **Shots that work:** `hook` (with a photo), `photo`, `lens`, `count` (with a lens photo), `bars`, `fact` (without line art), `orbit`, `scale`, `cutaway`, `gauge`, `graph`. The build refuses `diagram`, `points`, `next` and `loop` in this format.
+- **Rhythm:** a visual change every 3 to 5 s; the build fails on a static hold of the picture over 6 s. Reveals, the credit audit, the numbers check and the cat's limits are the same as in a Short.
+- **Commands** (as A9, with three differences): mix with `--chapter` in place of `--loop`; run `python3 pipeline/engine/tools/rhythm.py <chapter>/out/final.mp4 --max-hold 6 --json <chapter>/out/rhythm.json`; there is no loop strip. The worked example is `longform/2026-11-30-pilot/ch01_iss/shotlist.json`.
 
 # Part B: the older classic shots (reference)
 

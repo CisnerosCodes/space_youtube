@@ -85,6 +85,46 @@ rm -rf <short>/out/video.mp4 <short>/out/mix.m4a <short>/out/stills <short>/out/
 - **The cat**: `opening` (one of `peek`, `tether`, `dot_ride`, `jump`, `magnifier`, `zero_g`, `stride`, `point_up`, `jet`, `skid`: a move already in progress on frame 0), moves anchored to words, tools (`hold`, `drop`, `use`, `draw`), `push`, `lean`, and at most one `aside`. Targets are `caption`, `left`, `right`, `center`, `dot`, `el:<name>` (an element of the shot on screen), or `[x, y]`.
 - No pixel layout is needed: layout is fixed by the design system (kicker y 246, chip y 302, giant numbers from y 314, the stage y 300 to 1150, captions y 1160 to 1440, credit bottom y 1498, text inside x 80 to 900). Diagrams use their own world units.
 
+## Long format (chapters of a long-form video)
+
+`"format": "long"` at the top of a shot list builds a 1920 x 1080, 30 fps page: one chapter of a long-form video (`pipeline/LONGFORM.md`; `pipeline/longform.py` joins the chapters). The default is `"short"` (1080 x 1920), and nothing about a Short changes. A chapter is built exactly like a Short, with these differences.
+
+**The landscape zones** (designed for a TV or a laptop, not a stretched phone frame; a 5% margin all round):
+
+| Zone | Where (1920 x 1080) | Notes |
+|---|---|---|
+| Text safe zone | x 96 to 1824, y 54 to 1026 | The layout check holds picture text (labels, numbers, headlines) inside x 96 to 1824, y 54 to 812. |
+| Kicker | top left: x 96, y 58 | The series mark and name; the chip or next-event slot under it at y 112. |
+| Stage | the full frame for photos; x 0 to 1920, y 140 to 790 for diagrams | A photo is a true 16:9 full frame. A hero diagram usually takes the right two thirds or the centre, with the cat beside it. |
+| Giant number, headline | from x 96, y 150; at most 860 px (number) or 1,000 px (headline) wide | They keep to the left half, so the picture keeps the right. A lens sits beside a number, not under it. |
+| Captions | one or two lines along the lower third: x 96, y 820 to 986 | Archivo 700 at 62 px (90 in a Short), up to 8 words and 1,340 px a line, left aligned; long-form viewers also listen. |
+| Credit slot | bottom left: x 96, bottom edge at y 1026 | Under the captions; up to 1,300 px wide. |
+| The cat | on the caption floor (y 820), scale 0.28 to 0.36 | About the same pixel height as in a Short (about 330 px), so he reads smaller in the frame; safe zone x 50 to 1870, y 50 to 850. The aside close-up sits right of centre (feet at x 1500). |
+
+**What differs from a Short**
+
+- **Ending:** `"ending": "cut"` (the only ending in the long format, and only valid there). No loop beat, no NEXT card, no logo: the chapter ends 0.3 s after its last word, on its last picture. The beat grid does not apply.
+- **Beats:** the first beat need not be a hook, and one beat is enough. `hook` (the top-level `"hook"`) and the cat's `"opening"` are optional; when given they work as in a Short (the opening is not replayed at the end).
+- **Shots:** `hook` (with a photo), `photo`, `lens`, `count` (with a lens photo), `bars`, `fact` (without line art) and the five hero shots are laid out for the landscape frame. `diagram`, `points`, `next`, `loop`, a line-art hook, a count over line art and a fact card with line art are refused by validation with a message that names the shot.
+- **Rhythm:** a visual change every 3 to 5 s; the build fails when the picture holds still for more than 6 s (3 s in a Short), and `tools/rhythm.py` takes `--max-hold 6`. The first-frame, beat-grid and loop checks do not apply.
+- **Everything else runs unchanged:** the cat lint, his share (25 to 60%) and 8 moves, the credit audit, the numbers check, caption sync, text in the safe zone, the aside rules. The build report carries `format` (`"long"` or `"short"`) and `size`.
+- **Sound:** `mix.py --chapter` (below).
+
+**The chapter command sequence** (from the repo root; stop at the first command that exits non-zero):
+
+```sh
+node pipeline/engine/align_captions.mjs <chapter>/script.md <chapter>/voice.words.json <chapter>/captions.json
+node pipeline/engine/build.mjs <chapter>
+pipeline/engine/tools/stills.sh <chapter> <QA frames printed by the build>
+node pipeline/engine/tools/check_sync.mjs <chapter>
+node lab/ultra/render_fast.mjs <chapter>/anim.html <seconds from build_report.json> 30 <chapter>/out/video.mp4 --workers=4
+python3 lab/sound/mix.py --voice <chapter>/voice.mp3 --bed lab/sound/beds/<bed>.wav --cues <chapter>/out/cues.json --out <chapter>/out/mix.m4a --video <chapter>/out/video.mp4 --mux <chapter>/out/final.mp4 --bed-under 18 --chapter --report <chapter>/out/mix.report.json
+python3 pipeline/engine/tools/rhythm.py <chapter>/out/final.mp4 --max-hold 6 --json <chapter>/out/rhythm.json
+rm -rf <chapter>/out/video.mp4 <chapter>/out/mix.m4a <chapter>/out/stills <chapter>/out/build
+```
+
+Then, for the episode: `python3 pipeline/longform.py assemble <episode>` and `python3 pipeline/longform.py check <episode>`. The renderer, `stills.mjs`, `check_sync.mjs` and `inspect.mjs` take the frame size from the page (`window.SD.size`), so the same commands render 1920 x 1080 for a long-format page; `sheet.py` tiles follow the frames' shape. The pilot is `longform/2026-11-30-pilot/ch01_iss/` (the proof Short's narration in the landscape frame).
+
 ## The hero diagrams
 
 Full-frame diagrams for explainers: strokes of 6 to 10 px, bodies filled in flat color (tints of the series color on ink), labels in IBM Plex Mono 34 px placed by the engine (each label takes the first side of its anchor that is clear of the labels already up, the number and the lens, and stays inside x 80 to 900; a label follows its anchor without jumping). Things draw in on their word and settle with a small overshoot; one continuous camera (log-scale zoom, a slow push under the keys). Everything is a pure function of the frame.
@@ -140,7 +180,7 @@ In headless Chromium: boot errors; every frame of the picture drawn once, and on
 
 | Field | Meaning |
 |---|---|
-| `style`, `ending`, `series`, `seriesColor`, `bed` | As built (`ending` is `loop` or `next`). |
+| `style`, `format`, `size`, `ending`, `series`, `seriesColor`, `bed` | As built (`format` is `short` or `long`, `size` is `[1080, 1920]` or `[1920, 1080]`, `ending` is `loop`, `next` or `cut`). |
 | `frames`, `seconds`, `buildSeconds` | Length (pass `seconds` to the renderer). |
 | `hook` | `{ type, text, lines }` or null. |
 | `cat.opening` | The opening pose name, or null. |
@@ -148,13 +188,15 @@ In headless Chromium: boot errors; every frame of the picture drawn once, and on
 | `fourthWall` | true when the Short carries an aside. `aside`: `{ f0, f1, end, seconds }` or null. |
 | `creditAudit` | `{ photoFrames, photoMisses, sourceFrames, sourceMisses, examples: [{ frame, asset, credit, slot }], emptyFrames, duplicateFrames }`. Either miss count above zero fails the build. |
 | `loop` | null for ending `next`; else `{ similarity, firstFrame, lastFrame, threshold, meanAbsDiff, stepBefore, stepAcross, stepAfter, continuous, ok, firstPng, lastPng, captions }`. |
-| `rhythm` | `{ firstFrameMoving, firstFrameMotion, pictureHoldMaxS, pictureHoldAtFrame, stillThreshold, meanPictureMotion, reveals: [{ beat, frame, word }], lastWordEndS, tailS, beats120, onBeatGrid }`. |
+| `rhythm` | `{ firstFrameMoving, firstFrameMotion, pictureHoldMaxS, pictureHoldAtFrame, pictureHoldLimitS, stillThreshold, meanPictureMotion, reveals: [{ beat, frame, word }], lastWordEndS, tailS, beats120, onBeatGrid }`. |
 | `next` | `[{ beat, text, date }]`: the dated events shown. |
 | `beats`, `chunks`, `cues`, `problems`, `notes`, `warnings`, `qaFrames` | Beat timings (with each beat's `reveal` frame), caption chunks (`aside` marks the aside's), the cue count, failed checks, notes, validation warnings, the frames to look at. |
 
 ## Sound (`lab/sound/mix.py --loop`)
 
 No sonic logo, no fade in and no fade out on the bed. The bed starts on a beat at the start of its loop region (a stretch of 16 or 32 beats that repeats seamlessly), so the loop point lands on the beat; when the Short is a whole number of bars the bed's bar phase is kept across the loop point, and when it is a multiple of the loop region the bed itself loops with no jump (`loop_details.bed_jump_beats` is 0). `beds.json` does not record downbeats, so a start on a bar line cannot be checked from it. Its last 40 ms are crossfaded into the 40 ms that come just before its first sample, the duck is keyed by the voice wrapped around the loop point, and SFX tails that run past the end ring on at the start. The report says `"loop": true` and gives `head_silence_s` and `tail_silence_s` (ffmpeg silencedetect at -45 dB on the final file; more than 0.4 s at either end exits 2) and `loop_details` (`bed_start_s`, `bed_loop_beats`, `bed_jump_beats`, `beats_120bpm`, `whole_bars`, `tail_after_voice_s`). New cue type: `reveal_hit` (`impact_big`, -9 dB).
+
+**`--chapter`** (one chapter of a long-form video): no sonic logo and no NEXT hold; the bed starts on a beat at the start of its loop region and runs at its level from the first sample to the last (no fade in, no fade out); the whole mix gets a 12 ms edge fade at each end, only so that chapters joined back to back do not click; the mix is exactly as long as the video; the same -14 LUFS target. The report says `"chapter": true` and gives `head_silence_s` and `tail_silence_s` (more than 0.4 s at either end exits 2). A chapter mix uses `--voice --bed --cues --out --video --mux --bed-under 18 --chapter --report`. Every chapter of an episode uses the same bed; each chapter's bed starts again at the same point, so the music restarts at a chapter join (a hard cut on the beat, not a continuous bed).
 
 ## Render time
 

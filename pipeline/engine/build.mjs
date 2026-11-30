@@ -77,6 +77,8 @@ const { errors, warnings, anchors } = validate(shotlist, captions, shortDir, {
 for (const w of warnings) console.warn('warning: ' + w);
 if (errors.length) fail(`${errors.length} problem${errors.length > 1 ? 's' : ''} in ${path.relative(process.cwd(), slPath)}`, errors);
 const ending = endingOf(shotlist);
+const format = shotlist.format === 'long' ? 'long' : 'short';
+const SIZE = format === 'long' ? [1920, 1080] : [1080, 1920];
 const usedTools = new Set((shotlist.cat?.moves ?? []).map((m) => m.tool).filter(Boolean));
 const customTools = { ...Object.fromEntries(Object.entries(libTools).filter(([nm]) => usedTools.has(nm))), ...(shotlist.tools ?? {}) };
 
@@ -122,7 +124,7 @@ const fonts = [
 ].join('\n  ');
 const SHOT_FILES = ['number', 'hero', 'photo', 'bars', 'diagram', 'points', 'cards', 'orbit', 'scale', 'cutaway', 'gauge', 'graph', 'loop'];
 const runtime = [read('runtime/tools.js'), read('runtime/core.js'), ...SHOT_FILES.map((f) => read(`shots/${f}.js`)), read('runtime/boot.js')].join('\n');
-const PLAN = { ...shotlist, style: 'classic', ending, anchors, tools: customTools };
+const PLAN = { ...shotlist, style: 'classic', format, ending, anchors, tools: customTools };
 let html = read('runtime/page.html');
 const put = (key, val) => { if (!html.includes(key)) throw new Error('placeholder missing: ' + key); html = html.replace(key, () => val); };
 put('__TITLE__', String(shotlist.title).replace(/[<&]/g, ''));
@@ -135,12 +137,12 @@ put('/*__RIG__*/', rig);
 put('/*__RUNTIME__*/', runtime);
 const htmlPath = path.join(shortDir, 'anim.html');
 writeFileSync(htmlPath, html);
-console.log(`wrote ${path.relative(process.cwd(), htmlPath)} (${(html.length / 1e6).toFixed(2)} MB; ${shotlist.beats.length} beats, ${Object.keys(IMAGES).length} images, ending ${ending})`);
+console.log(`wrote ${path.relative(process.cwd(), htmlPath)} (${(html.length / 1e6).toFixed(2)} MB; ${shotlist.beats.length} beats, ${Object.keys(IMAGES).length} images, format ${format} ${SIZE.join(' x ')}, ending ${ending})`);
 if (noCheck) process.exit(0);
 
 // ---------------------------------------------------------------- checks in headless Chromium
 const browser = await launch();
-const page = await newPage(browser);
+const page = await newPage(browser, SIZE);
 const consoleErrors = [];
 page.on('console', (m) => { if (m.type() === 'error') consoleErrors.push(m.text()); });
 page.on('pageerror', (e) => consoleErrors.push(e.message));
@@ -210,13 +212,14 @@ for (const [kind, fs] of Object.entries(byKind)) (allowLint ? notes : problems).
 const safeHits = L.hits.filter((h) => !h.exempt && h.kind === 'safe');
 if (safeHits.length) notes.push(`cat leaves the safe zone on ${safeHits.length} frames outside entrances and exits: ${ranges(safeHits.map((h) => h.frame))}`);
 for (const pr of L.problems ?? []) problems.push(pr);
-const shareMin = loop ? 0.25 : 0.4;
+const shareMin = loop || ending === 'cut' ? 0.25 : 0.4;
 if (L.share < shareMin || L.share > 0.6) problems.push(`cat on screen ${(L.share * 100).toFixed(1)}% of the runtime (${L.framesOn} of ${NF} frames); the target is ${shareMin * 100} to 60%. Windows: ${L.windows.map((w) => w.join('-')).join(', ')}`);
 if (L.moves.length < 8) problems.push(`cat uses ${L.moves.length} different moves (${L.moves.join(', ')}); at least 8`);
 const lay = res.layout;
 if (lay.length) {
   const g = {}; for (const p of lay) (g[`${p.beat} ${p.kind}`] ??= []).push(p);
-  for (const [k2, ps] of Object.entries(g)) problems.push(`text outside x 80 to 900 / y 240 to 1160 in beat ${k2.split(' ')[0]} (${k2.split(' ')[1]}): frames ${ranges(ps.map((p) => p.frame))}, e.g. ${JSON.stringify(ps[0].rect)}`);
+  const zone = format === 'long' ? 'x 96 to 1824 / y 54 to 812' : 'x 80 to 900 / y 240 to 1160';
+  for (const [k2, ps] of Object.entries(g)) problems.push(`text outside ${zone} in beat ${k2.split(' ')[0]} (${k2.split(' ')[1]}): frames ${ranges(ps.map((p) => p.frame))}, e.g. ${JSON.stringify(ps[0].rect)}`);
 }
 // ---- credit audit: every image drawn on a frame has its exact credit in the slot on that frame; a frame of
 // line art shows its source (measured in the page from what is drawn and what the slot shows)
@@ -227,7 +230,7 @@ if (CA.sourceMisses) problems.push(`credit audit: ${CA.sourceMisses} frame${CA.s
 if (CA.duplicateFrames) notes.push(`the credit slot repeats an entry on ${CA.duplicateFrames} frames`);
 const emptyB = {};
 for (const x of res.fill) if (x.emptyShare > 0.4) (emptyB[x.beat] ??= []).push(x.frame);
-for (const [b, fs] of Object.entries(emptyB)) notes.push(`beat ${b}: more than 40% of the band y 640 to 1150 is empty (no picture, no line art, no cat) on frames ${ranges(fs)} (fill the frame: a larger lens, a lower diagram, the cat)`);
+for (const [b, fs] of Object.entries(emptyB)) notes.push(`beat ${b}: more than 40% of the band ${format === 'long' ? 'y 330 to 790' : 'y 640 to 1150'} is empty (no picture, no line art, no cat) on frames ${ranges(fs)} (fill the frame: a larger lens, a lower diagram, the cat)`);
 const cueMin = Math.round((12 * NF) / (35 * 30)), cueMax = Math.round((18 * NF) / (35 * 30));
 if (res.cues.length < cueMin || res.cues.length > cueMax) notes.push(`${res.cues.length} cues; ${cueMin} to ${cueMax} expected for ${(NF / 30).toFixed(1)} s`);
 
@@ -241,7 +244,7 @@ const reveals = res.beats.filter((b) => b.reveal != null).map((b) => ({ beat: b.
 const tailS = +((NF - res.lastWordEnd) / 30).toFixed(3);
 const rhythm = {
   firstFrameMoving: firstMotion >= STILL, firstFrameMotion: +firstMotion.toFixed(3),
-  pictureHoldMaxS: +(hold.frames / 30).toFixed(2), pictureHoldAtFrame: hold.at, stillThreshold: STILL,
+  pictureHoldMaxS: +(hold.frames / 30).toFixed(2), pictureHoldAtFrame: hold.at, pictureHoldLimitS: format === 'long' ? 6 : 3, stillThreshold: STILL,
   meanPictureMotion: +(m.reduce((s, x) => s + x.d, 0) / Math.max(1, m.length)).toFixed(3),
   reveals, lastWordEndS: +(res.lastWordEnd / 30).toFixed(3), tailS, beats120: NF / 15, onBeatGrid: NF % 15 === 0,
 };
@@ -250,6 +253,10 @@ if (loop) {
   if (rhythm.pictureHoldMaxS > 3) problems.push(`the picture holds still for ${rhythm.pictureHoldMaxS} s from frame ${hold.at} (at most 3 s; a visual change every 1.5 to 2.5 s): add a camera key, an element that draws in, a new shot or a reveal`);
   if (!rhythm.onBeatGrid) problems.push(`the length (${NF} frames) is not a whole number of beats at 120 BPM (15 frames)`);
   if (tailS > 0.9) problems.push(`${tailS} s of tail after the last word (at most 0.9 s)`);
+} else if (ending === 'cut') {
+  // a long-form chapter: a visual change every 3 to 5 s, no static hold of the picture over 6 s; it ends about 0.3 s after its last word
+  if (rhythm.pictureHoldMaxS > 6) problems.push(`the picture holds still for ${rhythm.pictureHoldMaxS} s from frame ${hold.at} (at most 6 s in the long format; a visual change every 3 to 5 s): add a camera key, an element that draws in, a new shot or a reveal`);
+  if (tailS > 0.5) problems.push(`${tailS} s of tail after the last word (a chapter ends about 0.3 s after it)`);
 } else if (rhythm.pictureHoldMaxS > 3) notes.push(`the picture holds still for ${rhythm.pictureHoldMaxS} s from frame ${hold.at}`);
 
 // ---- a custom tool that built cleanly goes into the library, so later Shorts can use it by name
@@ -267,7 +274,7 @@ mkdirSync(outDir, { recursive: true });
 writeFileSync(path.join(outDir, 'cues.json'), JSON.stringify(res.cues, null, 1));
 const asideMove = (shotlist.cat?.moves ?? []).find((mv) => mv.do === 'aside');
 const report = {
-  built: new Date().toISOString(), shortDir: path.relative(ROOT, shortDir), style: 'classic', ending,
+  built: new Date().toISOString(), shortDir: path.relative(ROOT, shortDir), style: 'classic', format, size: SIZE, ending,
   series: shotlist.series, seriesColor: SERIES_COLORS[shotlist.series] ?? null, bed: shotlist.bed,
   frames: NF, seconds: +(NF / 30).toFixed(3), buildSeconds: +((Date.now() - t0) / 1000).toFixed(1),
   hook: shotlist.hook ? { type: shotlist.hook.type, text: shotlist.hook.text, lines: shotlist.hook.lines ?? null } : null,

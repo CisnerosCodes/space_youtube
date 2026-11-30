@@ -1,0 +1,748 @@
+{
+ "maxAbsDiffFrames": 0.5,
+ "outsideTwoFrames": [],
+ "rows": [
+  {
+   "i": 0,
+   "text": "The",
+   "spokenFrame": 0,
+   "shownFrame": 0,
+   "diff": 0
+  },
+  {
+   "i": 1,
+   "text": "space",
+   "spokenFrame": 0,
+   "shownFrame": 0,
+   "diff": 0
+  },
+  {
+   "i": 2,
+   "text": "station",
+   "spokenFrame": 7.2,
+   "shownFrame": 7,
+   "diff": -0.2
+  },
+  {
+   "i": 3,
+   "text": "is",
+   "spokenFrame": 32.4,
+   "shownFrame": 32,
+   "diff": -0.4
+  },
+  {
+   "i": 4,
+   "text": "falling.",
+   "spokenFrame": 37.2,
+   "shownFrame": 37,
+   "diff": -0.2
+  },
+  {
+   "i": 5,
+   "text": "Right",
+   "spokenFrame": 64.7,
+   "shownFrame": 65,
+   "diff": 0.3
+  },
+  {
+   "i": 6,
+   "text": "now.",
+   "spokenFrame": 71.3,
+   "shownFrame": 71,
+   "diff": -0.3
+  },
+  {
+   "i": 7,
+   "text": "Up",
+   "spokenFrame": 87.3,
+   "shownFrame": 87,
+   "diff": -0.3
+  },
+  {
+   "i": 8,
+   "text": "there,",
+   "spokenFrame": 93.3,
+   "shownFrame": 93,
+   "diff": -0.3
+  },
+  {
+   "i": 9,
+   "text": "gravity",
+   "spokenFrame": 101.7,
+   "shownFrame": 102,
+   "diff": 0.3
+  },
+  {
+   "i": 10,
+   "text": "is",
+   "spokenFrame": 114.3,
+   "shownFrame": 114,
+   "diff": -0.3
+  },
+  {
+   "i": 11,
+   "text": "still",
+   "spokenFrame": 117.9,
+   "shownFrame": 118,
+   "diff": 0.1
+  },
+  {
+   "i": 12,
+   "text": "about",
+   "spokenFrame": 124.5,
+   "shownFrame": 125,
+   "diff": 0.5
+  },
+  {
+   "i": 13,
+   "text": "90",
+   "spokenFrame": 132.9,
+   "shownFrame": 133,
+   "diff": 0.1
+  },
+  {
+   "i": 14,
+   "text": "percent",
+   "spokenFrame": 148.5,
+   "shownFrame": 149,
+   "diff": 0.5
+  },
+  {
+   "i": 15,
+   "text": "as",
+   "spokenFrame": 159.3,
+   "shownFrame": 159,
+   "diff": -0.3
+  },
+  {
+   "i": 16,
+   "text": "strong.",
+   "spokenFrame": 164.1,
+   "shownFrame": 164,
+   "diff": -0.1
+  },
+  {
+   "i": 17,
+   "text": "So",
+   "spokenFrame": 177.3,
+   "shownFrame": 177,
+   "diff": -0.3
+  },
+  {
+   "i": 18,
+   "text": "why",
+   "spokenFrame": 186.9,
+   "shownFrame": 187,
+   "diff": 0.1
+  },
+  {
+   "i": 19,
+   "text": "do",
+   "spokenFrame": 200.7,
+   "shownFrame": 201,
+   "diff": 0.3
+  },
+  {
+   "i": 20,
+   "text": "astronauts",
+   "spokenFrame": 210.9,
+   "shownFrame": 211,
+   "diff": 0.1
+  },
+  {
+   "i": 21,
+   "text": "float?",
+   "spokenFrame": 228.9,
+   "shownFrame": 229,
+   "diff": 0.1
+  },
+  {
+   "i": 22,
+   "text": "Do",
+   "spokenFrame": 265.2,
+   "shownFrame": 265,
+   "diff": -0.2
+  },
+  {
+   "i": 23,
+   "text": "not",
+   "spokenFrame": 269.4,
+   "shownFrame": 269,
+   "diff": -0.4
+  },
+  {
+   "i": 24,
+   "text": "say",
+   "spokenFrame": 276,
+   "shownFrame": 276,
+   "diff": 0
+  },
+  {
+   "i": 25,
+   "text": "zero",
+   "spokenFrame": 282.6,
+   "shownFrame": 283,
+   "diff": 0.4
+  },
+  {
+   "i": 26,
+   "text": "gravity.",
+   "spokenFrame": 291.6,
+   "shownFrame": 292,
+   "diff": 0.4
+  },
+  {
+   "i": 27,
+   "text": "I",
+   "spokenFrame": 304.2,
+   "shownFrame": 304,
+   "diff": -0.2
+  },
+  {
+   "i": 28,
+   "text": "can",
+   "spokenFrame": 312.6,
+   "shownFrame": 313,
+   "diff": 0.4
+  },
+  {
+   "i": 29,
+   "text": "hear",
+   "spokenFrame": 317.4,
+   "shownFrame": 317,
+   "diff": -0.4
+  },
+  {
+   "i": 30,
+   "text": "you",
+   "spokenFrame": 326.4,
+   "shownFrame": 326,
+   "diff": -0.4
+  },
+  {
+   "i": 31,
+   "text": "thinking",
+   "spokenFrame": 333.6,
+   "shownFrame": 334,
+   "diff": 0.4
+  },
+  {
+   "i": 32,
+   "text": "it.",
+   "spokenFrame": 340.8,
+   "shownFrame": 341,
+   "diff": 0.2
+  },
+  {
+   "i": 33,
+   "text": "Newton's",
+   "spokenFrame": 352,
+   "shownFrame": 352,
+   "diff": 0
+  },
+  {
+   "i": 34,
+   "text": "answer:",
+   "spokenFrame": 365.7,
+   "shownFrame": 366,
+   "diff": 0.3
+  },
+  {
+   "i": 35,
+   "text": "a",
+   "spokenFrame": 385.2,
+   "shownFrame": 385,
+   "diff": -0.2
+  },
+  {
+   "i": 36,
+   "text": "cannon",
+   "spokenFrame": 390,
+   "shownFrame": 390,
+   "diff": 0
+  },
+  {
+   "i": 37,
+   "text": "on",
+   "spokenFrame": 400.2,
+   "shownFrame": 400,
+   "diff": -0.2
+  },
+  {
+   "i": 38,
+   "text": "a",
+   "spokenFrame": 409.8,
+   "shownFrame": 410,
+   "diff": 0.2
+  },
+  {
+   "i": 39,
+   "text": "very",
+   "spokenFrame": 413.4,
+   "shownFrame": 413,
+   "diff": -0.4
+  },
+  {
+   "i": 40,
+   "text": "tall",
+   "spokenFrame": 422.4,
+   "shownFrame": 422,
+   "diff": -0.4
+  },
+  {
+   "i": 41,
+   "text": "mountain.",
+   "spokenFrame": 431.4,
+   "shownFrame": 431,
+   "diff": -0.4
+  },
+  {
+   "i": 42,
+   "text": "Fire",
+   "spokenFrame": 445.8,
+   "shownFrame": 446,
+   "diff": 0.2
+  },
+  {
+   "i": 43,
+   "text": "it,",
+   "spokenFrame": 463.8,
+   "shownFrame": 464,
+   "diff": 0.2
+  },
+  {
+   "i": 44,
+   "text": "and",
+   "spokenFrame": 471,
+   "shownFrame": 471,
+   "diff": 0
+  },
+  {
+   "i": 45,
+   "text": "the",
+   "spokenFrame": 477.6,
+   "shownFrame": 478,
+   "diff": 0.4
+  },
+  {
+   "i": 46,
+   "text": "ball",
+   "spokenFrame": 481.2,
+   "shownFrame": 481,
+   "diff": -0.2
+  },
+  {
+   "i": 47,
+   "text": "falls",
+   "spokenFrame": 487.2,
+   "shownFrame": 487,
+   "diff": -0.2
+  },
+  {
+   "i": 48,
+   "text": "to",
+   "spokenFrame": 497.4,
+   "shownFrame": 497,
+   "diff": -0.4
+  },
+  {
+   "i": 49,
+   "text": "Earth.",
+   "spokenFrame": 502.2,
+   "shownFrame": 502,
+   "diff": -0.2
+  },
+  {
+   "i": 50,
+   "text": "Fire",
+   "spokenFrame": 511.8,
+   "shownFrame": 512,
+   "diff": 0.2
+  },
+  {
+   "i": 51,
+   "text": "it",
+   "spokenFrame": 527.4,
+   "shownFrame": 527,
+   "diff": -0.4
+  },
+  {
+   "i": 52,
+   "text": "faster,",
+   "spokenFrame": 532.2,
+   "shownFrame": 532,
+   "diff": -0.2
+  },
+  {
+   "i": 53,
+   "text": "and",
+   "spokenFrame": 553.8,
+   "shownFrame": 554,
+   "diff": 0.2
+  },
+  {
+   "i": 54,
+   "text": "it",
+   "spokenFrame": 567,
+   "shownFrame": 567,
+   "diff": 0
+  },
+  {
+   "i": 55,
+   "text": "lands",
+   "spokenFrame": 570.6,
+   "shownFrame": 571,
+   "diff": 0.4
+  },
+  {
+   "i": 56,
+   "text": "farther",
+   "spokenFrame": 578.4,
+   "shownFrame": 578,
+   "diff": -0.4
+  },
+  {
+   "i": 57,
+   "text": "away.",
+   "spokenFrame": 585.6,
+   "shownFrame": 586,
+   "diff": 0.4
+  },
+  {
+   "i": 58,
+   "text": "At",
+   "spokenFrame": 601.8,
+   "shownFrame": 602,
+   "diff": 0.2
+  },
+  {
+   "i": 59,
+   "text": "the",
+   "spokenFrame": 615,
+   "shownFrame": 615,
+   "diff": 0
+  },
+  {
+   "i": 60,
+   "text": "proper",
+   "spokenFrame": 619.2,
+   "shownFrame": 619,
+   "diff": -0.2
+  },
+  {
+   "i": 61,
+   "text": "speed,",
+   "spokenFrame": 634.2,
+   "shownFrame": 634,
+   "diff": -0.2
+  },
+  {
+   "i": 62,
+   "text": "the",
+   "spokenFrame": 655.8,
+   "shownFrame": 656,
+   "diff": 0.2
+  },
+  {
+   "i": 63,
+   "text": "curve",
+   "spokenFrame": 661.8,
+   "shownFrame": 662,
+   "diff": 0.2
+  },
+  {
+   "i": 64,
+   "text": "of",
+   "spokenFrame": 675,
+   "shownFrame": 675,
+   "diff": 0
+  },
+  {
+   "i": 65,
+   "text": "its",
+   "spokenFrame": 682.8,
+   "shownFrame": 683,
+   "diff": 0.2
+  },
+  {
+   "i": 66,
+   "text": "fall",
+   "spokenFrame": 686.4,
+   "shownFrame": 686,
+   "diff": -0.4
+  },
+  {
+   "i": 67,
+   "text": "matches",
+   "spokenFrame": 693.6,
+   "shownFrame": 694,
+   "diff": 0.4
+  },
+  {
+   "i": 68,
+   "text": "the",
+   "spokenFrame": 712.2,
+   "shownFrame": 712,
+   "diff": -0.2
+  },
+  {
+   "i": 69,
+   "text": "curve",
+   "spokenFrame": 725.4,
+   "shownFrame": 725,
+   "diff": -0.4
+  },
+  {
+   "i": 70,
+   "text": "of",
+   "spokenFrame": 733.8,
+   "shownFrame": 734,
+   "diff": 0.2
+  },
+  {
+   "i": 71,
+   "text": "Earth.",
+   "spokenFrame": 741.6,
+   "shownFrame": 742,
+   "diff": 0.4
+  },
+  {
+   "i": 72,
+   "text": "It",
+   "spokenFrame": 759,
+   "shownFrame": 759,
+   "diff": 0
+  },
+  {
+   "i": 73,
+   "text": "keeps",
+   "spokenFrame": 775.8,
+   "shownFrame": 776,
+   "diff": 0.2
+  },
+  {
+   "i": 74,
+   "text": "falling.",
+   "spokenFrame": 783,
+   "shownFrame": 783,
+   "diff": 0
+  },
+  {
+   "i": 75,
+   "text": "It",
+   "spokenFrame": 797.4,
+   "shownFrame": 797,
+   "diff": -0.4
+  },
+  {
+   "i": 76,
+   "text": "never",
+   "spokenFrame": 805.2,
+   "shownFrame": 805,
+   "diff": -0.2
+  },
+  {
+   "i": 77,
+   "text": "lands.",
+   "spokenFrame": 816,
+   "shownFrame": 816,
+   "diff": 0
+  },
+  {
+   "i": 78,
+   "text": "For",
+   "spokenFrame": 834,
+   "shownFrame": 834,
+   "diff": 0
+  },
+  {
+   "i": 79,
+   "text": "the",
+   "spokenFrame": 845.4,
+   "shownFrame": 845,
+   "diff": -0.4
+  },
+  {
+   "i": 80,
+   "text": "station,",
+   "spokenFrame": 847.2,
+   "shownFrame": 847,
+   "diff": -0.2
+  },
+  {
+   "i": 81,
+   "text": "that",
+   "spokenFrame": 859.8,
+   "shownFrame": 860,
+   "diff": 0.2
+  },
+  {
+   "i": 82,
+   "text": "speed",
+   "spokenFrame": 870,
+   "shownFrame": 870,
+   "diff": 0
+  },
+  {
+   "i": 83,
+   "text": "is",
+   "spokenFrame": 876.6,
+   "shownFrame": 877,
+   "diff": 0.4
+  },
+  {
+   "i": 84,
+   "text": "17,500",
+   "spokenFrame": 886.8,
+   "shownFrame": 887,
+   "diff": 0.2
+  },
+  {
+   "i": 85,
+   "text": "miles",
+   "spokenFrame": 928.8,
+   "shownFrame": 929,
+   "diff": 0.2
+  },
+  {
+   "i": 86,
+   "text": "per",
+   "spokenFrame": 945.6,
+   "shownFrame": 946,
+   "diff": 0.4
+  },
+  {
+   "i": 87,
+   "text": "hour.",
+   "spokenFrame": 954.6,
+   "shownFrame": 955,
+   "diff": 0.4
+  },
+  {
+   "i": 88,
+   "text": "The",
+   "spokenFrame": 969.6,
+   "shownFrame": 970,
+   "diff": 0.4
+  },
+  {
+   "i": 89,
+   "text": "crew",
+   "spokenFrame": 982.8,
+   "shownFrame": 983,
+   "diff": 0.2
+  },
+  {
+   "i": 90,
+   "text": "floats",
+   "spokenFrame": 988.2,
+   "shownFrame": 988,
+   "diff": -0.2
+  },
+  {
+   "i": 91,
+   "text": "because",
+   "spokenFrame": 998.4,
+   "shownFrame": 998,
+   "diff": -0.4
+  },
+  {
+   "i": 92,
+   "text": "everything",
+   "spokenFrame": 1007.4,
+   "shownFrame": 1007,
+   "diff": -0.4
+  },
+  {
+   "i": 93,
+   "text": "is",
+   "spokenFrame": 1023.6,
+   "shownFrame": 1024,
+   "diff": 0.4
+  },
+  {
+   "i": 94,
+   "text": "falling",
+   "spokenFrame": 1036.2,
+   "shownFrame": 1036,
+   "diff": -0.2
+  },
+  {
+   "i": 95,
+   "text": "together,",
+   "spokenFrame": 1044.6,
+   "shownFrame": 1045,
+   "diff": 0.4
+  },
+  {
+   "i": 96,
+   "text": "around",
+   "spokenFrame": 1060.8,
+   "shownFrame": 1061,
+   "diff": 0.2
+  },
+  {
+   "i": 97,
+   "text": "the",
+   "spokenFrame": 1081.8,
+   "shownFrame": 1082,
+   "diff": 0.2
+  },
+  {
+   "i": 98,
+   "text": "Earth,",
+   "spokenFrame": 1096.2,
+   "shownFrame": 1096,
+   "diff": -0.2
+  },
+  {
+   "i": 99,
+   "text": "which",
+   "spokenFrame": 1114.4,
+   "shownFrame": 1114,
+   "diff": -0.4
+  },
+  {
+   "i": 100,
+   "text": "is",
+   "spokenFrame": 1121,
+   "shownFrame": 1121,
+   "diff": 0
+  },
+  {
+   "i": 101,
+   "text": "why,",
+   "spokenFrame": 1123.4,
+   "shownFrame": 1123,
+   "diff": -0.4
+  },
+  {
+   "i": 102,
+   "text": "at",
+   "spokenFrame": 1135.4,
+   "shownFrame": 1135,
+   "diff": -0.4
+  },
+  {
+   "i": 103,
+   "text": "this",
+   "spokenFrame": 1152.8,
+   "shownFrame": 1153,
+   "diff": 0.2
+  },
+  {
+   "i": 104,
+   "text": "exact",
+   "spokenFrame": 1158.8,
+   "shownFrame": 1159,
+   "diff": 0.2
+  },
+  {
+   "i": 105,
+   "text": "moment,",
+   "spokenFrame": 1172.6,
+   "shownFrame": 1173,
+   "diff": 0.4
+  }
+ ]
+}

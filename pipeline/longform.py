@@ -155,8 +155,15 @@ def check(d, offline=False):
         br = load(c / "out" / "build_report.json")
         if br is None or br.get("problems"):
             fails.append(f"build: {m['dir']} has no clean build report")
-        elif (br.get("creditAudit") or {"photoMisses": 1}).get("photoMisses"):
-            fails.append(f"build: {m['dir']} credit audit misses")
+        else:
+            ca = br.get("creditAudit") or {"photoMisses": 1}
+            if ca.get("photoMisses") or ca.get("sourceMisses"):
+                fails.append(f"build: {m['dir']} credit audit misses")
+            if br.get("format") != "long" or br.get("ending") != "cut":
+                fails.append(f"build: {m['dir']} was built as format {br.get('format')!r}, ending {br.get('ending')!r} (a chapter is \"long\" and \"cut\")")
+        mx = load(c / "out" / "mix.report.json") or {}
+        if mx.get("chapter") is not True:
+            fails.append(f"mix: {m['dir']} was not mixed with --chapter")
         mix = ((load(c / "out" / "mix.report.json") or {}).get("final") or {})
         lufs = mix.get("integrated_lufs")
         if lufs is None or not -15.0 <= lufs <= -13.0:

@@ -54,3 +54,6 @@ shorts/*/out/frames/
 
 # agent worktrees (isolated copies of the repo used by rehearsal runs)
 .claude/worktrees/
+
+# the joined long-form episode is rebuilt by pipeline/longform.py assemble from its chapters
+longform/*/out/final.mp4

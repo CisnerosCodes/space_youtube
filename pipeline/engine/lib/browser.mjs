@@ -26,4 +26,12 @@ export async function launch(opt = {}) {
   const { chromium } = await playwright();
   return chromium.launch(CHROME ? { executablePath: CHROME, ...opt } : opt);
 }
-export const newPage = (browser) => browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
+// a page at the frame size: 1080 x 1920 (a Short) unless a size is given
+export const newPage = (browser, size = [1080, 1920]) => browser.newPage({ viewport: { width: size[0], height: size[1] }, deviceScaleFactor: 1 });
+// after the page has loaded: take the frame size the page itself reports (window.SD.size; 1920 x 1080 for the long
+// format) and make the viewport match, so screenshots are exactly one frame. Returns [width, height].
+export async function fitViewport(page) {
+  const size = await page.evaluate(() => (window.SD && window.SD.size) || null);
+  if (size && (size[0] !== page.viewportSize().width || size[1] !== page.viewportSize().height)) await page.setViewportSize({ width: size[0], height: size[1] });
+  return size ?? [page.viewportSize().width, page.viewportSize().height];
+}

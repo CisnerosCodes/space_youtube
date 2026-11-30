@@ -70,6 +70,8 @@ const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, de
 page.on('pageerror', (e) => console.error('pageerror:', e.message));
 await page.goto(pathToFileURL(path.resolve(file)).href + '?t=0', { waitUntil: 'networkidle' });
 await page.evaluate(async () => { await document.fonts.ready; if (window.__ready) await window.__ready; });
+// the page says how big a frame is (window.SD.size: 1920 x 1080 for the engine's long format); default 1080 x 1920
+{ const size = await page.evaluate(() => (window.SD && window.SD.size) || null); if (size && (size[0] !== 1080 || size[1] !== 1920)) await page.setViewportSize({ width: size[0], height: size[1] }); }
 
 const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS),
   '-c:v', usePng ? 'png' : 'mjpeg', '-i', '-',

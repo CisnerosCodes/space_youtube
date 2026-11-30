@@ -230,7 +230,7 @@ E.SHOTS.orbit = (spec, b) => {
   }
   // ---------------------------------------------------------------- become, lens, labels
   const becomeAt = spec.become ? A(spec.become.at) : null;
-  const LN = spec.lens ? { ...spec.lens, P: IMG[spec.lens.image], f0: A(spec.lens.at), fu: Ao(spec.lens.until, null), r: spec.lens.r ?? 210, pos: spec.lens.pos ?? [720, 880] } : null;
+  const LN = spec.lens ? { ...spec.lens, P: IMG[spec.lens.image], f0: A(spec.lens.at), fu: Ao(spec.lens.until, null), r: spec.lens.r ?? 210, pos: spec.lens.pos ?? (E.LONG ? [1500, 430] : [720, 880]) } : null;
   const lensR = (f) => (!LN || f < LN.f0 ? 0 : LN.r * H.pop(f - LN.f0, 0.6, 2.4) * (LN.fu != null ? 1 - k(f, LN.fu, 8, move) : 1));
   const lensC = (f) => { const u = clamp01(H.pop(f - LN.f0, 0.7, 2.2)), q = screenCraft(f); return [lerp(q[0], LN.pos[0], u), lerp(q[1], LN.pos[1], u)]; };
   let CAM = base;

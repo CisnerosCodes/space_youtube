@@ -11,9 +11,13 @@ export const HERO_SHOTS = ['orbit', 'scale', 'cutaway', 'gauge', 'graph'];
 export const SHOT_TYPES = ['hook', 'photo', 'lens', 'count', 'bars', 'diagram', 'points', 'fact', ...HERO_SHOTS, 'next', 'loop'];
 export const HOOK_TYPES = ['question', 'number', 'midthought', 'reveal'];
 export const OPENINGS = ['peek', 'tether', 'dot_ride', 'jump', 'magnifier', 'zero_g', 'stride', 'point_up', 'jet', 'skid'];
-export const ENDINGS = ['loop', 'next'];
+export const ENDINGS = ['loop', 'next', 'cut'];
+export const FORMATS = ['short', 'long'];
+// the shots that are laid out for the landscape frame (format "long"); the others are refused there
+export const LONG_SHOTS = ['hook', 'photo', 'lens', 'count', 'bars', 'fact', ...HERO_SHOTS];
 // a shot list without "ending" ends on the NEXT card when its last beat is one (older Shorts), else it loops
-export const endingOf = (S) => S.ending ?? (S.beats?.[S.beats.length - 1]?.shot?.type === 'next' ? 'next' : 'loop');
+// (a long-form chapter, format "long", always ends on a cut)
+export const endingOf = (S) => S.ending ?? (S.format === 'long' ? 'cut' : S.beats?.[S.beats.length - 1]?.shot?.type === 'next' ? 'next' : 'loop');
 export const TRANSITIONS = ['push', 'iris', 'morph', 'cut'];
 export const DIRS = ['up', 'down', 'left', 'right'];
 export const CAT_MOVES = ['enter', 'exit', 'hop', 'walk', 'scoot', 'swing', 'fly', 'float', 'skid'];
@@ -31,7 +35,8 @@ const FPS = 30;
 // keys whose strings are drawn on screen (checked for filler labels and for numbers without a source)
 const TEXT_KEYS = new Set(['label', 'text', 'data', 'headline', 'lines', 'sub', 'by', 'unit', 'title', 'x_label', 'y_label', 'date', 'prefix', 'suffix', 'caption', 'name']);
 // number tokens of a text: "4,000°F" -> ["4000"], "MID-70s" -> ["70"], "FRI 23 OCT" -> ["23"]
-export const numbersIn = (s) => (String(s).replace(/(\d),(?=\d{3}(?!\d))/g, '$1').match(/\d+(?:\.\d+)?/g) || []).map((x) => x.replace(/^0+(?=\d)/, ''));
+// (a decimal loses its trailing zeros, so the narration's "28.10" and a shot's value 28.1 are the same number)
+export const numbersIn = (s) => (String(s).replace(/(\d),(?=\d{3}(?!\d))/g, '$1').match(/\d+(?:\.\d+)?/g) || []).map((x) => x.replace(/^0+(?=\d)/, '').replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, ''));
 
 // The text of a fact table that may put numbers on screen: only the Claim and Quote cells of its fact rows
 // (table rows whose last cell is a URL). Notes, judgment calls, headings, line numbers and the URLs themselves
@@ -166,7 +171,11 @@ export function validate(shotlist, captions, shortDir, { bedsJson, toolNames = [
     if (!names.some((n) => n === S.bed || String(n).startsWith(S.bed))) err('bed', `"${S.bed}" is not in lab/sound/beds/beds.json (have: ${names.join(', ')})`);
   }
   const ending = endingOf(S);
-  if (S.ending != null && !ENDINGS.includes(S.ending)) err('ending', `must be "loop" (no outro, the last frame runs into the first) or "next" (the NEXT card); got ${JSON.stringify(S.ending)}`);
+  if (S.ending != null && !ENDINGS.includes(S.ending)) err('ending', `must be "loop" (no outro, the last frame runs into the first), "next" (the NEXT card) or "cut" (a long-form chapter); got ${JSON.stringify(S.ending)}`);
+  if (S.format != null && !FORMATS.includes(S.format)) err('format', `must be "short" (1080 x 1920, the default) or "long" (1920 x 1080, a chapter of a long-form video); got ${JSON.stringify(S.format)}`);
+  const long = S.format === 'long', cut = ending === 'cut';
+  if (cut && !long) err('ending', '"cut" is only for long-form chapters: it needs "format": "long" (a Short ends on "loop")');
+  if (long && !cut) err('ending', `a long-form chapter ("format": "long") ends on "cut" (it simply ends about 0.3 s after its last word); "${ending}" is not built for the landscape frame`);
   const loop = ending === 'loop';
   // the hook: its type and the on-screen text hook (rhythm rules 2 and 3)
   if (S.hook == null) { if (loop) err('hook', 'is required: { "type": "question" | "number" | "midthought" | "reveal", "text": "6 to 8 words that open a question" }'); }
@@ -193,8 +202,8 @@ export function validate(shotlist, captions, shortDir, { bedsJson, toolNames = [
     if (!cells.length) warn('facts', `${fpath} has no fact rows (table rows with a Claim, a Quote and a URL in the last cell); only the narration's numbers can appear on screen`);
     factText.push(...cells);
   }
-  const checkNums = loop || S.facts != null;
-  if (loop && !S.facts) warn('facts', 'no fact table given ("facts": "factcheck.md"); numbers on screen are checked against the narration only');
+  const checkNums = loop || cut || S.facts != null;
+  if ((loop || cut) && !S.facts) warn('facts', 'no fact table given ("facts": "factcheck.md"); numbers on screen are checked against the narration only');
   const knownNums = new Set(numbersIn(factText.join(' ')));
   const numCheck = (p, t) => { if (!checkNums || t == null) return; for (const n of numbersIn(t)) if (!knownNums.has(n)) err(p, `the number ${n} in "${t}" is not in the narration or in a Claim or Quote cell of the fact table; every number on screen needs a source`); };
   // custom cat tools
@@ -287,7 +296,7 @@ export function validate(shotlist, captions, shortDir, { bedsJson, toolNames = [
   }
 
   // ---------------------------------------------------------------- beats
-  if (!Array.isArray(S.beats) || S.beats.length < 3) err('beats', `at least three beats are required (a hook, a story beat, the ${loop ? 'loop beat' : 'NEXT card'})`);
+  if (!Array.isArray(S.beats) || S.beats.length < (cut ? 1 : 3)) err('beats', cut ? 'at least one beat is required' : `at least three beats are required (a hook, a story beat, the ${loop ? 'loop beat' : 'NEXT card'})`);
   const beats = S.beats ?? [];
   const ids = new Set();
   beats.forEach((b, i) => {
@@ -298,9 +307,15 @@ export function validate(shotlist, captions, shortDir, { bedsJson, toolNames = [
     const sh = b.shot;
     if (!isObj(sh)) { err(`${p}.shot`, 'is required'); return; }
     if (!SHOT_TYPES.includes(sh.type)) { err(`${p}.shot.type`, `must be one of ${SHOT_TYPES.join(', ')} (got ${JSON.stringify(sh.type)})`); return; }
-    if (i === 0 && sh.type !== 'hook') err(`${p}.shot.type`, 'the first beat must be a "hook"');
+    if (long && !LONG_SHOTS.includes(sh.type)) { err(`${p}.shot.type`, `"${sh.type}" is not laid out for the landscape frame ("format": "long"); use one of ${LONG_SHOTS.join(', ')}`); return; }
+    if (long && sh.type === 'hook' && !sh.image) err(`${p}.shot`, 'in the long format a hook needs a photo ("image"); line-art hooks ("elements") are not laid out for the landscape frame');
+    if (long && sh.type === 'count' && !sh.image) err(`${p}.shot`, 'in the long format a count needs a lens photo ("image"); for a number over line art put "number" on a hero shot (orbit) or use a gauge');
+    if (long && sh.type === 'fact' && sh.art) err(`${p}.shot.art`, 'line art under a fact card is not laid out for the landscape frame; leave "art" out');
+    if (i === 0 && sh.type !== 'hook' && !cut) err(`${p}.shot.type`, 'the first beat must be a "hook"');
     if (i > 0 && sh.type === 'hook') err(`${p}.shot.type`, 'only the first beat can be a hook');
-    if (!loop) {
+    if (cut) {
+      if (sh.type === 'next' || sh.type === 'loop') err(`${p}.shot.type`, `a chapter that ends on "cut" has no ${sh.type === 'next' ? 'NEXT card' : 'loop beat'}: it ends on its last picture`);
+    } else if (!loop) {
       if (i === beats.length - 1 && sh.type !== 'next') err(`${p}.shot.type`, 'the last beat must be the NEXT card ("next") when the ending is "next"');
       if (i < beats.length - 1 && sh.type === 'next') err(`${p}.shot.type`, 'the NEXT card must be the last beat');
       if (sh.type === 'loop') err(`${p}.shot.type`, 'a "loop" beat needs "ending": "loop"');
@@ -426,7 +441,7 @@ export function validate(shotlist, captions, shortDir, { bedsJson, toolNames = [
   if (beats[0] && starts[0] != null && starts[0] > 12) warn(`${beatName(0)}.start`, 'the hook should start on the first word');
 
   // reveals sit inside their beat; a loop beat is long enough to bring the hook back
-  const NFest = (() => { const lw = W[W.length - 1]; const e = Math.max(lw.fe + 3, Math.min(Math.ceil(captions.duration * FPS - 1e-6), lw.fe + 12)); return loop ? 15 * Math.ceil(e / 15) : Math.max(Math.ceil(captions.duration * FPS - 1e-6), lw.fe + 51); })();
+  const NFest = (() => { const lw = W[W.length - 1]; const e = Math.max(lw.fe + 3, Math.min(Math.ceil(captions.duration * FPS - 1e-6), lw.fe + 12)); return loop ? 15 * Math.ceil(e / 15) : cut ? lw.fe + 9 : Math.max(Math.ceil(captions.duration * FPS - 1e-6), lw.fe + 51); })();
   const revealFrames = [];
   beats.forEach((b, i) => {
     if (!isObj(b) || b.reveal == null) return;
@@ -446,7 +461,7 @@ export function validate(shotlist, captions, shortDir, { bedsJson, toolNames = [
   const cat = S.cat;
   if (!isObj(cat)) err('cat', 'the cat timeline is required ({ scale, opening, moves: [...] })');
   else {
-    if (cat.scale != null && (!isNum(cat.scale) || cat.scale < (loop ? 0.28 : 0.2) || cat.scale > (loop ? 0.36 : 0.45))) err('cat.scale', loop ? 'must be 0.28 to 0.36: he is a small presenter inside the explainer (0.34 is about 375 px tall)' : 'must be 0.2 to 0.45 (pixels per rig unit; 0.34 is about 375 px tall)');
+    if (cat.scale != null && (!isNum(cat.scale) || cat.scale < (loop || cut ? 0.28 : 0.2) || cat.scale > (loop || cut ? 0.36 : 0.45))) err('cat.scale', loop || cut ? 'must be 0.28 to 0.36: he is a small presenter inside the explainer (0.34 is about 375 px tall)' : 'must be 0.2 to 0.45 (pixels per rig unit; 0.34 is about 375 px tall)');
     // the opening pose (recorded in the build report; the publish gate refuses a repeat of the previous Short's)
     const op = cat.opening == null ? null : typeof cat.opening === 'string' ? { pose: cat.opening } : cat.opening;
     if (cat.opening == null) { if (loop) err('cat.opening', `is required: the cat's first pose, one of ${OPENINGS.join(', ')} (never the previous Short's)`); }
@@ -470,7 +485,7 @@ export function validate(shotlist, captions, shortDir, { bedsJson, toolNames = [
         if (m.do === 'exit' && m.how === 'zip' && m.to != null && !['left', 'right', 'up'].includes(m.to)) err(`${p}.to`, 'a zip exit goes "left", "right" or "up"');
         if (m.do === 'hold' && !isStr(m.tool)) err(`${p}.tool`, `a hold needs the tool's name (one of ${[...knownTools].join(', ')}, or a custom tool defined under "tools")`);
         if (m.tool != null && !knownTools.has(m.tool)) err(`${p}.tool`, `"${m.tool}" is not a tool; use one of ${[...knownTools].join(', ')}, or define it under "tools": { "${m.tool}": { svg, grip, size, angle } }`);
-        if (m.scale != null && m.do !== 'aside' && loop && (!isNum(m.scale) || m.scale < 0.28 || m.scale > 0.36)) err(`${p}.scale`, 'must be 0.28 to 0.36');
+        if (m.scale != null && m.do !== 'aside' && (loop || cut) && (!isNum(m.scale) || m.scale < 0.28 || m.scale > 0.36)) err(`${p}.scale`, 'must be 0.28 to 0.36');
         if (m.do === 'aside') {
           asides.push({ m, i });
           if (m.until == null) err(`${p}.until`, 'an aside needs the last word of the line he says to the viewer');

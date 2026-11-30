@@ -12,7 +12,7 @@ E.SHOTS.gauge = (spec, b) => {
   const log = spec.scale === 'log';
   const M = spec.markers.map((m, i) => ({ ...m, i, f0: A(m.at) }));
   const left = (spec.side ?? 'left') === 'left';
-  const railX = left ? 190 : 890, railW = 150, y0 = ST.y0 + (spec.title ? 96 : 40), y1 = ST.y1 - 30;
+  const railX = E.LONG ? (left ? 470 : 1450) : left ? 190 : 890, railW = E.LONG ? 170 : 150, y0 = ST.y0 + (spec.title ? 96 : 40), y1 = ST.y1 - 30;
   const camKeys = (spec.camera ?? []).map((c) => ({ ...c, f: A(c.at), frames: c.frames ?? 30 }));
   const tr = (v) => (log ? Math.log10(Math.max(1e-12, v)) : v);
   function range(f) {
@@ -28,9 +28,11 @@ E.SHOTS.gauge = (spec, b) => {
     return v;
   }
   const GAP = 84;                                           // from the rail to the label blocks
-  const textPx = (m) => Math.min(spec.text_size ?? 230, Math.floor((100 * (left ? 900 - (railX + railW / 2 + GAP) - 12 : railX - railW / 2 - GAP - 80 - 12)) / Math.max(1, headlineWidth(m.text ?? '', 100))));
+  const textPx = (m) => Math.min(spec.text_size ?? (E.LONG ? 290 : 230), Math.floor((100 * (left ? ST.tx1 - (railX + railW / 2 + GAP) - 12 : railX - railW / 2 - GAP - ST.tx0 - 12)) / Math.max(1, headlineWidth(m.text ?? '', 100))));
+  // long format: the stage is 650 px tall, so the giant value also has to fit its share of the height
+  const fitH = (m, px) => (E.LONG ? Math.min(px, Math.floor((((y1 - y0 + 40) / M.length) - 24 - H.LH - (m.sub ? 44 : 0) - 18) / CAP.headline)) : px);
   function blockOf(m) {
-    const px = m.text ? textPx(m) : 0, hText = m.text ? CAP.headline * px + 18 : 0, w = Math.max(monoWidth(m.label, H.LPX, 'label') + 24, m.text ? headlineWidth(m.text, px) : 0, m.sub ? monoWidth(m.sub, 26, 'label') + 24 : 0);
+    const px = m.text ? fitH(m, textPx(m)) : 0, hText = m.text ? CAP.headline * px + 18 : 0, w = Math.max(monoWidth(m.label, H.LPX, 'label') + 24, m.text ? headlineWidth(m.text, px) : 0, m.sub ? monoWidth(m.sub, 26, 'label') + 24 : 0);
     return { px, w, h: H.LH + hText + (m.sub ? 44 : 0), hText };
   }
   function layout() {
@@ -42,7 +44,7 @@ E.SHOTS.gauge = (spec, b) => {
     for (let it = 0; it < 40; it++) for (let i = 0; i + 1 < ord.length; i++) { const a = ord[i], c = ord[i + 1], ov = a.by + a.blk.h + 40 - c.by; if (ov > 0) { a.by -= ov / 2; c.by += ov / 2; } }
     for (const m of ord) m.by = clamp(m.by, y0 - 20, ST.y1 - m.blk.h - 6);
     for (let i = 0; i + 1 < ord.length; i++) { const a = ord[i], c = ord[i + 1]; if (a.by + a.blk.h + 24 > c.by) c.by = a.by + a.blk.h + 24; }
-    for (const m of M) m.bx = left ? railX + railW / 2 + GAP : clamp(railX - railW / 2 - GAP - m.blk.w, 80, 900);
+    for (const m of M) m.bx = left ? railX + railW / 2 + GAP : clamp(railX - railW / 2 - GAP - m.blk.w, ST.tx0, ST.tx1);
   }
   function draw(g, f) {
     const uIn = b.i === 0 ? 1 : k(f, defAt, 14, enter);
@@ -67,7 +69,7 @@ E.SHOTS.gauge = (spec, b) => {
       g.beginPath(); g.moveTo(tx, ty); g.lineTo(tx + (left ? -len : len), ty); g.stroke();
     }
     g.restore();
-    if (spec.title && uIn > 0.6) drawMono(g, spec.title, left ? clamp(railX + railW / 2 + GAP, 80, 900) : 80, ST.y0 + 26, { px: H.LPX, kind: 'label', padX: 12, padY: 6, color: C.muted });
+    if (spec.title && uIn > 0.6) drawMono(g, spec.title, left ? clamp(railX + railW / 2 + GAP, ST.tx0, ST.tx1) : ST.tx0, ST.y0 + 26, { px: H.LPX, kind: 'label', padX: 12, padY: 6, color: C.muted });
     // markers: each drops in from above the rail and settles on its value with a small overshoot
     for (const m of M) {
       if (f < m.f0) continue;

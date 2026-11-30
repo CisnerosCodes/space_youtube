@@ -11,7 +11,8 @@ E.SHOTS.cutaway = (spec, b) => {
   const at0 = Ao(spec.at, defAt);
   const LY = spec.layers.map((l, i) => ({ ...l, i, f0: A(l.at) }));
   const left = (spec.side ?? 'left') === 'left';
-  const R = spec.r ?? 330, cx = left ? 60 + R : 1020 - R, cy = ST.cy + 20;
+  // short: the body fills the left (or right) of the portrait stage. long: it sits a third of the way in, the labels beside it
+  const R = spec.r ?? (E.LONG ? 300 : 330), cx = E.LONG ? (left ? 560 : 1360) : left ? 60 + R : 1020 - R, cy = ST.cy + (E.LONG ? 0 : 20);
   const P = spec.body?.image ? IMG[spec.body.image] : null;
   const [w0, w1] = (spec.wedge ?? (left ? [-58, 34] : [146, 238])).map((d) => (d * Math.PI) / 180);
   const wMid = (w0 + w1) / 2, wHalf = (w1 - w0) / 2;
@@ -20,9 +21,9 @@ E.SHOTS.cutaway = (spec, b) => {
   LY.forEach((l, i) => { l.fill = l.color ? H.col(l.color) : ramp[Math.round((i / Math.max(1, LY.length - 1)) * (ramp.length - 1))]; l.r1 = (LY[i + 1]?.r ?? 0) * R; l.r0 = l.r * R; });
   // the wedge opens with the first layer and widens to its full angle by the last
   const openU = (f) => { let u = 0; LY.forEach((l, i) => { u += H.settle(f - l.f0, 0.55, 2.4) / LY.length; }); return u; };
-  const labels = H.Labels({ bounds: left ? [Math.min(cx + R * 0.55, 560), ST.y0, ST.tx1 - Math.min(cx + R * 0.55, 560), ST.y1 - ST.y0] : undefined });
+  const labels = H.Labels({ bounds: left ? [Math.min(cx + R * 0.55, E.LONG ? 1e9 : 560), ST.y0, ST.tx1 - Math.min(cx + R * 0.55, E.LONG ? 1e9 : 560), ST.y1 - ST.y0] : undefined });
   // one label per layer, in a column on the open side: evenly spaced, so they cannot collide
-  const colX = left ? Math.min(cx + R + 26, 620) : 80;
+  const colX = E.LONG ? (left ? cx + R + 90 : cx - R - 90) : left ? Math.min(cx + R + 26, 620) : 80;
   LY.forEach((l, i) => {
     const y = cy - R * 0.78 + (i + 0.5) * ((R * 1.56) / LY.length);
     l.ly = y;
@@ -30,7 +31,7 @@ E.SHOTS.cutaway = (spec, b) => {
     l.pt = [cx + Math.cos(ang) * rm, cy + Math.sin(ang) * rm];
   });
   function layout() {
-    for (const l of LY) { const size = H.labelSize({ text: l.label, value: l.value }); l.size = size; l.lx = left ? clamp(colX, 80, 900 - size[0]) : clamp(cx - R - 26 - size[0], 80, 900 - size[0]); }
+    for (const l of LY) { const size = H.labelSize({ text: l.label, value: l.value }); l.size = size; l.lx = left ? clamp(colX, ST.tx0, ST.tx1 - size[0]) : clamp((E.LONG ? colX : cx - R - 26) - size[0], ST.tx0, ST.tx1 - size[0]); }
   }
   function sector(g, r0, r1, a0, a1, fill) {
     if (g.__probe || r0 <= r1 + 0.3 || a1 <= a0) return;
@@ -70,7 +71,7 @@ E.SHOTS.cutaway = (spec, b) => {
       E.dot(g, l.pt[0], l.pt[1], 6, C.paper);
       H.drawLabel(g, { text: l.label, value: l.value, f0: l.f0 + 5 }, l.lx, l.ly - l.size[1] / 2, f);
     }
-    if (spec.body?.label && f >= at0 + 4) H.drawLabel(g, { text: spec.body.label, f0: at0 + 4 }, clamp(cx - H.labelSize({ text: spec.body.label })[0] / 2, 80, 900), Math.min(ST.y1 - 56, cy + R + 16), f);
+    if (spec.body?.label && f >= at0 + 4) H.drawLabel(g, { text: spec.body.label, f0: at0 + 4 }, clamp(cx - H.labelSize({ text: spec.body.label })[0] / 2, ST.tx0, ST.tx1), Math.min(ST.y1 - 56, cy + R + 16), f);
   }
   const lrect = (l) => [l.lx, l.ly - l.size[1] / 2, l.size[0], l.size[1]];
   return {

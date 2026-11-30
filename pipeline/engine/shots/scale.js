@@ -21,6 +21,11 @@ E.SHOTS.scale = (spec, b) => {
   const stageTop = () => (num ? num.st.bottom + 40 : ST.y0 + 30);
   const camFor = (i, filling) => {
     const o = O[i], top = filling ? stageTop() : ST.y0 + 110, bot = ST.y1 - 40;
+    if (E.LONG) {
+      // landscape: the counter keeps the left column, so the big circle fills the height on the right two thirds
+      const t2 = ST.y0 + (filling ? 10 : 90), b2 = ST.y1 - 30, sp2 = Math.min(600, b2 - t2);
+      return { z: sp2 / o.d, x: o.x, y: o.y, sx: filling ? 1320 : i === 0 ? ST.cx : ST.cx + 160, sy: (t2 + b2) / 2 + (filling ? 0 : 20) };
+    }
     const span = Math.min(filling ? 560 : 600, bot - top), z = span / o.d;
     return { z, x: o.x, y: o.y, sx: filling || i === 0 ? 540 : 600, sy: (top + bot) / 2 + (filling ? 0 : 30) };
   };
@@ -82,7 +87,7 @@ E.SHOTS.scale = (spec, b) => {
     CAM = cam(f);
     // the baseline every object stands on
     const y0 = S(0, 0)[1];
-    if (y0 > ST.y0 && y0 < ST.y1 + 60 && !(F && f >= F.f0 - 4)) H.stroke(g, [[0, y0 + 5], [1080, y0 + 5]], H.W.hair, C.muted, { cap: 'butt' });
+    if (y0 > ST.y0 && y0 < ST.y1 + 60 && !(F && f >= F.f0 - 4)) H.stroke(g, [[0, y0 + 5], [E.WID, y0 + 5]], H.W.hair, C.muted, { cap: 'butt' });
     for (const o of O) drawObj(g, o, f);
     drawFill(g, f);
     if (F && f >= F.f0) { const q = S(F.big.x, F.big.y); E.ring(g, q[0], q[1], (F.big.d / 2) * CAM.z, H.W.hero, 1, null, colorOf(F.big)); }
@@ -93,7 +98,7 @@ E.SHOTS.scale = (spec, b) => {
   return {
     layout, draw, drawsIn: true,
     dotIn: (f) => at(O[0], Math.max(f, b.T0)).slice(0, 2), dotOut: (f) => at(newest(f), f).slice(0, 2), focus: (f) => at(newest(f), f).slice(0, 2),
-    credit: (f) => { CAM = cam(f); return [b.spec.source ? `Source: ${b.spec.source}` : null, ...O.filter((o) => o.P && f >= o.f0 && (o.d / 2) * CAM.z > 5 && S(o.x, o.y)[0] + (o.d / 2) * CAM.z > 0 && S(o.x, o.y)[0] - (o.d / 2) * CAM.z < 1080).map((o) => o.P.credit)].filter(Boolean); },
+    credit: (f) => { CAM = cam(f); return [b.spec.source ? `Source: ${b.spec.source}` : null, ...O.filter((o) => o.P && f >= o.f0 && (o.d / 2) * CAM.z > 5 && S(o.x, o.y)[0] + (o.d / 2) * CAM.z > 0 && S(o.x, o.y)[0] - (o.d / 2) * CAM.z < E.WID).map((o) => o.P.credit)].filter(Boolean); },
     subjects: (f) => [...labels.rects(f), ...(num && num.on(f) ? [num.rect()] : []), ...O.filter((o) => f >= o.f0).map((o) => { const q = at(o, f), r = Math.min(q[2], 400) * 0.62; return [q[0] - r, q[1] - r, 2 * r, 2 * r]; })],
     anchors: (f) => { const a = {}; for (const o of O) { const q = at(o, f); a[o.id] = [q[0] - q[2], q[1] - q[2], 2 * q[2], 2 * q[2]]; } const n2 = at(newest(f), f); a.subject = [n2[0] - n2[2], n2[1] - n2[2], 2 * n2[2], 2 * n2[2]]; if (num) a.number = num.rect(); return a; },
     cues: () => [

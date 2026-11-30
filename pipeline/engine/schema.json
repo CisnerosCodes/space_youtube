@@ -82,9 +82,10 @@
   "ending": {
    "enum": [
     "loop",
-    "next"
+    "next",
+    "cut"
    ],
-   "description": "loop (the default for new Shorts): no outro, the last beat is a loop beat and the last frame runs into frame 0; the length is a whole number of beats at 120 BPM. next: the older NEXT card ending (the default when the last beat is a NEXT card)."
+   "description": "loop (the default for a Short): no outro, the last beat is a loop beat and the last frame runs into frame 0; the length is a whole number of beats at 120 BPM. next: the older NEXT card ending (the default when the last beat is a NEXT card). cut (only with \"format\": \"long\", and its default): the chapter ends 0.3 s after its last word, with no loop beat and no NEXT card."
   },
   "facts": {
    "oneOf": [
@@ -141,6 +142,14 @@
    "additionalProperties": {
     "$ref": "#/$defs/tool"
    }
+  },
+  "format": {
+   "enum": [
+    "short",
+    "long"
+   ],
+   "default": "short",
+   "description": "short: 1080 x 1920 (a Short). long: 1920 x 1080, one chapter of a long-form video (the landscape zones are in README.md, \"Long format\"); it needs \"ending\": \"cut\" and allows the shots hook (with a photo), photo, lens, count (with a lens photo), bars, fact (without line art), orbit, scale, cutaway, gauge, graph."
   }
  },
  "$defs": {

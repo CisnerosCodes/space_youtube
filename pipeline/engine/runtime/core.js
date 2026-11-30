@@ -4,7 +4,9 @@
 // the cat (SVG), then the fixed chrome in the DOM (kicker, chip, captions, credit).
 'use strict';
 const E = (() => {
-  const FPS = 30, WID = 1080, HEI = 1920;
+  // format: "short" (1080 x 1920, the default) or "long" (1920 x 1080, a chapter of a long-form video)
+  const LONG = PLAN.format === 'long';
+  const FPS = 30, WID = LONG ? 1920 : 1080, HEI = LONG ? 1080 : 1920;
   const C = { ink: '#0B0B0C', paper: '#F2EFE8', amber: '#F5B83D', muted: '#8C8A85' };
   // one flat color per series (kicker mark, hook accent, secondary diagram strokes); amber stays the brand accent
   const SERIES_COLOR = { 'LAUNCH DAY': '#FF7A45', 'JUST DISCOVERED': '#6FD3EE', 'HOW DOES THAT WORK': '#F5B83D', 'BY THE NUMBERS': '#B6E04C', 'WHAT IF': '#B79CFF', 'SPACE HISTORY': '#D9C7A0' };
@@ -14,11 +16,27 @@ const E = (() => {
   const mixHex = (a, b, t) => { const A = hex2(a), B = hex2(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0')).join(''); };
   const tint = (hex, t) => mixHex(C.ink, hex, t);              // a flat shade of a token color on ink (body fills)
   C.fill = tint(C.series, 0.26); C.fill2 = tint(C.series, 0.14);
-  const ENDING = PLAN.ending ?? 'next';                        // 'loop' (no outro, the last frame runs into frame 0) or 'next' (the NEXT card)
-  // fixed layout (design-system/tokens.motion-v1.json, positions)
-  const L = {
+  // 'loop' (no outro, the last frame runs into frame 0), 'next' (the NEXT card), or 'cut' (a long-form chapter: it simply ends)
+  const ENDING = PLAN.ending ?? 'next';
+  // fixed layout. Short: design-system/tokens.motion-v1.json positions. Long: the landscape zones (README, "Long format"):
+  // a 5% margin all round (text x 96 to 1824, y 54 to 1026), kicker top left, the stage y 140 to 790, captions as
+  // one or two lines along the lower third (y 820 to 986), the credit slot bottom left (its bottom edge at y 1026).
+  const L = LONG ? {
+    kickerY: 58, chipY: 112, giantTop: 150, giantTopChip: 196, contentTop: 150, contentBottom: 790,
+    captionTop: 820, floor: 820, creditBottom: 1026, textX0: 96, textX1: 1824, giantX: 96,
+    textY0: 54, textY1: 812, cx: 960, cy: 470, stageY0: 140, stageY1: 790,
+    capPx: 62, capLH: 68, capPadX: 14, capPadY: 6, capGap: 6, capMaxW: 1340, capWords: 8,
+    frameX: { left: 600, center: 960, right: 1320 }, frameY: { top: 400, center: 470, bottom: 560 },
+    catSafe: [50, 50, 1820, 800], catX: { left: 250, right: 1670, center: 960 }, lookY: 470, capClamp: [140, 1780],
+    fillBand: [330, 790], headMaxW: 1000, numMaxW: 860, numMax: 250, asideTo: [1500, 1190], creditMaxW: 1300, lensR: 300,
+  } : {
     kickerY: 246, chipY: 302, giantTop: 314, giantTopChip: 374, contentTop: 330, contentBottom: 1140,
     captionTop: 1196, floor: 1196, creditBottom: 1498, textX0: 80, textX1: 900, giantX: 40,
+    textY0: 240, textY1: 1160, cx: 540, cy: 760, stageY0: 300, stageY1: 1150,
+    capPx: 90, capLH: 96, capPadX: 16, capPadY: 8, capGap: 8, capMaxW: 820, capWords: 4,
+    frameX: { left: 360, center: 540, right: 720 }, frameY: { top: 640, center: 760, bottom: 900 },
+    catSafe: [40, 200, 900, 1300], catX: { left: 190, right: 790, center: 540 }, lookY: 900, capClamp: [100, 880],
+    fillBand: [640, 1150], headMaxW: null, numMaxW: null, numMax: 340, asideTo: [770, 1640], creditMaxW: 796, lensR: 330,
   };
   const SERIES_MARK = {
     'LAUNCH DAY': { d: 'M14 3 L26 25 H2 Z', fill: true },
@@ -79,7 +97,9 @@ const E = (() => {
   // when that is within 0.4 s of the last word). The tail after the last word is therefore under 0.9 s.
   const BEAT = 15;
   const loopEnd = Math.max(LASTWORD.fe + 3, Math.min(Math.ceil(CAPTIONS.duration * FPS - 1e-6), LASTWORD.fe + 12));
-  const NF = ENDING === 'loop' ? BEAT * Math.ceil(loopEnd / BEAT) : Math.max(Math.ceil(CAPTIONS.duration * FPS - 1e-6), WM + 48);
+  // ending "cut" (a long-form chapter): the chapter ends 0.3 s after its last word (or when its audio ends, if that is sooner)
+  const cutEnd = Math.max(LASTWORD.fe + 3, Math.min(LASTWORD.fe + 9, Math.ceil(CAPTIONS.duration * FPS - 1e-6) + 6));
+  const NF = ENDING === 'loop' ? BEAT * Math.ceil(loopEnd / BEAT) : ENDING === 'cut' ? cutEnd : Math.max(Math.ceil(CAPTIONS.duration * FPS - 1e-6), WM + 48);
   const LAST = NF - 1;
 
   // ================================================================ text markup and canvas text
@@ -121,7 +141,7 @@ const E = (() => {
     let best = null;
     const rec = (i, lines) => {
       if (i === ws.length) { const wd = lines.map((l) => headlineWidth(l.join(' '), 100)), cost = Math.max(...wd) * (1 + 0.12 * lines.length) + (Math.max(...wd) - Math.min(...wd)) * 0.3; if (!best || cost < best.cost) best = { cost, lines: lines.map((l) => l.join(' ')) }; return; }
-      if (lines.length < 4) rec(i + 1, [...lines, [ws[i]]]);
+      if (lines.length < (LONG ? 2 : 4)) rec(i + 1, [...lines, [ws[i]]]);       // the landscape frame takes two wide lines
       if (lines.length) rec(i + 1, [...lines.slice(0, -1), [...lines[lines.length - 1], ws[i]]]);
     };
     rec(0, []);
@@ -308,8 +328,7 @@ const E = (() => {
     }
     return { x, y, ax, ay, s };
   }
-  const frameX = { left: 360, center: 540, right: 720 };
-  const frameY = { top: 640, center: 760, bottom: 900 };
+  const frameX = L.frameX, frameY = L.frameY;
 
   // ================================================================ beats, transitions, the amber dot
   const BEATS = [];
@@ -344,7 +363,7 @@ const E = (() => {
   const pIn = (b, f) => (b.tr.N ? clamp01((f - b.T0) / b.tr.N) : 1);
   const pOut = (b, f) => (b.next && f >= b.next.T0 ? pIn(b.next, f) : 0);
   const RMAX = Math.hypot(WID, HEI);
-  const center = [540, 760];
+  const center = [L.cx, L.cy];
   const dotIn = (b, f) => b.shot.dotIn?.(f) ?? center;
   const dotOut = (b, f) => b.shot.dotOut?.(f) ?? b.shot.dotIn?.(f) ?? center;
   // transition geometry for one beat at f: { skip, clip: [x, y, r], ring, tx, ty, s, about, alpha, moving }
@@ -416,7 +435,7 @@ const E = (() => {
         const z = 1 + 0.07 * punchIn(f - b.reveal);
         if (z > 1.0005) { const c = b.shot.focus?.(f) ?? center; g.translate(c[0], c[1]); g.scale(z, z); g.translate(-c[0], -c[1]); g.__moving = true; }
       }
-      track(g, 0, 0, WID, HEI, 540, 960);
+      track(g, 0, 0, WID, HEI, WID / 2, HEI / 2);
       if (DRAWN.on && !g.__probe) DRAWN.beats++;
       b.shot.draw(g, f, o);
       g.__moving = false;
@@ -467,6 +486,17 @@ const E = (() => {
   const ringEl = (el, df) => { el.style.opacity = df < 0 ? 0 : clamp01((df + 1) / 3); el.style.transform = `scale(${(0.4 + 0.6 * sp(Math.max(0, df))).toFixed(4)})`; };
   const CHIPS = [], NEXTS = [];
   function setupChrome() {
+    if (LONG) {
+      // the landscape frame: the stage, the layers and the fixed slots take their places from L
+      const st = $('stage'); st.style.width = WID + 'px'; st.style.height = HEI + 'px';
+      for (const id of ['pic', 'cat']) { const el = $(id); el.setAttribute('width', WID); el.setAttribute('height', HEI); if (id === 'cat') el.setAttribute('viewBox', `0 0 ${WID} ${HEI}`); }
+      const kk = $('kicker'); kk.style.left = L.textX0 + 'px'; kk.style.top = L.kickerY + 'px';
+      const cr = $('credit'); cr.style.left = L.textX0 + 'px'; cr.style.bottom = (HEI - L.creditBottom) + 'px'; cr.style.maxWidth = L.creditMaxW + 'px';
+      const cp = $('caps'); cp.style.left = L.textX0 + 'px'; cp.style.top = L.captionTop + 'px'; cp.style.gap = L.capGap + 'px';
+      const css = document.createElement('style');
+      css.textContent = `.line { padding: ${L.capPadY}px ${L.capPadX}px; font-size: ${L.capPx}px; line-height: ${L.capLH}px; } .chip { left: ${L.textX0}px; top: ${L.chipY}px; } .aside .w.on { box-shadow: inset 0 -7px 0 var(--amber); }`;
+      document.head.appendChild(css);
+    }
     const mk2 = SERIES_MARK[PLAN.series];
     $('kMark').setAttribute('d', mk2.d);
     if (mk2.fill) $('kMark').setAttribute('fill', C.series);
@@ -528,9 +558,9 @@ const E = (() => {
   const UNIT = /^(miles?|years?|points?|km|kilometers?|feet|ft|days?|hours?|minutes?|seconds?|percent|times|million|billion|thousand|meters?|kg|tons?|light-years?|degrees?|x)\b/i;
   function buildChunks() {
     const m = document.createElement('canvas').getContext('2d');
-    m.font = "700 90px 'Archivo'";
+    m.font = `700 ${L.capPx}px 'Archivo'`;
     const wid = (ws) => m.measureText(ws.map((w) => w.text).join(' ')).width;
-    const MAXW = 820 - 32;
+    const MAXW = L.capMaxW - 2 * L.capPadX;
     const segs = []; let cur = [];
     W.forEach((w, i) => {
       const prev = W[i - 1];
@@ -542,7 +572,7 @@ const E = (() => {
     const chunks = [];
     for (const sg of segs) {
       const n = sg.length, best = new Array(n + 1).fill(Infinity), from = new Array(n + 1).fill(-1); best[0] = 0;
-      for (let i = 1; i <= n; i++) for (let j = Math.max(0, i - 4); j < i; j++) {
+      for (let i = 1; i <= n; i++) for (let j = Math.max(0, i - L.capWords); j < i; j++) {
         const ws = sg.slice(j, i), w = wid(ws); if (w > MAXW || best[j] === Infinity) continue;
         let c = i === n ? 0.3 * ((MAXW - w) / 100) ** 2 : ((MAXW - w) / 100) ** 2;
         if (ws.length === 1 && n > 1) c += 40;
@@ -568,9 +598,9 @@ const E = (() => {
     chunks.forEach((c, j) => {
       const nxt = chunks[j + 1];
       c.f1 = !nxt ? LAST + 1 : nxt.f0 - c.lastW.fe > 30 ? c.lastW.fe + 24 : nxt.f0;
-      c.rects = c.lines.map((ln, li) => [80, L.captionTop + li * 120, Math.ceil(wid(ln)) + 32, 112]);
+      c.rects = c.lines.map((ln, li) => [L.textX0, L.captionTop + li * (L.capLH + 2 * L.capPadY + L.capGap), Math.ceil(wid(ln)) + 2 * L.capPadX, L.capLH + 2 * L.capPadY]);
       c.aside = !!ASIDE && c.f0 >= ASIDE.f0 && c.f0 < ASIDE.f1;
-      c.el = document.createElement('div'); c.el.style.cssText = 'display:none;flex-direction:column;align-items:flex-start;gap:8px';
+      c.el = document.createElement('div'); c.el.style.cssText = `display:none;flex-direction:column;align-items:flex-start;gap:${L.capGap}px`;
       if (c.aside) { c.el.className = 'aside'; if (c.f1 > ASIDE.end) c.f1 = ASIDE.end; }
       c.lineEls = c.lines.map((ln) => {
         const le = document.createElement('div'); le.className = 'line';
@@ -604,7 +634,7 @@ const E = (() => {
   // He is a small presenter inside the explainer: moves anchored to words, a tool in his paw, one opening
   // pose per Short (already in motion on frame 0), and at most one fourth-wall aside.
   const CAT = { actor: null, on: [], list: [], moves: [], uses: [], opening: null, loopFrom: null, firstOn: null };
-  const catSafe = [40, 200, 900, 1300];
+  const catSafe = L.catSafe;
   // the cat's clock: in a loop ending the last frames show the opening pose arriving (times before 0), so the
   // cut back to frame 0 is continuous
   const catT = (f) => (CAT.loopFrom != null && f >= CAT.loopFrom ? (f - NF) / FPS : f / FPS);
@@ -630,11 +660,11 @@ const E = (() => {
       const fr = s.includes(':') ? Number(s.split(':')[1]) : 0.5;
       const ff = mode === 'stand' ? f + 6 : f;
       const r = (chunkAt(ff) ?? chunkAt(f) ?? CHUNKS[0]).rects[0];
-      return mode === 'stand' ? [clamp(r[0] + r[2] * fr, 100, 880), r[1]] : centerOf(r);
+      return mode === 'stand' ? [clamp(r[0] + r[2] * fr, L.capClamp[0], L.capClamp[1]), r[1]] : centerOf(r);
     }
     if (s === 'left' || s === 'right' || s === 'center') {
-      const x = { left: 190, right: 790, center: 540 }[s];
-      return mode === 'stand' ? fitStand([x, L.floor], f, scale) : [x, 900];
+      const x = L.catX[s];
+      return mode === 'stand' ? fitStand([x, L.floor], f, scale) : [x, L.lookY];
     }
     if (s.startsWith('el:')) {
       let nm = s.slice(3), bid = null, frac = 0.5;
@@ -651,7 +681,7 @@ const E = (() => {
   function fitStand(p, f, scale) {
     const fa = f + 12;
     const caps = captionRects(fa).map((r) => [r[0] + 6, r[1] + 40, r[2] - 12, r[3] - 40]);
-    const probe = new M_actor.Actor({ scale, safe: catSafe });
+    const probe = new M_actor.Actor({ scale, safe: catSafe, frame: [WID, HEI] });
     return probe.fit(p, { avoid: [...caps, ...subjectsAt(fa)], safe: catSafe });
   }
   // ---- opening poses: each is a move already in progress on frame 0 (it starts before 0), so the first
@@ -660,13 +690,13 @@ const E = (() => {
   const OPENINGS = {
     peek: (c) => ({ list: [{ t: -0.32, do: 'enter', how: 'pop', box: c.cap, at: c.side < 0 ? 0.18 : 0.82 }] }),
     tether: (c) => ({ list: [{ t: -0.7, do: 'enter', how: 'drop', to: c.to, fall: 0.62 }] }),
-    dot_ride: (c) => ({ start: [c.side < 0 ? -140 : 1220, c.to[1]], list: [{ t: -0.95, do: 'scoot', to: [c.to[0] - c.side * 140, c.to[1]], ride: 1.1 }] }),
+    dot_ride: (c) => ({ start: [c.side < 0 ? -140 : WID + 140, c.to[1]], list: [{ t: -0.95, do: 'scoot', to: [c.to[0] - c.side * 140, c.to[1]], ride: 1.1 }] }),
     jump: (c) => ({ list: [{ t: -1.3, do: 'enter', how: 'skid', from: c.side < 0 ? 'left' : 'right', to: c.to, slide: 0.5 }, { t: -0.26, do: 'bounce', count: 3 }] }),
     magnifier: (c) => ({ list: [{ t: -1.1, do: 'enter', how: 'drop', to: c.to, fall: 0.4 }, { t: -1.1, do: 'hold', tool: 'magnifier' }, { t: -0.22, do: 'use', at: c.subject, dur: 2.4, face: 'curious' }] }),
     zero_g: (c) => ({ list: [{ t: -0.78, do: 'enter', how: 'float', from: c.side < 0 ? 'left' : 'right', to: [c.to[0] - c.side * 150, c.to[1]], dur: 2.5, spin: c.side < 0 ? -4 : 4 }] }),
-    stride: (c) => ({ start: [c.side < 0 ? -130 : 1210, c.to[1]], list: [{ t: -1.2, do: 'walk', to: [c.to[0] - c.side * 110, c.to[1]], dur: 1.75, face: 'happy' }] }),
-    point_up: (c) => ({ list: [{ t: -1.5, do: 'enter', how: 'pop', box: c.cap, at: c.side < 0 ? 0.18 : 0.82 }, { t: -1.5, do: 'hold', tool: 'pointer' }, { t: -0.2, do: 'use', at: [c.to[0] + c.side * 30, 380], dur: 2.2, face: 'excited' }] }),
-    jet: (c) => ({ start: [c.side < 0 ? -220 : 1300, c.to[1] - 150], list: [{ t: -0.85, do: 'fly', to: [c.to[0] - c.side * 60, c.to[1]], height: 130 }] }),
+    stride: (c) => ({ start: [c.side < 0 ? -130 : WID + 130, c.to[1]], list: [{ t: -1.2, do: 'walk', to: [c.to[0] - c.side * 110, c.to[1]], dur: 1.75, face: 'happy' }] }),
+    point_up: (c) => ({ list: [{ t: -1.5, do: 'enter', how: 'pop', box: c.cap, at: c.side < 0 ? 0.18 : 0.82 }, { t: -1.5, do: 'hold', tool: 'pointer' }, { t: -0.2, do: 'use', at: [c.to[0] + c.side * 30, L.contentTop + 50], dur: 2.2, face: 'excited' }] }),
+    jet: (c) => ({ start: [c.side < 0 ? -220 : WID + 220, c.to[1] - 150], list: [{ t: -0.85, do: 'fly', to: [c.to[0] - c.side * 60, c.to[1]], height: 130 }] }),
     skid: (c) => ({ list: [{ t: -0.42, do: 'enter', how: 'skid', from: c.side < 0 ? 'left' : 'right', to: c.to }] }),
   };
   const HELD = new Set(['hold', 'use', 'draw']);
@@ -682,14 +712,14 @@ const E = (() => {
       if (!mk) throw new Error(`engine: unknown opening pose "${op.pose}" (have: ${Object.keys(OPENINGS).join(', ')})`);
       const toSpec = op.to ?? 'right';
       const to = target(toSpec, 0, 'stand', K), a0 = anchorsAt(0).a;
-      const side = to[0] < 540 ? -1 : 1;
+      const side = to[0] < WID / 2 ? -1 : 1;
       const cap0 = (chunkAt(2) ?? CHUNKS[0]).rects[0];
-      const o = mk({ to, side, K, cap: ENDING === 'loop' ? [cap0[0], cap0[1], cap0[2], HEI - cap0[1]] : cap0, subject: centerOf(a0.subject ?? [540, 760]), headline: a0.headline ? centerOf(a0.headline) : null });
+      const o = mk({ to, side, K, cap: ENDING === 'loop' ? [cap0[0], cap0[1], cap0[2], HEI - cap0[1]] : cap0, subject: centerOf(a0.subject ?? [L.cx, L.cy]), headline: a0.headline ? centerOf(a0.headline) : null });
       for (const e of o.list) TL.push({ ...e, scale: e.scale ?? K, __opening: true });
       start = o.start;
       CAT.opening = op.pose;
     }
-    const actor = new M_actor.Actor({ scale: K, seed: spec.seed ?? 7, safe: catSafe, ...(start ? { start } : {}) });
+    const actor = new M_actor.Actor({ scale: K, seed: spec.seed ?? 7, safe: catSafe, frame: [WID, HEI], ...(start ? { start } : {}) });
     // ---- the director's moves
     let holding = op && TL.some((e) => e.do === 'hold') ? TL.find((e) => e.do === 'hold').tool : null;
     const moves = [...spec.moves].map((m) => ({ m, f: A(m.at) })).sort((a, b) => a.f - b.f);
@@ -716,7 +746,7 @@ const E = (() => {
       if (d === 'aside') {
         // in 0.2 s, hold, and back in 0.1 s, so he is gone on the frame of the next word
         const hold = Math.max(0.4, (ASIDE.end - 2 - f) / FPS - 0.3);
-        TL.push({ t, do: 'aside', hold, back: 0.1, to: m.to ?? [770, 1640], close: m.scale ?? 0.92, tap: m.tap ?? 2 });
+        TL.push({ t, do: 'aside', hold, back: 0.1, to: m.to ?? L.asideTo, close: m.scale ?? 0.92, tap: m.tap ?? 2 });
         continue;
       }
       const e = { t, do: d, ...rest };
@@ -777,7 +807,7 @@ const E = (() => {
     const A2 = CAT.actor, hd = A2.holdAt(tt);
     if (!(hd.w > 0.02) || !hd.tool) return '';
     const T = TOOLS[hd.tool], H = A2.hand(tt, hd.hand);
-    if (H.paw[0] < -400 || H.paw[0] > 1480) return '';
+    if (H.paw[0] < -400 || H.paw[0] > WID + 400) return '';
     const u = CAT.uses.find((q) => tt >= q.t0 && tt <= q.t1 + 0.05);
     const tgt = u ? (typeof u.at === 'function' ? u.at(Math.max(0, tt - u.t0)) : u.at) : null;
     let ang = Math.atan2(H.paw[1] - H.elbow[1], H.paw[0] - H.elbow[0]);
@@ -866,7 +896,7 @@ const E = (() => {
       if (ASIDE) { c(ASIDE.f0, 'cat_chirp', 'the cat leans into the lens (fourth-wall aside)', { pri: 75 }); c(ASIDE.end - 2, 'hard_cut', 'the aside snaps back', { sfx: 'whoosh_short', gain_db: -2, pri: 60 }); }
       for (const q of CAT.list.filter((x) => (x.do === 'use' || x.do === 'push') && x.t >= 0)) c(Math.round(q.t * FPS) + 3, 'chip_in', `the cat ${q.do === 'use' ? 'uses his tool' : 'pushes'}`, { sfx: 'tick', pri: 38 });
     }
-    if (ENDING !== 'loop') c(WM, 'wordmark_echo', 'wordmark dot, then its echo ring 12 frames later (sonic logo)');
+    if (ENDING === 'next') c(WM, 'wordmark_echo', 'wordmark dot, then its echo ring 12 frames later (sonic logo)');
     // curate: 12 to 18 cues per 35 s, at least 0.3 s apart, by priority
     const maxN = Math.min(18, Math.max(6, Math.floor((18 * NF) / (35 * FPS)))), minGap = 9;
     const sorted = raw.map((q) => ({ ...q, p: q.pri ?? PRI[q.type] ?? 30 })).sort((a, b) => b.p - a.p || a.frame - b.frame);
@@ -874,7 +904,7 @@ const E = (() => {
     for (const q of sorted) {
       if (keep.length >= maxN) break;
       if (keep.some((x) => Math.abs(x.frame - q.frame) < minGap && !(x.pair && q.pair))) continue;
-      if (ENDING === 'loop' && q.frame > NF - 8 && q.type !== 'reveal_hit') continue;      // nothing new starts on the loop point
+      if (ENDING !== 'next' && q.frame > NF - 8 && q.type !== 'reveal_hit') continue;      // nothing new starts on the loop point or on a chapter's last frames
       keep.push(q);
     }
     return keep.sort((a, b) => a.frame - b.frame).map(({ p, pri, pair, ...q }) => q);
@@ -897,8 +927,8 @@ const E = (() => {
       drawPicture(tctx, f);
       for (const r of TXT.list) {
         if (r.moving) continue;
-        const x0 = r.kind === 'giant' || r.kind === 'headline' ? 40 : 80;
-        if (r.x < x0 - 2 || r.x1 > L.textX1 + 2 || r.y < 240 || r.y1 > 1160) problems.push({ frame: f, beat: b.id, kind: r.kind, rect: [r.x, r.y, r.x1, r.y1].map(Math.round) });
+        const x0 = r.kind === 'giant' || r.kind === 'headline' ? L.giantX : L.textX0;
+        if (r.x < x0 - 2 || r.x1 > L.textX1 + 2 || r.y < L.textY0 || r.y1 > L.textY1) problems.push({ frame: f, beat: b.id, kind: r.kind, rect: [r.x, r.y, r.x1, r.y1].map(Math.round) });
       }
     }
     TXT.on = false;
@@ -910,13 +940,14 @@ const E = (() => {
     const out = [];
     for (const { f, b } of settledFrames()) {
       drawPicture(tctx, f);
-      const d = tctx.getImageData(0, 640, WID, 510).data;
+      const B0 = L.fillBand[0], BH = L.fillBand[1] - L.fillBand[0];
+      const d = tctx.getImageData(0, B0, WID, BH).data;
       const cb = CAT.actor && catOn(f) ? CAT.actor.box(f / FPS) : null;
       let rows = 0, empty = 0;
-      for (let y0 = 0; y0 < 510; y0 += 24) {
+      for (let y0 = 0; y0 < BH; y0 += 24) {
         rows++;
-        let used = cb && y0 + 640 + 24 >= cb[1] && y0 + 640 <= cb[1] + cb[3];
-        for (let y = y0; y < Math.min(510, y0 + 24) && !used; y += 3) for (let x = 0; x < WID; x += 3) {
+        let used = cb && y0 + B0 + 24 >= cb[1] && y0 + B0 <= cb[1] + cb[3];
+        for (let y = y0; y < Math.min(BH, y0 + 24) && !used; y += 3) for (let x = 0; x < WID; x += 3) {
           const i = (y * WID + x) * 4;
           if (Math.abs(d[i] - 11) > 10 || Math.abs(d[i + 1] - 11) > 10 || Math.abs(d[i + 2] - 12) > 10) { used = true; break; }
         }
@@ -930,14 +961,15 @@ const E = (() => {
   // rhythm: mean luminance change per frame of the picture layer (108 x 192), sampled every `step` frames.
   // The build uses it for "the first frame is already moving" and for the longest static hold of the picture.
   function pictureMotion(step = 3, audit = null) {
-    const sm = document.createElement('canvas'); sm.width = 108; sm.height = 192;
+    const SW = WID / 10, SH = HEI / 10;
+    const sm = document.createElement('canvas'); sm.width = SW; sm.height = SH;
     const sg = sm.getContext('2d', { willReadFrequently: true });
     let prev = null; const out = [];
     for (let f = 0; f < NF; f += step) {
       if (audit) { DRAWN.on = true; DRAWN.photos = new Map(); DRAWN.beats = 0; }
-      drawPicture(tctx, f); sg.drawImage(tmp, 0, 0, 108, 192);
+      drawPicture(tctx, f); sg.drawImage(tmp, 0, 0, SW, SH);
       if (audit) { DRAWN.on = false; auditFrame(f, audit); }
-      const d = sg.getImageData(0, 0, 108, 192).data, cur = new Uint8Array(108 * 192);
+      const d = sg.getImageData(0, 0, SW, SH).data, cur = new Uint8Array(SW * SH);
       for (let i = 0; i < cur.length; i++) cur[i] = (d[4 * i] * 77 + d[4 * i + 1] * 150 + d[4 * i + 2] * 29) >> 8;
       if (prev) { let sum = 0; for (let i = 0; i < cur.length; i++) sum += Math.abs(cur[i] - prev[i]); out.push({ f, d: +(sum / cur.length / step).toFixed(4), cat: catOn(f) ? 1 : 0 }); }
       prev = cur;
@@ -980,7 +1012,7 @@ const E = (() => {
   }
 
   return {
-    FPS, WID, HEI, C, L, NF, LAST, WM, W, A, Ao, IMG, BEATS, SHOTS, CAT, CHIPS, NEXTS, ENDING, ASIDE, BEAT, TOOLS, tint, mixHex, punchIn, pictureMotion, frameScan, regPhoto, catT, anchorsAt, drawPicture,
+    FPS, WID, HEI, LONG, C, L, NF, LAST, WM, W, A, Ao, IMG, BEATS, SHOTS, CAT, CHIPS, NEXTS, ENDING, ASIDE, BEAT, TOOLS, tint, mixHex, punchIn, pictureMotion, frameScan, regPhoto, catT, anchorsAt, drawPicture,
     enter, move, exitE, clamp01, clamp, lerp, elerp, k, spring, sp, punch, countU, slam, rng,
     markup, plain, FONT, CAP, wrapHook, giantWidth, monoWidth, headlineWidth, drawGiant, drawMono, drawHeadline, mctx,
     track, dot, ring, line, inkDisc, polyLen, polyAt, polySlice, smooth, photo, photoPt, frameCam, frameX, frameY, buildLayers,

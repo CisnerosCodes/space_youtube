@@ -4,12 +4,13 @@
 import { pathToFileURL } from 'node:url';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
-import { launch } from '../lib/browser.mjs';
+import { launch, fitViewport } from '../lib/browser.mjs';
 const dir = path.resolve(process.argv[2]);
 const cap = JSON.parse(readFileSync(path.join(dir, 'captions.json'), 'utf8'));
 const b = await launch();
 const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
 await p.goto(pathToFileURL(path.join(dir, 'anim.html')).href + '?t=0', { waitUntil: 'load' });
+await p.evaluate(async () => { await window.__ready; }); await fitViewport(p);
 const first = await p.evaluate(async () => {
   await window.__ready;
   const W = window.SD.W, on = new Array(W.length).fill(null);

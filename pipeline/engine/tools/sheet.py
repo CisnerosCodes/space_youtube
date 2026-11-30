@@ -16,7 +16,11 @@ if 'every' in opts:
     n = int(opts['every']); sel = files[::n]
     if files and sel[-1] != files[-1]: sel.append(files[-1])
     files = sel
-h = w * 16 // 9
+# the tile height follows the frames' own shape (9:16 Shorts, 16:9 long format)
+if files:
+    _im = Image.open(files[0]); h = max(1, round(w * _im.height / _im.width))
+else:
+    h = w * 16 // 9
 try: font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', max(14, w // 14))
 except Exception: font = ImageFont.load_default()
 rows = (len(files) + cols - 1) // cols
