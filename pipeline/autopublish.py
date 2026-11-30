@@ -103,7 +103,8 @@ def channel_history(offline=False):
     for v in state["videos"]:              # --offline or a failed append: still count what the snapshot shows
         if v["video_id"] not in have and v.get("publish_at"):
             rows.append({"video_id": v["video_id"], "title": v["title"], "series": v.get("series"),
-                         "show": runlog.show_of(v.get("series")), "publish_at": v["publish_at"], "date": v["publish_at"][:10]})
+                         "show": runlog.show_of(v.get("series")), "publish_at": v["publish_at"], "date": v["publish_at"][:10],
+                         **channel_sync.record_from_tags(v.get("tags"))})
     return rows, None, info
 
 
@@ -117,6 +118,9 @@ def gates(d, when, skip_quotes=False, offline=False):
     missing = [n for n in need if not (d / n).exists()]
     if missing:
         fails.append("files: missing " + ", ".join(missing))
+
+    if (d / "review.md").exists() and len((d / "review.md").read_text()) < 600:
+        fails.append("files: review.md is a placeholder; the owner reads it after the fact (RUNBOOK step 9)")
 
     meta = load(d / "metadata.json") or {}
     title, desc = meta.get("title", ""), meta.get("description", "")

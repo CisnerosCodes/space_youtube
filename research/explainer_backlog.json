@@ -73,7 +73,9 @@
     "psyche"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "orbit",
+   "hero_fit": "partial"
   },
   {
    "id": "iss-free-fall",
@@ -123,16 +125,18 @@
     {
      "nasa_id": "s132e013215",
      "title": "Flyaround view of ISS after undocking",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "The International Space Station seen from Space Shuttle Atlantis during a flyaround after undocking",
-     "page": "https://images.nasa.gov/details/s132e013215"
+     "page": "https://images.nasa.gov/details/s132e013215",
+     "credit_in_record": "JSC"
     },
     {
      "nasa_id": "sts098-713a-075",
      "title": "Zenith view of ISS over Earth taken during fly-around",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "The International Space Station over a cloud-dotted Earth, seen from the shuttle during a fly-around in 2001",
-     "page": "https://images.nasa.gov/details/sts098-713a-075"
+     "page": "https://images.nasa.gov/details/sts098-713a-075",
+     "credit_in_record": "JSC"
     }
    ],
    "pairs_with": [
@@ -146,7 +150,9 @@
     "orbit"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "orbit",
+   "hero_fit": "strong"
   },
   {
    "id": "webb-sunshield",
@@ -201,16 +207,18 @@
     {
      "nasa_id": "GSFC_20171208_Archive_e001023",
      "title": "NASA's Webb Sunshield Stacks Up to Test",
-     "credit": "GSFC",
+     "credit": "NASA",
      "shows": "Webb's five-layer sunshield stacked for testing on the ground",
-     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001023"
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001023",
+     "credit_in_record": "GSFC"
     },
     {
      "nasa_id": "GSFC_20171208_Archive_e000964",
      "title": "James Webb Space Telescope Sunshield Test Unfolds Seamlessly",
-     "credit": "GSFC",
+     "credit": "NASA",
      "shows": "A full sunshield deployment test for the James Webb Space Telescope",
-     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000964"
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000964",
+     "credit_in_record": "GSFC"
     }
    ],
    "pairs_with": [
@@ -223,7 +231,9 @@
     "l2"
    ],
    "tone": "normal",
-   "long_form": true
+   "long_form": true,
+   "hero": "cutaway",
+   "hero_fit": "strong"
   },
   {
    "id": "webb-gold-mirror",
@@ -278,16 +288,18 @@
     {
      "nasa_id": "GSFC_20171208_Archive_e000422",
      "title": "NASA's James Webb Space Telescope Primary Mirror Fully Assembled",
-     "credit": "GSFC",
+     "credit": "NASA",
      "shows": "Webb's primary mirror with all 18 gold-coated segments installed in the cleanroom",
-     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000422"
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000422",
+     "credit_in_record": "GSFC"
     },
     {
      "nasa_id": "1100796",
      "title": "1100796",
-     "credit": "EMMETT GIVEN",
+     "credit": "NASA/Emmett Given",
      "shows": "Engineers dismantle an array of six gold-plated Webb mirror segments after cryogenic testing at NASA Marshall",
-     "page": "https://images.nasa.gov/details/1100796"
+     "page": "https://images.nasa.gov/details/1100796",
+     "credit_in_record": "EMMETT GIVEN"
     }
    ],
    "pairs_with": [
@@ -300,7 +312,9 @@
     "elt"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "exoplanet-transits",
@@ -378,7 +392,9 @@
     "roman"
    ],
    "tone": "normal",
-   "long_form": true
+   "long_form": true,
+   "hero": "graph",
+   "hero_fit": "strong"
   },
   {
    "id": "black-hole-formation",
@@ -455,7 +471,9 @@
     "neutron star"
    ],
    "tone": "normal",
-   "long_form": true
+   "long_form": true,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "parker-heat-shield",
@@ -525,7 +543,9 @@
     "heat shield"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "strong"
   },
   {
    "id": "dsn-voyager",
@@ -602,7 +622,9 @@
     "antenna"
    ],
    "tone": "normal",
-   "long_form": true
+   "long_form": true,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "ion-engines",
@@ -664,9 +686,10 @@
     {
      "nasa_id": "GRC-2005-C-00936",
      "title": "GRC-2005-C-00936",
-     "credit": "GRC",
+     "credit": "NASA",
      "shows": "A NEXT ion thruster array being assembled for testing at NASA Glenn",
-     "page": "https://images.nasa.gov/details/GRC-2005-C-00936"
+     "page": "https://images.nasa.gov/details/GRC-2005-C-00936",
+     "credit_in_record": "GRC"
     }
    ],
    "pairs_with": [
@@ -680,7 +703,9 @@
     "xenon"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "mars-sky-crane",
@@ -758,7 +783,9 @@
     "mars sample return"
    ],
    "tone": "normal",
-   "long_form": true
+   "long_form": true,
+   "hero": "gauge",
+   "hero_fit": "partial"
   },
   {
    "id": "venus-vs-mercury",
@@ -830,7 +857,9 @@
     "bepicolombo"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "strong"
   },
   {
    "id": "mars-red",
@@ -880,9 +909,10 @@
     {
      "nasa_id": "GSFC_20171208_Archive_e000333",
      "title": "Hubble Takes Mars Portrait Near Close Approach",
-     "credit": "GSFC",
+     "credit": "NASA",
      "shows": "Mars photographed by the Hubble Space Telescope near a close approach to Earth",
-     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000333"
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000333",
+     "credit_in_record": "GSFC"
     }
    ],
    "pairs_with": [
@@ -895,7 +925,9 @@
     "opposition"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "spacesuit",
@@ -950,16 +982,18 @@
     {
      "nasa_id": "iss069e011698",
      "title": "iss069e011698",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "A pair of Extravehicular Mobility Units, or spacesuits, inside the International Space Station",
-     "page": "https://images.nasa.gov/details/iss069e011698"
+     "page": "https://images.nasa.gov/details/iss069e011698",
+     "credit_in_record": "JSC"
     },
     {
      "nasa_id": "S84-27018",
      "title": "INFLIGHT (CREW ACTIVITY) - STS-11/41B",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "Astronaut Bruce McCandless II floating free of the shuttle in 1984",
-     "page": "https://images.nasa.gov/details/S84-27018"
+     "page": "https://images.nasa.gov/details/S84-27018",
+     "credit_in_record": "JSC"
     }
    ],
    "pairs_with": [
@@ -972,7 +1006,9 @@
     "moonwalk"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "cutaway",
+   "hero_fit": "strong"
   },
   {
    "id": "hubble-reaction-wheels",
@@ -1027,16 +1063,18 @@
     {
      "nasa_id": "KSC-02pd0094",
      "title": "KSC-02pd0094",
-     "credit": "KSC",
+     "credit": "NASA",
      "shows": "A replacement reaction wheel unit for Hubble being unpacked at Kennedy Space Center before a servicing mission",
-     "page": "https://images.nasa.gov/details/KSC-02pd0094"
+     "page": "https://images.nasa.gov/details/KSC-02pd0094",
+     "credit_in_record": "KSC"
     },
     {
      "nasa_id": "s31-10-018",
      "title": "STS-31 pre-deployment checkout of the Hubble Space Telescope (HST) on OV-103",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "The Hubble Space Telescope held above shuttle Discovery's payload bay before its release in 1990",
-     "page": "https://images.nasa.gov/details/s31-10-018"
+     "page": "https://images.nasa.gov/details/s31-10-018",
+     "credit_in_record": "JSC"
     }
    ],
    "pairs_with": [
@@ -1049,7 +1087,9 @@
     "pointing"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "aurora-colors",
@@ -1099,16 +1139,18 @@
     {
      "nasa_id": "iss023e058455",
      "title": "Earth Observations taken by the Expedition 23 Crew",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "Aurora Australis photographed from the International Space Station in 2010",
-     "page": "https://images.nasa.gov/details/iss023e058455"
+     "page": "https://images.nasa.gov/details/iss023e058455",
+     "credit_in_record": "JSC"
     },
     {
      "nasa_id": "iss058e005282",
      "title": "View of the Earth's limb with an aurora",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "Earth's limb with an aurora, seen from the International Space Station",
-     "page": "https://images.nasa.gov/details/iss058e005282"
+     "page": "https://images.nasa.gov/details/iss058e005282",
+     "credit_in_record": "JSC"
     }
    ],
    "pairs_with": [
@@ -1121,7 +1163,9 @@
     "solar maximum"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "strong"
   },
   {
    "id": "sun-size",
@@ -1171,9 +1215,10 @@
     {
      "nasa_id": "GSFC_20171208_Archive_e001660",
      "title": "Magnificent CME Erupts on the Sun with Earth to Scale",
-     "credit": "GSFC",
+     "credit": "NASA",
      "shows": "A filament eruption on the Sun in August 2012 with Earth added to scale",
-     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001660"
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001660",
+     "credit_in_record": "GSFC"
     }
    ],
    "pairs_with": [
@@ -1186,7 +1231,9 @@
     "solar maximum"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "scale",
+   "hero_fit": "strong"
   },
   {
    "id": "light-year",
@@ -1241,9 +1288,10 @@
     {
      "nasa_id": "GSFC_20171208_Archive_e000214",
      "title": "Hubble's Best Image of Alpha Centauri A and B",
-     "credit": "GSFC",
+     "credit": "NASA",
      "shows": "Hubble's image of Alpha Centauri A and B, the closest star system to Earth",
-     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000214"
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000214",
+     "credit_in_record": "GSFC"
     }
    ],
    "pairs_with": [
@@ -1256,7 +1304,9 @@
     "webb"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "partial"
   },
   {
    "id": "neutron-star-teaspoon",
@@ -1328,7 +1378,9 @@
     "kilonova"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "scale",
+   "hero_fit": "partial"
   },
   {
    "id": "coldest-place",
@@ -1393,7 +1445,9 @@
     "cold atom lab"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "strong"
   },
   {
    "id": "mars-travel-time",
@@ -1466,7 +1520,9 @@
     "mmx"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "orbit",
+   "hero_fit": "strong"
   },
   {
    "id": "voyager-light-day",
@@ -1542,7 +1598,9 @@
     "new horizons"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "partial"
   },
   {
    "id": "great-red-spot",
@@ -1592,9 +1650,10 @@
     {
      "nasa_id": "PIA21775",
      "title": "Jupiter's Great Red Spot in True Color",
-     "credit": "JPL",
+     "credit": "NASA",
      "shows": "Jupiter's Great Red Spot in true color, made from Juno spacecraft data",
-     "page": "https://images.nasa.gov/details/PIA21775"
+     "page": "https://images.nasa.gov/details/PIA21775",
+     "credit_in_record": "JPL"
     },
     {
      "nasa_id": "PIA00022",
@@ -1614,7 +1673,9 @@
     "hubble"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "scale",
+   "hero_fit": "strong"
   },
   {
    "id": "iss-speed",
@@ -1664,16 +1725,18 @@
     {
      "nasa_id": "sts098-713a-075",
      "title": "Zenith view of ISS over Earth taken during fly-around",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "The International Space Station over a cloud-dotted Earth, seen from the shuttle during a fly-around in 2001",
-     "page": "https://images.nasa.gov/details/sts098-713a-075"
+     "page": "https://images.nasa.gov/details/sts098-713a-075",
+     "credit_in_record": "JSC"
     },
     {
      "nasa_id": "iss071e581260_alt",
      "title": "The setting sun highlights Earth's horizon",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "The setting sun on Earth's horizon, with astronaut Tracy C. Dyson in profile at the station's cupola window",
-     "page": "https://images.nasa.gov/details/iss071e581260_alt"
+     "page": "https://images.nasa.gov/details/iss071e581260_alt",
+     "credit_in_record": "JSC"
     }
    ],
    "pairs_with": [
@@ -1686,7 +1749,9 @@
     "deorbit"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "moon-drift",
@@ -1743,9 +1808,10 @@
     {
      "nasa_id": "as11-40-5948",
      "title": "Astronaut Edwin Aldrin after deployment of EASEP on surface of moon",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "Buzz Aldrin on the Moon after setting out the Apollo 11 experiments package",
-     "page": "https://images.nasa.gov/details/as11-40-5948"
+     "page": "https://images.nasa.gov/details/as11-40-5948",
+     "credit_in_record": "JSC"
     }
    ],
    "pairs_with": [
@@ -1758,7 +1824,9 @@
     "laser"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "graph",
+   "hero_fit": "strong"
   },
   {
    "id": "mars-giants",
@@ -1830,7 +1898,9 @@
     "curiosity"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "strong"
   },
   {
    "id": "saturn-ring-rain",
@@ -1902,7 +1972,9 @@
     "ring plane"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "graph",
+   "hero_fit": "partial"
   },
   {
    "id": "body-in-space",
@@ -1957,16 +2029,18 @@
     {
      "nasa_id": "iss057e132459",
      "title": "NASA astronaut Anne McClain",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "NASA astronaut Anne McClain exercising aboard the International Space Station",
-     "page": "https://images.nasa.gov/details/iss057e132459"
+     "page": "https://images.nasa.gov/details/iss057e132459",
+     "credit_in_record": "JSC"
     },
     {
      "nasa_id": "iss073e0702307",
      "title": " NASA astronaut pedals on the International Space Station's exercise cycle",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "NASA astronaut Mike Fincke pedaling on the space station's exercise cycle",
-     "page": "https://images.nasa.gov/details/iss073e0702307"
+     "page": "https://images.nasa.gov/details/iss073e0702307",
+     "credit_in_record": "JSC"
     }
    ],
    "pairs_with": [
@@ -1980,7 +2054,9 @@
     "return to earth"
    ],
    "tone": "normal",
-   "long_form": true
+   "long_form": true,
+   "hero": "gauge",
+   "hero_fit": "partial"
   },
   {
    "id": "fall-into-jupiter",
@@ -2035,9 +2111,10 @@
     {
      "nasa_id": "S89-44175",
      "title": "Labeled line drawing of Galileo spacecraft's atmospheric probe",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "Labeled line drawing of the Galileo spacecraft's atmospheric probe",
-     "page": "https://images.nasa.gov/details/S89-44175"
+     "page": "https://images.nasa.gov/details/S89-44175",
+     "credit_in_record": "JSC"
     },
     {
      "nasa_id": "PIA01259",
@@ -2057,7 +2134,9 @@
     "saturn"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "cutaway",
+   "hero_fit": "strong"
   },
   {
    "id": "solar-superstorm",
@@ -2112,9 +2191,10 @@
     {
      "nasa_id": "GSFC_20171208_Archive_e001163",
      "title": "X-class Solar Flare on March 29, 2014",
-     "credit": "GSFC",
+     "credit": "NASA",
      "shows": "An X-class solar flare on March 29, 2014, seen in extreme ultraviolet light",
-     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001163"
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001163",
+     "credit_in_record": "GSFC"
     },
     {
      "nasa_id": "PIA21836",
@@ -2135,7 +2215,9 @@
     "swfo-l1"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "sun-dies",
@@ -2202,7 +2284,9 @@
     "nebula"
    ],
    "tone": "normal",
-   "long_form": true
+   "long_form": true,
+   "hero": "scale",
+   "hero_fit": "partial"
   },
   {
    "id": "sun-black-hole",
@@ -2273,7 +2357,9 @@
     "white dwarf"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "orbit",
+   "hero_fit": "partial"
   },
   {
    "id": "stand-on-venus",
@@ -2345,7 +2431,9 @@
     "venus flyby"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "strong"
   },
   {
    "id": "fall-into-black-hole",
@@ -2421,7 +2509,9 @@
     "m87"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "golden-record",
@@ -2497,7 +2587,9 @@
     "carl sagan"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "pale-blue-dot",
@@ -2568,7 +2660,9 @@
     "family portrait"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "hubble-mirror-flaw",
@@ -2618,16 +2712,18 @@
     {
      "nasa_id": "7995584",
      "title": "History of Hubble Space Telescope (HST)",
-     "credit": "MSFC",
+     "credit": "NASA",
      "shows": "Hubble's primary mirror being ground at the Perkin-Elmer Corporation in 1979",
-     "page": "https://images.nasa.gov/details/7995584"
+     "page": "https://images.nasa.gov/details/7995584",
+     "credit_in_record": "MSFC"
     },
     {
      "nasa_id": "9408670",
      "title": "History of Hubble Space Telescope (HST)",
-     "credit": "MSFC",
+     "credit": "NASA",
      "shows": "Comparison of Hubble images of the core of galaxy M100 before and after the 1993 repair",
-     "page": "https://images.nasa.gov/details/9408670"
+     "page": "https://images.nasa.gov/details/9408670",
+     "credit_in_record": "MSFC"
     }
    ],
    "pairs_with": [
@@ -2639,7 +2735,9 @@
     "webb"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "apollo-13",
@@ -2694,16 +2792,18 @@
     {
      "nasa_id": "as13-62-8929",
      "title": "Interior view of \"mail box\" for purging carbon dioxide from Lunar Module",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "The \"mail box\" built by the Apollo 13 crew to clean carbon dioxide from the lunar module's air",
-     "page": "https://images.nasa.gov/details/as13-62-8929"
+     "page": "https://images.nasa.gov/details/as13-62-8929",
+     "credit_in_record": "JSC"
     },
     {
      "nasa_id": "as13-58-8464",
      "title": "View of damaged Apollo 13 Service Module from the Lunar/Command Modules",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "The severely damaged Apollo 13 service module, photographed after it was jettisoned",
-     "page": "https://images.nasa.gov/details/as13-58-8464"
+     "page": "https://images.nasa.gov/details/as13-58-8464",
+     "credit_in_record": "JSC"
     }
    ],
    "pairs_with": [
@@ -2716,7 +2816,9 @@
     "anniversary"
    ],
    "tone": "normal",
-   "long_form": true
+   "long_form": true,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "apollo-11-fuel",
@@ -2766,16 +2868,18 @@
     {
      "nasa_id": "KSC-as11-40-5964",
      "title": "KSC-as11-40-5964",
-     "credit": "KSC",
+     "credit": "NASA",
      "shows": "Buzz Aldrin setting up a solar wind experiment on the Moon during Apollo 11, surrounded by footprints",
-     "page": "https://images.nasa.gov/details/KSC-as11-40-5964"
+     "page": "https://images.nasa.gov/details/KSC-as11-40-5964",
+     "credit_in_record": "KSC"
     },
     {
      "nasa_id": "as11-40-5948",
      "title": "Astronaut Edwin Aldrin after deployment of EASEP on surface of moon",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "Buzz Aldrin on the Moon after setting out the Apollo 11 experiments package",
-     "page": "https://images.nasa.gov/details/as11-40-5948"
+     "page": "https://images.nasa.gov/details/as11-40-5948",
+     "credit_in_record": "JSC"
     }
    ],
    "pairs_with": [
@@ -2788,7 +2892,9 @@
     "anniversary"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "partial"
   },
   {
    "id": "first-black-hole-image",
@@ -2852,7 +2958,9 @@
     "radio telescope"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "cassini-grand-finale",
@@ -2930,7 +3038,9 @@
     "juno"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "hubble-deep-field",
@@ -3000,7 +3110,9 @@
     "euclid"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "dart-asteroid",
@@ -3072,7 +3184,9 @@
     "neo surveyor"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "first-spacewalks",
@@ -3127,16 +3241,18 @@
     {
      "nasa_id": "S65-30273",
      "title": "EVA - ASTRONAUT EDWARD H. WHITE II - MISC. - OUTER SPACE",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "Astronaut Ed White floating outside the Gemini IV spacecraft on June 3, 1965",
-     "page": "https://images.nasa.gov/details/S65-30273"
+     "page": "https://images.nasa.gov/details/S65-30273",
+     "credit_in_record": "JSC"
     },
     {
      "nasa_id": "S65-30202",
      "title": "Extravehicular - Astronaut Edward H. White II",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "Astronaut Ed White during the first American spacewalk, with Earth behind him",
-     "page": "https://images.nasa.gov/details/S65-30202"
+     "page": "https://images.nasa.gov/details/S65-30202",
+     "credit_in_record": "JSC"
     }
    ],
    "pairs_with": [
@@ -3149,7 +3265,9 @@
     "artemis"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "ingenuity-first-flight",
@@ -3221,7 +3339,9 @@
     "skyfall"
    ],
    "tone": "normal",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "challenger",
@@ -3271,9 +3391,10 @@
     {
      "nasa_id": "51l-s-029",
      "title": "Crewmembers of the STS 51-L mission at pre-launch breakfast",
-     "credit": "JSC",
+     "credit": "NASA",
      "shows": "The STS-51L crew at breakfast on launch morning, January 28, 1986",
-     "page": "https://images.nasa.gov/details/51l-s-029"
+     "page": "https://images.nasa.gov/details/51l-s-029",
+     "credit_in_record": "JSC"
     }
    ],
    "pairs_with": [
@@ -3284,7 +3405,9 @@
     "anniversary"
    ],
    "tone": "solemn",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   },
   {
    "id": "columbia",
@@ -3334,9 +3457,10 @@
     {
      "nasa_id": "0300309",
      "title": "Space Shuttle Projects",
-     "credit": "MSFC",
+     "credit": "NASA",
      "shows": "The official crew portrait of the seven STS-107 crew members",
-     "page": "https://images.nasa.gov/details/0300309"
+     "page": "https://images.nasa.gov/details/0300309",
+     "credit_in_record": "MSFC"
     }
    ],
    "pairs_with": [
@@ -3347,7 +3471,14 @@
     "anniversary"
    ],
    "tone": "solemn",
-   "long_form": false
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
   }
+ ],
+ "notes": [
+  "hero / hero_fit (added Nov 30, 2026): which engine hero diagram (orbit, scale, cutaway, gauge, graph) can draw the topic's main visual as the engine stands. strong: the shot was made for this. partial: the shot carries the numbers but not the whole picture in 'visual'; real photos must carry the rest. none: no hero shot fits yet; the topic waits for a new shot or needs at least 3 real images that show its beats. pipeline/plan.py offers strong topics first.",
+  "images are candidates, not vetted picks: look at every image before using it (RUNBOOK step 4). credit follows the runbook rule (photographer, else secondary_creator, else NASA); where the library record gave only a centre code, credit is NASA and credit_in_record keeps what the record said.",
+  "visual describes the ideal picture. The director draws what the engine can draw truthfully; it is not a promise."
  ]
 }

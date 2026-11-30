@@ -17,7 +17,10 @@ YT_REFRESH_TOKEN; nothing is printed from them):
   3. writes pipeline/log/channel_state.json: the snapshot the gates read (fetched time, totals, every video);
   4. appends to pipeline/log/published.jsonl one line for every video the log does not have (marked
      "source": "channel_sync"). The series comes from the video's tags when one of the series names is a tag;
-     story_key, hook_type and the rest are unknown for these lines and stay null. Existing lines are never changed.
+     the story key, hook type, cat opening pose, bed and aside flag come from the record tags that
+     pipeline/youtube_upload.py writes on every upload (dc-key-..., dc-hook-..., dc-pose-..., dc-bed-..., dc-aside).
+     Videos uploaded before Nov 30, 2026 have no record tags, so those fields stay null for them.
+     Existing lines are never changed.
 
 Exit 0: snapshot written. Exit 2: no credentials or the API refused (the gate then fails closed).
 """
@@ -86,6 +89,29 @@ def series_from_tags(tags):
     return None
 
 
+def record_from_tags(tags):
+    """The rotation record that pipeline/youtube_upload.py wrote into the video's tags (dc-key-..., dc-hook-...)."""
+    rec = {"story_key": None, "hook_type": None, "cat_opening": None, "bed": None, "fourth_wall": None}
+    seen = False
+    for t in tags or []:
+        if not t.startswith("dc-"):
+            continue
+        seen = True
+        if t.startswith("dc-key-"):
+            rec["story_key"] = t[7:].replace("--", ":")
+        elif t.startswith("dc-hook-"):
+            rec["hook_type"] = t[8:]
+        elif t.startswith("dc-pose-"):
+            rec["cat_opening"] = t[8:]
+        elif t.startswith("dc-bed-"):
+            rec["bed"] = t[7:]
+        elif t == "dc-aside":
+            rec["fourth_wall"] = True
+    if seen and rec["fourth_wall"] is None:
+        rec["fourth_wall"] = False   # uploaded with record tags and no aside tag: it had no aside
+    return rec
+
+
 def append_missing(state):
     have = {r.get("video_id") for r in runlog.read_jsonl(runlog.PUBLISHED)}
     added = []
@@ -96,8 +122,7 @@ def append_missing(state):
                "short_id": None, "series": v["series"], "show": runlog.show_of(v["series"]), "title": v["title"],
                "video_id": v["video_id"], "url": f"https://youtube.com/shorts/{v['video_id']}",
                "privacy_at_upload": None, "uploaded_at": None, "short_dir": None,
-               "story_key": None, "hook_type": None, "cat_opening": None, "bed": None, "fourth_wall": None,
-               "source": "channel_sync"}
+               **record_from_tags(v.get("tags")), "source": "channel_sync"}
         runlog._append(runlog.PUBLISHED, rec)
         added.append(rec)
     return added

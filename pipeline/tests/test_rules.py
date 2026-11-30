@@ -117,9 +117,28 @@ def test_rotation_and_fourth_wall():
     assert rules.fourth_wall_rules({"fourth_wall": True, "tone": "solemn"}, {"fourthWall": True}, [], when)
 
 
+
+def test_record_tags():
+    """The rotation record survives a lost log: upload writes it as tags, the channel sync reads it back."""
+    import youtube_upload, channel_sync
+    meta = {"title": "t", "description": "d", "tags": ["space", "What If"], "story_key": "explainer:body-in-space",
+            "hook_type": "question", "fourth_wall": True}
+    rep = {"cat": {"opening": "zero_g"}, "bed": "bedC_chip"}
+    tags = youtube_upload.body_for(meta, "2026-12-01T17:00:00Z", rep)["snippet"]["tags"]
+    back = channel_sync.record_from_tags(tags)
+    assert back == {"story_key": "explainer:body-in-space", "hook_type": "question", "cat_opening": "zero_g",
+                    "bed": "bedC_chip", "fourth_wall": True}, back
+    assert channel_sync.series_from_tags(tags) == "What If"
+    plain = channel_sync.record_from_tags(["space", "What If"])       # an upload from before the record tags
+    assert plain["story_key"] is None and plain["fourth_wall"] is None
+    meta["fourth_wall"] = False
+    assert channel_sync.record_from_tags(youtube_upload.body_for(meta, "x", rep)["snippet"]["tags"])["fourth_wall"] is False
+    assert all(len(t) <= 60 and " " not in t for t in tags if t.startswith("dc-"))
+
+
 if __name__ == "__main__":
     accepted, blocked = test_replay()
-    test_titles(); test_follow_up(); test_rotation_and_fourth_wall()
+    test_titles(); test_follow_up(); test_rotation_and_fourth_wall(); test_record_tags()
     print(f"replay: {len(accepted)} of {len(HISTORY)} Shorts would have gone out; {len(blocked)} blocked:")
     for i, fails in blocked.items():
         print(f"  {HISTORY[i][0][:10]}  {HISTORY[i][2]}\n      {fails[0][:170]}")

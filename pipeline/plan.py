@@ -14,8 +14,9 @@ It reads the channel (pipeline/channel_sync.py, which also repairs the publish l
   waiting     Shorts in shorts/ that are built but not on the channel; one whose series is allowed today goes out
               before a new explainer is made
   explainer   the next topic from research/explainer_backlog.json: a topic paired with a news Short from 2 to 4 days
-              ago comes first, then the allowed series that ran longest ago; topics already made are skipped, and so
-              are topics whose title the repeat gate would refuse
+              ago comes first, then topics an engine hero diagram can draw (hero_fit strong, then partial), then
+              the allowed series that ran longest ago; topics already made are skipped, and so are topics whose
+              title the repeat gate would refuse
   fourth wall whether today's Short carries the cat's aside. It is drawn from the date, so it cannot be predicted
               from outside but every rerun of the same day agrees: never within 10 days of the last one, more likely
               each day after that, certain by day 18.
@@ -98,8 +99,10 @@ def pick_explainer(history, when, allowed_series, waiting=()):
             continue
         paired = [k for k in t.get("pairs_with", []) if any(k.lower() in title for title in recent_news)]
         age = last_run.get(t["series"])
+        fit = t.get("hero_fit", "none")
         out.append({"id": t["id"], "series": t["series"], "title": t["title"], "story_key": key, "tone": t.get("tone", "normal"),
-                    "paired_with_recent_news": paired, "_rank": (0 if paired else 1, age.timestamp() if age else 0)})
+                    "hero": t.get("hero"), "hero_fit": fit, "paired_with_recent_news": paired,
+                    "_rank": (0 if paired else 1, {"strong": 0, "partial": 1}.get(fit, 2), age.timestamp() if age else 0)})
     out.sort(key=lambda x: x.pop("_rank"))
     return out, len(topics), sum(1 for t in topics if (t.get("story_key") or f"explainer:{t['id']}") in used)
 
@@ -185,7 +188,7 @@ def main():
     ex = p["explainer"]
     print(f"  explainer backlog: {ex['backlog_topics']} topics, {ex['already_made']} made" + ("; REFILL: fewer than 12 left" if ex["refill"] else ""))
     for t in ex["next"]:
-        print(f"    next: {t['series']:<18} {t['id']:<28} {t['title']}" + (f"   (pairs with recent news: {', '.join(t['paired_with_recent_news'])})" if t["paired_with_recent_news"] else ""))
+        print(f"    next: {t['series']:<18} {t['id']:<24} hero {str(t['hero']):<8}({t['hero_fit']:<7}) {t['title']}" + (f"   (pairs with recent news: {', '.join(t['paired_with_recent_news'])})" if t["paired_with_recent_news"] else ""))
     print("  titles of the last 14 days (no story, main noun phrase or pattern from these):")
     for r in p["recent_titles_14d"]:
         print(f"    {r['date']}  {r['series'] or '-':<18} {r['title']}")

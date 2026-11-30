@@ -25,12 +25,37 @@ UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=res
 CATEGORY_SCIENCE_TECH = "28"
 
 
-def body_for(meta, publish_at):
+def record_tags(meta, report=None):
+    """The rotation record as video tags, so it lives on the channel itself.
+
+    pipeline/channel_sync.py reads these back when a run's log line never reached the next run (which is how
+    the Nov 2026 repeats happened). Without them a repaired log line has no story key, hook type, opening pose,
+    bed or aside flag, and the gates that compare those would see nothing. Viewers do not see tags."""
+    rep = report or {}
+    out = []
+    if meta.get("story_key"):
+        out.append("dc-key-" + meta["story_key"].replace(":", "--"))
+    hook = meta.get("hook_type") or (rep.get("hook") or {}).get("type")
+    if hook:
+        out.append(f"dc-hook-{hook}")
+    pose = (rep.get("cat") or {}).get("opening")
+    if pose:
+        out.append(f"dc-pose-{pose}")
+    bed = rep.get("bed") or meta.get("bed")
+    if bed:
+        out.append(f"dc-bed-{bed}")
+    if meta.get("fourth_wall"):
+        out.append("dc-aside")
+    return out
+
+
+def body_for(meta, publish_at, report=None):
+    tags = [t for t in meta.get("tags", []) if not t.startswith("dc-")] + record_tags(meta, report)
     return {
         "snippet": {
             "title": meta["title"],
             "description": meta["description"],
-            "tags": meta.get("tags", []),
+            "tags": tags,
             "categoryId": CATEGORY_SCIENCE_TECH,
             "defaultLanguage": "en",
             "defaultAudioLanguage": "en",
@@ -50,7 +75,7 @@ def check(meta, video, publish_at):
     errs = []
     if len(meta["title"]) > 100: errs.append("title over 100 characters")
     if len(meta["description"]) > 5000: errs.append("description over 5000 characters")
-    if sum(len(t) + 1 for t in meta.get("tags", [])) > 500: errs.append("tags over 500 characters")
+    if sum(len(t) + 1 for t in meta.get("tags", [])) > 400: errs.append("tags over 400 characters (the record tags need the rest of YouTube's 500)")
     if "<" in meta["description"] or ">" in meta["description"]: errs.append("description contains < or >")
     if not video.exists(): errs.append(f"missing {video}")
     when = datetime.fromisoformat(publish_at.replace("Z", "+00:00"))
@@ -107,7 +132,11 @@ def main():
     if not a.publish_at:
         ap.error("--publish-at is required")
     video = d / "out" / "final.mp4"
-    body = body_for(meta, a.publish_at)
+    try:
+        report = json.loads((d / "out" / "build_report.json").read_text())
+    except (OSError, ValueError):
+        report = None
+    body = body_for(meta, a.publish_at, report)
     errs = check(meta, video, a.publish_at)
     if errs:
         sys.exit("not uploading: " + "; ".join(errs))
