@@ -4,25 +4,85 @@
 import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 
-export const SERIES = ['LAUNCH DAY', 'JUST DISCOVERED', 'HOW DOES THAT WORK', 'BY THE NUMBERS'];
-export const SHOT_TYPES = ['hook', 'photo', 'lens', 'count', 'bars', 'diagram', 'points', 'fact', 'next'];
+export const SERIES = ['LAUNCH DAY', 'JUST DISCOVERED', 'HOW DOES THAT WORK', 'BY THE NUMBERS', 'WHAT IF', 'SPACE HISTORY'];
+// one flat color per series (kicker mark, hook accent, secondary diagram strokes); each is at least 7:1 on ink
+export const SERIES_COLORS = { 'LAUNCH DAY': '#FF7A45', 'JUST DISCOVERED': '#6FD3EE', 'HOW DOES THAT WORK': '#F5B83D', 'BY THE NUMBERS': '#B6E04C', 'WHAT IF': '#B79CFF', 'SPACE HISTORY': '#D9C7A0' };
+export const HERO_SHOTS = ['orbit', 'scale', 'cutaway', 'gauge', 'graph'];
+export const SHOT_TYPES = ['hook', 'photo', 'lens', 'count', 'bars', 'diagram', 'points', 'fact', ...HERO_SHOTS, 'next', 'loop'];
+export const HOOK_TYPES = ['question', 'number', 'midthought', 'reveal'];
+export const OPENINGS = ['peek', 'tether', 'dot_ride', 'lean', 'magnifier', 'zero_g', 'stride', 'point_up', 'jet', 'skid'];
+export const ENDINGS = ['loop', 'next'];
+// a shot list without "ending" ends on the NEXT card when its last beat is one (older Shorts), else it loops
+export const endingOf = (S) => S.ending ?? (S.beats?.[S.beats.length - 1]?.shot?.type === 'next' ? 'next' : 'loop');
 export const TRANSITIONS = ['push', 'iris', 'morph', 'cut'];
 export const DIRS = ['up', 'down', 'left', 'right'];
 export const CAT_MOVES = ['enter', 'exit', 'hop', 'walk', 'scoot', 'swing', 'fly', 'float', 'skid'];
-export const CAT_GESTURES = ['point', 'what', 'facepalm', 'shrug', 'thumbs', 'sign', 'card', 'bounce', 'gasp', 'nod', 'listen', 'tilt', 'wave', 'emote', 'idle'];
+export const CAT_GESTURES = ['point', 'what', 'facepalm', 'shrug', 'thumbs', 'sign', 'card', 'bounce', 'gasp', 'nod', 'listen', 'tilt', 'wave', 'emote', 'idle', 'use', 'push', 'lean'];
+export const CAT_TOOL_MOVES = ['hold', 'drop', 'draw', 'aside'];
 export const CAT_TRACKS = ['expr', 'look'];
 export const ENTER_HOW = ['skid', 'drop', 'float', 'pop'];
 export const EXIT_HOW = ['zip', 'float', 'jet', 'tether'];
 export const EXPRESSIONS = ['neutral', 'curious', 'excited', 'shocked', 'sad', 'skeptical', 'angry', 'happy', 'wink', 'keen', 'wow', 'doh', 'meh', 'focus', 'relief', 'dizzy'];
 export const GLYPHS = ['dish', 'dome', 'rocket', 'rover', 'spiral', 'blob', 'planet', 'binary'];
-const ANCHOR_KEYS = new Set(['start', 'end', 'at', 'land', 'until', 'exit_at', 'mute_at', 'image_at', 'date_at', 'by_at', 'data_at']);
+const ANCHOR_KEYS = new Set(['start', 'end', 'at', 'land', 'until', 'exit_at', 'mute_at', 'image_at', 'date_at', 'by_at', 'data_at', 'text_at', 'label_at', 'value_at', 'depart', 'arrive', 'from_at']);
 const ANCHOR_ARRAYS = new Set(['punch', 'pulse', 'headline_at']);
 const BANNED_TEXT = [/not\s+to\s+scale/i, /^\s*diagram\b/i, /\bprogress\b/i];
 const FPS = 30;
+// keys whose strings are drawn on screen (checked for filler labels and for numbers without a source)
+const TEXT_KEYS = new Set(['label', 'text', 'data', 'headline', 'lines', 'sub', 'by', 'unit', 'title', 'x_label', 'y_label', 'date', 'prefix', 'suffix', 'caption', 'name']);
+// number tokens of a text: "4,000°F" -> ["4000"], "MID-70s" -> ["70"], "FRI 23 OCT" -> ["23"]
+export const numbersIn = (s) => (String(s).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(?:\.\d+)?/g) || []).map((x) => x.replace(/^0+(?=\d)/, ''));
+
+// ---------------------------------------------------------------- custom cat tools
+// A tool is line art in a 100 x 100 box, drawn pointing up: { svg, grip: [x, y], size (px), angle (deg), tip: [x, y] }.
+// The drawing may use only path, line, polyline, polygon, circle, ellipse, rect and g, and only the token
+// colors. Anything else (script, text, images, links, styles) is refused.
+const TOOL_ELEMENTS = new Set(['path', 'line', 'polyline', 'polygon', 'circle', 'ellipse', 'rect', 'g']);
+const TOOL_COLORS = new Set(['ink', 'paper', 'amber', 'muted', 'series', 'none']);
+const NUM_RE = /^-?\d+(\.\d+)?$/;
+const TOOL_ATTRS = {
+  d: (v) => /^[MmLlHhVvCcSsQqTtAaZz0-9eE\s,.+-]+$/.test(v), points: (v) => /^[0-9\s,.+-]+$/.test(v),
+  transform: (v) => /^((translate|rotate|scale)\(\s*-?[\d.]+(\s*[, ]\s*-?[\d.]+){0,2}\s*\)\s*)+$/.test(v),
+  'stroke-dasharray': (v) => /^[\d.\s,]+$/.test(v), 'stroke-linecap': (v) => ['round', 'butt', 'square'].includes(v), 'stroke-linejoin': (v) => ['round', 'miter', 'bevel'].includes(v),
+  stroke: (v) => TOOL_COLORS.has(v), fill: (v) => TOOL_COLORS.has(v),
+};
+for (const a of ['x', 'y', 'x1', 'y1', 'x2', 'y2', 'cx', 'cy', 'r', 'rx', 'ry', 'width', 'height', 'stroke-width', 'opacity']) TOOL_ATTRS[a] = (v) => NUM_RE.test(v);
+export function validateTool(name, t, err, p = `tools.${name}`) {
+  const isNum = (x) => typeof x === 'number' && Number.isFinite(x);
+  const pt = (v) => Array.isArray(v) && v.length === 2 && v.every(isNum) && v.every((x) => x >= -20 && x <= 120);
+  if (!/^[a-z][a-z0-9_]{1,23}$/.test(name)) err(p, `the tool name "${name}" must be 2 to 24 lowercase letters, digits or underscores`);
+  if (!t || typeof t !== 'object' || Array.isArray(t)) { err(p, 'must be an object { svg, grip, size, angle }'); return; }
+  for (const k of Object.keys(t)) if (!['svg', 'grip', 'size', 'angle', 'tip', 'note'].includes(k)) err(`${p}.${k}`, 'is not a tool field (use svg, grip, size, angle, tip, note)');
+  if (!pt(t.grip)) err(`${p}.grip`, 'is required: [x, y] in the 100 x 100 box, the point that sits in his paw');
+  if (t.tip != null && !pt(t.tip)) err(`${p}.tip`, 'must be [x, y] in the 100 x 100 box, the working end');
+  if (!isNum(t.size) || t.size < 60 || t.size > 320) err(`${p}.size`, 'is required: the on-screen length of the 100-unit box, 60 to 320 px (at cat scale 0.34)');
+  if (t.angle != null && (!isNum(t.angle) || Math.abs(t.angle) > 180)) err(`${p}.angle`, 'must be -180 to 180 degrees');
+  if (typeof t.svg !== 'string' || !t.svg.trim()) { err(`${p}.svg`, 'is required: the drawing, using path, line, polyline, polygon, circle, ellipse, rect and g'); return; }
+  if (t.svg.length > 3000) err(`${p}.svg`, `is ${t.svg.length} characters; keep a tool under 3000 (it is a small prop)`);
+  const tagRe = /<(\/?)([A-Za-z][A-Za-z0-9]*)((?:\s+[A-Za-z-]+="[^"<>]*")*)\s*(\/?)>/g;
+  let m, last = 0, depth = 0, shapes = 0;
+  while ((m = tagRe.exec(t.svg))) {
+    if (t.svg.slice(last, m.index).trim()) { err(`${p}.svg`, `text outside tags is not allowed: "${t.svg.slice(last, m.index).trim().slice(0, 30)}"`); return; }
+    last = m.index + m[0].length;
+    const [, close, el, attrs, self] = m;
+    if (!TOOL_ELEMENTS.has(el)) { err(`${p}.svg`, `<${el}> is not allowed; a tool uses only ${[...TOOL_ELEMENTS].join(', ')}`); return; }
+    if (close) { if (el !== 'g') { err(`${p}.svg`, `</${el}>: only <g> has a closing tag; write shapes as <${el} ... />`); return; } depth--; continue; }
+    if (el === 'g') { if (!self) depth++; } else { if (!self) { err(`${p}.svg`, `<${el}> must close itself: <${el} ... />`); return; } shapes++; }
+    for (const am of attrs.matchAll(/([A-Za-z-]+)="([^"]*)"/g)) {
+      const [, an, av] = am;
+      if (!TOOL_ATTRS[an]) { err(`${p}.svg`, `attribute "${an}" on <${el}> is not allowed (no style, href, class, id or event attributes)`); return; }
+      if (!TOOL_ATTRS[an](av.trim())) { err(`${p}.svg`, `${an}="${av}" on <${el}> is not valid${an === 'stroke' || an === 'fill' ? ': colors are ink, paper, amber, muted, series or none' : ''}`); return; }
+    }
+  }
+  if (t.svg.slice(last).trim()) { err(`${p}.svg`, `cannot read "${t.svg.slice(last).trim().slice(0, 30)}"; write plain shapes such as <path d="..." />`); return; }
+  if (depth !== 0) err(`${p}.svg`, 'unbalanced <g> tags');
+  if (!shapes) err(`${p}.svg`, 'has no shapes');
+  if (shapes > 40) err(`${p}.svg`, `has ${shapes} shapes; keep a tool to 40 or fewer`);
+}
 
 export const wordKey = (s) => String(s).toLowerCase().replace(/[^a-z0-9]/g, '');
 
-export function validate(shotlist, captions, shortDir, { bedsJson } = {}) {
+export function validate(shotlist, captions, shortDir, { bedsJson, toolNames = [], heroChecks = null } = {}) {
   const errors = [], warnings = [];
   const err = (p, m) => errors.push(`${p}: ${m}`);
   const warn = (p, m) => warnings.push(`${p}: ${m}`);
@@ -83,6 +143,38 @@ export function validate(shotlist, captions, shortDir, { bedsJson } = {}) {
     const list = Array.isArray(beds) ? beds : beds.beds ?? []; const names = list.map((b) => b.id ?? b.name);
     if (!names.some((n) => n === S.bed || String(n).startsWith(S.bed))) err('bed', `"${S.bed}" is not in lab/sound/beds/beds.json (have: ${names.join(', ')})`);
   }
+  const ending = endingOf(S);
+  if (S.ending != null && !ENDINGS.includes(S.ending)) err('ending', `must be "loop" (no outro, the last frame runs into the first) or "next" (the NEXT card); got ${JSON.stringify(S.ending)}`);
+  const loop = ending === 'loop';
+  // the hook: its type and the on-screen text hook (rhythm rules 2 and 3)
+  if (S.hook == null) { if (loop) err('hook', 'is required: { "type": "question" | "number" | "midthought" | "reveal", "text": "6 to 8 words that open a question" }'); }
+  else if (!isObj(S.hook)) err('hook', 'must be an object { type, text }');
+  else {
+    if (!HOOK_TYPES.includes(S.hook.type)) err('hook.type', `must be one of ${HOOK_TYPES.join(', ')} (got ${JSON.stringify(S.hook.type)})`);
+    if (!isStr(S.hook.text)) err('hook.text', 'is required: the on-screen text hook, 6 to 8 words that open a question (never a label)');
+    else {
+      const n = S.hook.text.replace(/[*_]/g, '').trim().split(/\s+/).length;
+      if (n < 4 || n > 8) err('hook.text', `has ${n} words; the on-screen hook is 4 to 8 words (6 to 8 is the target)`);
+      if (S.hook.lines != null) {
+        if (!Array.isArray(S.hook.lines) || !S.hook.lines.length || S.hook.lines.length > 4 || !S.hook.lines.every(isStr)) err('hook.lines', 'must be 1 to 4 lines of text');
+        else if (wordKey(S.hook.lines.join(' ')) !== wordKey(S.hook.text)) err('hook.lines', `must be the hook text split into lines ("${S.hook.text}"), with *word* for the accent`);
+      }
+    }
+  }
+  if (S.fourth_wall != null && typeof S.fourth_wall !== 'boolean') err('fourth_wall', 'must be true or false');
+  // facts: the fact table whose numbers may appear on screen (with the narration's own numbers)
+  const factText = [captions.words.map((w) => w.text).join(' ')];
+  for (const fpath of [].concat(S.facts ?? [])) {
+    const fp = path.resolve(shortDir, fpath);
+    if (!existsSync(fp)) err('facts', `file not found: ${fp}`); else factText.push(readFileSync(fp, 'utf8'));
+  }
+  const checkNums = loop || S.facts != null;
+  if (loop && !S.facts) warn('facts', 'no fact table given ("facts": "factcheck.md"); numbers on screen are checked against the narration only');
+  const knownNums = new Set(numbersIn(factText.join(' ')));
+  const numCheck = (p, t) => { if (!checkNums || t == null) return; for (const n of numbersIn(t)) if (!knownNums.has(n)) err(p, `the number ${n} in "${t}" is not in the narration or the fact table; every number on screen needs a source`); };
+  // custom cat tools
+  if (S.tools != null) { if (!isObj(S.tools)) err('tools', 'must be an object of named tools'); else for (const [nm, t] of Object.entries(S.tools)) validateTool(nm, t, err); }
+  const knownTools = new Set([...toolNames, ...Object.keys(isObj(S.tools) ? S.tools : {})]);
   if (S.stress != null && !Array.isArray(S.stress)) err('stress', 'must be a list of narration words');
   for (const [i, s] of (S.stress ?? []).entries()) if (!W.some((w) => w.key === wordKey(s))) err(`stress[${i}]`, `"${s}" is not a word of the narration`);
 
@@ -109,11 +201,19 @@ export function validate(shotlist, captions, shortDir, { bedsJson } = {}) {
     if (photo && (assets[name].kind ?? 'photo') !== 'photo') warn(p, `asset "${name}" is a graphic, not a photo`);
   };
   const textCheck = (p, t) => { if (typeof t !== 'string') return; if (BANNED_TEXT.some((re) => re.test(t.replace(/[*_]/g, '')))) err(p, `"${t}" is a filler label; on-screen text carries facts only (no "not to scale", no "DIAGRAM" tags)`); };
+  // every string drawn on screen under a beat: filler labels and numbers without a source
+  function walkText(node, p, key) {
+    if (typeof node === 'string') { if (TEXT_KEYS.has(key)) { textCheck(p, node); numCheck(p, node); } return; }
+    if (Array.isArray(node)) { node.forEach((x, i) => walkText(x, `${p}[${i}]`, key)); return; }
+    if (isObj(node)) for (const [kk, v] of Object.entries(node)) walkText(v, `${p}.${kk}`, kk);
+  }
 
   // ---------------------------------------------------------------- number blocks, diagrams
   function checkNumber(p, n) {
     if (!isObj(n)) { err(p, 'must be an object { value, at, data }'); return; }
     if (n.text == null && !isNum(n.value)) err(`${p}.value`, 'must be a number (or give "text" for a non-numeric slam such as "1/1000")');
+    if (n.text == null && isNum(n.value)) numCheck(`${p}.value`, String(n.value));
+    if (n.style === 'roll' && isNum(n.from)) numCheck(`${p}.from`, String(n.from));
     if (n.text != null && !isStr(n.text)) err(`${p}.text`, 'must be a string');
     if (n.style != null && !['count', 'slam', 'roll'].includes(n.style)) err(`${p}.style`, 'must be "count", "slam" or "roll"');
     if (n.style === 'roll' && !isNum(n.from)) err(`${p}.from`, 'a roll needs the value it rolls from');
@@ -161,7 +261,7 @@ export function validate(shotlist, captions, shortDir, { bedsJson } = {}) {
   }
 
   // ---------------------------------------------------------------- beats
-  if (!Array.isArray(S.beats) || S.beats.length < 3) err('beats', 'at least three beats are required (a hook, a story beat, the NEXT card)');
+  if (!Array.isArray(S.beats) || S.beats.length < 3) err('beats', `at least three beats are required (a hook, a story beat, the ${loop ? 'loop beat' : 'NEXT card'})`);
   const beats = S.beats ?? [];
   const ids = new Set();
   beats.forEach((b, i) => {
@@ -174,8 +274,28 @@ export function validate(shotlist, captions, shortDir, { bedsJson } = {}) {
     if (!SHOT_TYPES.includes(sh.type)) { err(`${p}.shot.type`, `must be one of ${SHOT_TYPES.join(', ')} (got ${JSON.stringify(sh.type)})`); return; }
     if (i === 0 && sh.type !== 'hook') err(`${p}.shot.type`, 'the first beat must be a "hook"');
     if (i > 0 && sh.type === 'hook') err(`${p}.shot.type`, 'only the first beat can be a hook');
-    if (i === beats.length - 1 && sh.type !== 'next') err(`${p}.shot.type`, 'the last beat must be the NEXT card ("next")');
-    if (i < beats.length - 1 && sh.type === 'next') err(`${p}.shot.type`, 'the NEXT card must be the last beat');
+    if (!loop) {
+      if (i === beats.length - 1 && sh.type !== 'next') err(`${p}.shot.type`, 'the last beat must be the NEXT card ("next") when the ending is "next"');
+      if (i < beats.length - 1 && sh.type === 'next') err(`${p}.shot.type`, 'the NEXT card must be the last beat');
+      if (sh.type === 'loop') err(`${p}.shot.type`, 'a "loop" beat needs "ending": "loop"');
+    } else {
+      if (sh.type === 'next') err(`${p}.shot.type`, 'a Short that loops has no NEXT card: end on the payoff with { "shot": { "type": "loop" } }, and put a dated event on a beat as "next": { text, date, at }');
+      if (i === beats.length - 1 && sh.type !== 'loop') err(`${p}.shot.type`, 'the last beat must be the loop beat ({ "type": "loop" }): the hook picture comes back and runs into frame 0');
+      if (i < beats.length - 1 && sh.type === 'loop') err(`${p}.shot.type`, 'the loop beat must be the last beat');
+    }
+    // beat-level: a reveal word (punch-in zoom and a sound hit), a dated upcoming event
+    if (b.reveal != null) { if (typeof b.reveal !== 'string' && typeof b.reveal !== 'number') err(`${p}.reveal`, 'must be the narration word the reveal lands on'); else resolveAnchor(`${p}.reveal`, b.reveal); }
+    if (b.next != null) {
+      const n = b.next;
+      if (!isObj(n)) err(`${p}.next`, 'must be { text, date, at }');
+      else {
+        if (!isStr(n.text)) err(`${p}.next.text`, 'is required: the name of the upcoming event (for example "EUROPA CLIPPER FLYBY")');
+        else if (n.text.length > 30) err(`${p}.next.text`, `is ${n.text.length} characters; keep it to 30 so it fits one line with the date`);
+        if (!(isStr(n.date) && /^[A-Z]{3} \d{1,2} [A-Z]{3}$/.test(n.date))) err(`${p}.next.date`, 'must be "DDD DD MMM" (for example "THU 03 DEC") from Launch Library 2 or the source; never invent one (leave "next" out when no dated event exists)');
+        if (b.chip) err(`${p}.next`, 'a beat carries a signal delay chip or a next event, not both (they share one slot)');
+        if (i === 0) err(`${p}.next`, 'the next event belongs on a payoff beat, not on the hook');
+      }
+    }
     // transition
     const t = b.transition;
     if (i === 0 && t != null) err(`${p}.transition`, 'the hook has no transition (frame 0 is a finished composition)');
@@ -188,7 +308,7 @@ export function validate(shotlist, captions, shortDir, { bedsJson } = {}) {
       if (ty === 'cut' && b.hit !== true) err(`${p}.transition`, 'a hard cut is only allowed on a hit word: set "hit": true when the start word is one (for example "Liftoff" or "Next")');
     }
     // credits and sources
-    const lineArt = ['diagram', 'bars', 'fact', 'next', 'points'].includes(sh.type) || (sh.type === 'count' && !sh.image) || (sh.type === 'hook' && !sh.image);
+    const lineArt = ['diagram', 'bars', 'fact', 'next', 'points', ...HERO_SHOTS].includes(sh.type) || (sh.type === 'count' && !sh.image) || (sh.type === 'hook' && !sh.image);
     if (lineArt && !isStr(b.source)) err(`${p}.source`, `a ${sh.type} beat needs the source of its facts for the credit slot (for example "NASA"); it shows as "Source: NASA"`);
     if (b.source && /^source:/i.test(b.source)) warn(`${p}.source`, 'write only the source name; the engine adds "Source: "');
     // chip
@@ -212,7 +332,7 @@ export function validate(shotlist, captions, shortDir, { bedsJson } = {}) {
       (sh.camera ?? []).forEach((c, j) => { if (c.at == null) err(`${q}.camera[${j}].at`, 'is required'); if (c.focus != null && !(Array.isArray(c.focus) && c.focus.length === 4)) err(`${q}.camera[${j}].focus`, 'must be [x, y, w, h] fractions of the image'); });
     }
     if (sh.type === 'hook') {
-      if (!sh.number && !(Array.isArray(sh.headline) && sh.headline.length)) err(q, 'the hook needs a giant number ("number") or a headline ("headline": ["LINE", ...]) on frame 0');
+      if (!sh.number && !(Array.isArray(sh.headline) && sh.headline.length) && !isStr(S.hook?.text)) err(q, 'the hook needs a giant number ("number"), a headline ("headline": ["LINE", ...]) or the top-level hook text on frame 0');
       if (!sh.image && !(sh.elements ?? []).length) err(q, 'the hook needs a photo ("image") or line art ("elements")');
       if (!sh.image) checkDiagram(q, sh);
     }
@@ -257,7 +377,10 @@ export function validate(shotlist, captions, shortDir, { bedsJson } = {}) {
       (sh.lines ?? []).forEach((l, j) => textCheck(`${q}.lines[${j}].text`, l.text));
       if (sh.art) checkDiagram(`${q}.art`, sh.art);
     }
+    if (HERO_SHOTS.includes(sh.type) && heroChecks?.[sh.type]) heroChecks[sh.type](q, sh, { err, warn, isNum, isStr, isObj, assetRef, checkNumber, textCheck, numCheck, beat: b });
+    walkText(b, p, null);
   });
+  if (isObj(S.hook)) { numCheck('hook.text', S.hook.text); textCheck('hook.text', S.hook.text); }
   beats.forEach((b, i) => walkAnchors(b, beatName(i)));
 
   // beat order and lengths
@@ -270,36 +393,83 @@ export function validate(shotlist, captions, shortDir, { bedsJson } = {}) {
   }
   if (beats[0] && starts[0] != null && starts[0] > 12) warn(`${beatName(0)}.start`, 'the hook should start on the first word');
 
+  // reveals sit inside their beat; a loop beat is long enough to bring the hook back
+  const NFest = (() => { const lw = W[W.length - 1]; const e = Math.max(lw.fe + 3, Math.min(Math.ceil(captions.duration * FPS - 1e-6), lw.fe + 12)); return loop ? 15 * Math.ceil(e / 15) : Math.max(Math.ceil(captions.duration * FPS - 1e-6), lw.fe + 51); })();
+  const revealFrames = [];
+  beats.forEach((b, i) => {
+    if (!isObj(b) || b.reveal == null) return;
+    const rf = typeof b.reveal === 'number' ? b.reveal : anchors[b.reveal]; if (rf == null) return;
+    const a0 = starts[i], a1 = starts[i + 1] ?? NFest;
+    if (a0 != null && (rf < a0 || rf >= a1)) err(`${beatName(i)}.reveal`, `"${b.reveal}" (frame ${rf}) is outside this beat (frames ${a0} to ${a1 - 1}); put the reveal on the beat it belongs to`);
+    revealFrames.push(rf);
+  });
+  if (loop && beats.length) {
+    const li = beats.length - 1, ls = starts[li];
+    if (ls != null && NFest - ls < 24) err(`${beatName(li)}.start`, `the loop beat starts ${NFest - ls} frames before the end; give the hook picture at least 24 frames (0.8 s) to come back`);
+    if (ls != null && NFest - ls > 150) warn(`${beatName(li)}`, `the loop beat runs ${((NFest - ls) / FPS).toFixed(1)} s; the payoff should be the last thing said, with the hook picture back for about 1 to 3 s`);
+    if (revealFrames.length === 0) warn('beats', 'no beat declares a "reveal": every reveal gets a punch-in zoom and a sound hit (rhythm rule 5)');
+  }
+
   // ---------------------------------------------------------------- the cat
   const cat = S.cat;
-  if (!isObj(cat)) err('cat', 'the cat timeline is required ({ scale, moves: [...] })');
+  if (!isObj(cat)) err('cat', 'the cat timeline is required ({ scale, opening, moves: [...] })');
   else {
-    if (cat.scale != null && (!isNum(cat.scale) || cat.scale < 0.2 || cat.scale > 0.45)) err('cat.scale', 'must be 0.2 to 0.45 (pixels per rig unit; 0.34 is about 375 px tall)');
+    if (cat.scale != null && (!isNum(cat.scale) || cat.scale < (loop ? 0.28 : 0.2) || cat.scale > (loop ? 0.36 : 0.45))) err('cat.scale', loop ? 'must be 0.28 to 0.36: he is a small presenter inside the explainer (0.34 is about 375 px tall)' : 'must be 0.2 to 0.45 (pixels per rig unit; 0.34 is about 375 px tall)');
+    // the opening pose (recorded in the build report; the publish gate refuses a repeat of the previous Short's)
+    const op = cat.opening == null ? null : typeof cat.opening === 'string' ? { pose: cat.opening } : cat.opening;
+    if (cat.opening == null) { if (loop) err('cat.opening', `is required: the cat's first pose, one of ${OPENINGS.join(', ')} (never the previous Short's)`); }
+    else if (!isObj(op) || !OPENINGS.includes(op.pose)) err('cat.opening', `must be one of ${OPENINGS.join(', ')} (or { "pose": ..., "to": "left" | "right" | [x, y] }); got ${JSON.stringify(cat.opening)}`);
+    else if (op.to != null && !(Array.isArray(op.to) || ['left', 'right', 'center'].includes(op.to) || /^caption(:[0-9.]+)?$/.test(op.to))) err('cat.opening.to', 'must be "left", "right", "center", "caption:0.3" or [x, y]');
     if (!Array.isArray(cat.moves) || !cat.moves.length) err('cat.moves', 'must be a list of moves');
     else {
+      const asides = [];
       cat.moves.forEach((m, i) => {
         const p = `cat.moves[${i}]`;
         if (m.at == null) err(`${p}.at`, 'is required: the word the move starts on');
-        const all = [...CAT_MOVES, ...CAT_GESTURES, ...CAT_TRACKS];
+        const all = [...CAT_MOVES, ...CAT_GESTURES, ...CAT_TOOL_MOVES, ...CAT_TRACKS];
         if (!all.includes(m.do)) { err(`${p}.do`, `"${m.do}" is not a move; use one of ${all.join(', ')}`); return; }
         if (m.do === 'enter' && !ENTER_HOW.includes(m.how ?? 'skid')) err(`${p}.how`, `an entrance is one of ${ENTER_HOW.join(', ')}`);
         if (m.do === 'exit' && !EXIT_HOW.includes(m.how ?? 'zip')) err(`${p}.how`, `an exit is one of ${EXIT_HOW.join(', ')}`);
         if (['hop', 'walk', 'scoot', 'swing', 'fly', 'float', 'skid'].includes(m.do) && m.to == null && m.around == null) err(`${p}.to`, `"${m.do}" needs a destination ("to": "caption", "left", "right", "el:<name>", "dot" or [x, y])`);
-        if (m.do === 'point' && m.target == null) err(`${p}.target`, 'a point needs a target ("el:subject", "dot", [x, y], ...)');
+        if (['point', 'use', 'push', 'draw'].includes(m.do) && m.target == null) err(`${p}.target`, `a ${m.do} needs a target ("el:subject", "el:<element id>", "dot", [x, y], ...)`);
         if (m.do === 'sign' && !isStr(m.text)) err(`${p}.text`, 'a sign needs its text (a number from the narration)');
+        if (m.do === 'sign') { numCheck(`${p}.text`, m.text); numCheck(`${p}.sub`, m.sub); }
         if (m.do === 'expr' && !EXPRESSIONS.includes(m.expr)) err(`${p}.expr`, `must be one of ${EXPRESSIONS.join(', ')}`);
         if (m.do === 'exit' && m.how === 'zip' && m.to != null && !['left', 'right', 'up'].includes(m.to)) err(`${p}.to`, 'a zip exit goes "left", "right" or "up"');
+        if (m.do === 'hold' && !isStr(m.tool)) err(`${p}.tool`, `a hold needs the tool's name (one of ${[...knownTools].join(', ')}, or a custom tool defined under "tools")`);
+        if (m.tool != null && !knownTools.has(m.tool)) err(`${p}.tool`, `"${m.tool}" is not a tool; use one of ${[...knownTools].join(', ')}, or define it under "tools": { "${m.tool}": { svg, grip, size, angle } }`);
+        if (m.scale != null && m.do !== 'aside' && loop && (!isNum(m.scale) || m.scale < 0.28 || m.scale > 0.36)) err(`${p}.scale`, 'must be 0.28 to 0.36');
+        if (m.do === 'aside') {
+          asides.push({ m, i });
+          if (m.until == null) err(`${p}.until`, 'an aside needs the last word of the line he says to the viewer');
+          if (m.scale != null && (!isNum(m.scale) || m.scale < 0.6 || m.scale > 1.2)) err(`${p}.scale`, 'the aside close-up is 0.6 to 1.2');
+        }
         const tg = [m.to, m.target];
         for (const t of tg) if (typeof t === 'string' && !/^(caption(:[0-9.]+)?|left|right|center|up|dot|camera|el:[\w.-]+(:[0-9.]+)?)$/.test(t)) err(p, `target "${t}" is not one of caption, caption:0.3, left, right, center, dot, camera, el:<name>`);
       });
       walkAnchors(cat.moves, 'cat.moves');
-      // order: entrances and exits alternate
+      // the fourth-wall aside: once, only when the shot list says so, at most 3 s, never on the hook or a reveal
+      if (asides.length && S.fourth_wall !== true) err(`cat.moves[${asides[0].i}].do`, 'an "aside" is only allowed when the shot list says "fourth_wall": true (about one Short every two weeks)');
+      if (asides.length > 1) err(`cat.moves[${asides[1].i}].do`, 'at most one aside per Short');
+      if (S.fourth_wall === true && !asides.length) warn('fourth_wall', 'is true but the cat has no "aside" move');
+      for (const { m, i } of asides) {
+        const f0 = anchors[m.at] ?? m.at, uw = W.find((w) => w.f === (anchors[m.until] ?? m.until)), f1 = uw ? uw.fe : (anchors[m.until] ?? m.until);
+        if (typeof f0 !== 'number' || typeof f1 !== 'number') continue;
+        if (f1 <= f0) err(`cat.moves[${i}].until`, `"${m.until}" is not after "${m.at}"`);
+        if (f1 - f0 > 90) err(`cat.moves[${i}].until`, `the aside runs ${((f1 - f0) / FPS).toFixed(2)} s (frames ${f0} to ${f1}); at most 3 s`);
+        if (starts[1] != null && f0 < starts[1]) err(`cat.moves[${i}].at`, `the aside starts on frame ${f0}, during the hook (beat 0 ends at frame ${starts[1]}); never on beat 0`);
+        const hit = revealFrames.find((rf) => rf >= f0 - 2 && rf <= f1 + 2);
+        if (hit != null) err(`cat.moves[${i}].at`, `a reveal word (frame ${hit}) falls inside the aside (frames ${f0} to ${f1}); never on the reveal word`);
+      }
+      // order: entrances and exits alternate (an opening pose counts as the first entrance)
       const ee = cat.moves.filter((m) => m.do === 'enter' || m.do === 'exit').map((m) => ({ m, f: anchors[m.at] ?? m.at })).sort((a, b) => a.f - b.f);
       ee.forEach((x, i) => { if (i && x.m.do === ee[i - 1].m.do) err('cat.moves', `two ${x.m.do === 'enter' ? 'entrances' : 'exits'} in a row (at "${ee[i - 1].m.at}" and "${x.m.at}"); he must ${x.m.do === 'enter' ? 'exit' : 'enter'} in between`); });
-      if (ee.length && ee[0].m.do !== 'enter') err('cat.moves', 'the first entrance/exit must be an entrance');
-      const distinct = new Set(cat.moves.filter((m) => ![...CAT_TRACKS].includes(m.do)).map((m) => (m.do === 'enter' || m.do === 'exit' ? `${m.do} ${m.how ?? ''}` : m.do)));
-      if (distinct.size < 8) err('cat.moves', `only ${distinct.size} different moves (${[...distinct].join(', ')}); use at least 8 (entrances, travels, reactions)`);
+      if (ee.length && ee[0].m.do !== (op ? 'exit' : 'enter')) err('cat.moves', op ? 'the opening pose already puts him on screen: his first entrance or exit must be an "exit"' : 'the first entrance/exit must be an entrance');
+      if (loop && op && ee.length && ee[ee.length - 1].m.do !== 'exit') err('cat.moves', 'the Short loops: his last entrance or exit must be an "exit", before the loop beat brings the opening pose back');
+      const distinct = new Set([...(op ? [`open ${op.pose}`] : []), ...cat.moves.filter((m) => ![...CAT_TRACKS, 'drop'].includes(m.do)).map((m) => (m.do === 'enter' || m.do === 'exit' ? `${m.do} ${m.how ?? ''}` : m.do === 'hold' ? `hold ${m.tool}` : m.do))]);
+      if (distinct.size < 8) err('cat.moves', `only ${distinct.size} different moves (${[...distinct].join(', ')}); use at least 8 (entrances, travels, reactions, tools)`);
     }
   }
-  return { errors, warnings, anchors, words: W };
+  return { errors, warnings, anchors, words: W, ending, numbersKnown: knownNums };
+
 }

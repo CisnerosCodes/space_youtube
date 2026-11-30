@@ -15,10 +15,15 @@ E.SHOTS.photo = (spec, b) => {
   const punches = (spec.punch ?? []).map(A);
   const marks = (spec.marks ?? []).map((m) => ({ ...m, f: Ao(m.at, b.w), fu: Ao(m.until, null) }));
   const camKeys = (spec.camera ?? []).map((c) => ({ ...c, f: A(c.at), frames: c.frames ?? 20 }));
-  const hasChip = !!b.spec.chip;
+  const hasChip = !!b.spec.chip || !!b.spec.next;
   const topY = hasChip ? L.giantTopChip : L.giantTop;
   const num = spec.number ? NumberBlock(spec.number, b, { box: true, top: topY, frame0: isHook }) : null;
-  const heads = (spec.headline ?? []).map((t, i) => ({ t, f: isHook && !spec.headline_at ? 0 : Ao(spec.headline_at?.[i], b.w + i * 8) }));
+  // the hook's on-screen text (shot list "hook": { text, lines }): drawn as the headline when the hook has no
+  // headline or number of its own; *word* takes the series color
+  const hookLines = isHook && !spec.headline && !spec.number && PLAN.hook?.text ? (PLAN.hook.lines ?? E.wrapHook(PLAN.hook.text)) : null;
+  const heads = (spec.headline ?? hookLines ?? []).map((t, i) => ({ t, f: isHook && !spec.headline_at ? 0 : Ao(spec.headline_at?.[i], b.w + i * 8) }));
+  // loop ending: the push starts when the picture returns (frames before 0) and runs through the loop point
+  const LOOP = { ret: 0, headFrom: -1e9 };
   let hPx = 120;
   const base = (c) => frameCam(P, c.focus ?? P.focus, frameX[c.frame ?? spec.frame ?? 'center'] ?? 540, frameY[c.y ?? spec.y ?? 'center'] ?? 760, c.fill ?? spec.fill ?? null, c.zoom ?? spec.zoom ?? 1);
   const cam0 = base({});
@@ -31,7 +36,7 @@ E.SHOTS.photo = (spec, b) => {
       const d = camKeyed[i];
       c = { x: lerp(c.x, d.x, u), y: lerp(c.y, d.y, u), ax: lerp(c.ax, d.ax, u), ay: lerp(c.ay, d.ay, u), s: elerp(c.s, d.s, u) };
     });
-    const p = clamp01((f - span[0]) / Math.max(1, span[1] - span[0]));
+    const p = Math.min(1, Math.max(0, f - span[0] + LOOP.ret) / Math.max(1, span[1] - span[0] + LOOP.ret));
     const s = c.s * (1 + pushAmt * 0.6 * p) * punch(f, punches);
     return { ...c, s, push: pushAmt * p, drift: [DRIFT[0] * 40 * p, DRIFT[1] * 40 * p] };
   }
@@ -60,11 +65,13 @@ E.SHOTS.photo = (spec, b) => {
       }
     }
     heads.forEach((h, i) => {
-      if (f < h.f) return;
-      const sc = isHook && h.f <= 6 ? 1 : slam(f - h.f), top = headTop(i), cy = top + (CAP.headline * hPx) / 2;
+      // on the loop's return (frames before 0) the hook text slams in again from LOOP.headFrom
+      const hf = f < 0 && isHook ? LOOP.headFrom + i * 3 : h.f;
+      if (f < hf) return;
+      const sc = isHook && h.f <= 6 && f >= 0 ? 1 : slam(f - hf), top = headTop(i), cy = top + (CAP.headline * hPx) / 2;
       g.save(); g.translate(L.giantX + 14, cy); g.scale(sc, sc); g.translate(-(L.giantX + 14), -cy);
       const pm = g.__moving; if (sc > 1.0001) g.__moving = true;
-      drawHeadline(g, h.t, L.giantX + 14, top, { px: hPx, box: true });
+      drawHeadline(g, h.t, L.giantX + 14, top, { px: hPx, box: true, accent: hookLines ? C.series : C.amber });
       g.__moving = pm; g.restore();
     });
     num?.draw(g, f);
@@ -82,7 +89,9 @@ E.SHOTS.photo = (spec, b) => {
     dotIn: (f) => (marks.length ? photoPt(P, cam(f), marks[0].point[0], marks[0].point[1]) : focusPt(f)),
     dotOut: (f) => (marks.length ? photoPt(P, cam(f), marks[marks.length - 1].point[0], marks[marks.length - 1].point[1]) : focusPt(f)),
     credit: () => P.credit,
-    subjects: (f) => [subjRect(f), ...(num && num.on(f) ? [num.rect()] : []), ...(heads.length && f >= heads[0].f ? [headRect()] : [])],
+    loopable: isHook, setLoop: (o) => { LOOP.ret = o.returnFrames; LOOP.headFrom = o.headFrom; },
+    focus: (f) => focusPt(f),
+    subjects: (f) => [subjRect(f), ...(num && num.on(f) ? [num.rect()] : []), ...(heads.length && f >= (f < 0 ? LOOP.headFrom : heads[0].f) ? [headRect()] : [])],
     anchors: (f) => {
       const a = { subject: subjRect(f) };
       if (num) a.number = num.rect();

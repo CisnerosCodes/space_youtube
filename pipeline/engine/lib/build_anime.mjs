@@ -21,7 +21,7 @@ import { validateAnime } from './validate_anime.mjs';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ENGINE = path.resolve(HERE, '..');
 const ROOT = path.resolve(ENGINE, '../..');
-const CHROME = '/opt/pw-browsers/chromium-1194/chrome-linux/chrome';
+import { launch as launchBrowser } from './browser.mjs';
 const ORDER = ['core.js', 'util.js', 'props.js', 'props2.js', 'props3.js', 'chars.js', 'actor.js', 'text.js', 'shots.js', 'shots2.js', 'runtime.js', 'boot.js'];
 
 function fail(title, list) {
@@ -89,8 +89,7 @@ export async function buildAnime(shortDir, shotlist, { noCheck = false, slPath }
   if (noCheck) return 0;
 
   // ---------------------------------------------------------------- every-frame checks in headless Chromium
-  const { chromium } = await import(pathToFileURL(path.join(ROOT, 'lab/motion-ab-test/node_modules/playwright/index.mjs')).href);
-  const browser = await chromium.launch({ executablePath: CHROME });
+  const browser = await launchBrowser();
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
   const consoleErrors = [];
   page.on('console', (m) => { if (m.type() === 'error') consoleErrors.push(m.text()); });

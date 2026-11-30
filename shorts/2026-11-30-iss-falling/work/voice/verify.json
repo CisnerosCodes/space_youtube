@@ -1,0 +1,31 @@
+{
+ "audio": "shorts/2026-11-30-iss-falling/voice.mp3",
+ "checked": "2026-11-30T08:46:51Z",
+ "stt_usd": 0.000299,
+ "gaps": [],
+ "diff": {
+  "ok": false,
+  "counts": {
+   "content": 1,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 0
+  },
+  "script_tokens": 106,
+  "heard_tokens": 105,
+  "differences": [
+   {
+    "script": "gravity is",
+    "heard": "gravity's",
+    "script_index": [
+     9
+    ],
+    "heard_index": [
+     9
+    ],
+    "kind": "content"
+   }
+  ],
+  "joined": []
+ }
+}

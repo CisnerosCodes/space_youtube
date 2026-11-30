@@ -320,7 +320,8 @@ export function keyPoints(s) {
   for (const k of ['L', 'R']) { const J = legJoints(s, k); pts.push([J.F[0] - 60, J.F[1] + 26], [J.F[0] + 60, J.F[1] + 26]); }
   const tp = tailPath(s.tail, [70, 306], 380).pts; pts.push(...tp.filter((_, i) => i % 3 === 0).map((p) => [p[0], p[1] + cr]));
   return { pts, pawL: [arms.L.W[0], arms.L.W[1] + cr], pawR: [arms.R.W[0], arms.R.W[1] + cr], head: hp([0, -260]),
-    shoulderL: [arms.L.S[0], arms.L.S[1] + cr], shoulderR: [arms.R.S[0], arms.R.S[1] + cr] };
+    shoulderL: [arms.L.S[0], arms.L.S[1] + cr], shoulderR: [arms.R.S[0], arms.R.S[1] + cr],
+    elbowL: [arms.L.E[0], arms.L.E[1] + cr], elbowR: [arms.R.E[0], arms.R.E[1] + cr] };
 }
 // The bodyDy / lean / squash transform as a function on points (matches draw()).
 export function bodyXfPt(s, [x, y]) {

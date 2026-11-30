@@ -5,7 +5,8 @@
 // The page must expose window.renderAt(t) (pure function of t). If it defines window.__ready (a promise), it is awaited.
 //   --workers=K  split the frames across K parallel browser processes, then join the parts (default 1)
 // Also writes <out>.contact.png (every 30th frame, 6 across).
-import { chromium } from '/home/user/space_youtube/lab/motion-ab-test/node_modules/playwright/index.mjs';
+import { playwright, CHROME } from '../../pipeline/engine/lib/browser.mjs';   // finds Playwright and Chromium where they are installed
+const { chromium } = await playwright();
 import { pathToFileURL } from 'node:url';
 import { spawn, execFileSync } from 'node:child_process';
 import path from 'node:path';
@@ -44,7 +45,7 @@ if (workers > 1 && !opt('from')) {
 const launchArgs = flags.has('--webgl')
   ? ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--enable-webgl']
   : [];
-const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome', args: launchArgs });
+const browser = await chromium.launch({ ...(CHROME ? { executablePath: CHROME } : {}), args: launchArgs });
 const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
 page.on('pageerror', (e) => console.error('pageerror:', e.message));
 await page.goto(pathToFileURL(path.resolve(file)).href + '?t=0', { waitUntil: 'networkidle' });

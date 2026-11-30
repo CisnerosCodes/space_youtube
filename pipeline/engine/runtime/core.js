@@ -6,6 +6,15 @@
 const E = (() => {
   const FPS = 30, WID = 1080, HEI = 1920;
   const C = { ink: '#0B0B0C', paper: '#F2EFE8', amber: '#F5B83D', muted: '#8C8A85' };
+  // one flat color per series (kicker mark, hook accent, secondary diagram strokes); amber stays the brand accent
+  const SERIES_COLOR = { 'LAUNCH DAY': '#FF7A45', 'JUST DISCOVERED': '#6FD3EE', 'HOW DOES THAT WORK': '#F5B83D', 'BY THE NUMBERS': '#B6E04C', 'WHAT IF': '#B79CFF', 'SPACE HISTORY': '#D9C7A0' };
+  C.series = SERIES_COLOR[PLAN.series] ?? C.amber;
+  C.second = C.series === C.amber ? C.paper : C.series;       // secondary strokes: the series color, or paper when the series is amber
+  const hex2 = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  const mixHex = (a, b, t) => { const A = hex2(a), B = hex2(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0')).join(''); };
+  const tint = (hex, t) => mixHex(C.ink, hex, t);              // a flat shade of a token color on ink (body fills)
+  C.fill = tint(C.series, 0.26); C.fill2 = tint(C.series, 0.14);
+  const ENDING = PLAN.ending ?? 'next';                        // 'loop' (no outro, the last frame runs into frame 0) or 'next' (the NEXT card)
   // fixed layout (design-system/tokens.motion-v1.json, positions)
   const L = {
     kickerY: 246, chipY: 302, giantTop: 314, giantTopChip: 374, contentTop: 330, contentBottom: 1140,
@@ -16,6 +25,8 @@ const E = (() => {
     'JUST DISCOVERED': { d: 'M14 1 L27 14 L14 27 L1 14 Z', fill: true },
     'HOW DOES THAT WORK': { d: 'M5 14 A9 9 0 1 0 23 14 A9 9 0 1 0 5 14 M14 1 V27 M1 14 H27', fill: false },
     'BY THE NUMBERS': { d: 'M2 17 H8 V25 H2 Z M11 10 H17 V25 H11 Z M20 3 H26 V25 H20 Z', fill: true },
+    'WHAT IF': { d: 'M2 14 H11 M11 14 L24 5 M11 14 L24 23 M20 3 H25 V8 M20 25 H25 V20', fill: false },
+    'SPACE HISTORY': { d: 'M4 2 H24 V5 L16 14 L24 23 V26 H4 V23 L12 14 L4 5 Z', fill: true },
   };
 
   // ================================================================ easing, springs, noise
@@ -61,17 +72,23 @@ const E = (() => {
   }
   const Ao = (s, d) => (s == null ? d : A(s));
   const LASTWORD = W[W.length - 1];
-  const WM = LASTWORD.fe + 3;                                       // the wordmark dot lands after the last word
-  const NF = Math.max(Math.ceil(CAPTIONS.duration * FPS - 1e-6), WM + 48);
+  const WM = LASTWORD.fe + 3;                                       // the wordmark dot lands after the last word (ending "next")
+  // ending "next": the narration, then a 48-frame hold for the sonic logo.
+  // ending "loop": no hold. The length is a whole number of beats at 120 BPM (15 frames) so the bed loops on
+  // the beat: the first beat boundary at or after the last word plus 3 frames (and after the audio's own end
+  // when that is within 0.4 s of the last word). The tail after the last word is therefore under 0.9 s.
+  const BEAT = 15;
+  const loopEnd = Math.max(LASTWORD.fe + 3, Math.min(Math.ceil(CAPTIONS.duration * FPS - 1e-6), LASTWORD.fe + 12));
+  const NF = ENDING === 'loop' ? BEAT * Math.ceil(loopEnd / BEAT) : Math.max(Math.ceil(CAPTIONS.duration * FPS - 1e-6), WM + 48);
   const LAST = NF - 1;
 
   // ================================================================ text markup and canvas text
   // "*amber*" and "_muted_" spans; everything else paper (or the default color given)
-  function markup(s, base = C.paper) {
+  function markup(s, base = C.paper, accent = C.amber) {
     const out = []; const re = /(\*[^*]+\*|_[^_]+_)/g; let i = 0, m;
     while ((m = re.exec(s))) {
       if (m.index > i) out.push({ t: s.slice(i, m.index), c: base });
-      out.push({ t: m[0].slice(1, -1), c: m[0][0] === '*' ? C.amber : C.muted });
+      out.push({ t: m[0].slice(1, -1), c: m[0][0] === '*' ? accent : C.muted });
       i = m.index + m[0].length;
     }
     if (i < s.length) out.push({ t: s.slice(i), c: base });
@@ -97,6 +114,18 @@ const E = (() => {
     FONT.giant(mctx, px); let w = 0;
     for (const ch of text) w += /\d/.test(ch) ? CAP.digit * px : mctx.measureText(ch).width;
     return w;
+  }
+  // the hook text in 2 to 4 headline lines of similar width (used when the shot list gives no "lines")
+  function wrapHook(text) {
+    const ws = String(text).split(/\s+/).filter(Boolean);
+    let best = null;
+    const rec = (i, lines) => {
+      if (i === ws.length) { const wd = lines.map((l) => headlineWidth(l.join(' '), 100)), cost = Math.max(...wd) * (1 + 0.12 * lines.length) + (Math.max(...wd) - Math.min(...wd)) * 0.3; if (!best || cost < best.cost) best = { cost, lines: lines.map((l) => l.join(' ')) }; return; }
+      if (lines.length < 4) rec(i + 1, [...lines, [ws[i]]]);
+      if (lines.length) rec(i + 1, [...lines.slice(0, -1), [...lines[lines.length - 1], ws[i]]]);
+    };
+    rec(0, []);
+    return best.lines;
   }
   function monoWidth(text, px = 28, kind = 'mono') { FONT[kind](mctx, px); return mctx.measureText(plain(text)).width; }
   function headlineWidth(text, px = 88) { FONT.headline(mctx, px); return mctx.measureText(plain(text).toUpperCase()).width; }
@@ -129,10 +158,10 @@ const E = (() => {
     const px = opt.px ?? 28, kind = opt.kind ?? 'mono', padY = opt.padY ?? 6, padX = opt.padX ?? 12;
     const lh = px === 24 ? 28 : Math.round(px * 1.3);
     FONT[kind](g.__probe ? mctx : g, px);
-    const segs = markup(kind === 'label' || opt.upper ? String(text).toUpperCase() : String(text), opt.color ?? C.paper);
+    const segs = markup(kind === 'label' || opt.upper ? String(text).toUpperCase() : String(text), opt.color ?? C.paper, opt.accent ?? C.amber);
     const w = segs.reduce((s, q) => s + (g.__probe ? mctx : g).measureText(q.t).width, 0) + 2 * padX, h = lh + 2 * padY;
     if (track(g, x, y)) return [w, h];
-    if (opt.box !== false) { g.fillStyle = C.ink; g.fillRect(x, y, w, h); }
+    if (opt.box !== false) { g.fillStyle = opt.boxColor ?? C.ink; g.fillRect(x, y, w, h); }
     g.textBaseline = 'middle'; let cx = x + padX;
     for (const q of segs) { g.fillStyle = q.c; g.fillText(q.t, cx, y + padY + lh / 2 + 1); cx += g.measureText(q.t).width; }
     regText(g, x + padX, y + padY, w - 2 * padX, lh, kind);
@@ -141,7 +170,7 @@ const E = (() => {
   // headline line (Archivo 800 width 112, uppercase) with markup; (x, top); returns [w, h]
   function drawHeadline(g, text, x, top, opt = {}) {
     const px = opt.px ?? 88, h = CAP.headline * px;
-    const segs = markup(plain(text) === text ? text.toUpperCase() : text.toUpperCase(), opt.color ?? C.paper);
+    const segs = markup(text.toUpperCase(), opt.color ?? C.paper, opt.accent ?? C.amber);
     FONT.headline(g.__probe ? mctx : g, px);
     const w = segs.reduce((s, q) => s + (g.__probe ? mctx : g).measureText(q.t).width, 0);
     if (track(g, x, top + h / 2)) return [w, h];
@@ -292,7 +321,7 @@ const E = (() => {
       const N = t.type === 'cut' || t.type === 'none' ? 0 : clamp(t.frames ?? 12, 6, 16);
       const w = A(spec.start);
       const T0 = i === 0 ? 0 : Math.max(0, w - Math.round(N * TR[t.type].lead));
-      BEATS.push({ i, id: spec.id ?? 'beat' + i, spec, tr: { ...t, N }, w, T0, shot: null });
+      BEATS.push({ i, id: spec.id ?? 'beat' + i, spec, tr: { ...t, N }, w, T0, shot: null, reveal: spec.reveal != null ? A(spec.reveal) : null });
     });
     BEATS.forEach((b, i) => {
       const nx = BEATS[i + 1];
@@ -378,6 +407,11 @@ const E = (() => {
       g.translate(o.tx, o.ty);
       if (o.s !== 1) { g.translate(o.about[0], o.about[1]); g.scale(o.s, o.s); g.translate(-o.about[0], -o.about[1]); }
       g.globalAlpha = o.alpha; g.__moving = o.moving;
+      // reveal: a punch-in zoom on the reveal word (7% in 3 frames, settling back over about 0.8 s)
+      if (b.reveal != null && f >= b.reveal) {
+        const z = 1 + 0.07 * punchIn(f - b.reveal);
+        if (z > 1.0005) { const c = b.shot.focus?.(f) ?? center; g.translate(c[0], c[1]); g.scale(z, z); g.translate(-c[0], -c[1]); g.__moving = true; }
+      }
       track(g, 0, 0, WID, HEI, 540, 960);
       b.shot.draw(g, f, o);
       g.__moving = false;
@@ -386,7 +420,18 @@ const E = (() => {
     }
     const td = transitionDot(f);
     if (td) dot(g, td.x, td.y, td.r);
+    // fourth-wall aside: the picture dims by 30% while the cat talks to the viewer, then snaps back
+    const ad = asideAmt(f);
+    if (ad > 0 && !g.__probe) { g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 0.3 * ad; g.fillStyle = C.ink; g.fillRect(0, 0, WID, HEI); g.restore(); }
   }
+  const punchIn = (d) => (d < 0 ? 0 : d < 3 ? enter(d / 3) : Math.exp(-(d - 3) / 7));
+  // the aside window { f0, f1 } (frames), from the cat timeline
+  const ASIDE = (() => {
+    const m = (PLAN.cat?.moves ?? []).find((q) => q.do === 'aside'); if (!m) return null;
+    const f0 = A(m.at), uw = m.until != null ? W.find((w) => w.f === A(m.until)) : null;
+    return { f0, f1: uw ? uw.fe : m.until != null ? A(m.until) : f0 + 60 };
+  })();
+  const asideAmt = (f) => (!ASIDE || f < ASIDE.f0 || f >= ASIDE.f1 + 2 ? 0 : f >= ASIDE.f1 ? 1 - (f - ASIDE.f1 + 1) / 3 : clamp01((f - ASIDE.f0 + 1) / 4));
   const SHUTTER = 0.5;
   let BLUR_CAP = (f) => 16;
   function blurSamples(f) {
@@ -412,12 +457,21 @@ const E = (() => {
   const $ = (id) => document.getElementById(id);
   const show = (el, on, disp = 'block') => { el.style.display = on ? disp : 'none'; };
   const ringEl = (el, df) => { el.style.opacity = df < 0 ? 0 : clamp01((df + 1) / 3); el.style.transform = `scale(${(0.4 + 0.6 * sp(Math.max(0, df))).toFixed(4)})`; };
-  const CHIPS = [];
+  const CHIPS = [], NEXTS = [];
   function setupChrome() {
     const mk2 = SERIES_MARK[PLAN.series];
     $('kMark').setAttribute('d', mk2.d);
-    if (mk2.fill) $('kMark').setAttribute('fill', C.amber);
-    else { $('kMark').setAttribute('fill', 'none'); $('kMark').setAttribute('stroke', C.amber); $('kMark').setAttribute('stroke-width', '3'); }
+    if (mk2.fill) $('kMark').setAttribute('fill', C.series);
+    else { $('kMark').setAttribute('fill', 'none'); $('kMark').setAttribute('stroke', C.series); $('kMark').setAttribute('stroke-width', '3'); }
+    // beat-level "next": a dated upcoming event shown during a beat (the old NEXT card content), in the chip slot
+    for (const b of BEATS) {
+      const n = b.spec.next; if (!n) continue;
+      const el = document.createElement('div'); el.className = 'mono box chip nextchip';
+      const esc = (x) => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+      el.innerHTML = `<span style="color: ${C.series}">NEXT</span><span>${esc(n.text).toUpperCase()}</span>` + (n.date ? `<span style="color: var(--amber)">${esc(n.date)}</span>` : '');
+      $('chips').appendChild(el);
+      NEXTS.push({ el, a: Ao(n.at, b.w), z: Ao(n.until, b.next ? b.T1 : NF), beat: b });
+    }
     for (const b of BEATS) {
       const c = b.spec.chip; if (!c) continue;
       const el = document.createElement('div'); el.className = 'mono box chip';
@@ -438,6 +492,7 @@ const E = (() => {
     const onNext = nb && f >= nb.w;
     $('kText').textContent = onNext ? `Next on ${PLAN.series}` : PLAN.series;
     for (const c of CHIPS) { const on = f >= c.a && f < c.z; show(c.el, on, 'flex'); if (on) ringEl(c.ring, f - (c.a + c.echo)); }
+    for (const c of NEXTS) show(c.el, f >= c.a && f < c.z, 'flex');
     // credit slot: every photo on screen, or the source of the facts on line art
     const parts = [];
     for (const b of visible(f)) {
@@ -469,7 +524,8 @@ const E = (() => {
     const segs = []; let cur = [];
     W.forEach((w, i) => {
       const prev = W[i - 1];
-      if (cur.length && prev && !prev.keep_with_next && (/[.?!:]$/.test(prev.text) || w.start - prev.end > 0.45)) { segs.push(cur); cur = []; }
+      const asideEdge = ASIDE && prev && ((w.f >= ASIDE.f0 && w.f < ASIDE.f1) !== (prev.f >= ASIDE.f0 && prev.f < ASIDE.f1));
+      if (cur.length && prev && (asideEdge || (!prev.keep_with_next && (/[.?!:]$/.test(prev.text) || w.start - prev.end > 0.45)))) { segs.push(cur); cur = []; }
       cur.push(w);
     });
     if (cur.length) segs.push(cur);
@@ -503,7 +559,9 @@ const E = (() => {
       const nxt = chunks[j + 1];
       c.f1 = !nxt ? LAST + 1 : nxt.f0 - c.lastW.fe > 30 ? c.lastW.fe + 24 : nxt.f0;
       c.rects = c.lines.map((ln, li) => [80, L.captionTop + li * 120, Math.ceil(wid(ln)) + 32, 112]);
+      c.aside = !!ASIDE && c.f0 >= ASIDE.f0 && c.f0 < ASIDE.f1;
       c.el = document.createElement('div'); c.el.style.cssText = 'display:none;flex-direction:column;align-items:flex-start;gap:8px';
+      if (c.aside) { c.el.className = 'aside'; if (c.f1 > ASIDE.f1 + 2 && (!nxt || nxt.f0 > ASIDE.f1 + 2)) c.f1 = ASIDE.f1 + 2; }
       c.lineEls = c.lines.map((ln) => {
         const le = document.createElement('div'); le.className = 'line';
         ln.forEach((w, q) => { const s = document.createElement('span'); s.className = 'w'; s.textContent = (q ? ' ' : '') + w.text; le.appendChild(s); w.el = s; });
@@ -533,8 +591,13 @@ const E = (() => {
   }
 
   // ================================================================ the cat (v3 actor)
-  const CAT = { actor: null, on: [], list: [], moves: [], scales: [] };
+  // He is a small presenter inside the explainer: moves anchored to words, a tool in his paw, one opening
+  // pose per Short (already in motion on frame 0), and at most one fourth-wall aside.
+  const CAT = { actor: null, on: [], list: [], moves: [], uses: [], opening: null, loopFrom: null, firstOn: null };
   const catSafe = [40, 200, 900, 1300];
+  // the cat's clock: in a loop ending the last frames show the opening pose arriving (times before 0), so the
+  // cut back to frame 0 is continuous
+  const catT = (f) => (CAT.loopFrom != null && f >= CAT.loopFrom ? (f - NF) / FPS : f / FPS);
   function subjectsAt(f) {
     const R = [];
     for (const b of visible(f)) { const o = beatXf(b, f); if (o.skip) continue; for (const r of b.shot.subjects?.(f) ?? []) R.push(r); }
@@ -581,73 +644,189 @@ const E = (() => {
     const probe = new M_actor.Actor({ scale, safe: catSafe });
     return probe.fit(p, { avoid: [...caps, ...subjectsAt(fa)], safe: catSafe });
   }
-  const POINTISH = new Set(['point', 'gasp', 'look']);
+  // ---- opening poses: each is a move already in progress on frame 0 (it starts before 0), so the first
+  // frame is never a cat intro and the loop's last frames can show the same move arriving.
+  // c: { to (standing spot), side (-1 left, 1 right), cap (the first caption box), subject, headline, K }
+  const OPENINGS = {
+    peek: (c) => ({ list: [{ t: -0.32, do: 'enter', how: 'pop', box: c.cap, at: c.side < 0 ? 0.18 : 0.82 }] }),
+    tether: (c) => ({ list: [{ t: -0.36, do: 'enter', how: 'drop', to: c.to, fall: 0.62 }] }),
+    dot_ride: (c) => ({ start: [c.side < 0 ? -140 : 1220, c.to[1]], list: [{ t: -0.55, do: 'scoot', to: c.to, ride: 1.1 }] }),
+    lean: (c) => ({ list: [{ t: -0.95, do: 'enter', how: 'skid', from: c.side < 0 ? 'left' : 'right', to: c.to, slide: 0.55 }, { t: -0.16, do: 'lean', at: c.headline ?? c.subject, dur: 2.6 }] }),
+    magnifier: (c) => ({ list: [{ t: -1.1, do: 'enter', how: 'drop', to: c.to, fall: 0.4 }, { t: -1.1, do: 'hold', tool: 'magnifier' }, { t: -0.22, do: 'use', at: c.subject, dur: 2.4, face: 'curious' }] }),
+    zero_g: (c) => ({ list: [{ t: -0.78, do: 'enter', how: 'float', from: c.side < 0 ? 'left' : 'right', to: c.to, dur: 2.5, spin: c.side < 0 ? -1 : 1 }] }),
+    stride: (c) => ({ start: [c.side < 0 ? -150 : 1230, c.to[1]], list: [{ t: -0.6, do: 'walk', to: c.to, speed: 330 * (c.K / 0.34), face: 'happy' }] }),
+    point_up: (c) => ({ list: [{ t: -1.5, do: 'enter', how: 'pop', box: c.cap, at: c.side < 0 ? 0.18 : 0.82 }, { t: -1.5, do: 'hold', tool: 'pointer' }, { t: -0.2, do: 'use', at: [c.to[0] + c.side * 30, 380], dur: 2.2, face: 'excited' }] }),
+    jet: (c) => ({ start: [c.side < 0 ? -220 : 1300, c.to[1] - 420], list: [{ t: -0.62, do: 'fly', to: c.to, height: 220 }] }),
+    skid: (c) => ({ list: [{ t: -0.42, do: 'enter', how: 'skid', from: c.side < 0 ? 'left' : 'right', to: c.to }] }),
+  };
+  const HELD = new Set(['hold', 'use', 'draw']);
   function buildCat() {
     const spec = PLAN.cat; if (!spec) return;
     const K = spec.scale ?? 0.34;
-    const actor = new M_actor.Actor({ scale: K, seed: spec.seed ?? 7, safe: catSafe });
     const TL = [];
-    for (const m of spec.moves) {
-      const f = A(m.at), t = f / FPS;
-      const { at: _a, target: tg, to, box, along, do: d, ...rest } = m;
-      const e = { t, do: d, ...rest };
+    let start;
+    // ---- the opening pose
+    const op = spec.opening ? (typeof spec.opening === 'string' ? { pose: spec.opening } : spec.opening) : null;
+    if (op) {
+      const mk = OPENINGS[op.pose];
+      if (!mk) throw new Error(`engine: unknown opening pose "${op.pose}" (have: ${Object.keys(OPENINGS).join(', ')})`);
+      const toSpec = op.to ?? 'right';
+      const to = target(toSpec, 0, 'stand', K), a0 = anchorsAt(0).a;
+      const side = to[0] < 540 ? -1 : 1;
+      const o = mk({ to, side, K, cap: (chunkAt(2) ?? CHUNKS[0]).rects[0], subject: centerOf(a0.subject ?? [540, 760]), headline: a0.headline ? centerOf(a0.headline) : null });
+      for (const e of o.list) TL.push({ ...e, scale: e.scale ?? K, __opening: true });
+      start = o.start;
+      CAT.opening = op.pose;
+    }
+    const actor = new M_actor.Actor({ scale: K, seed: spec.seed ?? 7, safe: catSafe, ...(start ? { start } : {}) });
+    // ---- the director's moves
+    let holding = op && TL.some((e) => e.do === 'hold') ? TL.find((e) => e.do === 'hold').tool : null;
+    const moves = [...spec.moves].map((m) => ({ m, f: A(m.at) })).sort((a, b) => a.f - b.f);
+    for (const { m, f } of moves) {
+      const t = f / FPS;
+      const { at: _a, target: tg, to, box, along, do: d, until, tool, ...rest } = m;
       const sc = m.scale ?? K;
+      const untilF = until != null ? (W.find((w) => w.f === A(until))?.fe ?? A(until)) : null;
+      if (d === 'hold') { TL.push({ t, do: 'hold', tool, hand: m.hand ?? 'R' }); holding = tool; continue; }
+      if (d === 'drop') { TL.push({ t, do: 'drop' }); holding = null; continue; }
+      if (d === 'use' || d === 'draw') {
+        const tl2 = tool ?? holding ?? (d === 'draw' ? 'marker' : 'pointer');
+        if (tl2 !== holding) { TL.push({ t: t - 0.1, do: 'hold', tool: tl2, hand: 'R' }); holding = tl2; }
+      }
+      if (d === 'draw') {
+        // he flies along with the marker tip on the point being drawn (the shot's "<id>_head" anchor)
+        const nm = String(tg), head = nm.startsWith('el:') ? nm + '_head' : nm;
+        const dur = untilF != null ? Math.max(0.4, (untilF - f) / FPS) : (m.dur ?? 1.5);
+        const pathAt = (lt) => { const ff = f + lt * FPS; try { return target(head, ff, 'look', sc); } catch (e) { return target(tg, ff, 'look', sc); } };
+        TL.push({ t, do: 'trace', path: pathAt, dur, scale: sc });
+        CAT.uses.push({ t0: t, t1: t + dur, at: pathAt, trace: true });
+        continue;
+      }
+      if (d === 'aside') {
+        const hold = Math.max(0.5, ((untilF ?? f + 60) - f) / FPS - 0.2);
+        TL.push({ t, do: 'aside', hold, to: m.to ?? [770, 1640], scale: m.scale ?? 0.92, tap: m.tap ?? 2 });
+        continue;
+      }
+      const e = { t, do: d, ...rest };
       if (to != null) e.to = d === 'exit' ? to : target(to, f, 'stand', sc);
-      if (tg !== undefined) e.at = target(tg, f, 'look', sc);
+      if (tg !== undefined) {
+        if (m.follow) { e.at = (lt) => target(tg, f + lt * FPS, 'look', sc); } else e.at = target(tg, f, 'look', sc);
+      }
+      if (d === 'use') {
+        if (untilF != null) e.dur = Math.max(0.5, (untilF - f) / FPS);
+        CAT.uses.push({ t0: t, t1: t + (e.dur ?? 1.2), at: e.at });
+      }
       if (d === 'enter' && m.how === 'pop') {
         const r = typeof box === 'string' && box.startsWith('el:') ? null : (chunkAt(f + 2) ?? chunkAt(f) ?? CHUNKS[0]).rects[0];
         e.box = r ?? target(box, f, 'look', sc); e.at = along ?? 0.2;
       }
       if (d === 'enter' && !e.to && m.how !== 'pop') e.to = target('left', f, 'stand', sc);
+      if (d === 'exit') holding = null;
       TL.push(e);
     }
     const stress = new Set((PLAN.stress ?? []).map((s) => String(s).toLowerCase().replace(/[^a-z0-9]/g, '')));
     TL.push({ t: 0, do: 'say', words: W.map((w) => ({ w: w.text, s: w.start, e: w.end, stress: stress.has(w.key) })) });
-    if (!TL.some((q) => q.do === 'expr')) TL.push({ t: 0, do: 'expr', expr: 'curious' });
+    if (!TL.some((q) => q.do === 'expr')) TL.push({ t: -3, do: 'expr', expr: 'curious' });
     actor.timeline(TL);
     CAT.actor = actor; CAT.list = TL;
-    // on-screen windows: from each entrance until he is fully out of frame after the next exit
-    const Es = TL.filter((q) => q.do === 'enter' || q.do === 'exit').sort((p, q) => p.t - q.t);
-    const gone = (fr) => { const tt = fr / FPS; if (!actor.render(tt)) return true; const b = actor.box(tt); return b[0] > WID || b[0] + b[2] < 0 || b[1] > HEI || b[1] + b[3] < 0; };
-    CAT.on = [];
-    for (let i = 0; i < Es.length; i++) if (Es[i].do === 'enter') {
-      let a0 = Math.max(0, Math.round(Es[i].t * FPS)); while (a0 < LAST && gone(a0)) a0++;
-      let b0 = LAST;
-      if (Es[i + 1] && Es[i + 1].do === 'exit') { b0 = Math.round(Es[i + 1].t * FPS); while (b0 < LAST && !gone(b0)) b0++; b0--; }
-      CAT.on.push([a0, b0]);
+    for (const e of TL) if (e.__opening && e.do === 'use') CAT.uses.push({ t0: e.t, t1: e.t + (e.dur ?? 1.2), at: e.at });
+    const gone = (tt) => { if (!actor.render(tt)) return true; const b = actor.box(tt); return b[0] > WID || b[0] + b[2] < 0 || b[1] > HEI || b[1] + b[3] < 0; };
+    // ---- loop ending: the last frames replay the opening's arrival (times before 0)
+    if (ENDING === 'loop' && op) {
+      let first = -1; while (first > -120 && !gone((first - 1) / FPS)) first--;
+      CAT.firstOn = first;
+      const lb = BEATS[BEATS.length - 1];
+      CAT.loopFrom = Math.max(NF + first, lb.spec.shot.type === 'loop' ? lb.T0 + Math.ceil(lb.tr.N * 0.6) : NF + first);
     }
-    CAT.moves = [...new Set(spec.moves.filter((m) => !['expr', 'look', 'say'].includes(m.do)).map((m) => (m.do === 'enter' || m.do === 'exit' ? `${m.do} ${m.how ?? (m.do === 'enter' ? 'skid' : 'zip')}` : m.do)))];
+    // ---- on-screen windows, by scanning every frame on the cat's clock
+    CAT.on = [];
+    let open = null;
+    for (let f = 0; f < NF; f++) {
+      const on = !gone(catT(f)), split = CAT.loopFrom != null && f === CAT.loopFrom;
+      if (open != null && (!on || split)) { CAT.on.push([open, f - 1]); open = null; }
+      if (on && open == null) open = f;
+    }
+    if (open != null) CAT.on.push([open, LAST]);
+    const nameOf = (m) => (m.do === 'enter' || m.do === 'exit' ? `${m.do} ${m.how ?? (m.do === 'enter' ? 'skid' : 'zip')}` : HELD.has(m.do) && (m.tool || m.do !== 'hold') ? (m.do === 'hold' ? `hold ${m.tool}` : m.do) : m.do);
+    CAT.moves = [...new Set([...(op ? [`open ${op.pose}`] : []), ...spec.moves.filter((m) => !['expr', 'look', 'say', 'drop'].includes(m.do)).map(nameOf)])];
   }
   const catOn = (f) => CAT.on.some(([a, b]) => f >= a - 1 && f <= b + 1);
+  // ---- tools: the prop in his paw, drawn by the page from the rig's key points
+  const TOOLS = { ...(typeof CAT_TOOLS === 'object' ? CAT_TOOLS : {}), ...(PLAN.tools ?? {}) };
+  const TOK = { ink: C.ink, paper: C.paper, amber: C.amber, muted: C.muted, series: C.series };
+  const toolSvgCache = {};
+  function toolBody(name) {
+    if (toolSvgCache[name]) return toolSvgCache[name];
+    const T = TOOLS[name]; if (!T) throw new Error(`engine: unknown cat tool "${name}" (have: ${Object.keys(TOOLS).join(', ')})`);
+    const svg = String(T.svg).replace(/(stroke|fill)="(ink|paper|amber|muted|series)"/g, (_, a, c) => `${a}="${TOK[c]}"`);
+    return (toolSvgCache[name] = svg);
+  }
+  function toolSvg(tt) {
+    const A2 = CAT.actor, hd = A2.holdAt(tt);
+    if (!(hd.w > 0.02) || !hd.tool) return '';
+    const T = TOOLS[hd.tool], H = A2.hand(tt, hd.hand);
+    if (H.paw[0] < -400 || H.paw[0] > 1480) return '';
+    const u = CAT.uses.find((q) => tt >= q.t0 && tt <= q.t1 + 0.05);
+    const tgt = u ? (typeof u.at === 'function' ? u.at(Math.max(0, tt - u.t0)) : u.at) : null;
+    let ang = Math.atan2(H.paw[1] - H.elbow[1], H.paw[0] - H.elbow[0]);
+    let sc = ((T.size ?? 150) / 100) * (H.k / 0.34), stretch = 1;
+    const grip = T.grip ?? [50, 85], tip = T.tip ?? [50, 5], len = Math.hypot(tip[0] - grip[0], tip[1] - grip[1]) * sc;
+    if (tgt && u.trace) { ang = Math.atan2(tgt[1] - H.paw[1], tgt[0] - H.paw[0]); stretch = clamp(Math.hypot(tgt[0] - H.paw[0], tgt[1] - H.paw[1]) / Math.max(1, len), 0.7, 1.5); }
+    const deg = (ang * 180) / Math.PI + 90 + (T.angle ?? 0);
+    const r3 = (v) => Math.round(v * 100) / 100;
+    let out = '';
+    if (hd.tool === 'flashlight' && tgt && !u.trace) {
+      // the beam: a flat translucent wedge from the lamp toward the target (no glow, no gradient)
+      const hx = H.paw[0] + Math.cos(ang) * len, hy = H.paw[1] + Math.sin(ang) * len, d = Math.max(60, Math.hypot(tgt[0] - hx, tgt[1] - hy)), a2 = Math.atan2(tgt[1] - hy, tgt[0] - hx);
+      const wv = clamp01((tt - u.t0 - 0.12) / 0.12), hw = 0.2;
+      const p = (aa, rr) => `${r3(hx + Math.cos(aa) * rr)},${r3(hy + Math.sin(aa) * rr)}`;
+      if (wv > 0) out += `<polygon points="${r3(hx)},${r3(hy)} ${p(a2 - hw, d * 1.08 * wv)} ${p(a2 + hw, d * 1.08 * wv)}" fill="${C.paper}" opacity="0.2"/>`;
+    }
+    out += `<g opacity="${r3(Math.min(1, hd.w * 1.5))}" transform="translate(${r3(H.paw[0])} ${r3(H.paw[1])}) rotate(${r3(deg)}) scale(${r3(sc * (0.5 + 0.5 * hd.w))} ${r3(sc * stretch * (0.5 + 0.5 * hd.w))}) translate(${-grip[0]} ${-grip[1]})">`
+      + `<g fill="${C.ink}" stroke="${C.paper}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">${toolBody(hd.tool)}</g></g>`;
+    // his fist over the grip, so the paw reads as holding it
+    out += `<circle cx="${r3(H.paw[0])}" cy="${r3(H.paw[1])}" r="${r3(30 * H.k)}" fill="${C.ink}" stroke="${C.paper}" stroke-width="${r3(Math.max(1.6, 9 * H.k))}"/>`;
+    return out;
+  }
   function renderCat(f) {
     const svg = $('cat');
     if (!CAT.actor || !catOn(f)) { show(svg, false); return 1; }
-    const t = f / FPS, bl = CAT.actor.blur(t);
-    const g = M_actor.motionBlur((tt) => CAT.actor.render(tt), t, bl.n, bl.shutter * 0.5, FPS);
+    const t = catT(f), bl = CAT.actor.blur(t);
+    const g = M_actor.motionBlur((tt) => CAT.actor.render(tt) + toolSvg(tt), t, bl.n, bl.shutter * 0.5, FPS);
     show(svg, !!g); svg.innerHTML = g;
     return bl.n;
   }
   function lintCat() {
-    const hits = [], A2 = CAT.actor; if (!A2) return { windows: [], framesOn: 0, share: 0, hits, moves: [] };
+    const hits = [], A2 = CAT.actor; if (!A2) return { windows: [], framesOn: 0, share: 0, hits, moves: [], opening: null, loopFrom: null };
+    const problems = [];
     for (const [a, b] of CAT.on) for (let f = a; f <= Math.min(b, LAST); f++) {
       // caption words: the line box minus its padding; photo subjects and numbers: the shots' subject rects
       const caps = captionRects(f).map((r) => [r[0] + 16, r[1] + 8, r[2] - 32, r[3] - 16]);
       const subj = subjectsAt(f);
-      const t = f / FPS;
+      const t = catT(f);
       const e = A2._rootEntry(t);
-      const moving = e && (e.a.do === 'enter' || e.a.do === 'exit') && t - e.t0 < e.dur;
-      const transit = e && ['hop', 'walk', 'scoot', 'swing', 'fly', 'float', 'skid'].includes(e.a.do) && t - e.t0 < e.dur;
+      const inMove = e && t - e.t0 < e.dur;
+      const moving = inMove && (e.a.do === 'enter' || e.a.do === 'exit' || e.a.do === 'aside' || e.a.__opening);
+      const transit = inMove && ['hop', 'walk', 'scoot', 'swing', 'fly', 'float', 'skid', 'trace'].includes(e.a.do);
       for (const h of A2.lint(t, t, [...caps, ...subj], { tol: 8 })) {
         const kind = h.rect === 'safe' ? 'safe' : h.rect < caps.length ? 'caption' : 'subject';
-        hits.push({ frame: f, kind, during: e ? (e.a.do + (e.a.how ? ' ' + e.a.how : '')) : null, exempt: !!moving, transit: !!transit && kind === 'subject', overlap: h.overlap ?? null });
+        hits.push({ frame: f, kind, during: e ? (e.a.do + (e.a.how ? ' ' + e.a.how : '')) : null, exempt: !!moving || (kind === 'safe' && !!transit), transit: !!transit && kind === 'subject', overlap: h.overlap ?? null });
       }
     }
+    // a loop ending replays the opening from loopFrom: he must be out of frame on his real clock by then
+    if (CAT.loopFrom != null) {
+      const still = []; for (let f = CAT.loopFrom - 1; f < NF; f++) { const tt = f / FPS; if (A2.render(tt)) { const b = A2.box(tt); if (!(b[0] > WID || b[0] + b[2] < 0 || b[1] > HEI || b[1] + b[3] < 0)) still.push(f); } }
+      if (still.length) problems.push(`the cat is still on screen on frames ${still[0]} to ${still[still.length - 1]} while his opening pose returns for the loop (from frame ${CAT.loopFrom}); give him an "exit" that finishes before frame ${CAT.loopFrom}`);
+      const lb = BEATS[BEATS.length - 1];
+      if (NF + CAT.firstOn < CAT.loopFrom) problems.push(`the loop beat is too short for the "${CAT.opening}" opening: his arrival takes ${-CAT.firstOn} frames and the loop beat settles at frame ${CAT.loopFrom} (of ${NF}); start the loop beat at least ${-CAT.firstOn + lb.tr.N} frames before the end`);
+    }
     const on = CAT.on.reduce((s, [a, b]) => s + Math.min(b, LAST) - a + 1, 0);
-    return { windows: CAT.on, framesOn: on, share: +(on / NF).toFixed(3), hits, moves: CAT.moves };
+    return { windows: CAT.on, framesOn: on, share: +(on / NF).toFixed(3), hits, moves: CAT.moves, opening: CAT.opening, loopFrom: CAT.loopFrom, firstOn: CAT.firstOn, problems,
+      aside: ASIDE ? { f0: ASIDE.f0, f1: ASIDE.f1, seconds: +((ASIDE.f1 - ASIDE.f0) / FPS).toFixed(2) } : null };
   }
 
   // ================================================================ sound cues (curated)
-  const PRI = { wordmark_echo: 100, next_card_in: 90, number_slam: 80, chip_in: 72, hard_cut: 70, echo_land: 62, reveal: 60, cat_in: 55, impact: 50, scene_move: 45, cat_chirp: 44, riser: 30, glitch: 25, cat_out: 20 };
+  const PRI = { wordmark_echo: 100, next_card_in: 90, reveal_hit: 88, number_slam: 80, chip_in: 72, hard_cut: 70, echo_land: 62, reveal: 60, cat_in: 55, impact: 50, scene_move: 45, cat_chirp: 44, riser: 30, glitch: 25, cat_out: 20 };
   function cues() {
     const raw = [];
     const c = (frame, type, note, extra = {}) => raw.push({ frame: Math.round(frame), fps: FPS, t: +(Math.round(frame) / FPS).toFixed(3), type, note, ...extra });
@@ -658,25 +837,35 @@ const E = (() => {
         else if (b.tr.type === 'iris' || b.tr.type === 'morph') c(b.T0 + 2, 'scene_move', `${b.prev.id} ${b.tr.type === 'iris' ? 'irises' : 'shrinks'} into the dot, ${b.id} opens`, { gain_db: -1, pri: 42 });
       }
       for (const q of b.shot.cues?.() ?? []) c(q.frame, q.type, `${b.id}: ${q.note}`, { ...(q.sfx ? { sfx: q.sfx } : {}), ...(q.gain_db != null ? { gain_db: q.gain_db } : {}), ...(q.pri ? { pri: q.pri } : {}) });
+      // a declared reveal: a swell that peaks on the word and a hit on it (with the punch-in zoom)
+      if (b.reveal != null) {
+        const wd = W.find((w) => w.f === b.reveal)?.text ?? '';
+        if (b.reveal > 34) c(b.reveal, 'reveal', `${b.id}: swell into the reveal on "${wd}"`, { pri: 87, pair: 1 });
+        c(b.reveal, 'reveal_hit', `${b.id}: reveal on "${wd}" (punch-in zoom)`, { pair: 1 });
+      }
     }
+    for (const n of NEXTS) c(n.a, 'chip_in', 'the next dated event appears');
     for (const ch of CHIPS) { c(ch.a, 'chip_in', 'signal delay chip'); c(ch.a + ch.echo, 'echo_land', 'chip echo ring lands', { gain_db: -2 }); }
     if (CAT.actor) {
-      const ent = CAT.list.filter((q) => q.do === 'enter').sort((a, b) => a.t - b.t);
+      const ent = CAT.list.filter((q) => q.do === 'enter' && q.t >= 0).sort((a, b) => a.t - b.t);
       if (ent[0]) c(Math.round(ent[0].t * FPS) + 6, 'cat_in', 'the cat enters (' + (ent[0].how ?? 'skid') + ')');
-      const chirp = CAT.list.find((q) => ['thumbs', 'sign', 'what', 'gasp'].includes(q.do));
-      if (chirp) c(Math.round(chirp.t * FPS) + 4, 'cat_chirp', 'the cat reacts (' + chirp.do + ')');
+      const chirp = CAT.list.find((q) => ['thumbs', 'sign', 'what', 'gasp'].includes(q.do) && q.t >= 0);
+      if (chirp && !ASIDE) c(Math.round(chirp.t * FPS) + 4, 'cat_chirp', 'the cat reacts (' + chirp.do + ')');
+      if (ASIDE) { c(ASIDE.f0, 'cat_chirp', 'the cat leans into the lens (fourth-wall aside)', { pri: 75 }); c(ASIDE.f1 + 1, 'hard_cut', 'the aside snaps back', { sfx: 'whoosh_short', gain_db: -2, pri: 60 }); }
+      for (const q of CAT.list.filter((x) => (x.do === 'use' || x.do === 'push') && x.t >= 0)) c(Math.round(q.t * FPS) + 3, 'chip_in', `the cat ${q.do === 'use' ? 'uses his tool' : 'pushes'}`, { sfx: 'tick', pri: 38 });
     }
-    c(WM, 'wordmark_echo', 'wordmark dot, then its echo ring 12 frames later (sonic logo)');
+    if (ENDING !== 'loop') c(WM, 'wordmark_echo', 'wordmark dot, then its echo ring 12 frames later (sonic logo)');
     // curate: 12 to 18 cues per 35 s, at least 0.3 s apart, by priority
     const maxN = Math.min(18, Math.max(6, Math.floor((18 * NF) / (35 * FPS)))), minGap = 9;
     const sorted = raw.map((q) => ({ ...q, p: q.pri ?? PRI[q.type] ?? 30 })).sort((a, b) => b.p - a.p || a.frame - b.frame);
     const keep = [];
     for (const q of sorted) {
       if (keep.length >= maxN) break;
-      if (keep.some((x) => Math.abs(x.frame - q.frame) < minGap)) continue;
+      if (keep.some((x) => Math.abs(x.frame - q.frame) < minGap && !(x.pair && q.pair))) continue;
+      if (ENDING === 'loop' && q.frame > NF - 8 && q.type !== 'reveal_hit') continue;      // nothing new starts on the loop point
       keep.push(q);
     }
-    return keep.sort((a, b) => a.frame - b.frame).map(({ p, pri, ...q }) => q);
+    return keep.sort((a, b) => a.frame - b.frame).map(({ p, pri, pair, ...q }) => q);
   }
 
   // ================================================================ checks (run by the builder in a headless browser)
@@ -726,6 +915,22 @@ const E = (() => {
     return out;
   }
 
+  // rhythm: mean luminance change per frame of the picture layer (108 x 192), sampled every `step` frames.
+  // The build uses it for "the first frame is already moving" and for the longest static hold of the picture.
+  function pictureMotion(step = 3) {
+    const sm = document.createElement('canvas'); sm.width = 108; sm.height = 192;
+    const sg = sm.getContext('2d', { willReadFrequently: true });
+    let prev = null; const out = [];
+    for (let f = 0; f < NF; f += step) {
+      drawPicture(tctx, f); sg.drawImage(tmp, 0, 0, 108, 192);
+      const d = sg.getImageData(0, 0, 108, 192).data, cur = new Uint8Array(108 * 192);
+      for (let i = 0; i < cur.length; i++) cur[i] = (d[4 * i] * 77 + d[4 * i + 1] * 150 + d[4 * i + 2] * 29) >> 8;
+      if (prev) { let sum = 0; for (let i = 0; i < cur.length; i++) sum += Math.abs(cur[i] - prev[i]); out.push({ f, d: +(sum / cur.length / step).toFixed(4), cat: catOn(f) ? 1 : 0 }); }
+      prev = cur;
+    }
+    return out;
+  }
+
   // ================================================================ frame
   let lastN = 1;
   function renderAt(t) {
@@ -737,9 +942,9 @@ const E = (() => {
   }
 
   return {
-    FPS, WID, HEI, C, L, NF, LAST, WM, W, A, Ao, IMG, BEATS, SHOTS, CAT, CHIPS,
+    FPS, WID, HEI, C, L, NF, LAST, WM, W, A, Ao, IMG, BEATS, SHOTS, CAT, CHIPS, NEXTS, ENDING, ASIDE, BEAT, TOOLS, tint, mixHex, punchIn, pictureMotion, catT, anchorsAt, drawPicture,
     enter, move, exitE, clamp01, clamp, lerp, elerp, k, spring, sp, punch, countU, slam, rng,
-    markup, plain, FONT, CAP, giantWidth, monoWidth, headlineWidth, drawGiant, drawMono, drawHeadline, mctx,
+    markup, plain, FONT, CAP, wrapHook, giantWidth, monoWidth, headlineWidth, drawGiant, drawMono, drawHeadline, mctx,
     track, dot, ring, line, inkDisc, polyLen, polyAt, polySlice, smooth, photo, photoPt, frameCam, frameX, frameY, buildLayers,
     setupBeats, setupChrome, buildChunks, buildCat, measureFonts, renderAt, cues, lintCat, checkLayout, checkFill,
     captionRects, chunkAt, chipOn, dotAt, visible, pIn, pOut, imgPromises, regText,

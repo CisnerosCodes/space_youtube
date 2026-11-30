@@ -4,13 +4,12 @@
 import { pathToFileURL } from 'node:url';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../..');
-const { chromium } = await import(pathToFileURL(path.join(ROOT, 'lab/motion-ab-test/node_modules/playwright/index.mjs')).href);
+import { launch } from '../lib/browser.mjs';
 const dir = path.resolve(process.argv[2]);
 const cap = JSON.parse(readFileSync(path.join(dir, 'captions.json'), 'utf8'));
-const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+const b = await launch();
 const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
-await p.goto(pathToFileURL(path.join(dir, 'anim.html')).href + '?t=0', { waitUntil: 'networkidle' });
+await p.goto(pathToFileURL(path.join(dir, 'anim.html')).href + '?t=0', { waitUntil: 'load' });
 const first = await p.evaluate(async () => {
   await window.__ready;
   const W = window.SD.W, on = new Array(W.length).fill(null);
