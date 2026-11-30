@@ -186,7 +186,7 @@ Failure: a render crash: re-run once; a second crash: stop and report with `rend
 2. Exit 1: fix what it names when the fix is in this run's reach (metadata, a re-mix, a rebuild after a fact fix), at most 2 rounds; never weaken a check, edit a report by hand, or reword a title only far enough to slip past the similarity check. A `story:` failure means the story has run: go back to step 1 and take the explainer path. Still failing: do not upload; log `rejected` with the failed gates (step 11).
 3. Exit 0: `python3 pipeline/autopublish.py $S` (no `--dry-run`). It appends an `auto_approved` line to `pipeline/log/queue.jsonl`, uploads private with `publishAt` (12:00 pm New York today, or at least 2 hours from now), and writes `upload.json` and the `published.jsonl` line. Exit 2 (upload failed): retry once after 2 minutes; then log `failed`. Never upload twice: when `upload.json` exists, the Short is up.
 
-Needs `YT_CLIENT_ID`, `YT_CLIENT_SECRET` and `YT_REFRESH_TOKEN` in the environment (the `space_youtube` cloud environment's settings). When they are missing, the run still builds the Short, logs `rendered` with the note "no YouTube credentials", pushes it in step 12, and says so in the report.
+Needs `YT_CLIENT_ID`, `YT_CLIENT_SECRET` and `YT_REFRESH_TOKEN` in the environment (the `space_youtube` cloud environment's settings). When they are missing, step 0 already stopped the run: without the channel read the repeat rules cannot be trusted, so nothing is made.
 
 ## 11. Log (budget 1 minute)
 
