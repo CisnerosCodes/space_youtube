@@ -101,7 +101,9 @@ def assemble(d):
     for ch in ep["chapters"]:
         video = d / ch["dir"] / "out" / "final.mp4"
         if not video.exists():
-            sys.exit(f"{video} not found; build and mix the chapter first")
+            video = d / ch["dir"] / "out" / "chapter.mp4"   # a fresh checkout has only the kept copy
+        if not video.exists():
+            sys.exit(f"{d / ch['dir'] / 'out' / 'final.mp4'} not found; build and mix the chapter first")
         w, h, secs = probe(video)
         marks.append({"start": round(t, 2), "seconds": round(secs, 2), "title": ch["title"], "dir": ch["dir"]})
         t += secs
@@ -113,12 +115,27 @@ def assemble(d):
         for line in section(meta.get("description"), "Credits"):
             if line not in credits:
                 credits.append(line)
+    # Each chapter is encoded once to one common form (out/chapter.mp4: H.264 at CRF 21, 30 fps, AAC 48 kHz
+    # stereo), then the chapters are joined without re-encoding. The renderer's own files run near 9 Mbit/s
+    # (a 100 s chapter is over 100 MB, more than GitHub accepts); chapter.mp4 is the copy kept in git and the
+    # one the episode is cut from, so the episode can be rebuilt from a fresh checkout in seconds.
+    normed = []
+    for f in files:
+        ch = f.with_name("chapter.mp4")
+        if f.name == "chapter.mp4":
+            normed.append(f)
+            continue
+        if not ch.exists() or ch.stat().st_mtime < f.stat().st_mtime:
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(f),
+                            "-c:v", "libx264", "-preset", "slow", "-crf", "21", "-pix_fmt", "yuv420p", "-r", "30",
+                            "-g", "60", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
+                            "-video_track_timescale", "30000", "-movflags", "+faststart", str(ch)], check=True)
+        normed.append(ch)
     listing = out / "chapters.txt"
-    listing.write_text("".join(f"file '{f.resolve()}'\n" for f in files))
+    listing.write_text("".join(f"file '{f.resolve()}'\n" for f in normed))
     final = out / "final.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(listing),
-                    "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", "30",
-                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(final)], check=True)
+                    "-c", "copy", "-movflags", "+faststart", str(final)], check=True)
     listing.unlink()
     desc = [ep.get("intro", "").strip(), "", "Chapters:"] + [f"{stamp(m['start'])} {m['title']}" for m in marks]
     extra = links_block(ep)
