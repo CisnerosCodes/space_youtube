@@ -10,10 +10,12 @@ Sources (every URL was fetched and checked on Oct 19, 2026):
   NASA (www.nasa.gov/feed/, paged): nasa.gov news releases, missions, blogs. "/news-release/feed/" returns the
     same mixed feed, so news releases are flagged by their URL (/news-release/) instead.
   NASA Science (science.nasa.gov/feed/, paged; its XML has a missing space in a namespace, repaired here).
-  ESA (esa.int rssfeed: Space_Science, Human_and_Robotic_Exploration, Space_Transportation, Operations).
+  ESA (esa.int/rss/latest-news-homepage.rss; the older rssfeed/Our_Activities feeds answer 404 since Nov 2026).
   ESA/Webb (esawebb.org/news/feed/).
   JPL (www.jpl.nasa.gov/feeds/news; needs a browser User-Agent and Accept header, else 403; its XML has a broken
     tag, so items are read with a tolerant parser).
+  Added Nov 30, 2026: ESA/Hubble, ESO, NOIRLab news feeds (primary), and two lead-only wires: AAS Nova and the
+    Spaceflight News API. A lead points at a story; it is never a fact source ("lead_only": true on the candidate).
 APOD items are skipped (APOD images are often copyrighted), as are pages that are not news (people, meetings,
 solicitations, catalog entries, education, podcasts, galleries, top-level pages).
 
@@ -38,13 +40,22 @@ FEEDS = [
     # (source name, url, pages to read at most)
     ("NASA", "https://www.nasa.gov/feed/", 6),
     ("NASA Science", "https://science.nasa.gov/feed/", 6),
-    ("ESA Space Science", "https://www.esa.int/rssfeed/Our_Activities/Space_Science", 1),
-    ("ESA Exploration", "https://www.esa.int/rssfeed/Our_Activities/Human_and_Robotic_Exploration", 1),
-    ("ESA Transportation", "https://www.esa.int/rssfeed/Our_Activities/Space_Transportation", 1),
-    ("ESA Operations", "https://www.esa.int/rssfeed/Our_Activities/Operations", 1),
+    # The four esa.int/rssfeed/Our_Activities/* feeds answered 404 on Nov 30, 2026 (ESA moved them); the
+    # homepage news feed (the target of /rssfeed/TopNews) answers with 15 items.
+    ("ESA", "https://www.esa.int/rss/latest-news-homepage.rss", 1),
     ("ESA/Webb", "https://esawebb.org/news/feed/", 1),
     ("JPL", "https://www.jpl.nasa.gov/feeds/news", 1),
+    # Added Nov 30, 2026 (owner decision, "Space news and space explained"). A feed whose host the cloud
+    # environment does not allow yet simply reports its error in "sources"; the run goes on without it.
+    ("ESA/Hubble", "https://esahubble.org/news/feed/", 1),
+    ("ESO", "https://www.eso.org/public/news/feed/", 1),
+    ("NOIRLab", "https://noirlab.edu/public/news/feed/", 1),
+    ("AAS Nova", "https://aasnova.org/feed/", 1),
 ]
+# Leads only: these point at a story; every fact must still come from the primary source page (the agency, the
+# mission, the paper). A candidate from one of them carries "lead_only": true and cannot be a source in factcheck.md.
+LEAD_ONLY = {"AAS Nova", "Spaceflight News API"}
+SNAPI = "https://api.spaceflightnewsapi.net/v4/articles/"
 NASA_IMAGES = "https://images-api.nasa.gov/search"
 SERIES = ["Launch Day", "Just Discovered", "How Does That Work", "By the Numbers"]
 SERIES_WORDS = {
@@ -220,7 +231,23 @@ def feed_candidate(name, it):
         "news_release": "/news-release/" in it["link"], "categories": [c for c in it.get("categories", []) if c][:6],
         "summary": summary, "suggested_series": best, "series_scores": scores, "flags": flags_for(title, it),
         "image_query": " ".join([w for w in re.findall(r"[A-Za-z0-9']+", title) if w.lower() not in STOP][:4]),
+        **({"lead_only": True} if name in LEAD_ONLY else {}),
     }
+
+
+def snapi_leads(t0, t_end, limit=40):
+    """Spaceflight News API (about 40 outlets): story discovery only. Returns feed-style items."""
+    url = f"{SNAPI}?limit={limit}&published_at_gte={t0:%Y-%m-%dT%H:%M:%SZ}&published_at_lte={t_end:%Y-%m-%dT%H:%M:%SZ}&ordering=-published_at"
+    body, _ = http(url, headers=UA_HEADERS, timeout=40, accept="application/json")
+    items = []
+    for r in json.loads(body).get("results", []):
+        try:
+            pub = datetime.fromisoformat(r["published_at"].replace("Z", "+00:00")).astimezone(timezone.utc)
+        except (KeyError, ValueError):
+            continue
+        items.append({"title": r.get("title", ""), "link": r.get("url", ""), "description": r.get("summary", ""),
+                      "published": pub, "categories": [r.get("news_site", "")]})
+    return items, url
 
 
 # ---------- NASA images ----------
@@ -355,6 +382,12 @@ def collect(a):
             cands.append(feed_candidate(name, it))
             kept += 1
         sources.append({"name": name, "url": url, "fetched": iso(), "pages": status, "in_window": kept})
+    try:
+        items, url = snapi_leads(t0, t_end)
+        cands += [feed_candidate("Spaceflight News API", it) for it in items if not SKIP_TITLE.search(_text(it["title"]))]
+        sources.append({"name": "Spaceflight News API (leads only)", "url": url, "fetched": iso(), "in_window": len(items)})
+    except Exception as e:
+        sources.append({"name": "Spaceflight News API (leads only)", "error": str(e)})
     # the same story often appears in two NASA feeds: keep the first by URL
     seen, uniq = set(), []
     for c in cands:

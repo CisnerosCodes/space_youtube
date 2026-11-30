@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Which series may run on a given day (PLAYBOOK.md: never two of the same series in a row; rotate the four).
+"""Which series may run on a given day (PLAYBOOK.md: never two of the same series in a row).
+
+Superseded on 2026-11-30 by pipeline/plan.py, which reads the channel itself first and also covers the show mix,
+the hook, pose and bed rotation, the explainer backlog and the fourth-wall day. This tool reads only the local log
+and is kept for a quick look; the rule itself is enforced by pipeline/autopublish.py.
 
 usage:
   python3 pipeline/series_rotation.py [--date 2026-10-20] [--json] [--log pipeline/log/published.jsonl]
