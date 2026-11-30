@@ -129,42 +129,48 @@ Failure: fewer than 2 real images that fit: line art carries the Short (as in pi
 
 ## 7. Director, build and QA (budget 20 minutes)
 
-The house style is anime (PLAYBOOK.md, House animation style): the shot list says `"style": "anime"` and follows DIRECTOR.md part A. Classic (`"style": "classic"`) is only for rebuilding older Shorts.
+The house style is classic (PLAYBOOK.md, House animation style): the v1 look with the small cat, a loop ending, and for explainers a hero diagram. It is the engine's default; write `"style": "classic"` and `"ending": "loop"` anyway. The anime style is an archive (DIRECTOR.md, Part C) and no new Short uses it.
 
-1. The director (Opus subagent, or the session) reads `pipeline/engine/DIRECTOR.md` (part A) and follows it. The shot list names the fact table: `"facts": "factcheck.md"` (the build refuses numbers on screen that are in neither the narration nor that table). Give it: `$S/script.md`, `$S/factcheck.md`, `$S/captions.json` (list the words with frames: `python3 -c "import json;[print(i,w['text'],round(w['start']*30)) for i,w in enumerate(json.load(open('$S/captions.json'))['words'])]"`), the image list with credits, focus boxes and what each shows, the NEXT event and its date (`DDD DD MMM`), and the bed to use.
-2. Bed: never the bed of the previous Short. Read the `bed` of the last line in `pipeline/log/queue.jsonl` (and, for the pilots, `lab/pilots/*/out/mix.report.json`); pick by `use` in `lab/sound/beds/beds.json` among the others.
-3. `node pipeline/engine/build.mjs $S`, fix every validation error it names, rebuild.
-4. QA rounds (at most 3): `pipeline/engine/tools/stills.sh $S <frames>` with the build's QA frames (beat and line boundaries) plus every Night Shift entrance and exit, then look at `$S/out/qa_sheet.png` with the Read tool and answer DIRECTOR.md A8 for every still. The anime build renders every frame headless and checks caption sync, caption bounds with the pop, text at rest in x 80 to 900 / y 260 to 1500, the credit audit on every frame and the flash limit; it must end with `build OK`. (Classic: DIRECTOR.md section 6 and `tools/inspect.mjs` for the cat.)
+1. The director (Opus subagent, or the session) reads `pipeline/engine/DIRECTOR.md` Part A and follows it; the worked example is `shorts/2026-11-30-iss-falling/shotlist.json`. Give it: `$S/script.md` (with its Hook, Loop and Fourth wall lines), `$S/factcheck.md` (named in the shot list as `"facts": "factcheck.md"`; the build refuses numbers on screen that are in neither the narration nor the table), `$S/captions.json` (list the words with frames: `python3 -c "import json;[print(i,w['text'],round(w['start']*30)) for i,w in enumerate(json.load(open('$S/captions.json'))['words'])]"`), the image list with credits, focus boxes and what each shows, the dated event if there is one (it becomes a beat-level `next` element during the payoff, date as `DDD DD MMM`), and from the plan (step 0): the hook type, the cat opening pose and the bed not to repeat, and whether today carries the aside.
+2. What the shot list must decide, beyond the beats:
+   - `"hook": { "type": ..., "text": ... }`: the type from the script, the on-screen text of 6 to 8 words.
+   - The hero: an explainer has one hero diagram (`orbit`, `scale`, `cutaway`, `gauge` or `graph`) that carries the payoff. Only the `orbit` cannon has run in a published-quality Short so far; look hard at the stills of any other.
+   - The cat: his opening pose (one of the ten, not the previous Short's), a tool that fits the diagram, and where he operates it. **When no tool in the library fits, draw one**: define it under `"tools"` in the shot list (DIRECTOR.md, cat tools); a tool that builds cleanly is saved to `pipeline/engine/tools_library/` for later Shorts.
+   - `"fourth_wall": true` and one `aside` move over the aside's words, only when the script has the aside.
+   - The last beat is the `loop` beat, starting on the first word of the loop line.
+3. Bed: never the bed of the previous Short (the plan names it); pick by `use` in `lab/sound/beds/beds.json` among the others. The `.wav` files are not in git: `ffmpeg -n -v error -i lab/sound/beds/<bed>.mp3 -c:a pcm_s24le lab/sound/beds/<bed>.wav`.
+4. `node pipeline/engine/build.mjs $S`, fix every validation error it names, rebuild. The build draws every frame, runs the cat lint, the credit audit, the numbers check, the rhythm checks and the loop check (frame 0 against the last frame), and must end with `build OK`.
+5. QA rounds (at most 3): `pipeline/engine/tools/stills.sh $S <the QA frames the build prints>` plus every cat entrance, exit and tool use, then look at `$S/out/qa_sheet.png` with the Read tool and answer DIRECTOR.md's QA questions for every still. `node pipeline/engine/tools/check_sync.mjs $S` writes `out/caption_sync.json` (every word within 2 frames).
 
-Learned on 2026-10-20 (the anime proof, `pipeline/engine/examples/artemis_anime/`):
-- Anchors count every occurrence regardless of case and punctuation: "The" in "The heat shield" was `The#4`, "It" was `It#3` ("it" and "it:" came first).
-- Exit Night Shift about 12 frames before a whip; give a diagram camera keys every 1 to 1.5 s or its seconds go nearly still (check `pse.py`).
-- A diagram on the Earth's limb reads best with the limb top at y 1100 and the paths ending just above it; labels must stay inside x 900 (the engine shifts chips in, but not drawn markers).
-- Comparisons of round objects (heat shields, moons) work as `layout: "lens"`; panels crop them.
+Learned on 2026-11-30 (the first loop Short):
+- Anchors count every occurrence regardless of case and punctuation ("It#2", "Fire#2").
+- A hero diagram can hold the frame for 25 s when something lands on every sentence; the measure is the longest static hold on the video (step 8), not the beat length.
+- The cat near the top of the 25 to 60% range is too much presenter for a diagram Short; three visits are enough.
+- A photo beat in the middle of a long diagram gives the eye a change of texture; plan one.
 
-Learned on 2026-10-19 (each cost a rebuild):
-- Anchors ignore case and punctuation when counting: "How?" and "how" are the same word, so the beat needed `How?#1`; "It" needed `It#3`.
-- On a landscape photo filling a 9:16 frame, only about 37% of the image width is visible. A focus box wider than that makes the subject rectangle cover the whole frame, and the cat lint fails on every frame of the beat. Keep focus boxes tight (one object, about 0.3 of the width) and set `frame: "right"` so the left floor stays free for the cat.
+Learned on 2026-10-19 and 2026-10-20 (still true in classic):
+- On a landscape photo filling a 9:16 frame, only about 37% of the image width is visible. Keep focus boxes tight (one object, about 0.3 of the width) and put the subject on the side away from the cat.
 - A photo mark or label below about 0.55 of the image height lands under y 1160 and fails the text check.
 - A ring mark on a part of a photo that the narration does not name is filler; remove it.
-- Diagrams in `region: "right"` came out small; `region: "full"` with the drawing starting at x 300 left room for the cat at bottom left.
-- The cat on the NEXT card: `caption:0.8` put him over the pointer and the wordmark. What worked: float in to `[820, 1190]`, then `hop` to `[330, 1002]` on "Downlink" (he stands on the pointer box, above the wordmark), then `wave`.
-- Cat share: four visits of about 4 to 5 s each gave 56%; a fifth visit went over 60%.
 
 Stop after round 3 and write what is left into `review.md` (step 9) instead of looping.
 
-## 8. Render, mix, clean up (budget 15 minutes)
+## 8. Render, mix, measure, clean up (budget 8 minutes)
 
-1. Seconds: `python3 -c "import json;print(json.load(open('$S/out/build_report.json'))['seconds'])"`.
-2. Render. Anime: `node lab/ultra/render_fast.mjs $S/anim.html <seconds> 30 $S/out/video.mp4 --workers=3 > $S/out/render.log 2>&1` (about 65 s for 34 s; it streams frames into ffmpeg, no frame folder). Then `python3 lab/ultra/anime/tools/pse.py $S/out/video.mp4 --json $S/out/pse.json`: at most 3 flashes in any second (fail otherwise), and no second of per-second motion under about 2 (fix with camera keys or acting). Classic: `(cd lab/motion-ab-test && node render.mjs /home/user/space_youtube/$S/anim.html <seconds> 30 /home/user/space_youtube/$S/out > /home/user/space_youtube/$S/out/render.log 2>&1)` (11 minutes for 34 s; start it with `run_in_background`).
-3. Contact sheet and line-boundary stills from the video: `python3 lab/ultra/anime/tools/strip.py $S/out/video.mp4 $S/out/contact_full.png <0,30,60,...,last> 8 0.2` and `python3 lab/ultra/anime/tools/strip.py $S/out/final.mp4 $S/out/lines.png <for every narration line start: the frame before, the frame, and 6 after> 6 0.25` (the build report lists `lineStarts`); look at both with the Read tool. (Classic: `tools/sheet.py` on `out/frames` and a `motion_proof.png`.)
-4. Mix: `(cd lab/sound && python3 mix.py --voice ../../$S/voice.mp3 --bed beds/<bed>.wav --cues ../../$S/out/cues.json --out ../../$S/out/mix.m4a --video ../../$S/out/video.mp4 --mux ../../$S/out/final.mp4 --bed-under 18 --report ../../$S/out/mix.report.json)`. Check the report: integrated loudness -14 LUFS (plus or minus 1), true peak at or below -1.5 dBTP.
-5. Caption sync: the anime build already wrote `$S/out/caption_sync.json` from every frame (every word within 2 frames). Classic: `node pipeline/engine/tools/check_sync.mjs $S`.
-6. `rm -rf $S/out/frames $S/out/stills $S/out/build $S/work/img_src $S/work/grid && rm -f $S/work/voice/*.wav` (frames about 1.2 GB; the downloaded originals about 90 MB; `img/` keeps the resized copies the page was built from).
+1. Seconds: `python3 -c "import json;print(json.load(open('$S/out/build_report.json'))['seconds'])"` (a loop Short lands on the half-second grid, for example 40.0).
+2. Render, mix and measure as one chain, so a failed render is never mixed:
+   ```
+   node lab/ultra/render_fast.mjs $S/anim.html <seconds> 30 $S/out/video.mp4 --workers=4 \
+    && python3 lab/sound/mix.py --voice $S/voice.mp3 --bed lab/sound/beds/<bed>.wav --cues $S/out/cues.json --out $S/out/mix.m4a \
+         --video $S/out/video.mp4 --mux $S/out/final.mp4 --bed-under 18 --loop --report $S/out/mix.report.json \
+    && python3 pipeline/engine/tools/rhythm.py $S/out/final.mp4 --loop --json $S/out/rhythm.json
+   ```
+   The render takes about 75 s for 40 s. Check the mix report: `loop: true`, head and tail silence 0.4 s or less, integrated loudness -14 LUFS (plus or minus 1), true peak at or below -1.5 dBTP. `rhythm.py` exits 1 when a static hold is longer than 3.0 s: give that stretch a camera key, a mark or an action and rebuild.
+3. Rule 10, verify the join: `python3 -I pipeline/engine/tools/loop_join.py $S/out/final.mp4 $S/out/loop_join.png` and look at it with the Read tool (the last 4 and the first 4 frames must read as one continuous picture; only the captions differ). Make `out/loop_check.mp4` (the last 3 s into the first 3 s) for the owner: `ffmpeg -y -v error -sseof -3 -i $S/out/final.mp4 -t 3 -i $S/out/final.mp4 -filter_complex "[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1" $S/out/loop_check.mp4`.
+4. Contact sheet for the review: `python3 -I pipeline/engine/tools/sheet.py` as in `pipeline/engine/README.md`, or the `<out>.contact.png` the renderer writes; look at it with the Read tool.
+5. `rm -rf $S/out/video.mp4 $S/out/mix.m4a $S/out/stills $S/out/build $S/out/frames $S/work/img_src && rm -f $S/work/voice/*.wav`.
 
-The mix report may warn that the video is about 0.01 s shorter than the mix; that is harmless when `logo_start_s` plus 1.4 s is inside the video (the build adds a 48-frame hold for the sonic logo).
-
-Failure: a render crash: re-run once; a second crash: stop and report with `render.log`. Mix out of range: re-run once; then report.
+Failure: a render crash: re-run once; a second crash: stop and report with the output. Mix out of range: re-run once; then report. A loop check that fails in the build: the last beat must be the `loop` beat and the opening must be long enough for it (DIRECTOR.md).
 
 ## 9. Package (budget 5 minutes)
 
@@ -203,6 +209,7 @@ python3 pipeline/log.py run $S --outcome rendered --series "<Series>" --date $D 
 
 | Step | Budget | 2026-10-19 actual |
 |---|---|---|
+| 0 Plan from the channel | 2 min | a few seconds |
 | 1 Research and triage | 8 min | about 4 min (research.py 56 s, pages 10 s, Haiku 16 s plus one empty retry) |
 | 2 Script | 5 min | about 1 min (Sonnet 6 s) |
 | 3 Fact check | 10 min | about 5 min |
@@ -210,7 +217,7 @@ python3 pipeline/log.py run $S --outcome rendered --series "<Series>" --date $D 
 | 5 Voice | 3 min | about 3 min (62 s for 3 takes, then a promotion) |
 | 6 Captions | 1 min | under 1 min |
 | 7 Director, build, QA | 20 min | about 12 min (5 builds, 4 still sets) |
-| 8 Render and mix | 15 min (anime: about 3 min) | about 13 min (classic render 11 min, mix 28 s); anime proof Oct 20: render 65 s, mix 25 s |
+| 8 Render, mix, measure | 8 min | 2026-11-30: render 75 s for 40 s (classic through render_fast), mix about 25 s |
 | 9 to 11 Package, queue, log | 7 min | about 6 min |
 | Total | about 75 min | about 35 min of pipeline time (plus the runbook writing done during the render) |
 
