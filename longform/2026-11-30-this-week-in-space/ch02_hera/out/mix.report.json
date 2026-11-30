@@ -1,7 +1,7 @@
 {
   "out": "longform/2026-11-30-this-week-in-space/ch02_hera/out/mix.m4a",
   "voice": "longform/2026-11-30-this-week-in-space/ch02_hera/voice.mp3",
-  "bed": "/tmp/claude-0/-home-user-space-youtube/4e182a91-95c3-5ef5-9ba2-7cea3462578d/scratchpad/hera/bed/bedD_tense.wav",
+  "bed": "lab/sound/beds/bedD_tense.wav",
   "cues_file": "longform/2026-11-30-this-week-in-space/ch02_hera/out/cues.json",
   "duration_s": 101.167,
   "loop": false,
