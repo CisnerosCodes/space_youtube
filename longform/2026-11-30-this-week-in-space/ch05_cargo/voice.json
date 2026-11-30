@@ -1,0 +1,113 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "stt_model": "openai/whisper-large-v3",
+ "created": "2026-11-30T17:40:59Z",
+ "seconds": 67.83,
+ "text": "The International Space Station had two deliveries on the way in a single week. The first arrived on Thanksgiving Day. A Russian Progress cargo ship docked just after seven in the morning, Eastern time, carrying about three tons of food, fuel and supplies. It will stay for about eight months, and then leave for a planned destructive re-entry that disposes of the trash. The second left Florida on Sunday. Northrop Grumman's Cygnus XL lifted off on a Falcon 9 rocket with approximately 11,000 pounds of science and cargo. This one gets caught. Two NASA astronauts, Jessica Watkins and Luke Delaney, capture it with the station's robotic arm. That is planned for the early hours of Tuesday, December 1. They spent Monday in a robotics training session, getting ready. On board is new research on cancer cell movement, engineered muscle tissues, and DNA-inspired particles. Now, the part worth stopping on. The thing those two ships were sent to meet is moving at 17,500 miles per hour. And it is not floating up there. It is falling. So is the crew. So is the cargo. That sounds like a problem. It is actually the whole trick.",
+ "direction": "You are a young, nerdy science creator in your early twenties, a little scrawny, filming a vertical video for your followers. Talk like a popular creator on TikTok or YouTube Shorts, not a narrator: conversational, a grin in your voice, genuinely hyped. Hit the hook hard, take a tiny beat before each reveal, punch the key words (two, Thanksgiving, three tons, eight months, 11,000, caught, 17,500, falling, trick), speed up through setup lines and slow down on the payoff. Energy: high. A little more cat: a playful purr on a few r sounds and a small 'mrr'-like rise on the question line. Still natural, never a meow. Brisk and friendly through the deliveries. Then slow down from 'Now, the part worth stopping on.' A pause before 'It is falling.' The last two sentences are a tease for the explainer that follows: play them.",
+ "usd": 0.016158,
+ "cost": {
+  "tts_usd": 0.015641,
+  "stt_usd": 0.000517,
+  "total_usd": 0.016158,
+  "estimated": false,
+  "note": "tts cost from /generation (retried while 404); estimated at 0.000227 USD per audio second when it never answered"
+ },
+ "takes_tried": 1,
+ "chosen_take": 1,
+ "verified": true,
+ "diff": {
+  "ok": true,
+  "counts": {
+   "content": 0,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 1
+  },
+  "script_tokens": 196,
+  "heard_tokens": 195,
+  "differences": [],
+  "joined": [
+   {
+    "script": "re-entry",
+    "heard": "reentry",
+    "script_index": [
+     57
+    ],
+    "heard_index": [
+     57
+    ],
+    "kind": "joined"
+   }
+  ]
+ },
+ "gaps": [],
+ "takes": [
+  {
+   "take": 1,
+   "file": "work/voice/take1.mp3",
+   "seconds": 68.94,
+   "generation_id": "gen-tts-1796060426-joT08iEkv8v6u6jY01N7",
+   "stt_usd": 0.000517,
+   "gaps": [],
+   "diff": {
+    "ok": true,
+    "counts": {
+     "content": 0,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 1
+    },
+    "script_tokens": 196,
+    "heard_tokens": 195,
+    "differences": [],
+    "joined": [
+     {
+      "script": "re-entry",
+      "heard": "reentry",
+      "script_index": [
+       57
+      ],
+      "heard_index": [
+       57
+      ],
+      "kind": "joined"
+     }
+    ]
+   },
+   "tts_usd": 0.0156415,
+   "tts_usd_estimated": false
+  }
+ ],
+ "elapsed_s": 33.0,
+ "tightened": {
+  "seconds_before": 68.94,
+  "seconds_after": 67.83,
+  "removed_s": 1.07,
+  "max_pause": 0.5,
+  "keep": 0.35,
+  "cuts": [
+   [
+    22.833,
+    23.022
+   ],
+   [
+    32.141,
+    32.321
+   ],
+   [
+    43.754,
+    43.963
+   ],
+   [
+    64.525,
+    64.826
+   ],
+   [
+    68.745,
+    68.94
+   ]
+  ]
+ }
+}

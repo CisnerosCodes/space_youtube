@@ -1,0 +1,1837 @@
+{
+ "generated": "2026-11-30",
+ "aligner": "pipeline/engine/align_captions.mjs",
+ "script": "script.md",
+ "timing": "voice.words.json",
+ "audio": "take3.mp3",
+ "audioPath": "take3.mp3",
+ "duration": 78.23,
+ "transcriptDuration": 78.23,
+ "words": [
+  {
+   "i": 0,
+   "text": "This",
+   "start": 0,
+   "end": 0.22,
+   "matched": true,
+   "src": 0
+  },
+  {
+   "i": 1,
+   "text": "is",
+   "start": 0.22,
+   "end": 0.7,
+   "matched": true,
+   "src": 1
+  },
+  {
+   "i": 2,
+   "text": "Cassiopeia",
+   "start": 0.7,
+   "end": 1.7,
+   "matched": true,
+   "src": 2,
+   "keep_with_next": true
+  },
+  {
+   "i": 3,
+   "text": "A.",
+   "start": 1.7,
+   "end": 2.06,
+   "matched": true,
+   "src": 3
+  },
+  {
+   "i": 4,
+   "text": "It",
+   "start": 2.06,
+   "end": 2.56,
+   "matched": true,
+   "src": 4
+  },
+  {
+   "i": 5,
+   "text": "is",
+   "start": 2.56,
+   "end": 2.7,
+   "matched": true,
+   "src": 5
+  },
+  {
+   "i": 6,
+   "text": "what",
+   "start": 2.7,
+   "end": 2.84,
+   "matched": true,
+   "src": 6
+  },
+  {
+   "i": 7,
+   "text": "remains",
+   "start": 2.84,
+   "end": 3.1,
+   "matched": true,
+   "src": 7
+  },
+  {
+   "i": 8,
+   "text": "after",
+   "start": 3.1,
+   "end": 3.5,
+   "matched": true,
+   "src": 8
+  },
+  {
+   "i": 9,
+   "text": "the",
+   "start": 3.5,
+   "end": 3.66,
+   "matched": true,
+   "src": 9
+  },
+  {
+   "i": 10,
+   "text": "explosion",
+   "start": 3.66,
+   "end": 4.06,
+   "matched": true,
+   "src": 10
+  },
+  {
+   "i": 11,
+   "text": "of",
+   "start": 4.06,
+   "end": 4.5,
+   "matched": true,
+   "src": 11
+  },
+  {
+   "i": 12,
+   "text": "a",
+   "start": 4.5,
+   "end": 4.68,
+   "matched": true,
+   "src": 12
+  },
+  {
+   "i": 13,
+   "text": "massive",
+   "start": 4.68,
+   "end": 5.46,
+   "matched": true,
+   "src": 13
+  },
+  {
+   "i": 14,
+   "text": "star,",
+   "start": 5.46,
+   "end": 6.2,
+   "matched": true,
+   "src": 14
+  },
+  {
+   "i": 15,
+   "text": "and",
+   "start": 6.2,
+   "end": 6.72,
+   "matched": true,
+   "src": 15
+  },
+  {
+   "i": 16,
+   "text": "NASA's",
+   "start": 6.72,
+   "end": 7.18,
+   "matched": true,
+   "src": 16,
+   "keep_with_next": true
+  },
+  {
+   "i": 17,
+   "text": "Webb",
+   "start": 7.18,
+   "end": 7.4,
+   "matched": true,
+   "src": 17
+  },
+  {
+   "i": 18,
+   "text": "telescope",
+   "start": 7.4,
+   "end": 7.76,
+   "matched": true,
+   "src": 18
+  },
+  {
+   "i": 19,
+   "text": "has",
+   "start": 7.76,
+   "end": 8.1,
+   "matched": true,
+   "src": 19
+  },
+  {
+   "i": 20,
+   "text": "a",
+   "start": 8.1,
+   "end": 8.24,
+   "matched": true,
+   "src": 20
+  },
+  {
+   "i": 21,
+   "text": "new",
+   "start": 8.24,
+   "end": 8.46,
+   "matched": true,
+   "src": 21
+  },
+  {
+   "i": 22,
+   "text": "image",
+   "start": 8.46,
+   "end": 8.8,
+   "matched": true,
+   "src": 22
+  },
+  {
+   "i": 23,
+   "text": "of",
+   "start": 8.8,
+   "end": 9.02,
+   "matched": true,
+   "src": 23
+  },
+  {
+   "i": 24,
+   "text": "its",
+   "start": 9.02,
+   "end": 9.14,
+   "matched": true,
+   "src": 24
+  },
+  {
+   "i": 25,
+   "text": "hot",
+   "start": 9.14,
+   "end": 9.38,
+   "matched": true,
+   "src": 25
+  },
+  {
+   "i": 26,
+   "text": "dust.",
+   "start": 9.38,
+   "end": 9.96,
+   "matched": true,
+   "src": 26
+  },
+  {
+   "i": 27,
+   "text": "It",
+   "start": 10.34,
+   "end": 10.92,
+   "matched": true,
+   "src": 27
+  },
+  {
+   "i": 28,
+   "text": "is",
+   "start": 10.92,
+   "end": 11.06,
+   "matched": true,
+   "src": 28
+  },
+  {
+   "i": 29,
+   "text": "more",
+   "start": 11.06,
+   "end": 11.4,
+   "matched": true,
+   "src": 29
+  },
+  {
+   "i": 30,
+   "text": "than",
+   "start": 11.4,
+   "end": 11.62,
+   "matched": true,
+   "src": 30
+  },
+  {
+   "i": 31,
+   "text": "a",
+   "start": 11.62,
+   "end": 11.78,
+   "matched": true,
+   "src": 31
+  },
+  {
+   "i": 32,
+   "text": "picture.",
+   "start": 11.78,
+   "end": 12.2,
+   "matched": true,
+   "src": 32
+  },
+  {
+   "i": 33,
+   "text": "The",
+   "start": 12.51,
+   "end": 12.63,
+   "matched": true,
+   "src": 33
+  },
+  {
+   "i": 34,
+   "text": "dust",
+   "start": 12.63,
+   "end": 12.89,
+   "matched": true,
+   "src": 34
+  },
+  {
+   "i": 35,
+   "text": "is",
+   "start": 12.89,
+   "end": 13.31,
+   "matched": true,
+   "src": 35
+  },
+  {
+   "i": 36,
+   "text": "a",
+   "start": 13.31,
+   "end": 13.43,
+   "matched": true,
+   "src": 36
+  },
+  {
+   "i": 37,
+   "text": "record.",
+   "start": 13.43,
+   "end": 13.95,
+   "matched": true,
+   "src": 37
+  },
+  {
+   "i": 38,
+   "text": "This",
+   "start": 14.501,
+   "end": 14.661,
+   "matched": true,
+   "src": 38
+  },
+  {
+   "i": 39,
+   "text": "is",
+   "start": 14.661,
+   "end": 14.821,
+   "matched": true,
+   "src": 39
+  },
+  {
+   "i": 40,
+   "text": "why.",
+   "start": 14.821,
+   "end": 15.081,
+   "matched": true,
+   "src": 40
+  },
+  {
+   "i": 41,
+   "text": "A",
+   "start": 15.141,
+   "end": 15.542,
+   "matched": true,
+   "src": 41
+  },
+  {
+   "i": 42,
+   "text": "big",
+   "start": 15.542,
+   "end": 15.802,
+   "matched": true,
+   "src": 42
+  },
+  {
+   "i": 43,
+   "text": "star",
+   "start": 15.802,
+   "end": 16.122,
+   "matched": true,
+   "src": 43
+  },
+  {
+   "i": 44,
+   "text": "burns",
+   "start": 16.122,
+   "end": 16.522,
+   "matched": true,
+   "src": 44
+  },
+  {
+   "i": 45,
+   "text": "in",
+   "start": 16.522,
+   "end": 16.842,
+   "matched": true,
+   "src": 45
+  },
+  {
+   "i": 46,
+   "text": "layers.",
+   "start": 16.842,
+   "end": 17.582,
+   "matched": true,
+   "src": 46
+  },
+  {
+   "i": 47,
+   "text": "Hydrogen",
+   "start": 17.622,
+   "end": 18.202,
+   "matched": true,
+   "src": 47
+  },
+  {
+   "i": 48,
+   "text": "fuses",
+   "start": 18.202,
+   "end": 18.582,
+   "matched": true,
+   "src": 48
+  },
+  {
+   "i": 49,
+   "text": "into",
+   "start": 18.582,
+   "end": 18.802,
+   "matched": true,
+   "src": 49
+  },
+  {
+   "i": 50,
+   "text": "helium.",
+   "start": 18.802,
+   "end": 19.322,
+   "matched": true,
+   "src": 50
+  },
+  {
+   "i": 51,
+   "text": "Then",
+   "start": 19.322,
+   "end": 19.642,
+   "matched": true,
+   "src": 51
+  },
+  {
+   "i": 52,
+   "text": "helium",
+   "start": 19.642,
+   "end": 20.042,
+   "matched": true,
+   "src": 52
+  },
+  {
+   "i": 53,
+   "text": "fuses",
+   "start": 20.042,
+   "end": 20.462,
+   "matched": true,
+   "src": 53
+  },
+  {
+   "i": 54,
+   "text": "into",
+   "start": 20.462,
+   "end": 20.662,
+   "matched": true,
+   "src": 54
+  },
+  {
+   "i": 55,
+   "text": "heavier",
+   "start": 20.662,
+   "end": 21.042,
+   "matched": true,
+   "src": 55
+  },
+  {
+   "i": 56,
+   "text": "elements,",
+   "start": 21.042,
+   "end": 21.442,
+   "matched": true,
+   "src": 56
+  },
+  {
+   "i": 57,
+   "text": "and",
+   "start": 21.442,
+   "end": 21.662,
+   "matched": true,
+   "src": 57
+  },
+  {
+   "i": 58,
+   "text": "heavier",
+   "start": 21.662,
+   "end": 22.002,
+   "matched": true,
+   "src": 58
+  },
+  {
+   "i": 59,
+   "text": "again,",
+   "start": 22.002,
+   "end": 22.522,
+   "matched": true,
+   "src": 59
+  },
+  {
+   "i": 60,
+   "text": "eventually",
+   "start": 22.522,
+   "end": 23.242,
+   "matched": true,
+   "src": 60
+  },
+  {
+   "i": 61,
+   "text": "stopping",
+   "start": 23.242,
+   "end": 23.642,
+   "matched": true,
+   "src": 61
+  },
+  {
+   "i": 62,
+   "text": "at",
+   "start": 23.642,
+   "end": 23.782,
+   "matched": true,
+   "src": 62
+  },
+  {
+   "i": 63,
+   "text": "iron",
+   "start": 23.782,
+   "end": 24.182,
+   "matched": true,
+   "src": 63
+  },
+  {
+   "i": 64,
+   "text": "in",
+   "start": 24.182,
+   "end": 24.482,
+   "matched": true,
+   "src": 64
+  },
+  {
+   "i": 65,
+   "text": "the",
+   "start": 24.482,
+   "end": 24.562,
+   "matched": true,
+   "src": 65
+  },
+  {
+   "i": 66,
+   "text": "core,",
+   "start": 24.562,
+   "end": 25.002,
+   "matched": true,
+   "src": 66
+  },
+  {
+   "i": 67,
+   "text": "with",
+   "start": 25.002,
+   "end": 25.362,
+   "matched": true,
+   "src": 67
+  },
+  {
+   "i": 68,
+   "text": "lighter",
+   "start": 25.362,
+   "end": 25.762,
+   "matched": true,
+   "src": 68
+  },
+  {
+   "i": 69,
+   "text": "elements",
+   "start": 25.762,
+   "end": 26.082,
+   "matched": true,
+   "src": 69
+  },
+  {
+   "i": 70,
+   "text": "fusing",
+   "start": 26.082,
+   "end": 26.502,
+   "matched": true,
+   "src": 70
+  },
+  {
+   "i": 71,
+   "text": "in",
+   "start": 26.502,
+   "end": 26.682,
+   "matched": true,
+   "src": 71
+  },
+  {
+   "i": 72,
+   "text": "the",
+   "start": 26.682,
+   "end": 26.722,
+   "matched": true,
+   "src": 72
+  },
+  {
+   "i": 73,
+   "text": "layers",
+   "start": 26.722,
+   "end": 26.962,
+   "matched": true,
+   "src": 73
+  },
+  {
+   "i": 74,
+   "text": "around",
+   "start": 26.962,
+   "end": 27.342,
+   "matched": true,
+   "src": 74
+  },
+  {
+   "i": 75,
+   "text": "it.",
+   "start": 27.342,
+   "end": 27.802,
+   "matched": true,
+   "src": 75
+  },
+  {
+   "i": 76,
+   "text": "When",
+   "start": 27.802,
+   "end": 28.362,
+   "matched": true,
+   "src": 76
+  },
+  {
+   "i": 77,
+   "text": "the",
+   "start": 28.362,
+   "end": 28.442,
+   "matched": true,
+   "src": 77
+  },
+  {
+   "i": 78,
+   "text": "star",
+   "start": 28.442,
+   "end": 28.642,
+   "matched": true,
+   "src": 78
+  },
+  {
+   "i": 79,
+   "text": "goes",
+   "start": 28.642,
+   "end": 28.842,
+   "matched": true,
+   "src": 79
+  },
+  {
+   "i": 80,
+   "text": "supernova,",
+   "start": 28.842,
+   "end": 29.802,
+   "matched": true,
+   "src": 80
+  },
+  {
+   "i": 81,
+   "text": "those",
+   "start": 29.802,
+   "end": 30.122,
+   "matched": true,
+   "src": 81
+  },
+  {
+   "i": 82,
+   "text": "elements",
+   "start": 30.122,
+   "end": 30.442,
+   "matched": true,
+   "src": 82
+  },
+  {
+   "i": 83,
+   "text": "are",
+   "start": 30.442,
+   "end": 30.602,
+   "matched": true,
+   "src": 83
+  },
+  {
+   "i": 84,
+   "text": "scattered",
+   "start": 30.602,
+   "end": 31.302,
+   "matched": true,
+   "src": 84
+  },
+  {
+   "i": 85,
+   "text": "into",
+   "start": 31.302,
+   "end": 31.622,
+   "matched": true,
+   "src": 85
+  },
+  {
+   "i": 86,
+   "text": "space,",
+   "start": 31.622,
+   "end": 32.142,
+   "matched": true,
+   "src": 86
+  },
+  {
+   "i": 87,
+   "text": "and",
+   "start": 32.142,
+   "end": 32.622,
+   "matched": true,
+   "src": 87
+  },
+  {
+   "i": 88,
+   "text": "some",
+   "start": 32.622,
+   "end": 32.822,
+   "matched": true,
+   "src": 88
+  },
+  {
+   "i": 89,
+   "text": "of",
+   "start": 32.822,
+   "end": 32.922,
+   "matched": true,
+   "src": 89
+  },
+  {
+   "i": 90,
+   "text": "them",
+   "start": 32.922,
+   "end": 33.082,
+   "matched": true,
+   "src": 90
+  },
+  {
+   "i": 91,
+   "text": "condense",
+   "start": 33.082,
+   "end": 33.502,
+   "matched": true,
+   "src": 91
+  },
+  {
+   "i": 92,
+   "text": "into",
+   "start": 33.502,
+   "end": 33.682,
+   "matched": true,
+   "src": 92
+  },
+  {
+   "i": 93,
+   "text": "grains",
+   "start": 33.682,
+   "end": 33.922,
+   "matched": true,
+   "src": 93
+  },
+  {
+   "i": 94,
+   "text": "of",
+   "start": 33.922,
+   "end": 34.142,
+   "matched": true,
+   "src": 94
+  },
+  {
+   "i": 95,
+   "text": "dust.",
+   "start": 34.142,
+   "end": 34.602,
+   "matched": true,
+   "src": 95
+  },
+  {
+   "i": 96,
+   "text": "So",
+   "start": 34.914,
+   "end": 35.114,
+   "matched": true,
+   "src": 96
+  },
+  {
+   "i": 97,
+   "text": "if",
+   "start": 35.114,
+   "end": 35.314,
+   "matched": true,
+   "src": 97
+  },
+  {
+   "i": 98,
+   "text": "you",
+   "start": 35.314,
+   "end": 35.454,
+   "matched": true,
+   "src": 98
+  },
+  {
+   "i": 99,
+   "text": "map",
+   "start": 35.454,
+   "end": 35.734,
+   "matched": true,
+   "src": 99
+  },
+  {
+   "i": 100,
+   "text": "which",
+   "start": 35.734,
+   "end": 35.974,
+   "matched": true,
+   "src": 100
+  },
+  {
+   "i": 101,
+   "text": "dust",
+   "start": 35.974,
+   "end": 36.254,
+   "matched": true,
+   "src": 101
+  },
+  {
+   "i": 102,
+   "text": "is",
+   "start": 36.254,
+   "end": 36.534,
+   "matched": true,
+   "src": 102
+  },
+  {
+   "i": 103,
+   "text": "where,",
+   "start": 36.534,
+   "end": 36.954,
+   "matched": true,
+   "src": 103
+  },
+  {
+   "i": 104,
+   "text": "you",
+   "start": 36.954,
+   "end": 37.334,
+   "matched": true,
+   "src": 104
+  },
+  {
+   "i": 105,
+   "text": "are",
+   "start": 37.334,
+   "end": 37.514,
+   "matched": true,
+   "src": 105
+  },
+  {
+   "i": 106,
+   "text": "reading",
+   "start": 37.514,
+   "end": 37.874,
+   "matched": true,
+   "src": 106
+  },
+  {
+   "i": 107,
+   "text": "the",
+   "start": 37.874,
+   "end": 38.134,
+   "matched": true,
+   "src": 107
+  },
+  {
+   "i": 108,
+   "text": "inside",
+   "start": 38.134,
+   "end": 38.594,
+   "matched": true,
+   "src": 108
+  },
+  {
+   "i": 109,
+   "text": "of",
+   "start": 38.594,
+   "end": 38.854,
+   "matched": true,
+   "src": 109
+  },
+  {
+   "i": 110,
+   "text": "a",
+   "start": 38.854,
+   "end": 38.934,
+   "matched": true,
+   "src": 110
+  },
+  {
+   "i": 111,
+   "text": "star",
+   "start": 38.934,
+   "end": 39.174,
+   "matched": true,
+   "src": 111
+  },
+  {
+   "i": 112,
+   "text": "that",
+   "start": 39.174,
+   "end": 39.434,
+   "matched": true,
+   "src": 112
+  },
+  {
+   "i": 113,
+   "text": "no",
+   "start": 39.434,
+   "end": 39.714,
+   "matched": true,
+   "src": 113
+  },
+  {
+   "i": 114,
+   "text": "longer",
+   "start": 39.714,
+   "end": 40.114,
+   "matched": true,
+   "src": 114
+  },
+  {
+   "i": 115,
+   "text": "exists.",
+   "start": 40.114,
+   "end": 40.654,
+   "matched": true,
+   "src": 115
+  },
+  {
+   "i": 116,
+   "text": "Webb",
+   "start": 41.154,
+   "end": 41.674,
+   "matched": true,
+   "src": 116
+  },
+  {
+   "i": 117,
+   "text": "did",
+   "start": 41.674,
+   "end": 41.854,
+   "matched": true,
+   "src": 117
+  },
+  {
+   "i": 118,
+   "text": "exactly",
+   "start": 41.854,
+   "end": 42.454,
+   "matched": true,
+   "src": 118
+  },
+  {
+   "i": 119,
+   "text": "that,",
+   "start": 42.454,
+   "end": 42.974,
+   "matched": true,
+   "src": 119
+  },
+  {
+   "i": 120,
+   "text": "down",
+   "start": 42.974,
+   "end": 43.294,
+   "matched": true,
+   "src": 120
+  },
+  {
+   "i": 121,
+   "text": "to",
+   "start": 43.294,
+   "end": 43.454,
+   "matched": true,
+   "src": 121
+  },
+  {
+   "i": 122,
+   "text": "individual",
+   "start": 43.454,
+   "end": 43.774,
+   "matched": true,
+   "src": 122
+  },
+  {
+   "i": 123,
+   "text": "clumps",
+   "start": 43.774,
+   "end": 44.194,
+   "matched": true,
+   "src": 123
+  },
+  {
+   "i": 124,
+   "text": "of",
+   "start": 44.194,
+   "end": 44.334,
+   "matched": true,
+   "src": 124
+  },
+  {
+   "i": 125,
+   "text": "dust",
+   "start": 44.334,
+   "end": 44.574,
+   "matched": true,
+   "src": 125
+  },
+  {
+   "i": 126,
+   "text": "the",
+   "start": 44.574,
+   "end": 44.814,
+   "matched": true,
+   "src": 126
+  },
+  {
+   "i": 127,
+   "text": "size",
+   "start": 44.814,
+   "end": 45.174,
+   "matched": true,
+   "src": 127
+  },
+  {
+   "i": 128,
+   "text": "of",
+   "start": 45.174,
+   "end": 45.394,
+   "matched": true,
+   "src": 128
+  },
+  {
+   "i": 129,
+   "text": "a",
+   "start": 45.394,
+   "end": 45.534,
+   "matched": true,
+   "src": 129
+  },
+  {
+   "i": 130,
+   "text": "solar",
+   "start": 45.534,
+   "end": 45.874,
+   "matched": true,
+   "src": 130
+  },
+  {
+   "i": 131,
+   "text": "system.",
+   "start": 45.874,
+   "end": 46.474,
+   "matched": true,
+   "src": 131
+  },
+  {
+   "i": 132,
+   "text": "One",
+   "start": 46.782,
+   "end": 46.982,
+   "matched": true,
+   "src": 132
+  },
+  {
+   "i": 133,
+   "text": "region",
+   "start": 46.982,
+   "end": 47.222,
+   "matched": true,
+   "src": 133
+  },
+  {
+   "i": 134,
+   "text": "was",
+   "start": 47.222,
+   "end": 47.542,
+   "matched": true,
+   "src": 134
+  },
+  {
+   "i": 135,
+   "text": "mostly",
+   "start": 47.542,
+   "end": 47.982,
+   "matched": true,
+   "src": 135
+  },
+  {
+   "i": 136,
+   "text": "silica",
+   "start": 47.982,
+   "end": 48.382,
+   "matched": true,
+   "src": 136
+  },
+  {
+   "i": 137,
+   "text": "dust.",
+   "start": 48.382,
+   "end": 48.882,
+   "matched": true,
+   "src": 137
+  },
+  {
+   "i": 138,
+   "text": "Another",
+   "start": 48.882,
+   "end": 49.202,
+   "matched": true,
+   "src": 138
+  },
+  {
+   "i": 139,
+   "text": "was",
+   "start": 49.202,
+   "end": 49.442,
+   "matched": true,
+   "src": 139
+  },
+  {
+   "i": 140,
+   "text": "dominated",
+   "start": 49.442,
+   "end": 49.762,
+   "matched": true,
+   "src": 140
+  },
+  {
+   "i": 141,
+   "text": "by",
+   "start": 49.762,
+   "end": 50.082,
+   "matched": true,
+   "src": 141
+  },
+  {
+   "i": 142,
+   "text": "carbon",
+   "start": 50.082,
+   "end": 50.462,
+   "matched": true,
+   "src": 142
+  },
+  {
+   "i": 143,
+   "text": "dust.",
+   "start": 50.462,
+   "end": 50.962,
+   "matched": true,
+   "src": 143
+  },
+  {
+   "i": 144,
+   "text": "And",
+   "start": 50.962,
+   "end": 51.422,
+   "matched": true,
+   "src": 144
+  },
+  {
+   "i": 145,
+   "text": "the",
+   "start": 51.422,
+   "end": 51.542,
+   "matched": true,
+   "src": 145
+  },
+  {
+   "i": 146,
+   "text": "map",
+   "start": 51.542,
+   "end": 51.802,
+   "matched": true,
+   "src": 146
+  },
+  {
+   "i": 147,
+   "text": "holds",
+   "start": 51.802,
+   "end": 52.102,
+   "matched": true,
+   "src": 147
+  },
+  {
+   "i": 148,
+   "text": "a",
+   "start": 52.102,
+   "end": 52.282,
+   "matched": true,
+   "src": 148
+  },
+  {
+   "i": 149,
+   "text": "surprise:",
+   "start": 52.282,
+   "end": 53.102,
+   "matched": true,
+   "src": 149
+  },
+  {
+   "i": 150,
+   "text": "evidence",
+   "start": 53.102,
+   "end": 53.722,
+   "matched": true,
+   "src": 150
+  },
+  {
+   "i": 151,
+   "text": "of",
+   "start": 53.722,
+   "end": 54.022,
+   "matched": true,
+   "src": 151
+  },
+  {
+   "i": 152,
+   "text": "a",
+   "start": 54.022,
+   "end": 54.122,
+   "matched": true,
+   "src": 152
+  },
+  {
+   "i": 153,
+   "text": "shell",
+   "start": 54.122,
+   "end": 54.462,
+   "matched": true,
+   "src": 153
+  },
+  {
+   "i": 154,
+   "text": "merger.",
+   "start": 54.462,
+   "end": 55.002,
+   "matched": true,
+   "src": 154
+  },
+  {
+   "i": 155,
+   "text": "The",
+   "start": 55.002,
+   "end": 55.482,
+   "matched": true,
+   "src": 155
+  },
+  {
+   "i": 156,
+   "text": "layers",
+   "start": 55.482,
+   "end": 55.722,
+   "matched": true,
+   "src": 156
+  },
+  {
+   "i": 157,
+   "text": "inside",
+   "start": 55.722,
+   "end": 56.182,
+   "matched": true,
+   "src": 157
+  },
+  {
+   "i": 158,
+   "text": "the",
+   "start": 56.182,
+   "end": 56.402,
+   "matched": true,
+   "src": 158
+  },
+  {
+   "i": 159,
+   "text": "star",
+   "start": 56.402,
+   "end": 56.642,
+   "matched": true,
+   "src": 159
+  },
+  {
+   "i": 160,
+   "text": "mixed",
+   "start": 56.642,
+   "end": 57.202,
+   "matched": true,
+   "src": 160
+  },
+  {
+   "i": 161,
+   "text": "before",
+   "start": 57.202,
+   "end": 57.502,
+   "matched": true,
+   "src": 161
+  },
+  {
+   "i": 162,
+   "text": "the",
+   "start": 57.502,
+   "end": 57.842,
+   "matched": true,
+   "src": 162
+  },
+  {
+   "i": 163,
+   "text": "explosion.",
+   "start": 57.842,
+   "end": 58.482,
+   "matched": true,
+   "src": 163
+  },
+  {
+   "i": 164,
+   "text": "How",
+   "start": 58.83,
+   "end": 59.03,
+   "matched": true,
+   "src": 164
+  },
+  {
+   "i": 165,
+   "text": "long",
+   "start": 59.03,
+   "end": 59.25,
+   "matched": true,
+   "src": 165
+  },
+  {
+   "i": 166,
+   "text": "before?",
+   "start": 59.25,
+   "end": 59.69,
+   "matched": true,
+   "src": 166
+  },
+  {
+   "i": 167,
+   "text": "One",
+   "start": 60.302,
+   "end": 60.462,
+   "matched": true,
+   "src": 167
+  },
+  {
+   "i": 168,
+   "text": "of",
+   "start": 60.462,
+   "end": 60.582,
+   "matched": true,
+   "src": 168
+  },
+  {
+   "i": 169,
+   "text": "the",
+   "start": 60.582,
+   "end": 60.642,
+   "matched": true,
+   "src": 169
+  },
+  {
+   "i": 170,
+   "text": "scientists",
+   "start": 60.642,
+   "end": 60.982,
+   "matched": true,
+   "src": 170
+  },
+  {
+   "i": 171,
+   "text": "says",
+   "start": 60.982,
+   "end": 61.402,
+   "matched": true,
+   "src": 171
+  },
+  {
+   "i": 172,
+   "text": "it",
+   "start": 61.832,
+   "end": 62.032,
+   "matched": true,
+   "src": 172
+  },
+  {
+   "i": 173,
+   "text": "is",
+   "start": 62.032,
+   "end": 62.152,
+   "matched": true,
+   "src": 173
+  },
+  {
+   "i": 174,
+   "text": "telling",
+   "start": 62.152,
+   "end": 62.392,
+   "matched": true,
+   "src": 174
+  },
+  {
+   "i": 175,
+   "text": "us",
+   "start": 62.392,
+   "end": 62.612,
+   "matched": true,
+   "src": 175
+  },
+  {
+   "i": 176,
+   "text": "what",
+   "start": 62.612,
+   "end": 62.772,
+   "matched": true,
+   "src": 176
+  },
+  {
+   "i": 177,
+   "text": "was",
+   "start": 62.772,
+   "end": 62.872,
+   "matched": true,
+   "src": 177
+  },
+  {
+   "i": 178,
+   "text": "happening,",
+   "start": 62.872,
+   "end": 63.332,
+   "matched": true,
+   "src": 178
+  },
+  {
+   "i": 179,
+   "text": "they",
+   "start": 63.332,
+   "end": 63.552,
+   "matched": true,
+   "src": 179
+  },
+  {
+   "i": 180,
+   "text": "think,",
+   "start": 63.552,
+   "end": 63.952,
+   "matched": true,
+   "src": 180
+  },
+  {
+   "i": 181,
+   "text": "in",
+   "start": 63.952,
+   "end": 64.152,
+   "matched": true,
+   "src": 181
+  },
+  {
+   "i": 182,
+   "text": "the",
+   "start": 64.152,
+   "end": 64.252,
+   "matched": true,
+   "src": 182
+  },
+  {
+   "i": 183,
+   "text": "hours",
+   "start": 64.252,
+   "end": 64.612,
+   "matched": true,
+   "src": 183
+  },
+  {
+   "i": 184,
+   "text": "leading",
+   "start": 64.612,
+   "end": 65.032,
+   "matched": true,
+   "src": 184
+  },
+  {
+   "i": 185,
+   "text": "up",
+   "start": 65.032,
+   "end": 65.332,
+   "matched": true,
+   "src": 185
+  },
+  {
+   "i": 186,
+   "text": "to",
+   "start": 65.332,
+   "end": 65.472,
+   "matched": true,
+   "src": 186
+  },
+  {
+   "i": 187,
+   "text": "the",
+   "start": 65.472,
+   "end": 65.532,
+   "matched": true,
+   "src": 187
+  },
+  {
+   "i": 188,
+   "text": "collapse.",
+   "start": 65.532,
+   "end": 65.972,
+   "matched": true,
+   "src": 188
+  },
+  {
+   "i": 189,
+   "text": "Hours.",
+   "start": 66.371,
+   "end": 66.991,
+   "matched": true,
+   "src": 189
+  },
+  {
+   "i": 190,
+   "text": "For",
+   "start": 67.391,
+   "end": 67.551,
+   "matched": true,
+   "src": 190
+  },
+  {
+   "i": 191,
+   "text": "a",
+   "start": 67.551,
+   "end": 67.691,
+   "matched": true,
+   "src": 191
+  },
+  {
+   "i": 192,
+   "text": "star.",
+   "start": 67.691,
+   "end": 68.011,
+   "matched": true,
+   "src": 192
+  },
+  {
+   "i": 193,
+   "text": "Clouds",
+   "start": 68.603,
+   "end": 69.103,
+   "matched": true,
+   "src": 193
+  },
+  {
+   "i": 194,
+   "text": "like",
+   "start": 69.103,
+   "end": 69.163,
+   "matched": true,
+   "src": 194
+  },
+  {
+   "i": 195,
+   "text": "this",
+   "start": 69.163,
+   "end": 69.363,
+   "matched": true,
+   "src": 195
+  },
+  {
+   "i": 196,
+   "text": "one",
+   "start": 69.363,
+   "end": 69.523,
+   "matched": true,
+   "src": 196
+  },
+  {
+   "i": 197,
+   "text": "will",
+   "start": 69.523,
+   "end": 69.703,
+   "matched": true,
+   "src": 197
+  },
+  {
+   "i": 198,
+   "text": "eventually",
+   "start": 69.703,
+   "end": 69.983,
+   "matched": true,
+   "src": 198
+  },
+  {
+   "i": 199,
+   "text": "seed",
+   "start": 69.983,
+   "end": 70.383,
+   "matched": true,
+   "src": 199
+  },
+  {
+   "i": 200,
+   "text": "a",
+   "start": 70.383,
+   "end": 70.563,
+   "matched": true,
+   "src": 200
+  },
+  {
+   "i": 201,
+   "text": "new",
+   "start": 70.563,
+   "end": 70.803,
+   "matched": true,
+   "src": 201
+  },
+  {
+   "i": 202,
+   "text": "generation",
+   "start": 70.803,
+   "end": 71.183,
+   "matched": true,
+   "src": 202
+  },
+  {
+   "i": 203,
+   "text": "of",
+   "start": 71.183,
+   "end": 71.623,
+   "matched": true,
+   "src": 203
+  },
+  {
+   "i": 204,
+   "text": "stars",
+   "start": 71.623,
+   "end": 71.883,
+   "matched": true,
+   "src": 204
+  },
+  {
+   "i": 205,
+   "text": "and",
+   "start": 71.883,
+   "end": 72.143,
+   "matched": true,
+   "src": 205
+  },
+  {
+   "i": 206,
+   "text": "planets.",
+   "start": 72.143,
+   "end": 72.663,
+   "matched": true,
+   "src": 206
+  },
+  {
+   "i": 207,
+   "text": "From",
+   "start": 73.278,
+   "end": 73.498,
+   "matched": true,
+   "src": 207
+  },
+  {
+   "i": 208,
+   "text": "a",
+   "start": 73.498,
+   "end": 73.578,
+   "matched": true,
+   "src": 208
+  },
+  {
+   "i": 209,
+   "text": "star",
+   "start": 73.578,
+   "end": 73.738,
+   "matched": true,
+   "src": 209
+  },
+  {
+   "i": 210,
+   "text": "that",
+   "start": 73.738,
+   "end": 73.878,
+   "matched": true,
+   "src": 210
+  },
+  {
+   "i": 211,
+   "text": "is",
+   "start": 73.878,
+   "end": 73.998,
+   "matched": true,
+   "src": 211
+  },
+  {
+   "i": 212,
+   "text": "gone,",
+   "start": 73.998,
+   "end": 74.178,
+   "matched": true,
+   "src": 212
+  },
+  {
+   "i": 213,
+   "text": "to",
+   "start": 74.178,
+   "end": 74.558,
+   "matched": true,
+   "src": 213
+  },
+  {
+   "i": 214,
+   "text": "a",
+   "start": 74.558,
+   "end": 74.698,
+   "matched": true,
+   "src": 214
+  },
+  {
+   "i": 215,
+   "text": "spacecraft",
+   "start": 74.698,
+   "end": 75.038,
+   "matched": true,
+   "src": 215
+  },
+  {
+   "i": 216,
+   "text": "that",
+   "start": 75.038,
+   "end": 75.358,
+   "matched": true,
+   "src": 216
+  },
+  {
+   "i": 217,
+   "text": "is",
+   "start": 75.358,
+   "end": 75.538,
+   "matched": true,
+   "src": 217
+  },
+  {
+   "i": 218,
+   "text": "very",
+   "start": 75.538,
+   "end": 75.958,
+   "matched": true,
+   "src": 218
+  },
+  {
+   "i": 219,
+   "text": "much",
+   "start": 75.958,
+   "end": 76.238,
+   "matched": true,
+   "src": 219
+  },
+  {
+   "i": 220,
+   "text": "on",
+   "start": 76.238,
+   "end": 76.458,
+   "matched": true,
+   "src": 220
+  },
+  {
+   "i": 221,
+   "text": "its",
+   "start": 76.458,
+   "end": 76.698,
+   "matched": true,
+   "src": 221
+  },
+  {
+   "i": 222,
+   "text": "way.",
+   "start": 76.698,
+   "end": 76.998,
+   "matched": true,
+   "src": 222
+  },
+  {
+   "i": 223,
+   "text": "It",
+   "start": 77.329,
+   "end": 77.469,
+   "matched": true,
+   "src": 223
+  },
+  {
+   "i": 224,
+   "text": "gets",
+   "start": 77.469,
+   "end": 77.669,
+   "matched": true,
+   "src": 224
+  },
+  {
+   "i": 225,
+   "text": "here",
+   "start": 77.669,
+   "end": 77.749,
+   "matched": true,
+   "src": 225
+  },
+  {
+   "i": 226,
+   "text": "Thursday.",
+   "start": 77.749,
+   "end": 78.089,
+   "matched": true,
+   "src": 226
+  }
+ ],
+ "names": [
+  "Cassiopeia A",
+  "NASA's Webb"
+ ],
+ "interpolated": [],
+ "substituted": [],
+ "warnings": []
+}

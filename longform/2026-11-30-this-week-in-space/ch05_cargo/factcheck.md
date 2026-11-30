@@ -1,0 +1,20 @@
+# Fact check: LAUNCH DAY: two cargo ships for the space station
+
+| Line | Claim | Quote | Source |
+|---|---|---|---|
+| 2 | Progress 97 docked at 7:08 a.m. EST Thursday (Thanksgiving Day). | "The Roscosmos Progress 97 spacecraft docked to the Earth-facing port of the International Space Station’s Rassvet module at 7:08 a.m. EST Thursday." | https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/ |
+| 2 | It delivers about three tons of food, fuel and supplies, stays about eight months, then a planned destructive re-entry disposes of trash. | "The spacecraft is delivering about three tons of food, fuel, and supplies for the Expedition 75 crew and will remain at the space station for about eight months before departing for a planned destructive re-entry that will dispose of trash." | https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/ |
+| 3 | Cygnus XL launched with approximately 11,000 pounds of science and cargo on a Falcon 9. | "At 10:47 a.m. EST, approximately 11,000 pounds of scientific investigations and cargo launched to the International Space Station aboard Northrop Grumman’s Cygnus XL spacecraft" | https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/ |
+| 3 | It lifted off on a SpaceX Falcon 9 from Florida. | "The spacecraft lifted off on a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida." | https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/ |
+| 3 | The launch was on Sunday. | "Cygnus XL launched atop a SpaceX Falcon 9 rocket on Sunday from Florida" | https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/ |
+| 4 | Watkins and Delaney capture Cygnus with Canadarm2 at approximately 2:35 a.m. | "NASA astronauts Jessica Watkins and Luke Delaney will capture Cygnus using the station’s Canadarm2 robotic arm at approximately 2:35 a.m." | https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/ |
+| 4 | The capture is at 2:35 a.m. EST on Tuesday; they trained on Monday. | "NASA flight engineers Jessica Watkins and Luke Delaney completed a robotics training session on Monday preparing to capture the Cygnus XL with the Canadarm2 robotic arm at 2:35 a.m. EST on Tuesday." | https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/ |
+| 5 | The cargo includes research on cancer cell movement, engineered muscle tissues and DNA-inspired particles. | "packed with new research to explore cancer cell movement, engineered muscle tissues, DNA-inspired particles, and more to promote human health." | https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/ |
+| 6 | The station moves at 17,500 miles per hour. | "It also is moving at a very fast speed – 17,500 miles per hour." | https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/ |
+| 7 | The station is constantly falling toward Earth's surface. | "Gravity pulls on the space station, too. As a result, it is constantly falling toward Earth’s surface." | https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/ |
+
+Judgment calls
+- The capture is stated as planned, with its date, so the line stays true whenever the episode is watched.
+- 'Tuesday, December 1': the launch post of Nov. 29 gives 'Tuesday, Dec. 1' for the arrival coverage.
+- Lines 6 to 8 set up the explainer; their facts are in the next chapter's table too.
+- Times are spoken approximately ('just after seven in the morning', 'the early hours of Tuesday'); the exact times, 7:08 a.m. EST and 2:35 a.m. EST, go on screen from the table.

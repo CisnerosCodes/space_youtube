@@ -1,0 +1,22 @@
+URL: https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/
+FETCHED: 2026-11-30T17:34:24Z
+STATUS: 200
+
+Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks
+NASA astronauts Luke Delaney and Jessica Watkins review and practice Canadarm2 robotic arm maneuvers at the robotics workstation inside the International Space Station’s Destiny laboratory module.
+NASA/Anil Menon
+Expedition 75 is in final preparations waiting for the arrival of Northrop Grumman’s Cygnus XL cargo spacecraft planned for early Tuesday. Research remained in full swing aboard the International Space Station as the orbital residents studied human research and microbiology at the beginning of the week.
+NASA flight engineers Jessica Watkins and Luke Delaney completed a robotics training session on Monday preparing to capture the Cygnus XL with the Canadarm2 robotic arm at 2:35 a.m. EST on Tuesday. Watkins and Delaney also joined flight engineers Anil Menon of NASA and Johsua Kutryk of CSA (Canadian Space Agency) and reviewed cargo operations that will begin shortly after Cygnus XL is installed on the Unity module later Tuesday.
+Cygnus XL launched atop a SpaceX Falcon 9 rocket on Sunday from Florida packed with new research to explore cancer cell movement, engineered muscle tissues, DNA-inspired particles, and more to promote human health. NASA+ and a variety of other platforms will begin streaming live coverage of Cygnus XL’s arrival at the orbital outpost at 1:10 a.m. on Tuesday.
+The four astronauts also took turns with flight engineer Sergey Tetryatnikov of Roscosmos inside the Columbus laboratory module for vein scans using the Ultrasound 3 biomedical device to monitor how microgravity affects their blood flow. Watkins also worked inside the Harmony module and prepared microbial DNA samples for genetic sequencing to help researchers understand how weightlessness affects antibiotic-resistant bacteria.
+Station commander Pyotr Dubrov and flight engineer Anna Kikina joined each other for a fitness evaluation inside the Zvezda service module on Monday. The Roscosmos duo took turns pedaling on an exercise cycle with increasing resistance as sensors measured their heart activity, breathing patterns, and blood pressure. The health data will be downloaded to Earth so doctors can assess how living in space affects a crew member’s physical fitness level and cardiovascular health.
+Learn more about station activities by following the space station blog, @space_station on X, as well as the ISS Facebook and ISS Instagram accounts.
+Get the latest from NASA delivered every week. Subscribe here.
+Mark A. Garcia
+November 30, 2026 11:41AM
+Categories
+
+IMAGES:
+https://images-assets.nasa.gov/image/iss075e0254172/iss075e0254172~large.jpg | og:image
+https://images-assets.nasa.gov/image/iss075e0254172/iss075e0254172~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint | Expedition 75 flight engineers Luke Delaney and Jessica Watkins, both NASA astronauts, review and practice Canadarm2 robotic arm maneuvers at the robotics works
+https://secure.gravatar.com/avatar/953024efdc924c6f64f63936007555957934d147d0248bbbc9670e69e388705a?s=300&d=blank&r=g | 
