@@ -51,3 +51,6 @@ pipeline/engine/examples/artemis_anime/out/*.mp4
 pipeline/engine/examples/*/out/build/
 shorts/*/work/voice/*.wav
 shorts/*/out/frames/
+
+# agent worktrees (isolated copies of the repo used by rehearsal runs)
+.claude/worktrees/
