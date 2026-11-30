@@ -1,0 +1,431 @@
+{
+ "built": "2026-11-30T18:58:46.564Z",
+ "shortDir": "longform/2026-11-30-this-week-in-space/ch01_open",
+ "style": "classic",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "ending": "cut",
+ "series": "JUST DISCOVERED",
+ "seriesColor": "#6FD3EE",
+ "bed": "bedI_darkpulse",
+ "frames": 944,
+ "seconds": 31.467,
+ "buildSeconds": 52.1,
+ "hook": {
+  "type": "reveal",
+  "text": "Humans left a crater on this asteroid",
+  "lines": [
+   "HUMANS LEFT",
+   "A *CRATER* ON",
+   "THIS ASTEROID"
+  ]
+ },
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 944,
+  "photoMisses": 0,
+  "sourceFrames": 0,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
+ "loop": null,
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.788,
+  "pictureHoldMaxS": 0.77,
+  "pictureHoldAtFrame": 235,
+  "pictureHoldLimitS": 6,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 5.306,
+  "reveals": [
+   {
+    "beat": "crater",
+    "frame": 259,
+    "word": "stadium."
+   },
+   {
+    "beat": "falling",
+    "frame": 770,
+    "word": "falling."
+   }
+  ],
+  "lastWordEndS": 31.167,
+  "tailS": 0.3,
+  "beats120": 62.93333333333333,
+  "onBeatGrid": false
+ },
+ "next": [],
+ "beats": [
+  {
+   "i": 0,
+   "id": "hook",
+   "type": "hook",
+   "word": 1,
+   "T0": 0,
+   "T1": 87,
+   "end": 87,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "impact",
+   "type": "photo",
+   "word": 87,
+   "T0": 87,
+   "T1": 130,
+   "end": 142,
+   "transition": {
+    "type": "cut",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 2,
+   "id": "seen",
+   "type": "photo",
+   "word": 137,
+   "T0": 130,
+   "T1": 180,
+   "end": 192,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 3,
+   "id": "crater",
+   "type": "photo",
+   "word": 186,
+   "T0": 180,
+   "T1": 272,
+   "end": 284,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 259
+  },
+  {
+   "i": 4,
+   "id": "tumble",
+   "type": "photo",
+   "word": 278,
+   "T0": 272,
+   "T1": 359,
+   "end": 371,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 5,
+   "id": "star",
+   "type": "photo",
+   "word": 366,
+   "T0": 359,
+   "T1": 419,
+   "end": 431,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 6,
+   "id": "hours",
+   "type": "photo",
+   "word": 425,
+   "T0": 419,
+   "T1": 533,
+   "end": 533,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 7,
+   "id": "clipper",
+   "type": "photo",
+   "word": 533,
+   "T0": 533,
+   "T1": 593,
+   "end": 603,
+   "transition": {
+    "type": "cut",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 8,
+   "id": "flyby",
+   "type": "photo",
+   "word": 598,
+   "T0": 593,
+   "T1": 646,
+   "end": 656,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 10,
+    "N": 10
+   },
+   "reveal": null
+  },
+  {
+   "i": 9,
+   "id": "cargo",
+   "type": "photo",
+   "word": 652,
+   "T0": 646,
+   "T1": 710,
+   "end": 722,
+   "transition": {
+    "type": "iris",
+    "frames": 10,
+    "N": 10
+   },
+   "reveal": null
+  },
+  {
+   "i": 10,
+   "id": "falling",
+   "type": "photo",
+   "word": 716,
+   "T0": 710,
+   "T1": 799,
+   "end": 811,
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 770
+  },
+  {
+   "i": 11,
+   "id": "why",
+   "type": "photo",
+   "word": 806,
+   "T0": 799,
+   "T1": 874,
+   "end": 886,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 12,
+   "id": "title",
+   "type": "photo",
+   "word": 881,
+   "T0": 874,
+   "T1": 944,
+   "end": 944,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 1,
+   "f1": 137,
+   "aside": false,
+   "text": "Four years ago, a spacecraft hit / an asteroid on purpose."
+  },
+  {
+   "f0": 137,
+   "f1": 197,
+   "aside": false,
+   "text": "This week, we finally saw the crater."
+  },
+  {
+   "f0": 197,
+   "f1": 278,
+   "aside": false,
+   "text": "It is the size of a sports stadium."
+  },
+  {
+   "f0": 278,
+   "f1": 366,
+   "aside": false,
+   "text": "And the asteroid is still tumbling."
+  },
+  {
+   "f0": 366,
+   "f1": 389,
+   "aside": false,
+   "text": "Also this week:"
+  },
+  {
+   "f0": 389,
+   "f1": 523,
+   "aside": false,
+   "text": "a star that changed, possibly just hours / before it exploded."
+  },
+  {
+   "f0": 523,
+   "f1": 652,
+   "aside": false,
+   "text": "A 12,800-pound spacecraft that is about / to skim past Earth."
+  },
+  {
+   "f0": 652,
+   "f1": 806,
+   "aside": false,
+   "text": "And two cargo ships sent to a space / station that is, right now, falling."
+  },
+  {
+   "f0": 806,
+   "f1": 881,
+   "aside": false,
+   "text": "Why it never hits the ground is the / best part, so stay for that one."
+  },
+  {
+   "f0": 881,
+   "f1": 944,
+   "aside": false,
+   "text": "This is This Week in Space."
+  }
+ ],
+ "cues": 16,
+ "cat": {
+  "opening": null,
+  "share": 0.446,
+  "framesOn": 421,
+  "windows": [
+   [
+    162,
+    365
+   ],
+   [
+    727,
+    943
+   ]
+  ],
+  "moves": [
+   "enter drop",
+   "point",
+   "gasp",
+   "tilt",
+   "exit zip",
+   "enter skid",
+   "what",
+   "thumbs",
+   "nod",
+   "bounce",
+   "wave"
+  ],
+  "tools": [],
+  "customTools": [],
+  "savedToLibrary": [],
+  "loopFrom": null,
+  "hits": 66,
+  "hardHits": 51,
+  "exemptHits": 15
+ },
+ "problems": [
+  "cat covers a photo subject or number on 51 frames: 272-297, 330-351, 893-895 (move him with \"to\", or choose another spot; frames during entrances and exits are exempt)"
+ ],
+ "notes": [],
+ "warnings": [],
+ "qaFrames": [
+  0,
+  1,
+  44,
+  86,
+  87,
+  109,
+  129,
+  130,
+  137,
+  142,
+  159,
+  179,
+  180,
+  186,
+  192,
+  229,
+  259,
+  262,
+  271,
+  272,
+  278,
+  284,
+  319,
+  358,
+  359,
+  366,
+  371,
+  393,
+  418,
+  419,
+  425,
+  431,
+  479,
+  532,
+  533,
+  563,
+  592,
+  593,
+  598,
+  603,
+  622,
+  645,
+  646,
+  652,
+  656,
+  681,
+  709,
+  710,
+  716,
+  722,
+  758,
+  770,
+  773,
+  798,
+  799,
+  806,
+  811,
+  840,
+  873,
+  874,
+  881,
+  886,
+  913,
+  943
+ ]
+}
