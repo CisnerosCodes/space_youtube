@@ -41,9 +41,19 @@ Rhythm: the Shorts rules without the loop (`PLAYBOOK.md`, Rhythm and loop). A vi
 
 `pipeline/links.json` holds the newsletter address, the profile links and the affiliate disclosure line. Everything in it is empty until the owner sets an account up, and an empty value adds nothing. An episode may carry one product pick (`episode.json`: `"links": {"affiliate": {"label": ..., "url": ...}}`): one specific, relevant thing (the book about the mission in the explained chapter), never a generic store link, always followed by the disclosure line. Limits that do not move: no NASA insignia on anything, no wording that suggests NASA or ESA endorsement, no ESA images in a sponsored segment, no meteorite sellers, no eclipse glasses outside the American Astronomical Society list.
 
-## Status (Nov 30, 2026)
+## Status (Dec 1, 2026)
 
-- The engine builds `"format": "long"` with `"ending": "cut"` (zones, the shots that work in landscape and the ones it refuses are in `pipeline/engine/README.md`, "Long format"; directing notes in `pipeline/engine/DIRECTOR.md`, A10). A chapter is mixed with `lab/sound/mix.py ... --chapter` and measured with `pipeline/engine/tools/rhythm.py --max-hold 6`.
-- One pilot chapter exists: `longform/2026-11-30-pilot/ch01_iss/` (the space station explainer's narration laid out for 16:9, 40.0 s, credit audit 0 misses, longest hold 2.0 s, -13.9 LUFS). `pipeline/longform.py assemble` joined it, and `check` failed only on what a one-chapter pilot must fail (fewer than 3 chapters, under 8 minutes).
-- No full episode has been made. The first one should be watched by the owner before a weekly run becomes unattended (`pipeline/SCHEDULED_TASK.md`).
-- Known gaps: the music bed restarts at every chapter join (a hard cut on a beat; a continuous bed would have to be laid in at assembly); in landscape only the photo hook, photo, gauge and the cannon diagram have run in a real chapter, the other shots were looked at once each; the wide diagram beats leave the left third sparse; thumbnails are made by hand for now.
+- **The first episode is built and passed the gate:** `longform/2026-11-30-this-week-in-space/` ("The crater humans left on an asteroid", 8:43, seven chapters, 82 narration quotes plus the image rows all matched against the live pages). It has not been uploaded; the owner watches it first. It speaks of Europa Clipper's flyby as coming on Thursday, Dec. 3, so it should go out before then.
+- How it was made: the lead session wrote and fact-checked all seven scripts and recorded, verified and captioned the narration; one builder per chapter did the picture and sound from `BRIEF.md` in that folder (a good template for the next episode); `pipeline/longform.py assemble` joined them.
+- Videos and git: the renderer's chapter files run near 9 Mbit/s (a 100 s chapter is over GitHub's 100 MB limit). `assemble` encodes each chapter once to `out/chapter.mp4` (kept in git, 18 to 59 MB each) and joins those without re-encoding, so the episode (`out/final.mp4`, 277 MB, not in git) can be rebuilt from a fresh checkout in seconds.
+- The engine builds `"format": "long"` with `"ending": "cut"` (`pipeline/engine/README.md`, "Long format"; `pipeline/engine/DIRECTOR.md`, A10). A chapter is mixed with `lab/sound/mix.py ... --chapter` and measured with `pipeline/engine/tools/rhythm.py --max-hold 6`.
+- Known gaps, found while building the episode:
+  - A long credit (Webb's is 165 characters) wraps to two or three lines in the landscape credit slot and covers the bottom of a two-line caption. The Webb chapter, the cold open and the close work around it with `work/credit_fit.py` (a CSS rule added to the built page before rendering); the engine should size the slot from the credit's line count.
+  - Sound cues are capped at 18 per chapter whatever its length, so long chapters have fewer hits than intended.
+  - The word "progress" is refused in on-screen text (the filler-label rule), so the spacecraft Progress cannot be named in a label.
+  - The renderer's own contact sheet covers only the first 36 seconds; the chapters made theirs from the final file.
+  - Each chapter has its own music bed, so the music changes at every chapter join (a hard cut on a beat).
+  - The flyby diagram draws Earth small for most of the pass; a cat `point` at `"camera"` crashes the page; the reveal punch-in pushes a left headline a few pixels outside the text margin for a few frames.
+  - Rendering several chapters at once on this machine was killed for memory twice; render two at a time at most.
+  - Thumbnails: three variants are in `thumbs/` (made by `thumbs/make_thumbs.mjs`); setting one through the API needs the channel to be phone-verified.
+- ESA images (the Hera chapter, the cold open, the close, thumbnail B) are used under ESA's informational-use terms with the credit "ESA". A monetized or sponsored video would need ESA's written authorisation.
