@@ -380,19 +380,16 @@
   "moves": [
    { "at": "finally", "do": "enter", "how": "drop", "to": "left" },
    { "at": "crater.", "do": "point", "target": "el:subject" },
-   { "at": "size", "do": "look", "target": "el:subject" },
+   { "at": "size", "do": "tilt" },
    { "at": "stadium.", "do": "gasp", "target": "el:subject" },
-   { "at": "And#1", "do": "expr", "expr": "wow" },
-   { "at": "still", "do": "tilt" },
-   { "at": "tumbling.", "do": "expr", "expr": "dizzy" },
-   { "at": "tumbling.+20f", "do": "exit", "how": "zip", "to": "left" },
+   { "at": "stadium.+12f", "do": "exit", "how": "zip", "to": "left" },
    { "at": "station+8f", "do": "enter", "how": "skid", "to": "left" },
    { "at": "right", "do": "point", "target": "el:subject" },
    { "at": "falling.", "do": "gasp", "target": "el:subject" },
    { "at": "Why", "do": "what" },
    { "at": "best", "do": "thumbs" },
    { "at": "stay", "do": "nod" },
-   { "at": "This#3+8f", "do": "bounce" },
+   { "at": "This#3+8f", "do": "expr", "expr": "happy" },
    { "at": "This#4", "do": "wave" }
   ]
  }
