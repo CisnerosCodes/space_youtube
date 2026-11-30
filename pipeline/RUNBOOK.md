@@ -23,6 +23,7 @@ Rules for the whole run:
    - **series allowed** and blocked (never two of the same series in a row).
    - **do not repeat**: the last Short's hook type, cat opening pose, music bed and first title word.
    - **titles of the last 14 days**: no story, main noun phrase or title pattern from these (step 1 and step 9).
+   - **BUILT AND WAITING**: a finished Short in `shorts/` that is not on the channel yet. When its series is allowed today and no news story clears the bar (step 1), do not make a new Short: set `S` to that folder, run step 10 (the gate rechecks everything, the quotes included), then steps 11 and 12. When the gate refuses it for a reason a rebuild cannot fix, say so in the report and take the explainer path.
    - **explainer next**: the next topics from `research/explainer_backlog.json`, a topic paired with recent news first.
    - **fourth-wall aside today: YES or no**: only when it says YES does the script carry the cat's aside (step 2).
 3. If the plan says the backlog needs a refill (fewer than 12 topics left), say so in the report (step 12).

@@ -11,6 +11,8 @@ It reads the channel (pipeline/channel_sync.py, which also repairs the publish l
   series      the series blocked by the Short before and after the slot, and the allowed ones, least recent first
   avoid       the last Short's hook type, cat opening pose and music bed (the gate refuses a repeat of each)
   recent      the titles of the last 14 days: no story, main noun phrase or title pattern from these
+  waiting     Shorts in shorts/ that are built but not on the channel; one whose series is allowed today goes out
+              before a new explainer is made
   explainer   the next topic from research/explainer_backlog.json: a topic paired with a news Short from 2 to 4 days
               ago comes first, then the allowed series that ran longest ago; topics already made are skipped, and so
               are topics whose title the repeat gate would refuse
@@ -60,9 +62,24 @@ def load_backlog():
     return json.loads(BACKLOG.read_text()).get("topics", [])
 
 
-def pick_explainer(history, when, allowed_series):
+def waiting_shorts(history):
+    """Shorts that are built (out/final.mp4, metadata.json) but not on the channel and not uploaded."""
+    on_channel = {r.get("story_key") for r in history if r.get("story_key")} | {r.get("title") for r in history}
+    out = []
+    for d in sorted((ROOT / "shorts").glob("*/")):
+        meta = rules.load_json(d / "metadata.json")
+        if not meta or not (d / "out" / "final.mp4").exists() or (d / "upload.json").exists():
+            continue
+        if not meta.get("story_key") or meta.get("story_key") in on_channel or meta.get("title") in on_channel:
+            continue
+        out.append({"dir": str(d.relative_to(ROOT)), "title": meta.get("title"), "series": meta.get("series"),
+                    "story_key": meta.get("story_key"), "fourth_wall": bool(meta.get("fourth_wall"))})
+    return out
+
+
+def pick_explainer(history, when, allowed_series, waiting=()):
     topics = load_backlog()
-    used = {r.get("story_key") for r in history if r.get("story_key")}
+    used = {r.get("story_key") for r in history if r.get("story_key")} | {w["story_key"] for w in waiting}
     recent_news = [(r.get("title") or "").lower() for r in history
                    if rules.row_time(r) and timedelta(days=1.5) <= when - rules.row_time(r) <= timedelta(days=4.5)
                    and r.get("show") != "Space Explained"]
@@ -100,9 +117,14 @@ def plan(history, date):
     news_allowed = mix.get("Space News", 0) < MAX_NEWS_PER_7_DAYS
     same_day = [r for r in history if rules.row_time(r) and abs((rules.row_time(r) - when).total_seconds()) < 20 * 3600]
     fw = fourth_wall_today(history, when, date)
-    picks, total, made = pick_explainer(history, when, [s for s in allowed if runlog.show_of(s) == "Space Explained"])
+    waiting = waiting_shorts(history)
+    for w in waiting:
+        w["series_allowed_today"] = w["series"] in allowed
+    picks, total, made = pick_explainer(history, when, [s for s in allowed if runlog.show_of(s) == "Space Explained"], waiting)
     if picks and picks[0]["tone"] == "solemn":
         fw["today"] = False
+    if any(w["fourth_wall"] for w in waiting):   # a built Short already carries the aside; a second would break the 10-day gap
+        fw["today"], fw["held_by_waiting_short"] = False, True
     return {
         "date": date, "slot_utc": when.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "already_scheduled": [{"title": r.get("title"), "publish_at": r.get("publish_at")} for r in same_day],
@@ -116,6 +138,7 @@ def plan(history, date):
                   "title_first_word": ((prev.get("title") or "").split() or [None])[0] if prev else None},
         "recent_titles_14d": [{"date": r.get("date"), "series": r.get("series"), "title": r.get("title"), "story_key": r.get("story_key")}
                               for r in rules.in_window(history, when)],
+        "waiting": waiting,
         "explainer": {"next": picks[:5], "backlog_topics": total, "already_made": made,
                       "refill": total - made < 12},
         "fourth_wall": fw,
@@ -155,6 +178,10 @@ def main():
     print(f"  do not repeat: hook type {av['hook_type']}, cat opening {av['cat_opening']}, bed {av['bed']}, a title starting with \"{av['title_first_word']}\"")
     fw = p["fourth_wall"]
     print(f"  fourth-wall aside today: {'YES' if fw['today'] else 'no'} (days since the last: {fw['days_since_last']}, odds {fw['odds_percent']}%)")
+    for w in p["waiting"]:
+        print(f"  BUILT AND WAITING: {w['dir']} (\"{w['title']}\", {w['series']}): "
+              + ("its series is allowed today; on a day without news that clears the bar, publish it (RUNBOOK step 10) instead of making a new Short"
+                 if w["series_allowed_today"] else "its series is blocked today; it waits"))
     ex = p["explainer"]
     print(f"  explainer backlog: {ex['backlog_topics']} topics, {ex['already_made']} made" + ("; REFILL: fewer than 12 left" if ex["refill"] else ""))
     for t in ex["next"]:
