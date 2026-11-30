@@ -219,20 +219,25 @@ def load_bed(path, need_n, loop=False, chapter=False):
     start = int(round(start_s * SR))
     if loop:
         pre = x[start - int(LOOP_XFADE_S * SR): start].copy()
-    x = x[start:]
+    full = x
+    x = full[start:]
     if len(x) < need_n:
+        # The video is longer than the bed has left: repeat the loop region. Indices are in the whole file's
+        # samples (until Nov 30, 2026 they were taken after the slice above, so with --loop or --chapter the
+        # crossfade source was an empty slice and any video longer than the bed's remainder crashed).
         if not meta:
             sys.exit("bed too short and no loop points in beds.json")
-        la, lb = int(meta["loop_start_s"] * SR) - start, int(meta["loop_end_s"] * SR) - start
-        xf = int(0.04 * SR); pre = int(0.008 * SR)
+        la, lb = int(meta["loop_start_s"] * SR), int(meta["loop_end_s"] * SR)
+        xf = int(0.04 * SR); lead = int(0.008 * SR)
         fade = (0.5 - 0.5 * np.cos(np.linspace(0, np.pi, xf)))[:, None]
-        out = x[:lb].copy()
+        out = full[start:lb].copy() if start < lb else full[la:lb].copy()
+        inc = full[la - lead - xf: la] if la - lead - xf >= 0 else None   # the audio that leads into the loop start
         while len(out) < need_n + xf:
-            s0 = len(out) - pre - xf
-            inc = x[la - pre - xf: la]
-            out[s0:s0 + xf] = out[s0:s0 + xf] * (1 - fade) + inc[:xf] * fade
-            out[s0 + xf:] = inc[xf:]
-            out = np.concatenate([out, x[la:lb]])
+            if inc is not None and len(out) >= lead + xf:
+                s0 = len(out) - lead - xf
+                out[s0:s0 + xf] = out[s0:s0 + xf] * (1 - fade) + inc[:xf] * fade
+                out[s0 + xf:] = inc[xf:]
+            out = np.concatenate([out, full[la:lb]])
         x = out
     x = x[:need_n].copy()
     if loop and pre is not None and len(pre) == int(LOOP_XFADE_S * SR) and len(x) > len(pre):
