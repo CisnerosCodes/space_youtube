@@ -1,0 +1,13 @@
+take1: voicing 272 words ...
+take1: 86.7 s, content 2, spelling 0, minor 0
+  [content] script: 'pull'  heard: 'pole'
+  [content] script: 'Two'  heard: 'To'
+take2: voicing 272 words ...
+take2: 91.14 s, content 1, spelling 0, minor 0
+  [content] script: 'you are'  heard: "you're"
+cost lookup ...
+ch04_clipper: take 2 of 2, 91.14 s, 0.041728 USD, verified=False
+
+EVERY TAKE HAS A CONTENT DIFFERENCE. Best take written with verified=false. Diff of the kept take:
+content 1, spelling 0, minor 0
+  [content] script: 'you are'  heard: "you're"

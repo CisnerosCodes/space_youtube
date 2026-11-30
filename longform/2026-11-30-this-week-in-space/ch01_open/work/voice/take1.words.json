@@ -1,0 +1,463 @@
+{
+ "audio": "take1.mp3",
+ "duration": 31.38,
+ "text": "Four years ago, a spacecraft hit an asteroid on purpose.  This week, we finally saw the crater. It is the size of a sports stadium, and the asteroid is still tumbling.  Also this week, a star that changed, possibly just hours before it exploded.  A 12,800 pound spacecraft that is about to skim past Earth, and two cargo ships sent to a space station that is, right now, falling.  Why it never hits the ground is the best part, so stay for that one.  This is This Week in Space.",
+ "words": [
+  {
+   "w": "Four",
+   "start": 0.03,
+   "end": 0.29
+  },
+  {
+   "w": "years",
+   "start": 0.29,
+   "end": 0.55
+  },
+  {
+   "w": "ago,",
+   "start": 0.55,
+   "end": 0.91
+  },
+  {
+   "w": "a",
+   "start": 0.91,
+   "end": 1.15
+  },
+  {
+   "w": "spacecraft",
+   "start": 1.15,
+   "end": 1.57
+  },
+  {
+   "w": "hit",
+   "start": 1.57,
+   "end": 1.95
+  },
+  {
+   "w": "an",
+   "start": 1.95,
+   "end": 2.07
+  },
+  {
+   "w": "asteroid",
+   "start": 2.07,
+   "end": 2.43
+  },
+  {
+   "w": "on",
+   "start": 2.43,
+   "end": 2.91
+  },
+  {
+   "w": "purpose.",
+   "start": 2.91,
+   "end": 3.63
+  },
+  {
+   "w": "This",
+   "start": 4.56,
+   "end": 4.74
+  },
+  {
+   "w": "week,",
+   "start": 4.74,
+   "end": 5.08
+  },
+  {
+   "w": "we",
+   "start": 5.08,
+   "end": 5.3
+  },
+  {
+   "w": "finally",
+   "start": 5.3,
+   "end": 5.8
+  },
+  {
+   "w": "saw",
+   "start": 5.8,
+   "end": 6.1
+  },
+  {
+   "w": "the",
+   "start": 6.1,
+   "end": 6.2
+  },
+  {
+   "w": "crater.",
+   "start": 6.2,
+   "end": 6.58
+  },
+  {
+   "w": "It",
+   "start": 6.58,
+   "end": 6.94
+  },
+  {
+   "w": "is",
+   "start": 6.94,
+   "end": 7.12
+  },
+  {
+   "w": "the",
+   "start": 7.12,
+   "end": 7.26
+  },
+  {
+   "w": "size",
+   "start": 7.26,
+   "end": 7.62
+  },
+  {
+   "w": "of",
+   "start": 7.62,
+   "end": 7.94
+  },
+  {
+   "w": "a",
+   "start": 7.94,
+   "end": 8.1
+  },
+  {
+   "w": "sports",
+   "start": 8.1,
+   "end": 8.64
+  },
+  {
+   "w": "stadium,",
+   "start": 8.64,
+   "end": 9.26
+  },
+  {
+   "w": "and",
+   "start": 9.26,
+   "end": 9.84
+  },
+  {
+   "w": "the",
+   "start": 9.84,
+   "end": 9.92
+  },
+  {
+   "w": "asteroid",
+   "start": 9.92,
+   "end": 10.24
+  },
+  {
+   "w": "is",
+   "start": 10.24,
+   "end": 10.54
+  },
+  {
+   "w": "still",
+   "start": 10.54,
+   "end": 11.08
+  },
+  {
+   "w": "tumbling.",
+   "start": 11.08,
+   "end": 11.72
+  },
+  {
+   "w": "Also",
+   "start": 12.2,
+   "end": 12.52
+  },
+  {
+   "w": "this",
+   "start": 12.52,
+   "end": 12.7
+  },
+  {
+   "w": "week,",
+   "start": 12.7,
+   "end": 12.98
+  },
+  {
+   "w": "a",
+   "start": 12.98,
+   "end": 13.18
+  },
+  {
+   "w": "star",
+   "start": 13.18,
+   "end": 13.5
+  },
+  {
+   "w": "that",
+   "start": 13.5,
+   "end": 13.68
+  },
+  {
+   "w": "changed,",
+   "start": 13.68,
+   "end": 14.16
+  },
+  {
+   "w": "possibly",
+   "start": 14.16,
+   "end": 14.6
+  },
+  {
+   "w": "just",
+   "start": 14.6,
+   "end": 14.9
+  },
+  {
+   "w": "hours",
+   "start": 14.9,
+   "end": 15.44
+  },
+  {
+   "w": "before",
+   "start": 15.44,
+   "end": 15.86
+  },
+  {
+   "w": "it",
+   "start": 15.86,
+   "end": 16.12
+  },
+  {
+   "w": "exploded.",
+   "start": 16.12,
+   "end": 16.76
+  },
+  {
+   "w": "A",
+   "start": 17.44,
+   "end": 17.76
+  },
+  {
+   "w": "12",
+   "start": 17.76,
+   "end": 17.9
+  },
+  {
+   "w": ",800",
+   "start": 17.9,
+   "end": 18.44
+  },
+  {
+   "w": "pound",
+   "start": 18.44,
+   "end": 18.88
+  },
+  {
+   "w": "spacecraft",
+   "start": 18.88,
+   "end": 19.36
+  },
+  {
+   "w": "that",
+   "start": 19.36,
+   "end": 19.84
+  },
+  {
+   "w": "is",
+   "start": 19.84,
+   "end": 19.92
+  },
+  {
+   "w": "about",
+   "start": 19.92,
+   "end": 20.12
+  },
+  {
+   "w": "to",
+   "start": 20.12,
+   "end": 20.32
+  },
+  {
+   "w": "skim",
+   "start": 20.32,
+   "end": 20.94
+  },
+  {
+   "w": "past",
+   "start": 20.94,
+   "end": 21.16
+  },
+  {
+   "w": "Earth,",
+   "start": 21.16,
+   "end": 21.74
+  },
+  {
+   "w": "and",
+   "start": 21.74,
+   "end": 22.22
+  },
+  {
+   "w": "two",
+   "start": 22.22,
+   "end": 22.44
+  },
+  {
+   "w": "cargo",
+   "start": 22.44,
+   "end": 22.76
+  },
+  {
+   "w": "ships",
+   "start": 22.76,
+   "end": 23.0
+  },
+  {
+   "w": "sent",
+   "start": 23.0,
+   "end": 23.42
+  },
+  {
+   "w": "to",
+   "start": 23.42,
+   "end": 23.6
+  },
+  {
+   "w": "a",
+   "start": 23.6,
+   "end": 23.7
+  },
+  {
+   "w": "space",
+   "start": 23.7,
+   "end": 23.88
+  },
+  {
+   "w": "station",
+   "start": 23.88,
+   "end": 24.14
+  },
+  {
+   "w": "that",
+   "start": 24.14,
+   "end": 24.42
+  },
+  {
+   "w": "is,",
+   "start": 24.42,
+   "end": 24.74
+  },
+  {
+   "w": "right",
+   "start": 24.74,
+   "end": 25.2
+  },
+  {
+   "w": "now,",
+   "start": 25.2,
+   "end": 25.66
+  },
+  {
+   "w": "falling.",
+   "start": 25.66,
+   "end": 26.3
+  },
+  {
+   "w": "Why",
+   "start": 26.85,
+   "end": 27.09
+  },
+  {
+   "w": "it",
+   "start": 27.09,
+   "end": 27.19
+  },
+  {
+   "w": "never",
+   "start": 27.19,
+   "end": 27.29
+  },
+  {
+   "w": "hits",
+   "start": 27.29,
+   "end": 27.45
+  },
+  {
+   "w": "the",
+   "start": 27.45,
+   "end": 27.57
+  },
+  {
+   "w": "ground",
+   "start": 27.57,
+   "end": 27.77
+  },
+  {
+   "w": "is",
+   "start": 27.77,
+   "end": 27.89
+  },
+  {
+   "w": "the",
+   "start": 27.89,
+   "end": 27.95
+  },
+  {
+   "w": "best",
+   "start": 27.95,
+   "end": 28.09
+  },
+  {
+   "w": "part,",
+   "start": 28.09,
+   "end": 28.37
+  },
+  {
+   "w": "so",
+   "start": 28.37,
+   "end": 28.51
+  },
+  {
+   "w": "stay",
+   "start": 28.51,
+   "end": 28.87
+  },
+  {
+   "w": "for",
+   "start": 28.87,
+   "end": 28.99
+  },
+  {
+   "w": "that",
+   "start": 28.99,
+   "end": 29.11
+  },
+  {
+   "w": "one.",
+   "start": 29.11,
+   "end": 29.35
+  },
+  {
+   "w": "This",
+   "start": 29.35,
+   "end": 29.81
+  },
+  {
+   "w": "is",
+   "start": 29.81,
+   "end": 30.09
+  },
+  {
+   "w": "This",
+   "start": 30.09,
+   "end": 30.39
+  },
+  {
+   "w": "Week",
+   "start": 30.39,
+   "end": 30.61
+  },
+  {
+   "w": "in",
+   "start": 30.61,
+   "end": 30.75
+  },
+  {
+   "w": "Space.",
+   "start": 30.75,
+   "end": 31.15
+  }
+ ],
+ "text_script": "Four years ago, a spacecraft hit an asteroid on purpose. This week, we finally saw the crater. It is the size of a sports stadium. And the asteroid is still tumbling. Also this week: a star that changed, possibly just hours before it exploded. A 12,800-pound spacecraft that is about to skim past Earth. And two cargo ships sent to a space station that is, right now, falling. Why it never hits the ground is the best part, so stay for that one. This is This Week in Space."
+}

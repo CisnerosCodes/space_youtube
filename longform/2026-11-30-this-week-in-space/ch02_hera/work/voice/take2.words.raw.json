@@ -1,0 +1,1577 @@
+{
+ "audio": "take2.mp3",
+ "duration": 102.46,
+ "text": "In September 2022, NASA's DART spacecraft flew straight into a small asteroid called Dimorphos on purpose.  It was a test. Can we push an asteroid off its path?  It worked! Dimorphos circles a bigger asteroid, Didymus, and the hit shortened that orbit by  33 minutes, much more than predicted. But telescopes on Earth could only measure the orbit.  Nobody could see what the hit had done to the asteroid itself.  Did it leave a crater? Did it change shape? Or did it stay the same?  So the European Space Agency sent a second spacecraft to go and look.  It is called HERA.  It is about the size of a small car, and it has just arrived.  The answer, says Harris' principal investigator, turns out to be all three at once.  The face that DART struck has been flattened into an impact crater the size of a sports stadium.  It extends across the asteroid's entire width.  Dimorphos is only 151 meters across.  The rest of it does not show major changes.  Its boulder fields look just like they did in DART's 2022 images.  There is more.  The impact left Dimorphos tumbling wildly in its orbit,  and HERA found hundreds of boulders, each just a few meters in size,  orbiting the pair of asteroids.  The team has to take those into account as it moves in closer.  Right now, HERA is flying about 25 to 30 kilometers away.  In December, it is scheduled to approach to around 13.  And in January, it plans to release two shoebox-sized CubeSats to venture closer still.  One of them carries radar to probe an asteroid's interior for the first time.  DART showed that we can change an asteroid's orbit.  HERA is now showing what happened to the asteroid itself.  And an asteroid is a pebble next to what Webb looked at this week,  the wreck of an exploded star.",
+ "words": [
+  {
+   "w": "In",
+   "start": 0,
+   "end": 0
+  },
+  {
+   "w": "September",
+   "start": 0,
+   "end": 0.32
+  },
+  {
+   "w": "2022,",
+   "start": 0.32,
+   "end": 1.3
+  },
+  {
+   "w": "NASA's",
+   "start": 1.3,
+   "end": 1.96
+  },
+  {
+   "w": "DART",
+   "start": 1.96,
+   "end": 2.3
+  },
+  {
+   "w": "spacecraft",
+   "start": 2.3,
+   "end": 2.64
+  },
+  {
+   "w": "flew",
+   "start": 2.64,
+   "end": 3.24
+  },
+  {
+   "w": "straight",
+   "start": 3.24,
+   "end": 3.7
+  },
+  {
+   "w": "into",
+   "start": 3.7,
+   "end": 4.2
+  },
+  {
+   "w": "a",
+   "start": 4.2,
+   "end": 4.38
+  },
+  {
+   "w": "small",
+   "start": 4.38,
+   "end": 4.54
+  },
+  {
+   "w": "asteroid",
+   "start": 4.54,
+   "end": 5.04
+  },
+  {
+   "w": "called",
+   "start": 5.04,
+   "end": 5.24
+  },
+  {
+   "w": "Dimorphos",
+   "start": 5.24,
+   "end": 5.76
+  },
+  {
+   "w": "on",
+   "start": 5.76,
+   "end": 6.26
+  },
+  {
+   "w": "purpose.",
+   "start": 6.26,
+   "end": 6.84
+  },
+  {
+   "w": "It",
+   "start": 6.84,
+   "end": 7.28
+  },
+  {
+   "w": "was",
+   "start": 7.28,
+   "end": 7.4
+  },
+  {
+   "w": "a",
+   "start": 7.4,
+   "end": 7.6
+  },
+  {
+   "w": "test.",
+   "start": 7.6,
+   "end": 8.02
+  },
+  {
+   "w": "Can",
+   "start": 8.02,
+   "end": 8.38
+  },
+  {
+   "w": "we",
+   "start": 8.38,
+   "end": 8.52
+  },
+  {
+   "w": "push",
+   "start": 8.52,
+   "end": 8.88
+  },
+  {
+   "w": "an",
+   "start": 8.88,
+   "end": 9.08
+  },
+  {
+   "w": "asteroid",
+   "start": 9.08,
+   "end": 9.46
+  },
+  {
+   "w": "off",
+   "start": 9.46,
+   "end": 9.7
+  },
+  {
+   "w": "its",
+   "start": 9.7,
+   "end": 9.9
+  },
+  {
+   "w": "path?",
+   "start": 9.9,
+   "end": 10.3
+  },
+  {
+   "w": "It",
+   "start": 10.74,
+   "end": 10.88
+  },
+  {
+   "w": "worked!",
+   "start": 10.88,
+   "end": 11.48
+  },
+  {
+   "w": "Dimorphos",
+   "start": 11.66,
+   "end": 12.3
+  },
+  {
+   "w": "circles",
+   "start": 12.3,
+   "end": 12.5
+  },
+  {
+   "w": "a",
+   "start": 12.5,
+   "end": 12.8
+  },
+  {
+   "w": "bigger",
+   "start": 12.8,
+   "end": 13.18
+  },
+  {
+   "w": "asteroid,",
+   "start": 13.18,
+   "end": 13.84
+  },
+  {
+   "w": "Didymus,",
+   "start": 13.84,
+   "end": 14.38
+  },
+  {
+   "w": "and",
+   "start": 14.38,
+   "end": 14.8
+  },
+  {
+   "w": "the",
+   "start": 14.8,
+   "end": 14.9
+  },
+  {
+   "w": "hit",
+   "start": 14.9,
+   "end": 15.14
+  },
+  {
+   "w": "shortened",
+   "start": 15.14,
+   "end": 15.62
+  },
+  {
+   "w": "that",
+   "start": 15.62,
+   "end": 15.84
+  },
+  {
+   "w": "orbit",
+   "start": 15.84,
+   "end": 16.16
+  },
+  {
+   "w": "by",
+   "start": 16.16,
+   "end": 16.46
+  },
+  {
+   "w": "33",
+   "start": 16.46,
+   "end": 17.08
+  },
+  {
+   "w": "minutes,",
+   "start": 17.08,
+   "end": 17.94
+  },
+  {
+   "w": "much",
+   "start": 17.94,
+   "end": 18.38
+  },
+  {
+   "w": "more",
+   "start": 18.38,
+   "end": 18.52
+  },
+  {
+   "w": "than",
+   "start": 18.52,
+   "end": 18.66
+  },
+  {
+   "w": "predicted.",
+   "start": 18.66,
+   "end": 19.24
+  },
+  {
+   "w": "But",
+   "start": 19.24,
+   "end": 19.66
+  },
+  {
+   "w": "telescopes",
+   "start": 19.66,
+   "end": 20.08
+  },
+  {
+   "w": "on",
+   "start": 20.08,
+   "end": 20.34
+  },
+  {
+   "w": "Earth",
+   "start": 20.34,
+   "end": 20.56
+  },
+  {
+   "w": "could",
+   "start": 20.56,
+   "end": 20.78
+  },
+  {
+   "w": "only",
+   "start": 20.78,
+   "end": 21.0
+  },
+  {
+   "w": "measure",
+   "start": 21.0,
+   "end": 21.3
+  },
+  {
+   "w": "the",
+   "start": 21.3,
+   "end": 21.48
+  },
+  {
+   "w": "orbit.",
+   "start": 21.48,
+   "end": 22.02
+  },
+  {
+   "w": "Nobody",
+   "start": 22.02,
+   "end": 22.48
+  },
+  {
+   "w": "could",
+   "start": 22.48,
+   "end": 22.68
+  },
+  {
+   "w": "see",
+   "start": 22.68,
+   "end": 22.9
+  },
+  {
+   "w": "what",
+   "start": 22.9,
+   "end": 23.06
+  },
+  {
+   "w": "the",
+   "start": 23.06,
+   "end": 23.16
+  },
+  {
+   "w": "hit",
+   "start": 23.16,
+   "end": 23.42
+  },
+  {
+   "w": "had",
+   "start": 23.42,
+   "end": 23.54
+  },
+  {
+   "w": "done",
+   "start": 23.54,
+   "end": 23.8
+  },
+  {
+   "w": "to",
+   "start": 23.8,
+   "end": 24.04
+  },
+  {
+   "w": "the",
+   "start": 24.04,
+   "end": 24.12
+  },
+  {
+   "w": "asteroid",
+   "start": 24.12,
+   "end": 24.44
+  },
+  {
+   "w": "itself.",
+   "start": 24.44,
+   "end": 24.9
+  },
+  {
+   "w": "Did",
+   "start": 25.02,
+   "end": 25.48
+  },
+  {
+   "w": "it",
+   "start": 25.48,
+   "end": 25.62
+  },
+  {
+   "w": "leave",
+   "start": 25.62,
+   "end": 25.9
+  },
+  {
+   "w": "a",
+   "start": 25.9,
+   "end": 26.02
+  },
+  {
+   "w": "crater?",
+   "start": 26.02,
+   "end": 26.52
+  },
+  {
+   "w": "Did",
+   "start": 26.52,
+   "end": 26.94
+  },
+  {
+   "w": "it",
+   "start": 26.94,
+   "end": 27.06
+  },
+  {
+   "w": "change",
+   "start": 27.06,
+   "end": 27.22
+  },
+  {
+   "w": "shape?",
+   "start": 27.22,
+   "end": 27.76
+  },
+  {
+   "w": "Or",
+   "start": 27.76,
+   "end": 28.22
+  },
+  {
+   "w": "did",
+   "start": 28.22,
+   "end": 28.5
+  },
+  {
+   "w": "it",
+   "start": 28.5,
+   "end": 28.62
+  },
+  {
+   "w": "stay",
+   "start": 28.62,
+   "end": 28.8
+  },
+  {
+   "w": "the",
+   "start": 28.8,
+   "end": 28.92
+  },
+  {
+   "w": "same?",
+   "start": 28.92,
+   "end": 29.2
+  },
+  {
+   "w": "So",
+   "start": 29.88,
+   "end": 30.08
+  },
+  {
+   "w": "the",
+   "start": 30.08,
+   "end": 30.26
+  },
+  {
+   "w": "European",
+   "start": 30.26,
+   "end": 30.6
+  },
+  {
+   "w": "Space",
+   "start": 30.6,
+   "end": 30.96
+  },
+  {
+   "w": "Agency",
+   "start": 30.96,
+   "end": 31.32
+  },
+  {
+   "w": "sent",
+   "start": 31.32,
+   "end": 31.74
+  },
+  {
+   "w": "a",
+   "start": 31.74,
+   "end": 32.0
+  },
+  {
+   "w": "second",
+   "start": 32.0,
+   "end": 32.48
+  },
+  {
+   "w": "spacecraft",
+   "start": 32.48,
+   "end": 32.86
+  },
+  {
+   "w": "to",
+   "start": 32.86,
+   "end": 33.2
+  },
+  {
+   "w": "go",
+   "start": 33.2,
+   "end": 33.36
+  },
+  {
+   "w": "and",
+   "start": 33.36,
+   "end": 33.6
+  },
+  {
+   "w": "look.",
+   "start": 33.6,
+   "end": 34.0
+  },
+  {
+   "w": "It",
+   "start": 34.0,
+   "end": 34.5
+  },
+  {
+   "w": "is",
+   "start": 34.5,
+   "end": 34.6
+  },
+  {
+   "w": "called",
+   "start": 34.6,
+   "end": 34.8
+  },
+  {
+   "w": "HERA.",
+   "start": 34.8,
+   "end": 35.38
+  },
+  {
+   "w": "It",
+   "start": 35.64,
+   "end": 35.76
+  },
+  {
+   "w": "is",
+   "start": 35.76,
+   "end": 35.86
+  },
+  {
+   "w": "about",
+   "start": 35.86,
+   "end": 36.0
+  },
+  {
+   "w": "the",
+   "start": 36.0,
+   "end": 36.12
+  },
+  {
+   "w": "size",
+   "start": 36.12,
+   "end": 36.36
+  },
+  {
+   "w": "of",
+   "start": 36.36,
+   "end": 36.52
+  },
+  {
+   "w": "a",
+   "start": 36.52,
+   "end": 36.62
+  },
+  {
+   "w": "small",
+   "start": 36.62,
+   "end": 36.9
+  },
+  {
+   "w": "car,",
+   "start": 36.9,
+   "end": 37.34
+  },
+  {
+   "w": "and",
+   "start": 37.34,
+   "end": 37.56
+  },
+  {
+   "w": "it",
+   "start": 37.56,
+   "end": 37.64
+  },
+  {
+   "w": "has",
+   "start": 37.64,
+   "end": 37.8
+  },
+  {
+   "w": "just",
+   "start": 37.8,
+   "end": 38.08
+  },
+  {
+   "w": "arrived.",
+   "start": 38.08,
+   "end": 38.4
+  },
+  {
+   "w": "The",
+   "start": 39.0,
+   "end": 39.28
+  },
+  {
+   "w": "answer,",
+   "start": 39.28,
+   "end": 39.66
+  },
+  {
+   "w": "says",
+   "start": 39.66,
+   "end": 39.9
+  },
+  {
+   "w": "Harris'",
+   "start": 39.9,
+   "end": 40.22
+  },
+  {
+   "w": "principal",
+   "start": 40.22,
+   "end": 40.46
+  },
+  {
+   "w": "investigator,",
+   "start": 40.46,
+   "end": 41.22
+  },
+  {
+   "w": "turns",
+   "start": 41.22,
+   "end": 41.64
+  },
+  {
+   "w": "out",
+   "start": 41.64,
+   "end": 41.84
+  },
+  {
+   "w": "to",
+   "start": 41.84,
+   "end": 41.96
+  },
+  {
+   "w": "be",
+   "start": 41.96,
+   "end": 42.04
+  },
+  {
+   "w": "all",
+   "start": 42.04,
+   "end": 42.28
+  },
+  {
+   "w": "three",
+   "start": 42.28,
+   "end": 42.64
+  },
+  {
+   "w": "at",
+   "start": 42.64,
+   "end": 42.86
+  },
+  {
+   "w": "once.",
+   "start": 42.86,
+   "end": 43.34
+  },
+  {
+   "w": "The",
+   "start": 43.74,
+   "end": 43.88
+  },
+  {
+   "w": "face",
+   "start": 43.88,
+   "end": 44.12
+  },
+  {
+   "w": "that",
+   "start": 44.12,
+   "end": 44.3
+  },
+  {
+   "w": "DART",
+   "start": 44.3,
+   "end": 44.52
+  },
+  {
+   "w": "struck",
+   "start": 44.52,
+   "end": 44.74
+  },
+  {
+   "w": "has",
+   "start": 44.74,
+   "end": 45.18
+  },
+  {
+   "w": "been",
+   "start": 45.18,
+   "end": 45.36
+  },
+  {
+   "w": "flattened",
+   "start": 45.36,
+   "end": 45.82
+  },
+  {
+   "w": "into",
+   "start": 45.82,
+   "end": 45.94
+  },
+  {
+   "w": "an",
+   "start": 45.94,
+   "end": 46.1
+  },
+  {
+   "w": "impact",
+   "start": 46.1,
+   "end": 46.44
+  },
+  {
+   "w": "crater",
+   "start": 46.44,
+   "end": 46.82
+  },
+  {
+   "w": "the",
+   "start": 46.82,
+   "end": 47.1
+  },
+  {
+   "w": "size",
+   "start": 47.1,
+   "end": 47.4
+  },
+  {
+   "w": "of",
+   "start": 47.4,
+   "end": 47.62
+  },
+  {
+   "w": "a",
+   "start": 47.62,
+   "end": 47.74
+  },
+  {
+   "w": "sports",
+   "start": 47.74,
+   "end": 48.18
+  },
+  {
+   "w": "stadium.",
+   "start": 48.18,
+   "end": 48.64
+  },
+  {
+   "w": "It",
+   "start": 48.86,
+   "end": 49.24
+  },
+  {
+   "w": "extends",
+   "start": 49.24,
+   "end": 49.42
+  },
+  {
+   "w": "across",
+   "start": 49.42,
+   "end": 49.66
+  },
+  {
+   "w": "the",
+   "start": 49.66,
+   "end": 49.88
+  },
+  {
+   "w": "asteroid's",
+   "start": 49.88,
+   "end": 50.38
+  },
+  {
+   "w": "entire",
+   "start": 50.38,
+   "end": 50.64
+  },
+  {
+   "w": "width.",
+   "start": 50.64,
+   "end": 51.16
+  },
+  {
+   "w": "Dimorphos",
+   "start": 51.64,
+   "end": 52.24
+  },
+  {
+   "w": "is",
+   "start": 52.24,
+   "end": 52.36
+  },
+  {
+   "w": "only",
+   "start": 52.36,
+   "end": 52.56
+  },
+  {
+   "w": "151",
+   "start": 52.56,
+   "end": 53.42
+  },
+  {
+   "w": "meters",
+   "start": 53.42,
+   "end": 53.66
+  },
+  {
+   "w": "across.",
+   "start": 53.66,
+   "end": 54.28
+  },
+  {
+   "w": "The",
+   "start": 54.28,
+   "end": 54.8
+  },
+  {
+   "w": "rest",
+   "start": 54.8,
+   "end": 55.0
+  },
+  {
+   "w": "of",
+   "start": 55.0,
+   "end": 55.1
+  },
+  {
+   "w": "it",
+   "start": 55.1,
+   "end": 55.2
+  },
+  {
+   "w": "does",
+   "start": 55.2,
+   "end": 55.38
+  },
+  {
+   "w": "not",
+   "start": 55.38,
+   "end": 55.64
+  },
+  {
+   "w": "show",
+   "start": 55.64,
+   "end": 55.88
+  },
+  {
+   "w": "major",
+   "start": 55.88,
+   "end": 56.12
+  },
+  {
+   "w": "changes.",
+   "start": 56.12,
+   "end": 56.6
+  },
+  {
+   "w": "Its",
+   "start": 56.96,
+   "end": 57.16
+  },
+  {
+   "w": "boulder",
+   "start": 57.16,
+   "end": 57.36
+  },
+  {
+   "w": "fields",
+   "start": 57.36,
+   "end": 57.56
+  },
+  {
+   "w": "look",
+   "start": 57.56,
+   "end": 57.82
+  },
+  {
+   "w": "just",
+   "start": 57.82,
+   "end": 58.1
+  },
+  {
+   "w": "like",
+   "start": 58.1,
+   "end": 58.28
+  },
+  {
+   "w": "they",
+   "start": 58.28,
+   "end": 58.4
+  },
+  {
+   "w": "did",
+   "start": 58.4,
+   "end": 58.6
+  },
+  {
+   "w": "in",
+   "start": 58.6,
+   "end": 58.76
+  },
+  {
+   "w": "DART's",
+   "start": 58.76,
+   "end": 59.04
+  },
+  {
+   "w": "2022",
+   "start": 59.04,
+   "end": 59.38
+  },
+  {
+   "w": "images.",
+   "start": 59.38,
+   "end": 59.78
+  },
+  {
+   "w": "There",
+   "start": 60.66,
+   "end": 60.86
+  },
+  {
+   "w": "is",
+   "start": 60.86,
+   "end": 61.06
+  },
+  {
+   "w": "more.",
+   "start": 61.06,
+   "end": 61.46
+  },
+  {
+   "w": "The",
+   "start": 61.72,
+   "end": 62.08
+  },
+  {
+   "w": "impact",
+   "start": 62.08,
+   "end": 62.34
+  },
+  {
+   "w": "left",
+   "start": 62.34,
+   "end": 62.6
+  },
+  {
+   "w": "Dimorphos",
+   "start": 62.6,
+   "end": 63.08
+  },
+  {
+   "w": "tumbling",
+   "start": 63.08,
+   "end": 63.4
+  },
+  {
+   "w": "wildly",
+   "start": 63.4,
+   "end": 63.88
+  },
+  {
+   "w": "in",
+   "start": 63.88,
+   "end": 64.28
+  },
+  {
+   "w": "its",
+   "start": 64.28,
+   "end": 64.38
+  },
+  {
+   "w": "orbit,",
+   "start": 64.38,
+   "end": 64.8
+  },
+  {
+   "w": "and",
+   "start": 64.8,
+   "end": 65.26
+  },
+  {
+   "w": "HERA",
+   "start": 65.26,
+   "end": 65.52
+  },
+  {
+   "w": "found",
+   "start": 65.52,
+   "end": 65.66
+  },
+  {
+   "w": "hundreds",
+   "start": 65.66,
+   "end": 66.16
+  },
+  {
+   "w": "of",
+   "start": 66.16,
+   "end": 66.36
+  },
+  {
+   "w": "boulders,",
+   "start": 66.36,
+   "end": 66.84
+  },
+  {
+   "w": "each",
+   "start": 66.84,
+   "end": 67.04
+  },
+  {
+   "w": "just",
+   "start": 67.04,
+   "end": 67.26
+  },
+  {
+   "w": "a",
+   "start": 67.26,
+   "end": 67.42
+  },
+  {
+   "w": "few",
+   "start": 67.42,
+   "end": 67.6
+  },
+  {
+   "w": "meters",
+   "start": 67.6,
+   "end": 67.86
+  },
+  {
+   "w": "in",
+   "start": 67.86,
+   "end": 68.04
+  },
+  {
+   "w": "size,",
+   "start": 68.04,
+   "end": 68.46
+  },
+  {
+   "w": "orbiting",
+   "start": 68.46,
+   "end": 68.98
+  },
+  {
+   "w": "the",
+   "start": 68.98,
+   "end": 69.26
+  },
+  {
+   "w": "pair",
+   "start": 69.26,
+   "end": 69.44
+  },
+  {
+   "w": "of",
+   "start": 69.44,
+   "end": 69.62
+  },
+  {
+   "w": "asteroids.",
+   "start": 69.62,
+   "end": 70.18
+  },
+  {
+   "w": "The",
+   "start": 70.66,
+   "end": 70.84
+  },
+  {
+   "w": "team",
+   "start": 70.84,
+   "end": 71.02
+  },
+  {
+   "w": "has",
+   "start": 71.02,
+   "end": 71.14
+  },
+  {
+   "w": "to",
+   "start": 71.14,
+   "end": 71.24
+  },
+  {
+   "w": "take",
+   "start": 71.24,
+   "end": 71.42
+  },
+  {
+   "w": "those",
+   "start": 71.42,
+   "end": 71.56
+  },
+  {
+   "w": "into",
+   "start": 71.56,
+   "end": 71.74
+  },
+  {
+   "w": "account",
+   "start": 71.74,
+   "end": 71.96
+  },
+  {
+   "w": "as",
+   "start": 71.96,
+   "end": 72.22
+  },
+  {
+   "w": "it",
+   "start": 72.22,
+   "end": 72.32
+  },
+  {
+   "w": "moves",
+   "start": 72.32,
+   "end": 72.52
+  },
+  {
+   "w": "in",
+   "start": 72.52,
+   "end": 72.64
+  },
+  {
+   "w": "closer.",
+   "start": 72.64,
+   "end": 73.0
+  },
+  {
+   "w": "Right",
+   "start": 73.16,
+   "end": 73.76
+  },
+  {
+   "w": "now,",
+   "start": 73.76,
+   "end": 73.96
+  },
+  {
+   "w": "HERA",
+   "start": 73.96,
+   "end": 74.16
+  },
+  {
+   "w": "is",
+   "start": 74.16,
+   "end": 74.26
+  },
+  {
+   "w": "flying",
+   "start": 74.26,
+   "end": 74.48
+  },
+  {
+   "w": "about",
+   "start": 74.48,
+   "end": 74.7
+  },
+  {
+   "w": "25",
+   "start": 74.7,
+   "end": 75.26
+  },
+  {
+   "w": "to",
+   "start": 75.26,
+   "end": 75.68
+  },
+  {
+   "w": "30",
+   "start": 75.68,
+   "end": 76.04
+  },
+  {
+   "w": "kilometers",
+   "start": 76.04,
+   "end": 76.42
+  },
+  {
+   "w": "away.",
+   "start": 76.42,
+   "end": 76.96
+  },
+  {
+   "w": "In",
+   "start": 76.96,
+   "end": 77.48
+  },
+  {
+   "w": "December,",
+   "start": 77.48,
+   "end": 78.08
+  },
+  {
+   "w": "it",
+   "start": 78.08,
+   "end": 78.28
+  },
+  {
+   "w": "is",
+   "start": 78.28,
+   "end": 78.36
+  },
+  {
+   "w": "scheduled",
+   "start": 78.36,
+   "end": 78.6
+  },
+  {
+   "w": "to",
+   "start": 78.6,
+   "end": 78.8
+  },
+  {
+   "w": "approach",
+   "start": 78.8,
+   "end": 79.1
+  },
+  {
+   "w": "to",
+   "start": 79.1,
+   "end": 79.34
+  },
+  {
+   "w": "around",
+   "start": 79.34,
+   "end": 79.56
+  },
+  {
+   "w": "13.",
+   "start": 79.56,
+   "end": 80.04
+  },
+  {
+   "w": "And",
+   "start": 80.52,
+   "end": 81.02
+  },
+  {
+   "w": "in",
+   "start": 81.02,
+   "end": 81.12
+  },
+  {
+   "w": "January,",
+   "start": 81.12,
+   "end": 81.82
+  },
+  {
+   "w": "it",
+   "start": 81.82,
+   "end": 82.16
+  },
+  {
+   "w": "plans",
+   "start": 82.16,
+   "end": 82.38
+  },
+  {
+   "w": "to",
+   "start": 82.38,
+   "end": 82.54
+  },
+  {
+   "w": "release",
+   "start": 82.54,
+   "end": 82.7
+  },
+  {
+   "w": "two",
+   "start": 82.7,
+   "end": 82.96
+  },
+  {
+   "w": "shoebox",
+   "start": 82.96,
+   "end": 83.38
+  },
+  {
+   "w": "-sized",
+   "start": 83.38,
+   "end": 83.78
+  },
+  {
+   "w": "CubeSats",
+   "start": 83.78,
+   "end": 84.3
+  },
+  {
+   "w": "to",
+   "start": 84.3,
+   "end": 84.58
+  },
+  {
+   "w": "venture",
+   "start": 84.58,
+   "end": 84.84
+  },
+  {
+   "w": "closer",
+   "start": 84.84,
+   "end": 85.26
+  },
+  {
+   "w": "still.",
+   "start": 85.26,
+   "end": 85.94
+  },
+  {
+   "w": "One",
+   "start": 86.02,
+   "end": 86.52
+  },
+  {
+   "w": "of",
+   "start": 86.52,
+   "end": 86.6
+  },
+  {
+   "w": "them",
+   "start": 86.6,
+   "end": 86.72
+  },
+  {
+   "w": "carries",
+   "start": 86.72,
+   "end": 86.86
+  },
+  {
+   "w": "radar",
+   "start": 86.86,
+   "end": 87.3
+  },
+  {
+   "w": "to",
+   "start": 87.3,
+   "end": 87.66
+  },
+  {
+   "w": "probe",
+   "start": 87.66,
+   "end": 87.92
+  },
+  {
+   "w": "an",
+   "start": 87.92,
+   "end": 88.04
+  },
+  {
+   "w": "asteroid's",
+   "start": 88.04,
+   "end": 88.52
+  },
+  {
+   "w": "interior",
+   "start": 88.52,
+   "end": 88.72
+  },
+  {
+   "w": "for",
+   "start": 88.72,
+   "end": 89.12
+  },
+  {
+   "w": "the",
+   "start": 89.12,
+   "end": 89.26
+  },
+  {
+   "w": "first",
+   "start": 89.26,
+   "end": 89.68
+  },
+  {
+   "w": "time.",
+   "start": 89.68,
+   "end": 90.26
+  },
+  {
+   "w": "DART",
+   "start": 90.79,
+   "end": 91.27
+  },
+  {
+   "w": "showed",
+   "start": 91.27,
+   "end": 91.43
+  },
+  {
+   "w": "that",
+   "start": 91.43,
+   "end": 91.67
+  },
+  {
+   "w": "we",
+   "start": 91.67,
+   "end": 91.79
+  },
+  {
+   "w": "can",
+   "start": 91.79,
+   "end": 91.91
+  },
+  {
+   "w": "change",
+   "start": 91.91,
+   "end": 92.19
+  },
+  {
+   "w": "an",
+   "start": 92.19,
+   "end": 92.31
+  },
+  {
+   "w": "asteroid's",
+   "start": 92.31,
+   "end": 92.75
+  },
+  {
+   "w": "orbit.",
+   "start": 92.75,
+   "end": 93.23
+  },
+  {
+   "w": "HERA",
+   "start": 93.27,
+   "end": 93.79
+  },
+  {
+   "w": "is",
+   "start": 93.79,
+   "end": 93.93
+  },
+  {
+   "w": "now",
+   "start": 93.93,
+   "end": 94.09
+  },
+  {
+   "w": "showing",
+   "start": 94.09,
+   "end": 94.31
+  },
+  {
+   "w": "what",
+   "start": 94.31,
+   "end": 94.49
+  },
+  {
+   "w": "happened",
+   "start": 94.49,
+   "end": 94.79
+  },
+  {
+   "w": "to",
+   "start": 94.79,
+   "end": 94.93
+  },
+  {
+   "w": "the",
+   "start": 94.93,
+   "end": 94.99
+  },
+  {
+   "w": "asteroid",
+   "start": 94.99,
+   "end": 95.41
+  },
+  {
+   "w": "itself.",
+   "start": 95.41,
+   "end": 95.81
+  },
+  {
+   "w": "And",
+   "start": 96.55,
+   "end": 96.93
+  },
+  {
+   "w": "an",
+   "start": 96.93,
+   "end": 97.09
+  },
+  {
+   "w": "asteroid",
+   "start": 97.09,
+   "end": 97.51
+  },
+  {
+   "w": "is",
+   "start": 97.51,
+   "end": 97.83
+  },
+  {
+   "w": "a",
+   "start": 97.83,
+   "end": 97.95
+  },
+  {
+   "w": "pebble",
+   "start": 97.95,
+   "end": 98.51
+  },
+  {
+   "w": "next",
+   "start": 98.51,
+   "end": 98.83
+  },
+  {
+   "w": "to",
+   "start": 98.83,
+   "end": 98.97
+  },
+  {
+   "w": "what",
+   "start": 98.97,
+   "end": 99.11
+  },
+  {
+   "w": "Webb",
+   "start": 99.11,
+   "end": 99.29
+  },
+  {
+   "w": "looked",
+   "start": 99.29,
+   "end": 99.45
+  },
+  {
+   "w": "at",
+   "start": 99.45,
+   "end": 99.65
+  },
+  {
+   "w": "this",
+   "start": 99.65,
+   "end": 99.81
+  },
+  {
+   "w": "week,",
+   "start": 99.81,
+   "end": 100.17
+  },
+  {
+   "w": "the",
+   "start": 100.17,
+   "end": 100.55
+  },
+  {
+   "w": "wreck",
+   "start": 100.55,
+   "end": 100.81
+  },
+  {
+   "w": "of",
+   "start": 100.81,
+   "end": 101.11
+  },
+  {
+   "w": "an",
+   "start": 101.11,
+   "end": 101.23
+  },
+  {
+   "w": "exploded",
+   "start": 101.23,
+   "end": 101.61
+  },
+  {
+   "w": "star.",
+   "start": 101.61,
+   "end": 102.15
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "line": "1",
+  "claim": "Europa Clipper, the largest spacecraft NASA has launched into deep space, passes within about 1,950 to 2,133 miles of Earth on Thursday, Dec. 3, closest west of Africa at 3:14 p.m. EST.",
+  "quote": "The largest spacecraft NASA has launched into deep space, Europa Clipper will come within about 1,950 to 2,133 miles (3,140 to 3,450 kilometers) of Earth on Thursday, Dec. 3, with its closest approach west of Africa at 3:14 p.m. EST.",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Its journey is 1.8 billion miles; it will probe whether Europa's ocean has the ingredients for life.",
+  "quote": "NASA’s Europa Clipper will soon swing past Earth before making a yearslong beeline for Jupiter, where the orbiter will probe whether the ocean beneath its moon Europa’s icy shell has the ingredients for life.",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "The journey is 1.8 billion miles.",
+  "quote": "NASA’s Europa Clipper is flying by Earth Dec. 3, 2026, amid its 1.8 billion-mile (2.9 billion-kilometer) journey to the Jupiter system.",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "5",
+  "claim": "Such flybys are called gravity assists; they change the spacecraft's speed and trajectory.",
+  "quote": "Called gravity assists, flybys like these take advantage of a planet or moon’s orbital momentum to change the spacecraft’s speed and trajectory.",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "5",
+  "claim": "The project scientist: down into Earth's gravity well, following its curve, shooting out again, slightly changed trajectory, moving faster.",
+  "quote": "“We’re coming down into the gravity well of Earth, following its curve, and shooting out again,” said Robert Pappalardo, Europa Clipper’s project scientist",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "5",
+  "claim": "Slightly changed trajectory and moving faster than before.",
+  "quote": "now with a slightly changed trajectory and moving faster than it was before.",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "5",
+  "claim": "The flyby saves propellant.",
+  "quote": "The flyby will offer a propellant-saving boost and an opportunity to prepare for the science-gathering that lies ahead.",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "In March 2025 it flew 550 miles above Mars to pump the brakes and reshape its orbit; at Earth it aims to gain speed.",
+  "quote": "In March 2025, Europa Clipper sailed 550 miles (884 kilometers) above Mars’ surface, using the Red Planet’s gravitational pull to pump the brakes and reshape its orbit around the Sun. With Earth’s help, the mission aims to gain speed and alter its trajectory a bit more.",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "7",
+  "claim": "All nine instruments will be on and collecting data.",
+  "quote": "All nine of Europa Clipper’s instruments will be turned on and collecting data during the flyby, marking another crucial mission milestone.",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "7",
+  "claim": "Teams compare flyby data with existing Earth data.",
+  "quote": "Teams will compare the data they acquire during the flyby with existing Earth data and fine-tune their instruments as needed.",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "8",
+  "claim": "It will be observable with relatively large hobby telescopes near the path, notably southern Europe and Africa.",
+  "quote": "Europa Clipper will even be observable with relatively large hobby telescopes for those near the closest approach trajectory, notably in southern Europe and in Africa.",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "9",
+  "claim": "The spacecraft weighs 12,800 pounds and reaches Jupiter orbit in April 2030.",
+  "quote": "Harnessing our planet’s gravity will effectively slingshot the 12,800-pound (6,000-kilogram) spacecraft toward Jupiter, where it will begin orbiting the gas giant in April 2030.",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source1.txt"
+ }
+]

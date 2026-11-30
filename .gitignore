@@ -57,3 +57,15 @@ shorts/*/out/frames/
 
 # the joined long-form episode is rebuilt by pipeline/longform.py assemble from its chapters
 longform/*/out/final.mp4
+
+# long-form chapter intermediates
+longform/*/*/out/video.mp4
+longform/*/*/out/*.part*.mp4
+longform/*/*/out/mix.m4a
+longform/*/*/out/stills/
+longform/*/*/out/build/
+longform/*/*/out/frames/
+longform/*/*/work/img_src/
+longform/*/*/work/voice/*.wav
+longform/*/*/work/sources/
+shorts/*/work/sources/

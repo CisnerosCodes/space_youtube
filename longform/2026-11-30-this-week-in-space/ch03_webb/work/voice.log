@@ -1,0 +1,7 @@
+take1: voicing 227 words ...
+take1: 80.45 s, content 0, spelling 0, minor 3
+  [minor] script: 'This'  heard: '(nothing)'
+  [minor] script: '(nothing)'  heard: 'were'
+  [minor] script: 'is'  heard: 'has'
+cost lookup ...
+ch03_webb: take 1 of 1, 80.45 s, 0.018844 USD, verified=True

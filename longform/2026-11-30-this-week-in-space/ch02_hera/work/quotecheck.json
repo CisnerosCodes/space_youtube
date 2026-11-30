@@ -1,0 +1,130 @@
+[
+ {
+  "line": "1",
+  "claim": "DART deliberately hit Dimorphos on 26 September 2022 and shortened its orbit by 33 minutes, much more than predicted.",
+  "quote": "On 26 September 2022 Dimorphos entered the history books when NASA’s DART spacecraft deliberately impacted it, shortening its orbit by a much greater than predicted 33 minutes.",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "Dimorphos orbits the larger asteroid Didymos.",
+  "quote": "Dimorphos – the small asteroid whose orbit around a second larger asteroid was deflected by a spacecraft impact",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Telescopes measured the orbit change, but what happened to Dimorphos itself was unanswered: a crater, a new shape, or no change.",
+  "quote": "But while telescopes on Earth measured the orbit change, one fundamental question remained unanswered: what had actually happened to Dimorphos?",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "The three possibilities scientists debated.",
+  "quote": "“Scientists debated whether Dimorphos had sustained an impact crater, changed its shape or stayed the same,” explains Hera principal investigator Patrick Michel",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "Hera is ESA's mission, about the size of a small car, and has arrived.",
+  "quote": "Arriving at the site of humankind's first planetary defence experiment, the European Space Agency's Hera mission has found a miniature world of surprises.",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "Hera is small-car-sized.",
+  "quote": "The small-car-sized Hera spacecraft has been observing during its ‘early characterisation phase’ using a trio of instruments",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "5",
+  "claim": "The struck face is flattened into a crater the size of a sports stadium, across the asteroid's entire width; the answer is all three at once.",
+  "quote": "“Much to our surprise the answer turns out to be all three at once! The face struck by DART has been flattened into an impact crater the size of a sports stadium, which extends across the asteroid’s entire width.”",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Dimorphos is 151 m in diameter; Didymos 730 m (on-screen labels).",
+  "quote": "The 151-m-diameter Dimorphos moonlet orbits around the 730-m-diameter Didymos asteroid in solar orbit, currently 193.5 million km from Earth.",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "7",
+  "claim": "The rest of Dimorphos shows no major changes; boulder fields look as in DART's 2022 images.",
+  "quote": "the rest of Dimorphos does not exhibit evidence of major changes: the boulder fields covering its other regions look just like they did in DART's 2022 images.",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "8",
+  "claim": "The impact left Dimorphos tumbling wildly in its orbit.",
+  "quote": "it became clear that the DART impact has left Dimorphos tumbling wildly in its orbit",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "8",
+  "claim": "Hundreds of boulders a few metres in size orbit the asteroids; the team must take them into account as it moves closer.",
+  "quote": "Hera is showing that the asteroids are surrounded by hundreds of orbiting boulders, just a few metres in size. The team will have to take account of these objects in the coming weeks as the mission moves in closer",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "9",
+  "claim": "Hera currently flies about 25 to 30 km away.",
+  "quote": "The spacecraft is currently flying at about 25-30 km away from Didymos and Dimorphos",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "9",
+  "claim": "In December Hera is scheduled to approach to around 13 km.",
+  "quote": "In December, the spacecraft is scheduled to approach to around 13 km from the asteroid pair, returning progressively higher-resolution images.",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "9",
+  "claim": "In January 2027 Hera plans to deploy two shoebox-sized CubeSats to go closer.",
+  "quote": "In January 2027, Hera plans to deploy two shoebox-sized CubeSats that will venture closer still.",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "9",
+  "claim": "Juventas carries low-frequency radar to probe an asteroid's interior for the first time.",
+  "quote": "Luxembourg-led Juventas will use low-frequency radar to probe an asteroid's interior for the first time and will eventually attempt a landing.",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "10",
+  "claim": "DART showed an orbit can be changed; Hera reveals what happened to the asteroid.",
+  "quote": "“NASA’s DART mission demonstrated that we can change an asteroid’s orbit. Hera is now revealing what happened to the asteroid itself.",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ }
+]
