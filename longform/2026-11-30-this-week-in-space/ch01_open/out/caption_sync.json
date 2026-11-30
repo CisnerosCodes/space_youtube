@@ -1,0 +1,629 @@
+{
+ "maxAbsDiffFrames": 0.5,
+ "outsideTwoFrames": [],
+ "rows": [
+  {
+   "i": 0,
+   "text": "Four",
+   "spokenFrame": 0.9,
+   "shownFrame": 1,
+   "diff": 0.1
+  },
+  {
+   "i": 1,
+   "text": "years",
+   "spokenFrame": 8.7,
+   "shownFrame": 9,
+   "diff": 0.3
+  },
+  {
+   "i": 2,
+   "text": "ago,",
+   "spokenFrame": 16.5,
+   "shownFrame": 17,
+   "diff": 0.5
+  },
+  {
+   "i": 3,
+   "text": "a",
+   "spokenFrame": 27.3,
+   "shownFrame": 27,
+   "diff": -0.3
+  },
+  {
+   "i": 4,
+   "text": "spacecraft",
+   "spokenFrame": 34.5,
+   "shownFrame": 35,
+   "diff": 0.5
+  },
+  {
+   "i": 5,
+   "text": "hit",
+   "spokenFrame": 47.1,
+   "shownFrame": 47,
+   "diff": -0.1
+  },
+  {
+   "i": 6,
+   "text": "an",
+   "spokenFrame": 58.5,
+   "shownFrame": 59,
+   "diff": 0.5
+  },
+  {
+   "i": 7,
+   "text": "asteroid",
+   "spokenFrame": 62.1,
+   "shownFrame": 62,
+   "diff": -0.1
+  },
+  {
+   "i": 8,
+   "text": "on",
+   "spokenFrame": 72.9,
+   "shownFrame": 73,
+   "diff": 0.1
+  },
+  {
+   "i": 9,
+   "text": "purpose.",
+   "spokenFrame": 87.3,
+   "shownFrame": 87,
+   "diff": -0.3
+  },
+  {
+   "i": 10,
+   "text": "This",
+   "spokenFrame": 136.8,
+   "shownFrame": 137,
+   "diff": 0.2
+  },
+  {
+   "i": 11,
+   "text": "week,",
+   "spokenFrame": 142.2,
+   "shownFrame": 142,
+   "diff": -0.2
+  },
+  {
+   "i": 12,
+   "text": "we",
+   "spokenFrame": 152.4,
+   "shownFrame": 152,
+   "diff": -0.4
+  },
+  {
+   "i": 13,
+   "text": "finally",
+   "spokenFrame": 159,
+   "shownFrame": 159,
+   "diff": 0
+  },
+  {
+   "i": 14,
+   "text": "saw",
+   "spokenFrame": 174,
+   "shownFrame": 174,
+   "diff": 0
+  },
+  {
+   "i": 15,
+   "text": "the",
+   "spokenFrame": 183,
+   "shownFrame": 183,
+   "diff": 0
+  },
+  {
+   "i": 16,
+   "text": "crater.",
+   "spokenFrame": 186,
+   "shownFrame": 186,
+   "diff": 0
+  },
+  {
+   "i": 17,
+   "text": "It",
+   "spokenFrame": 197.4,
+   "shownFrame": 197,
+   "diff": -0.4
+  },
+  {
+   "i": 18,
+   "text": "is",
+   "spokenFrame": 208.2,
+   "shownFrame": 208,
+   "diff": -0.2
+  },
+  {
+   "i": 19,
+   "text": "the",
+   "spokenFrame": 213.6,
+   "shownFrame": 214,
+   "diff": 0.4
+  },
+  {
+   "i": 20,
+   "text": "size",
+   "spokenFrame": 217.8,
+   "shownFrame": 218,
+   "diff": 0.2
+  },
+  {
+   "i": 21,
+   "text": "of",
+   "spokenFrame": 228.6,
+   "shownFrame": 229,
+   "diff": 0.4
+  },
+  {
+   "i": 22,
+   "text": "a",
+   "spokenFrame": 238.2,
+   "shownFrame": 238,
+   "diff": -0.2
+  },
+  {
+   "i": 23,
+   "text": "sports",
+   "spokenFrame": 243,
+   "shownFrame": 243,
+   "diff": 0
+  },
+  {
+   "i": 24,
+   "text": "stadium.",
+   "spokenFrame": 259.2,
+   "shownFrame": 259,
+   "diff": -0.2
+  },
+  {
+   "i": 25,
+   "text": "And",
+   "spokenFrame": 277.8,
+   "shownFrame": 278,
+   "diff": 0.2
+  },
+  {
+   "i": 26,
+   "text": "the",
+   "spokenFrame": 295.2,
+   "shownFrame": 295,
+   "diff": -0.2
+  },
+  {
+   "i": 27,
+   "text": "asteroid",
+   "spokenFrame": 297.6,
+   "shownFrame": 298,
+   "diff": 0.4
+  },
+  {
+   "i": 28,
+   "text": "is",
+   "spokenFrame": 307.2,
+   "shownFrame": 307,
+   "diff": -0.2
+  },
+  {
+   "i": 29,
+   "text": "still",
+   "spokenFrame": 316.2,
+   "shownFrame": 316,
+   "diff": -0.2
+  },
+  {
+   "i": 30,
+   "text": "tumbling.",
+   "spokenFrame": 332.4,
+   "shownFrame": 332,
+   "diff": -0.4
+  },
+  {
+   "i": 31,
+   "text": "Also",
+   "spokenFrame": 366,
+   "shownFrame": 366,
+   "diff": 0
+  },
+  {
+   "i": 32,
+   "text": "this",
+   "spokenFrame": 375.6,
+   "shownFrame": 376,
+   "diff": 0.4
+  },
+  {
+   "i": 33,
+   "text": "week:",
+   "spokenFrame": 381,
+   "shownFrame": 381,
+   "diff": 0
+  },
+  {
+   "i": 34,
+   "text": "a",
+   "spokenFrame": 389.4,
+   "shownFrame": 389,
+   "diff": -0.4
+  },
+  {
+   "i": 35,
+   "text": "star",
+   "spokenFrame": 395.4,
+   "shownFrame": 395,
+   "diff": -0.4
+  },
+  {
+   "i": 36,
+   "text": "that",
+   "spokenFrame": 405,
+   "shownFrame": 405,
+   "diff": 0
+  },
+  {
+   "i": 37,
+   "text": "changed,",
+   "spokenFrame": 410.4,
+   "shownFrame": 410,
+   "diff": -0.4
+  },
+  {
+   "i": 38,
+   "text": "possibly",
+   "spokenFrame": 424.8,
+   "shownFrame": 425,
+   "diff": 0.2
+  },
+  {
+   "i": 39,
+   "text": "just",
+   "spokenFrame": 438,
+   "shownFrame": 438,
+   "diff": 0
+  },
+  {
+   "i": 40,
+   "text": "hours",
+   "spokenFrame": 447,
+   "shownFrame": 447,
+   "diff": 0
+  },
+  {
+   "i": 41,
+   "text": "before",
+   "spokenFrame": 463.2,
+   "shownFrame": 463,
+   "diff": -0.2
+  },
+  {
+   "i": 42,
+   "text": "it",
+   "spokenFrame": 475.8,
+   "shownFrame": 476,
+   "diff": 0.2
+  },
+  {
+   "i": 43,
+   "text": "exploded.",
+   "spokenFrame": 483.6,
+   "shownFrame": 484,
+   "diff": 0.4
+  },
+  {
+   "i": 44,
+   "text": "A",
+   "spokenFrame": 523.2,
+   "shownFrame": 523,
+   "diff": -0.2
+  },
+  {
+   "i": 45,
+   "text": "12,800-pound",
+   "spokenFrame": 532.8,
+   "shownFrame": 533,
+   "diff": 0.2
+  },
+  {
+   "i": 46,
+   "text": "spacecraft",
+   "spokenFrame": 566.4,
+   "shownFrame": 566,
+   "diff": -0.4
+  },
+  {
+   "i": 47,
+   "text": "that",
+   "spokenFrame": 580.8,
+   "shownFrame": 581,
+   "diff": 0.2
+  },
+  {
+   "i": 48,
+   "text": "is",
+   "spokenFrame": 595.2,
+   "shownFrame": 595,
+   "diff": -0.2
+  },
+  {
+   "i": 49,
+   "text": "about",
+   "spokenFrame": 597.6,
+   "shownFrame": 598,
+   "diff": 0.4
+  },
+  {
+   "i": 50,
+   "text": "to",
+   "spokenFrame": 603.6,
+   "shownFrame": 604,
+   "diff": 0.4
+  },
+  {
+   "i": 51,
+   "text": "skim",
+   "spokenFrame": 609.6,
+   "shownFrame": 610,
+   "diff": 0.4
+  },
+  {
+   "i": 52,
+   "text": "past",
+   "spokenFrame": 628.2,
+   "shownFrame": 628,
+   "diff": -0.2
+  },
+  {
+   "i": 53,
+   "text": "Earth.",
+   "spokenFrame": 634.8,
+   "shownFrame": 635,
+   "diff": 0.2
+  },
+  {
+   "i": 54,
+   "text": "And",
+   "spokenFrame": 652.2,
+   "shownFrame": 652,
+   "diff": -0.2
+  },
+  {
+   "i": 55,
+   "text": "two",
+   "spokenFrame": 666.6,
+   "shownFrame": 667,
+   "diff": 0.4
+  },
+  {
+   "i": 56,
+   "text": "cargo",
+   "spokenFrame": 673.2,
+   "shownFrame": 673,
+   "diff": -0.2
+  },
+  {
+   "i": 57,
+   "text": "ships",
+   "spokenFrame": 682.8,
+   "shownFrame": 683,
+   "diff": 0.2
+  },
+  {
+   "i": 58,
+   "text": "sent",
+   "spokenFrame": 690,
+   "shownFrame": 690,
+   "diff": 0
+  },
+  {
+   "i": 59,
+   "text": "to",
+   "spokenFrame": 702.6,
+   "shownFrame": 703,
+   "diff": 0.4
+  },
+  {
+   "i": 60,
+   "text": "a",
+   "spokenFrame": 708,
+   "shownFrame": 708,
+   "diff": 0
+  },
+  {
+   "i": 61,
+   "text": "space",
+   "spokenFrame": 711,
+   "shownFrame": 711,
+   "diff": 0
+  },
+  {
+   "i": 62,
+   "text": "station",
+   "spokenFrame": 716.4,
+   "shownFrame": 716,
+   "diff": -0.4
+  },
+  {
+   "i": 63,
+   "text": "that",
+   "spokenFrame": 724.2,
+   "shownFrame": 724,
+   "diff": -0.2
+  },
+  {
+   "i": 64,
+   "text": "is,",
+   "spokenFrame": 732.6,
+   "shownFrame": 733,
+   "diff": 0.4
+  },
+  {
+   "i": 65,
+   "text": "right",
+   "spokenFrame": 742.2,
+   "shownFrame": 742,
+   "diff": -0.2
+  },
+  {
+   "i": 66,
+   "text": "now,",
+   "spokenFrame": 756,
+   "shownFrame": 756,
+   "diff": 0
+  },
+  {
+   "i": 67,
+   "text": "falling.",
+   "spokenFrame": 769.8,
+   "shownFrame": 770,
+   "diff": 0.2
+  },
+  {
+   "i": 68,
+   "text": "Why",
+   "spokenFrame": 805.5,
+   "shownFrame": 806,
+   "diff": 0.5
+  },
+  {
+   "i": 69,
+   "text": "it",
+   "spokenFrame": 812.7,
+   "shownFrame": 813,
+   "diff": 0.3
+  },
+  {
+   "i": 70,
+   "text": "never",
+   "spokenFrame": 815.7,
+   "shownFrame": 816,
+   "diff": 0.3
+  },
+  {
+   "i": 71,
+   "text": "hits",
+   "spokenFrame": 818.7,
+   "shownFrame": 819,
+   "diff": 0.3
+  },
+  {
+   "i": 72,
+   "text": "the",
+   "spokenFrame": 823.5,
+   "shownFrame": 824,
+   "diff": 0.5
+  },
+  {
+   "i": 73,
+   "text": "ground",
+   "spokenFrame": 827.1,
+   "shownFrame": 827,
+   "diff": -0.1
+  },
+  {
+   "i": 74,
+   "text": "is",
+   "spokenFrame": 833.1,
+   "shownFrame": 833,
+   "diff": -0.1
+  },
+  {
+   "i": 75,
+   "text": "the",
+   "spokenFrame": 836.7,
+   "shownFrame": 837,
+   "diff": 0.3
+  },
+  {
+   "i": 76,
+   "text": "best",
+   "spokenFrame": 838.5,
+   "shownFrame": 839,
+   "diff": 0.5
+  },
+  {
+   "i": 77,
+   "text": "part,",
+   "spokenFrame": 842.7,
+   "shownFrame": 843,
+   "diff": 0.3
+  },
+  {
+   "i": 78,
+   "text": "so",
+   "spokenFrame": 851.1,
+   "shownFrame": 851,
+   "diff": -0.1
+  },
+  {
+   "i": 79,
+   "text": "stay",
+   "spokenFrame": 855.3,
+   "shownFrame": 855,
+   "diff": -0.3
+  },
+  {
+   "i": 80,
+   "text": "for",
+   "spokenFrame": 866.1,
+   "shownFrame": 866,
+   "diff": -0.1
+  },
+  {
+   "i": 81,
+   "text": "that",
+   "spokenFrame": 869.7,
+   "shownFrame": 870,
+   "diff": 0.3
+  },
+  {
+   "i": 82,
+   "text": "one.",
+   "spokenFrame": 873.3,
+   "shownFrame": 873,
+   "diff": -0.3
+  },
+  {
+   "i": 83,
+   "text": "This",
+   "spokenFrame": 880.5,
+   "shownFrame": 881,
+   "diff": 0.5
+  },
+  {
+   "i": 84,
+   "text": "is",
+   "spokenFrame": 894.3,
+   "shownFrame": 894,
+   "diff": -0.3
+  },
+  {
+   "i": 85,
+   "text": "This",
+   "spokenFrame": 902.7,
+   "shownFrame": 903,
+   "diff": 0.3
+  },
+  {
+   "i": 86,
+   "text": "Week",
+   "spokenFrame": 911.7,
+   "shownFrame": 912,
+   "diff": 0.3
+  },
+  {
+   "i": 87,
+   "text": "in",
+   "spokenFrame": 918.3,
+   "shownFrame": 918,
+   "diff": -0.3
+  },
+  {
+   "i": 88,
+   "text": "Space.",
+   "spokenFrame": 922.5,
+   "shownFrame": 923,
+   "diff": 0.5
+  }
+ ]
+}

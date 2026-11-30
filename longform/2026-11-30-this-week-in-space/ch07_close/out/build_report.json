@@ -1,0 +1,276 @@
+{
+ "built": "2026-11-30T19:27:30.498Z",
+ "shortDir": "longform/2026-11-30-this-week-in-space/ch07_close",
+ "style": "classic",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "ending": "cut",
+ "series": "JUST DISCOVERED",
+ "seriesColor": "#6FD3EE",
+ "bed": "bedB_lofi",
+ "frames": 807,
+ "seconds": 26.9,
+ "buildSeconds": 45.8,
+ "hook": null,
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 807,
+  "photoMisses": 0,
+  "sourceFrames": 0,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
+ "loop": null,
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.471,
+  "pictureHoldMaxS": 1.73,
+  "pictureHoldAtFrame": 550,
+  "pictureHoldLimitS": 6,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 2.991,
+  "reveals": [
+   {
+    "beat": "station",
+    "frame": 328,
+    "word": "never"
+   },
+   {
+    "beat": "clipper",
+    "frame": 463,
+    "word": "Thursday,"
+   }
+  ],
+  "lastWordEndS": 26.6,
+  "tailS": 0.3,
+  "beats120": 53.8,
+  "onBeatGrid": false
+ },
+ "next": [],
+ "beats": [
+  {
+   "i": 0,
+   "id": "week",
+   "type": "photo",
+   "word": 0,
+   "T0": 0,
+   "T1": 36,
+   "end": 48,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "crater",
+   "type": "photo",
+   "word": 42,
+   "T0": 36,
+   "T1": 144,
+   "end": 156,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 2,
+   "id": "star",
+   "type": "photo",
+   "word": 151,
+   "T0": 144,
+   "T1": 266,
+   "end": 278,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 3,
+   "id": "station",
+   "type": "photo",
+   "word": 272,
+   "T0": 266,
+   "T1": 361,
+   "end": 373,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 328
+  },
+  {
+   "i": 4,
+   "id": "clipper",
+   "type": "photo",
+   "word": 368,
+   "T0": 361,
+   "T1": 538,
+   "end": 550,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 463
+  },
+  {
+   "i": 5,
+   "id": "hera",
+   "type": "photo",
+   "word": 545,
+   "T0": 538,
+   "T1": 807,
+   "end": 807,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 0,
+   "f1": 31,
+   "aside": false,
+   "text": "That is the week."
+  },
+  {
+   "f0": 31,
+   "f1": 136,
+   "aside": false,
+   "text": "A crater the size of a sports stadium / on an asteroid."
+  },
+  {
+   "f0": 136,
+   "f1": 251,
+   "aside": false,
+   "text": "A star that changed, / possibly in its last hours."
+  },
+  {
+   "f0": 251,
+   "f1": 368,
+   "aside": false,
+   "text": "And a space station that keeps falling, / and never hits the ground."
+  },
+  {
+   "f0": 368,
+   "f1": 409,
+   "aside": false,
+   "text": "What is next:"
+  },
+  {
+   "f0": 409,
+   "f1": 506,
+   "aside": false,
+   "text": "Europa Clipper passes Earth on Thursday, / December 3."
+  },
+  {
+   "f0": 506,
+   "f1": 570,
+   "aside": false,
+   "text": "And in December, Hera is scheduled"
+  },
+  {
+   "f0": 570,
+   "f1": 689,
+   "aside": false,
+   "text": "to move in to around 13 kilometers / from its two asteroids."
+  },
+  {
+   "f0": 689,
+   "f1": 807,
+   "aside": false,
+   "text": "This has been This Week in Space, / on Downlink Cat."
+  }
+ ],
+ "cues": 13,
+ "cat": {
+  "opening": "zero_g",
+  "share": 0.478,
+  "framesOn": 386,
+  "windows": [
+   [
+    0,
+    136
+   ],
+   [
+    558,
+    806
+   ]
+  ],
+  "moves": [
+   "open zero_g",
+   "point",
+   "nod",
+   "exit tether",
+   "enter drop",
+   "hold telescope",
+   "use",
+   "wave"
+  ],
+  "tools": [
+   "telescope"
+  ],
+  "customTools": [],
+  "savedToLibrary": [],
+  "loopFrom": null,
+  "hits": 3,
+  "hardHits": 0,
+  "exemptHits": 3
+ },
+ "problems": [],
+ "notes": [],
+ "warnings": [],
+ "qaFrames": [
+  0,
+  18,
+  35,
+  36,
+  42,
+  48,
+  93,
+  143,
+  144,
+  151,
+  156,
+  209,
+  265,
+  266,
+  272,
+  278,
+  317,
+  328,
+  331,
+  360,
+  361,
+  368,
+  373,
+  453,
+  463,
+  466,
+  537,
+  538,
+  545,
+  550,
+  676,
+  806
+ ]
+}

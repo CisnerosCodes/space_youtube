@@ -1,0 +1,517 @@
+{
+ "maxAbsDiffFrames": 0.5,
+ "outsideTwoFrames": [],
+ "rows": [
+  {
+   "i": 0,
+   "text": "That",
+   "spokenFrame": 0,
+   "shownFrame": 0,
+   "diff": 0
+  },
+  {
+   "i": 1,
+   "text": "is",
+   "spokenFrame": 6,
+   "shownFrame": 6,
+   "diff": 0
+  },
+  {
+   "i": 2,
+   "text": "the",
+   "spokenFrame": 17.4,
+   "shownFrame": 17,
+   "diff": -0.4
+  },
+  {
+   "i": 3,
+   "text": "week.",
+   "spokenFrame": 30,
+   "shownFrame": 30,
+   "diff": 0
+  },
+  {
+   "i": 4,
+   "text": "A",
+   "spokenFrame": 58.5,
+   "shownFrame": 59,
+   "diff": 0.5
+  },
+  {
+   "i": 5,
+   "text": "crater",
+   "spokenFrame": 62.7,
+   "shownFrame": 63,
+   "diff": 0.3
+  },
+  {
+   "i": 6,
+   "text": "the",
+   "spokenFrame": 74.1,
+   "shownFrame": 74,
+   "diff": -0.1
+  },
+  {
+   "i": 7,
+   "text": "size",
+   "spokenFrame": 82.5,
+   "shownFrame": 83,
+   "diff": 0.5
+  },
+  {
+   "i": 8,
+   "text": "of",
+   "spokenFrame": 91.5,
+   "shownFrame": 92,
+   "diff": 0.5
+  },
+  {
+   "i": 9,
+   "text": "a",
+   "spokenFrame": 98.1,
+   "shownFrame": 98,
+   "diff": -0.1
+  },
+  {
+   "i": 10,
+   "text": "sports",
+   "spokenFrame": 102.3,
+   "shownFrame": 102,
+   "diff": -0.3
+  },
+  {
+   "i": 11,
+   "text": "stadium",
+   "spokenFrame": 113.1,
+   "shownFrame": 113,
+   "diff": -0.1
+  },
+  {
+   "i": 12,
+   "text": "on",
+   "spokenFrame": 125.1,
+   "shownFrame": 125,
+   "diff": -0.1
+  },
+  {
+   "i": 13,
+   "text": "an",
+   "spokenFrame": 137.1,
+   "shownFrame": 137,
+   "diff": -0.1
+  },
+  {
+   "i": 14,
+   "text": "asteroid.",
+   "spokenFrame": 147.3,
+   "shownFrame": 147,
+   "diff": -0.3
+  },
+  {
+   "i": 15,
+   "text": "A",
+   "spokenFrame": 176.1,
+   "shownFrame": 176,
+   "diff": -0.1
+  },
+  {
+   "i": 16,
+   "text": "star",
+   "spokenFrame": 194.1,
+   "shownFrame": 194,
+   "diff": -0.1
+  },
+  {
+   "i": 17,
+   "text": "that",
+   "spokenFrame": 201.9,
+   "shownFrame": 202,
+   "diff": 0.1
+  },
+  {
+   "i": 18,
+   "text": "changed",
+   "spokenFrame": 207.9,
+   "shownFrame": 208,
+   "diff": 0.1
+  },
+  {
+   "i": 19,
+   "text": "in",
+   "spokenFrame": 219.3,
+   "shownFrame": 219,
+   "diff": -0.3
+  },
+  {
+   "i": 20,
+   "text": "its",
+   "spokenFrame": 228.3,
+   "shownFrame": 228,
+   "diff": -0.3
+  },
+  {
+   "i": 21,
+   "text": "last",
+   "spokenFrame": 232.5,
+   "shownFrame": 233,
+   "diff": 0.5
+  },
+  {
+   "i": 22,
+   "text": "hours.",
+   "spokenFrame": 240.9,
+   "shownFrame": 241,
+   "diff": 0.1
+  },
+  {
+   "i": 23,
+   "text": "And",
+   "spokenFrame": 264.3,
+   "shownFrame": 264,
+   "diff": -0.3
+  },
+  {
+   "i": 24,
+   "text": "a",
+   "spokenFrame": 282.3,
+   "shownFrame": 282,
+   "diff": -0.3
+  },
+  {
+   "i": 25,
+   "text": "space",
+   "spokenFrame": 284.7,
+   "shownFrame": 285,
+   "diff": 0.3
+  },
+  {
+   "i": 26,
+   "text": "station",
+   "spokenFrame": 292.5,
+   "shownFrame": 293,
+   "diff": 0.5
+  },
+  {
+   "i": 27,
+   "text": "that",
+   "spokenFrame": 300.9,
+   "shownFrame": 301,
+   "diff": 0.1
+  },
+  {
+   "i": 28,
+   "text": "keeps",
+   "spokenFrame": 312.3,
+   "shownFrame": 312,
+   "diff": -0.3
+  },
+  {
+   "i": 29,
+   "text": "falling,",
+   "spokenFrame": 319.5,
+   "shownFrame": 320,
+   "diff": 0.5
+  },
+  {
+   "i": 30,
+   "text": "and",
+   "spokenFrame": 333.3,
+   "shownFrame": 333,
+   "diff": -0.3
+  },
+  {
+   "i": 31,
+   "text": "never",
+   "spokenFrame": 352.5,
+   "shownFrame": 353,
+   "diff": 0.5
+  },
+  {
+   "i": 32,
+   "text": "hits",
+   "spokenFrame": 375.9,
+   "shownFrame": 376,
+   "diff": 0.1
+  },
+  {
+   "i": 33,
+   "text": "the",
+   "spokenFrame": 387.9,
+   "shownFrame": 388,
+   "diff": 0.1
+  },
+  {
+   "i": 34,
+   "text": "ground.",
+   "spokenFrame": 396.3,
+   "shownFrame": 396,
+   "diff": -0.3
+  },
+  {
+   "i": 35,
+   "text": "What",
+   "spokenFrame": 424.9,
+   "shownFrame": 425,
+   "diff": 0.1
+  },
+  {
+   "i": 36,
+   "text": "is",
+   "spokenFrame": 431.5,
+   "shownFrame": 431,
+   "diff": -0.5
+  },
+  {
+   "i": 37,
+   "text": "next:",
+   "spokenFrame": 434.5,
+   "shownFrame": 434,
+   "diff": -0.5
+  },
+  {
+   "i": 38,
+   "text": "Europa",
+   "spokenFrame": 458.2,
+   "shownFrame": 458,
+   "diff": -0.2
+  },
+  {
+   "i": 39,
+   "text": "Clipper",
+   "spokenFrame": 467.2,
+   "shownFrame": 467,
+   "diff": -0.2
+  },
+  {
+   "i": 40,
+   "text": "passes",
+   "spokenFrame": 477.4,
+   "shownFrame": 477,
+   "diff": -0.4
+  },
+  {
+   "i": 41,
+   "text": "Earth",
+   "spokenFrame": 487,
+   "shownFrame": 487,
+   "diff": 0
+  },
+  {
+   "i": 42,
+   "text": "on",
+   "spokenFrame": 496,
+   "shownFrame": 496,
+   "diff": 0
+  },
+  {
+   "i": 43,
+   "text": "Thursday,",
+   "spokenFrame": 502.6,
+   "shownFrame": 503,
+   "diff": 0.4
+  },
+  {
+   "i": 44,
+   "text": "December",
+   "spokenFrame": 516.4,
+   "shownFrame": 516,
+   "diff": -0.4
+  },
+  {
+   "i": 45,
+   "text": "3.",
+   "spokenFrame": 523.6,
+   "shownFrame": 524,
+   "diff": 0.4
+  },
+  {
+   "i": 46,
+   "text": "And",
+   "spokenFrame": 541,
+   "shownFrame": 541,
+   "diff": 0
+  },
+  {
+   "i": 47,
+   "text": "in",
+   "spokenFrame": 560.2,
+   "shownFrame": 560,
+   "diff": -0.2
+  },
+  {
+   "i": 48,
+   "text": "December,",
+   "spokenFrame": 562.6,
+   "shownFrame": 563,
+   "diff": 0.4
+  },
+  {
+   "i": 49,
+   "text": "Hera",
+   "spokenFrame": 579.4,
+   "shownFrame": 579,
+   "diff": -0.4
+  },
+  {
+   "i": 50,
+   "text": "is",
+   "spokenFrame": 593.8,
+   "shownFrame": 594,
+   "diff": 0.2
+  },
+  {
+   "i": 51,
+   "text": "scheduled",
+   "spokenFrame": 599.2,
+   "shownFrame": 599,
+   "diff": -0.2
+  },
+  {
+   "i": 52,
+   "text": "to",
+   "spokenFrame": 606.4,
+   "shownFrame": 606,
+   "diff": -0.4
+  },
+  {
+   "i": 53,
+   "text": "move",
+   "spokenFrame": 613,
+   "shownFrame": 613,
+   "diff": 0
+  },
+  {
+   "i": 54,
+   "text": "in",
+   "spokenFrame": 618.4,
+   "shownFrame": 618,
+   "diff": -0.4
+  },
+  {
+   "i": 55,
+   "text": "to",
+   "spokenFrame": 622,
+   "shownFrame": 622,
+   "diff": 0
+  },
+  {
+   "i": 56,
+   "text": "around",
+   "spokenFrame": 626.2,
+   "shownFrame": 626,
+   "diff": -0.2
+  },
+  {
+   "i": 57,
+   "text": "13",
+   "spokenFrame": 632.8,
+   "shownFrame": 633,
+   "diff": 0.2
+  },
+  {
+   "i": 58,
+   "text": "kilometers",
+   "spokenFrame": 656.8,
+   "shownFrame": 657,
+   "diff": 0.2
+  },
+  {
+   "i": 59,
+   "text": "from",
+   "spokenFrame": 673,
+   "shownFrame": 673,
+   "diff": 0
+  },
+  {
+   "i": 60,
+   "text": "its",
+   "spokenFrame": 688,
+   "shownFrame": 688,
+   "diff": 0
+  },
+  {
+   "i": 61,
+   "text": "two",
+   "spokenFrame": 695.8,
+   "shownFrame": 696,
+   "diff": 0.2
+  },
+  {
+   "i": 62,
+   "text": "asteroids.",
+   "spokenFrame": 700.6,
+   "shownFrame": 701,
+   "diff": 0.4
+  },
+  {
+   "i": 63,
+   "text": "This",
+   "spokenFrame": 737.6,
+   "shownFrame": 738,
+   "diff": 0.4
+  },
+  {
+   "i": 64,
+   "text": "has",
+   "spokenFrame": 743.6,
+   "shownFrame": 744,
+   "diff": 0.4
+  },
+  {
+   "i": 65,
+   "text": "been",
+   "spokenFrame": 747.8,
+   "shownFrame": 748,
+   "diff": 0.2
+  },
+  {
+   "i": 66,
+   "text": "This",
+   "spokenFrame": 753.2,
+   "shownFrame": 753,
+   "diff": -0.2
+  },
+  {
+   "i": 67,
+   "text": "Week",
+   "spokenFrame": 768.2,
+   "shownFrame": 768,
+   "diff": -0.2
+  },
+  {
+   "i": 68,
+   "text": "in",
+   "spokenFrame": 774.8,
+   "shownFrame": 775,
+   "diff": 0.2
+  },
+  {
+   "i": 69,
+   "text": "Space,",
+   "spokenFrame": 779,
+   "shownFrame": 779,
+   "diff": 0
+  },
+  {
+   "i": 70,
+   "text": "on",
+   "spokenFrame": 785,
+   "shownFrame": 785,
+   "diff": 0
+  },
+  {
+   "i": 71,
+   "text": "Downlink",
+   "spokenFrame": 798.8,
+   "shownFrame": 799,
+   "diff": 0.2
+  },
+  {
+   "i": 72,
+   "text": "Cat.",
+   "spokenFrame": 816.8,
+   "shownFrame": 817,
+   "diff": 0.2
+  }
+ ]
+}

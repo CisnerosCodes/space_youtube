@@ -1,0 +1,100 @@
+[
+ {
+  "frame": 38,
+  "fps": 30,
+  "t": 1.267,
+  "type": "scene_move",
+  "note": "week shrinks into the dot, crater opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 52,
+  "fps": 30,
+  "t": 1.733,
+  "type": "impact",
+  "note": "crater: a ring marks the subject",
+  "sfx": "tick"
+ },
+ {
+  "frame": 146,
+  "fps": 30,
+  "t": 4.867,
+  "type": "scene_move",
+  "note": "crater irises into the dot, star opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 266,
+  "fps": 30,
+  "t": 8.867,
+  "type": "hard_cut",
+  "note": "star leaves left, station arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 328,
+  "fps": 30,
+  "t": 10.933,
+  "type": "reveal_hit",
+  "note": "station: reveal on \"never\" (punch-in zoom)"
+ },
+ {
+  "frame": 328,
+  "fps": 30,
+  "t": 10.933,
+  "type": "reveal",
+  "note": "station: swell into the reveal on \"never\""
+ },
+ {
+  "frame": 363,
+  "fps": 30,
+  "t": 12.1,
+  "type": "scene_move",
+  "note": "station irises into the dot, clipper opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 463,
+  "fps": 30,
+  "t": 15.433,
+  "type": "reveal_hit",
+  "note": "clipper: reveal on \"Thursday,\" (punch-in zoom)"
+ },
+ {
+  "frame": 463,
+  "fps": 30,
+  "t": 15.433,
+  "type": "reveal",
+  "note": "clipper: swell into the reveal on \"Thursday,\""
+ },
+ {
+  "frame": 540,
+  "fps": 30,
+  "t": 18,
+  "type": "scene_move",
+  "note": "clipper irises into the dot, hera opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 561,
+  "fps": 30,
+  "t": 18.7,
+  "type": "cat_in",
+  "note": "the cat enters (drop)"
+ },
+ {
+  "frame": 579,
+  "fps": 30,
+  "t": 19.3,
+  "type": "chip_in",
+  "note": "the cat uses his tool",
+  "sfx": "tick"
+ },
+ {
+  "frame": 603,
+  "fps": 30,
+  "t": 20.1,
+  "type": "number_slam",
+  "note": "hera: 13 KM slams in"
+ }
+]

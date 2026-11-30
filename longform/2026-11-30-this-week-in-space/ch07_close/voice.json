@@ -2,20 +2,20 @@
  "model": "google/gemini-3.8-flash-tts",
  "voice": "Puck",
  "stt_model": "openai/whisper-large-v3",
- "created": "2026-11-30T17:39:57Z",
- "seconds": 27.9,
- "text": "That is the week. A crater the size of a sports stadium on an asteroid. A star that changed in its last hours. And a space station that keeps falling, and never hits the ground. What is next: Europa Clipper passes Earth on Thursday, December 3. And in December, Hera is scheduled to move in to around 13 kilometers from its two asteroids. This has been This Week in Space, on Downlink Cat.",
+ "created": "2026-11-30T19:26:19Z",
+ "seconds": 26.77,
+ "text": "That is the week. A crater the size of a sports stadium on an asteroid. A star that changed, possibly in its last hours. And a space station that keeps falling, and never hits the ground. What is next: Europa Clipper passes Earth on Thursday, December 3. And in December, Hera is scheduled to move in to around 13 kilometers from its two asteroids. This has been This Week in Space, on Downlink Cat.",
  "direction": "You are a young, nerdy science creator in your early twenties, a little scrawny, filming a vertical video for your followers. Talk like a popular creator on TikTok or YouTube Shorts, not a narrator: conversational, a grin in your voice, genuinely hyped. Hit the hook hard, take a tiny beat before each reveal, punch the key words (stadium, hours, never, Thursday, 13), speed up through setup lines and slow down on the payoff. Energy: high. A little more cat: a playful purr on a few r sounds and a small 'mrr'-like rise on the question line. Still natural, never a meow. A warm, unhurried sign-off from the host. No rush. A small smile on the last line.",
- "usd": 0.00682,
+ "usd": 0.019128,
  "cost": {
-  "tts_usd": 0.006588,
-  "stt_usd": 0.000232,
-  "total_usd": 0.00682,
+  "tts_usd": 0.018516,
+  "stt_usd": 0.000612,
+  "total_usd": 0.019128,
   "estimated": false,
   "note": "tts cost from /generation (retried while 404); estimated at 0.000227 USD per audio second when it never answered"
  },
- "takes_tried": 1,
- "chosen_take": 1,
+ "takes_tried": 3,
+ "chosen_take": 3,
  "verified": true,
  "diff": {
   "ok": true,
@@ -23,76 +23,161 @@
    "content": 0,
    "spelling": 0,
    "minor": 0,
-   "joined": 0
+   "joined": 0,
+   "contraction": 0
   },
-  "script_tokens": 73,
-  "heard_tokens": 73,
+  "script_tokens": 74,
+  "heard_tokens": 74,
   "differences": [],
   "joined": []
  },
- "gaps": [
-  {
-   "from": 24.17,
-   "to": 25.47,
-   "clip": "take1.gap_24.17.mp3",
-   "clip_text": "Asteroids.",
-   "inserted": null,
-   "kind": "pause"
-  }
- ],
+ "gaps": [],
  "takes": [
   {
    "take": 1,
    "file": "work/voice/take1.mp3",
-   "seconds": 29.08,
-   "generation_id": "gen-tts-1796060373-yt0fC9YSd1pQDjOCLqEK",
-   "stt_usd": 0.000232,
-   "gaps": [
-    {
-     "from": 24.17,
-     "to": 25.47,
-     "clip": "take1.gap_24.17.mp3",
-     "clip_text": "Asteroids.",
-     "inserted": null,
-     "kind": "pause"
-    }
-   ],
+   "seconds": 27.13,
+   "generation_id": "gen-tts-1796066674-moDa31mtgOZ7JNh9hs8i",
+   "stt_usd": 0.000203,
+   "gaps": [],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 1,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 1,
+     "contraction": 0
+    },
+    "script_tokens": 74,
+    "heard_tokens": 76,
+    "differences": [
+     {
+      "script": "",
+      "heard": "What is next?",
+      "script_index": null,
+      "heard_index": [
+       63
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": [
+     {
+      "script": "in to",
+      "heard": "into",
+      "script_index": [
+       55
+      ],
+      "heard_index": [
+       55
+      ],
+      "kind": "joined"
+     }
+    ]
+   },
+   "tts_usd": 0.006157,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 2,
+   "file": "work/voice/take2.mp3",
+   "seconds": 27.16,
+   "generation_id": "gen-tts-1796066688-sF96SJdlVsb4tVGVTMZx",
+   "stt_usd": 0.000204,
+   "gaps": [],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 2,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 1,
+     "contraction": 0
+    },
+    "script_tokens": 74,
+    "heard_tokens": 72,
+    "differences": [
+     {
+      "script": "Europa Clipper",
+      "heard": "EuropaCleber",
+      "script_index": [
+       39
+      ],
+      "heard_index": [
+       39
+      ],
+      "kind": "content"
+     },
+     {
+      "script": "Cat.",
+      "heard": "Cap.",
+      "script_index": [
+       73
+      ],
+      "heard_index": [
+       71
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": [
+     {
+      "script": "in to",
+      "heard": "into",
+      "script_index": [
+       55
+      ],
+      "heard_index": [
+       54
+      ],
+      "kind": "joined"
+     }
+    ]
+   },
+   "tts_usd": 0.006157,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 3,
+   "file": "work/voice/take3.mp3",
+   "seconds": 27.36,
+   "generation_id": "gen-tts-1796066721-Zcit2vo1jbvVfCO018H1",
+   "stt_usd": 0.000205,
+   "gaps": [],
    "diff": {
     "ok": true,
     "counts": {
      "content": 0,
      "spelling": 0,
      "minor": 0,
-     "joined": 0
+     "joined": 0,
+     "contraction": 0
     },
-    "script_tokens": 73,
-    "heard_tokens": 73,
+    "script_tokens": 74,
+    "heard_tokens": 74,
     "differences": [],
     "joined": []
    },
-   "tts_usd": 0.006588,
+   "tts_usd": 0.006202,
    "tts_usd_estimated": false
   }
  ],
- "elapsed_s": 24.0,
+ "elapsed_s": 105.3,
  "tightened": {
-  "seconds_before": 29.08,
-  "seconds_after": 27.9,
-  "removed_s": 1.16,
+  "seconds_before": 27.36,
+  "seconds_after": 26.77,
+  "removed_s": 0.58,
   "max_pause": 0.5,
   "keep": 0.35,
   "cuts": [
    [
-    14.097,
-    14.454
+    12.283,
+    12.748
    ],
    [
-    24.616,
-    25.142
-   ],
-   [
-    28.805,
-    29.08
+    27.241,
+    27.36
    ]
   ]
  }

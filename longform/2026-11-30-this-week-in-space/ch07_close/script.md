@@ -1,6 +1,6 @@
 # THIS WEEK IN SPACE: close
 
-> That is the week. A crater the size of a sports stadium on an asteroid. A star that changed in its last hours. And a space station that keeps falling, and never hits the ground.
+> That is the week. A crater the size of a sports stadium on an asteroid. A star that changed, possibly in its last hours. And a space station that keeps falling, and never hits the ground.
 > What is next: Europa Clipper passes Earth on Thursday, December 3. And in December, Hera is scheduled to move in to around 13 kilometers from its two asteroids.
 > This has been This Week in Space, on Downlink Cat.
 
