@@ -126,5 +126,205 @@
   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
   "match": true,
   "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "dimorphos_2022 and boulders_2022: DART's DRACO image of the whole of Dimorphos, taken 11 seconds before impact.",
+  "quote": "Asteroid moonlet Dimorphos as seen by the DART spacecraft 11 seconds before impact.",
+  "url": "https://www.nasa.gov/solar-system/darts-final-images-prior-to-impact/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "impact_2s: DRACO's last complete image of Dimorphos (boulders on its surface).",
+  "quote": "The last complete image of asteroid moonlet Dimorphos, taken by the DRACO imager on NASA’s DART mission",
+  "url": "https://www.nasa.gov/solar-system/darts-final-images-prior-to-impact/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "pair_2022: Didymos (bottom left) and Dimorphos, seen by DRACO before the impact.",
+  "quote": "Asteroid Didymos (bottom left) and its moonlet, Dimorphos, about 2.5 minutes before the impact of NASA’s DART spacecraft.",
+  "url": "https://www.nasa.gov/solar-system/darts-final-images-prior-to-impact/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "last_frame: DART's final image of Dimorphos.",
+  "quote": "DART’s final look at the asteroid moonlet Dimorphos before impact.",
+  "url": "https://www.nasa.gov/solar-system/darts-final-images-prior-to-impact/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "last_frame: the impact came while the image was being sent, so the picture is partial (the label \"cut off by the impact\").",
+  "quote": "DART’s impact occurred during transmission of the image to Earth, resulting in a partial picture.",
+  "url": "https://www.nasa.gov/solar-system/darts-final-images-prior-to-impact/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of the four DRACO images.",
+  "quote": "Credits: NASA/Johns Hopkins APL",
+  "url": "https://www.nasa.gov/solar-system/darts-final-images-prior-to-impact/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "dart_art: an illustration of the DART spacecraft before impact at the Didymos system (shown with the label ARTIST'S CONCEPT).",
+  "quote": "This illustration depicts NASA's Double Asteroid Redirection Test (DART) spacecraft prior to impact at the Didymos binary asteroid system.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=PIA25329",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of dart_art (the record's secondary creator).",
+  "quote": "NASA/Johns Hopkins APL/Steve Gribben",
+  "url": "https://images-api.nasa.gov/search?nasa_id=PIA25329",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "pair_hera, pair_hera_far and dimorphos_hera: Hera's Asteroid Framing Camera image of Dimorphos in orbit around Didymos, with the DART crater visible.",
+  "quote": "This Hera Asteroid Framing Camera image shows Dimorphos in orbit around Didymos, with the crater caused by the 2022 DART impact clearly visible.",
+  "url": "https://www.esa.int/media/didymos-and-dimorphos-with-dart-impact-site-visible",
+  "match": true,
+  "page_file": "source4.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The same image: one side of Dimorphos is flattened by a crater as wide as the impacted face (the labels \"the flattened face\" and \"the crater spans the entire width\").",
+  "quote": "The impact appears to have flattened one side of Dimorphos, leaving a crater that seems as wide as the impacted face of the asteroid",
+  "url": "https://www.esa.int/media/didymos-and-dimorphos-with-dart-impact-site-visible",
+  "match": true,
+  "page_file": "source4.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of the Asteroid Framing Camera image.",
+  "quote": "Credits ESA",
+  "url": "https://www.esa.int/media/didymos-and-dimorphos-with-dart-impact-site-visible",
+  "match": true,
+  "page_file": "source4.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "tumble_strip: frames of Hera's animation of Dimorphos orbiting Didymos, in which Dimorphos is seen tumbling.",
+  "quote": "Note the tumbling of Dimorphos, made obvious by its large impact crater",
+  "url": "https://www.esa.int/media/dimorphos-orbiting-didymos-seen-from-the-south",
+  "match": true,
+  "page_file": "source5.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of the animation.",
+  "quote": "Credits ESA",
+  "url": "https://www.esa.int/media/dimorphos-orbiting-didymos-seen-from-the-south",
+  "match": true,
+  "page_file": "source5.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "boulder_trails: the dot trails in the long exposure are boulders in motion around the two asteroids.",
+  "quote": "The dot trails correspond to hundreds of boulders of differing sizes in motion around the Didymos-Dimorphos system.",
+  "url": "https://www.esa.int/media/long-exposure-hyperscout-h-image-reveals-boulders",
+  "match": true,
+  "page_file": "source6.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "boulder_trails: the two asteroids were subtracted from the image (the label \"the two asteroids, subtracted\").",
+  "quote": "The two asteroids have been subtracted from the image for improved visualisation of the boulders.",
+  "url": "https://www.esa.int/media/long-exposure-hyperscout-h-image-reveals-boulders",
+  "match": true,
+  "page_file": "source6.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of the long exposure.",
+  "quote": "Credits ESA",
+  "url": "https://www.esa.int/media/long-exposure-hyperscout-h-image-reveals-boulders",
+  "match": true,
+  "page_file": "source6.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "hera_art: Hera approaching Dimorphos (an artist's impression, shown with the label ARTIST'S CONCEPT).",
+  "quote": "ESA's Hera mission for planetary defence seen approaching the boulder-strewn Dimorphos asteroid.",
+  "url": "https://www.esa.int/media/hera-approaches-dimorphos",
+  "match": true,
+  "page_file": "source7.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit and licence of hera_art.",
+  "quote": "Credits ESA-Science Office Licence CC BY-SA 3.0 IGO or ESA Standard Licence",
+  "url": "https://www.esa.int/media/hera-approaches-dimorphos",
+  "match": true,
+  "page_file": "source7.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "hera_ground: the Hera spacecraft during ground testing (the label \"Hera, in ground testing\").",
+  "quote": "ESA's Hera asteroid mission during ground testing at the ESTEC Test Centre in the Netherlands in 2024.",
+  "url": "https://www.esa.int/media/hera-spacecraft-during-ground-testing",
+  "match": true,
+  "page_file": "source8.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit and licence of hera_ground.",
+  "quote": "Credits Max Alexander/ESA Licence ESA Standard Licence",
+  "url": "https://www.esa.int/media/hera-spacecraft-during-ground-testing",
+  "match": true,
+  "page_file": "source8.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "cubesats_art: Hera with its two CubeSats (an artist's impression, shown with the label ARTIST'S CONCEPT).",
+  "quote": "ESA's Hera mission to the Didymos binary asteroid system will carry two CubeSats named Juventas and Milani.",
+  "url": "https://www.esa.int/media/hera-networking-with-cubesats",
+  "match": true,
+  "page_file": "source9.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit and licence of cubesats_art.",
+  "quote": "Credits ESA - ScienceOffice.org Licence ESA Standard Licence",
+  "url": "https://www.esa.int/media/hera-networking-with-cubesats",
+  "match": true,
+  "page_file": "source9.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "radar_art: the Juventas CubeSat and its radar (an illustration, shown with the label ARTIST'S CONCEPT; the mark \"Juventas: low-frequency radar\" takes \"low-frequency radar\" from line 9).",
+  "quote": "The shoebox-sized Juventas CubeSat carries the smallest radar instrument ever flown in space",
+  "url": "https://www.esa.int/media/hera-s-juventas-cubesat-performing-radar-probe-inside-the-dimorphos-asteroid",
+  "match": true,
+  "page_file": "source10.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of radar_art.",
+  "quote": "Credits ESA",
+  "url": "https://www.esa.int/media/hera-s-juventas-cubesat-performing-radar-probe-inside-the-dimorphos-asteroid",
+  "match": true,
+  "page_file": "source10.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Terms of use for ESA images: informational and educational use is allowed with the credit.",
+  "quote": "Images and videos available on the ESA Website can be used, reproduced, broadcasted and publicly performed for educational, editorial or informational purposes",
+  "url": "https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos",
+  "match": true,
+  "page_file": "source11.txt"
  }
 ]

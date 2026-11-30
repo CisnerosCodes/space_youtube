@@ -78,5 +78,141 @@
   "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
   "match": true,
   "page_file": "source4.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Opening photo: Progress 97 approaching the station on Nov. 26, 2026 (iss075e0279522). Credit NASA.",
+  "quote": "iss075e0279522 (Nov. 26, 2026) --- The Progress 97 cargo spacecraft from Roscosmos, carrying about three tons of food, fuel, and supplies for the Expedition 75 crew, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria's Saoura Valley. Credit: NASA",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss075e0279522",
+  "match": true,
+  "page_file": "source5.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Docking frame: Progress 97 docking to the Rassvet module (the blog post's own image). Credit NASA+.",
+  "quote": "The Progress 97 cargo spacecraft docks to the International Space Station’s Rassvet module shortly before an orbital sunset above Eastern Europe.",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The docking frame's credit line on the page is NASA+.",
+  "quote": "NASA+",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Photo: Progress 97 docked to the Rassvet module, Nov. 27, 2026 (iss075e0279527). Credit NASA.",
+  "quote": "iss075e0279527 (Nov. 27, 2026) --- The Progress 97 cargo spacecraft from Roscosmos is docked to the International Space Station's Rassvet module following its launch from the Baikonur Cosmodrome in Kazakhstan on Nov. 24, 2026. Progress 97 resupplied the  Expedition 75 crew with about three tons of food, fuel, and supplies. Credit: NASA",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss075e0279527",
+  "match": true,
+  "page_file": "source6.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Photo: Progress 97 docked to the Rassvet module, seen from the side, Nov. 27, 2026 (iss075e0279444). Credit NASA.",
+  "quote": "iss075e0279444 (Nov. 27, 2026) --- The Progress 97 cargo spacecraft from Roscosmos is docked to the International Space Station's Rassvet module following its launch from the Baikonur Cosmodrome in Kazakhstan on Nov. 24, 2026.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss075e0279444",
+  "match": true,
+  "page_file": "source7.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The same photo also shows a Soyuz, and its credit is NASA.",
+  "quote": "At lower right, the Soyuz MS-29 crew spacecraft is docked to the Prichal module. Credit: NASA",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss075e0279444",
+  "match": true,
+  "page_file": "source7.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "NASA graphic: the launch site, Space Launch Complex 40 in Florida (from the mission overview). Credit NASA.",
+  "quote": "NASA’s Northrop Grumman Commercial Resupply Mission 25 will launch from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida.",
+  "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+  "match": true,
+  "page_file": "source8.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The mission overview credits its graphics to NASA; the graphics are titled Commercial Resupply Services 25.",
+  "quote": "NASA’s Northrop Grumman Commercial Resupply Services 25 mission will launch on a SpaceX Falcon 9 rocket to deliver research and supplies to the International Space Station. Credit: NASA",
+  "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+  "match": true,
+  "page_file": "source8.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Photo of an earlier flight: a Cygnus XL in the grips of Canadarm2 after its capture on April 13, 2026 (iss074e0458279). Shown with an on-screen label that gives that date. Credit NASA.",
+  "quote": "iss074e0458279 (April 13, 2026) --- Northrop Grumman's Cygnus XL cargo spacecraft, carrying over 11,000 pounds of new science experiments, lab hardware, and crew supplies, is pictured in the grips of the Canadarm2 robotic arm following its capture at the International Space Station. Credit: NASA",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss074e0458279",
+  "match": true,
+  "page_file": "source9.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "NASA graphic: Jessica Watkins and Luke Delaney, the Expedition 75 astronauts on duty for the Cygnus arrival (from the mission overview). Credit NASA.",
+  "quote": "NASA astronauts Jessica Watkins and Luke Delaney will be on duty during the Cygnus spacecraft’s approach and rendezvous. Watkins will be at the controls of the Canadarm2 robotic arm, ready to capture Cygnus as Delaney monitors the spacecraft’s arrival.",
+  "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+  "match": true,
+  "page_file": "source8.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Photo: Delaney and Watkins practicing Canadarm2 maneuvers at the robotics workstation on Nov. 2, 2026, an earlier session than Monday's (iss075e0254172). Shown with an on-screen label that gives that date. Credit NASA/Anil Menon.",
+  "quote": "iss075e0254172 (Nov. 2, 2026) --- Expedition 75 flight engineers Luke Delaney and Jessica Watkins, both NASA astronauts, review and practice Canadarm2 robotic arm maneuvers at the robotics workstation inside the International Space Station's Destiny laboratory module.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss075e0254172",
+  "match": true,
+  "page_file": "source10.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The same photo's credit in the library record.",
+  "quote": "Credit: NASA/Anil Menon",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss075e0254172",
+  "match": true,
+  "page_file": "source10.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The blog post of Nov. 30 uses the same photo with the same credit.",
+  "quote": "NASA astronauts Luke Delaney and Jessica Watkins review and practice Canadarm2 robotic arm maneuvers at the robotics workstation inside the International Space Station’s Destiny laboratory module.",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Photo of an earlier flight: a Cygnus XL at its capture point as Canadarm2 prepares to grapple it, April 13, 2026 (iss074e0458241). Shown with an on-screen label that gives that date. Credit NASA/Jessica Meir.",
+  "quote": "iss074e0458241 (April 13, 2026) --- Northrop Grumman's Cygnus XL cargo spacecraft rests at its capture point, 12 meters from the International Space Station, as the Canadarm2 robotic arm prepares to grapple the resupply ship.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss074e0458241",
+  "match": true,
+  "page_file": "source11.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The same photo's credit in the library record.",
+  "quote": "Credit: NASA/Jessica Meir",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss074e0458241",
+  "match": true,
+  "page_file": "source11.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Station photo: the space station seen from Crew Dragon Endeavour, Nov. 8, 2021 (iss066e081311). Credit NASA.",
+  "quote": "The International Space Station is pictured from the SpaceX Crew Dragon Endeavour during a flyaround of the orbiting lab",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss066e081311",
+  "match": true,
+  "page_file": "source12.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Closing station photo from the same flyaround (iss066e079547). Credit NASA.",
+  "quote": "The International Space Station is pictured from the SpaceX Crew Dragon Endeavour during a flyaround of the orbiting lab",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss066e079547",
+  "match": true,
+  "page_file": "source13.txt"
  }
 ]

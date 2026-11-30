@@ -1,0 +1,1185 @@
+{
+ "version": 1,
+ "style": "classic",
+ "format": "long",
+ "ending": "cut",
+ "series": "JUST DISCOVERED",
+ "title": "DART's Crater on Dimorphos",
+ "bed": "bedD_tense",
+ "facts": "factcheck.md",
+ "hook": {
+  "type": "question",
+  "text": "What did DART do to this asteroid?",
+  "lines": [
+   "WHAT DID DART DO",
+   "TO THIS *ASTEROID?*"
+  ]
+ },
+ "stress": [
+  "purpose.",
+  "33",
+  "three",
+  "stadium.",
+  "151",
+  "tumbling",
+  "hundreds",
+  "13.",
+  "radar,"
+ ],
+ "assets": {
+  "dimorphos_2022": {
+   "file": "img/dimorphos_2022.jpg",
+   "credit": "NASA/Johns Hopkins APL",
+   "focus": [
+    0.586,
+    0.111,
+    0.327,
+    0.63
+   ],
+   "note": "DART's DRACO image of the whole of Dimorphos, 11 seconds before impact (nasa.gov, DART's Final Images Prior to Impact). The square frame sits on a black 16:9 canvas, its edges feathered to black."
+  },
+  "impact_2s": {
+   "file": "img/impact_2s.jpg",
+   "credit": "NASA/Johns Hopkins APL",
+   "focus": [
+    0.3,
+    0.3,
+    0.4,
+    0.4
+   ],
+   "note": "DRACO's last complete image, 2 seconds before impact: boulders on Dimorphos. The original frame, full bleed."
+  },
+  "dart_art": {
+   "file": "img/dart_art.jpg",
+   "credit": "NASA/Johns Hopkins APL/Steve Gribben",
+   "focus": [
+    0.5,
+    0.3,
+    0.24,
+    0.5
+   ],
+   "note": "PIA25329, an illustration of DART before impact at the Didymos system. Always shown with the ARTIST'S CONCEPT label."
+  },
+  "pair_2022": {
+   "file": "img/pair_2022.jpg",
+   "credit": "NASA/Johns Hopkins APL",
+   "focus": [
+    0.552,
+    0.13,
+    0.36,
+    0.59
+   ],
+   "note": "DRACO: Didymos (lower left of the pair) and Dimorphos (upper right), about 2.5 minutes before impact. A crop of the frame on a black canvas, in the right half."
+  },
+  "last_frame": {
+   "file": "img/last_frame.jpg",
+   "credit": "NASA/Johns Hopkins APL",
+   "focus": [
+    0.5885,
+    0.1204,
+    0.3333,
+    0.5926
+   ],
+   "note": "DART's final image: the impact came while it was being sent, so only the top strip arrived (the rest of the frame is red in NASA's file). Shown as a square panel on black."
+  },
+  "hera_art": {
+   "file": "img/hera_art.jpg",
+   "credit": "ESA-Science Office",
+   "focus": [
+    0.72,
+    0.13,
+    0.11,
+    0.3
+   ],
+   "note": "ESA image 273425, 'Hera approaches Dimorphos' (an artist's impression). Licence: CC BY-SA 3.0 IGO or ESA Standard Licence. Always shown with the ARTIST'S CONCEPT label."
+  },
+  "hera_ground": {
+   "file": "img/hera_ground.jpg",
+   "credit": "Max Alexander/ESA",
+   "focus": [
+    0.3,
+    0.06,
+    0.55,
+    0.8
+   ],
+   "note": "ESA image 394605: Hera during ground testing at the ESTEC Test Centre, with a technician beside it. Licence: ESA Standard Licence."
+  },
+  "pair_hera": {
+   "file": "img/pair_hera.jpg",
+   "credit": "ESA",
+   "focus": [
+    0.599,
+    0.113,
+    0.315,
+    0.6
+   ],
+   "note": "ESA image 402769: Hera's Asteroid Framing Camera view of Didymos and Dimorphos with the DART impact site (7 November). A crop on a black canvas, in the right half."
+  },
+  "pair_hera_far": {
+   "file": "img/pair_hera_far.jpg",
+   "credit": "ESA",
+   "focus": [
+    0.406,
+    0.227,
+    0.188,
+    0.38
+   ],
+   "note": "The same ESA image 402769, smaller and centred on a black canvas (the last picture of the chapter)."
+  },
+  "dimorphos_hera": {
+   "file": "img/dimorphos_hera.jpg",
+   "credit": "ESA",
+   "focus": [
+    0.62,
+    0.235,
+    0.265,
+    0.37
+   ],
+   "note": "Dimorphos alone, cropped from ESA image 402769 and enlarged 8 times (Lanczos); the frame's scale is 2.7 m per pixel, so it is soft."
+  },
+  "boulders_2022": {
+   "file": "img/boulders_2022.jpg",
+   "credit": "NASA/Johns Hopkins APL",
+   "focus": [
+    0.3,
+    0.32,
+    0.4,
+    0.36
+   ],
+   "note": "The same DRACO frame as dimorphos_2022 (11 seconds before impact), full bleed: the boulder fields."
+  },
+  "tumble_strip": {
+   "file": "img/tumble_strip.jpg",
+   "credit": "ESA",
+   "focus": [
+    0.0156,
+    0.296,
+    0.4813,
+    0.278
+   ],
+   "note": "Six frames of ESA animation 402772 ('Dimorphos orbiting Didymos, seen from the south'), each cropped around Dimorphos and enlarged, in time order from left to right."
+  },
+  "boulder_trails": {
+   "file": "img/boulder_trails.jpg",
+   "credit": "ESA",
+   "focus": [
+    0.48,
+    0.33,
+    0.22,
+    0.3
+   ],
+   "note": "ESA image 402773: a composite of 11 long exposures by Hyperscout H. The dot trails are boulders in motion; the two asteroids were subtracted from the image (the dark shapes)."
+  },
+  "cubesats_art": {
+   "file": "img/cubesats_art.jpg",
+   "credit": "ESA - ScienceOffice.org",
+   "focus": [
+    0.37,
+    0.22,
+    0.26,
+    0.5
+   ],
+   "note": "ESA image 177314, 'Hera networking with CubeSats' (an artist's impression). Licence: ESA Standard Licence. Always shown with the ARTIST'S CONCEPT label."
+  },
+  "radar_art": {
+   "file": "img/radar_art.jpg",
+   "credit": "ESA",
+   "focus": [
+    0.4,
+    0.36,
+    0.2,
+    0.3
+   ],
+   "note": "ESA image 402326: the Juventas CubeSat sounding Dimorphos with radar (an illustration). Always shown with the ARTIST'S CONCEPT label."
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "start": "In#1",
+   "shot": {
+    "type": "hook",
+    "image": "dimorphos_2022",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.06,
+    "drift": "left",
+    "camera": [
+     {
+      "at": "straight",
+      "focus": [
+       0.6,
+       0.15,
+       0.3,
+       0.55
+      ],
+      "frame": "right",
+      "y": "center",
+      "fill": 0.48,
+      "frames": 64
+     }
+    ]
+   }
+  },
+  {
+   "id": "impact",
+   "start": "On#1",
+   "hit": true,
+   "transition": {
+    "type": "cut"
+   },
+   "shot": {
+    "type": "photo",
+    "image": "impact_2s",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.02,
+    "push": 0.07,
+    "drift": "down",
+    "punch": [
+     "purpose."
+    ]
+   }
+  },
+  {
+   "id": "test",
+   "start": "can#1",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "dart_art",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.05,
+    "headline": [
+     "ARTIST'S CONCEPT"
+    ],
+    "headline_size": 40,
+    "camera": [
+     {
+      "at": "asteroid#2",
+      "focus": [
+       0.25,
+       0.2,
+       0.5,
+       0.6
+      ],
+      "frame": "center",
+      "y": "center",
+      "fill": 0.72,
+      "frames": 50
+     }
+    ],
+    "punch": [
+     "worked."
+    ]
+   }
+  },
+  {
+   "id": "pair",
+   "start": "Dimorphos#2",
+   "transition": {
+    "type": "morph",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "pair_2022",
+    "frame": "right",
+    "y": "top",
+    "zoom": 1.08,
+    "push": 0.05,
+    "marks": [
+     {
+      "at": "Dimorphos#2+8f",
+      "point": [
+       0.8906,
+       0.1676
+      ],
+      "r": 58,
+      "label": "DIMORPHOS · 151 M",
+      "until": "Nobody-8f"
+     },
+     {
+      "at": "Didymos,",
+      "point": [
+       0.6474,
+       0.549
+      ],
+      "r": 210,
+      "label": "DIDYMOS · 730 M",
+      "until": "Nobody-8f"
+     }
+    ],
+    "number": {
+     "value": 33,
+     "style": "slam",
+     "at": "33",
+     "data": [
+      {
+       "at": "minutes.",
+       "text": "MINUTES OFF ITS ORBIT"
+      },
+      {
+       "at": "Much",
+       "text": "MINUTES OFF ITS ORBIT _·_ MUCH MORE THAN PREDICTED"
+      }
+     ]
+    },
+    "camera": [
+     {
+      "at": "telescopes",
+      "focus": [
+       0.552,
+       0.13,
+       0.36,
+       0.59
+      ],
+      "frame": "right",
+      "y": "center",
+      "zoom": 1,
+      "frames": 44
+     }
+    ]
+   }
+  },
+  {
+   "id": "unknown",
+   "start": "Nobody",
+   "transition": {
+    "type": "push",
+    "frames": 12,
+    "dir": "left"
+   },
+   "shot": {
+    "type": "photo",
+    "image": "last_frame",
+    "frame": "center",
+    "y": "center",
+    "fill": 0.36,
+    "push": 0.04,
+    "marks": [
+     {
+      "at": "see",
+      "point": [
+       0.755,
+       0.186
+      ],
+      "r": 44,
+      "label": "DART'S FINAL IMAGE: CUT OFF BY THE IMPACT",
+      "until": "Did#1-6f"
+     }
+    ],
+    "camera": [
+     {
+      "at": "Did#1-10f",
+      "focus": [
+       0.5885,
+       0.1204,
+       0.3333,
+       0.5926
+      ],
+      "frame": "right",
+      "y": "center",
+      "fill": 0.3333,
+      "frames": 22
+     }
+    ],
+    "headline": [
+     "A *CRATER?*",
+     "A NEW *SHAPE?*",
+     "OR *NO CHANGE?*"
+    ],
+    "headline_at": [
+     "crater?#1",
+     "shape?",
+     "same?"
+    ],
+    "headline_size": 100
+   }
+  },
+  {
+   "id": "sent",
+   "start": "So",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "hera_art",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.05,
+    "drift": "right",
+    "headline": [
+     "ARTIST'S CONCEPT"
+    ],
+    "headline_size": 40,
+    "camera": [
+     {
+      "at": "second",
+      "focus": [
+       0.7,
+       0.1,
+       0.16,
+       0.36
+      ],
+      "frame": "right",
+      "y": "center",
+      "fill": 0.3,
+      "frames": 54
+     }
+    ]
+   }
+  },
+  {
+   "id": "hera",
+   "start": "It#6",
+   "transition": {
+    "type": "push",
+    "frames": 12,
+    "dir": "up"
+   },
+   "shot": {
+    "type": "photo",
+    "image": "hera_ground",
+    "frame": "center",
+    "y": "top",
+    "zoom": 1,
+    "push": 0.05,
+    "headline": [
+     "HERA, IN GROUND TESTING"
+    ],
+    "headline_size": 40,
+    "camera": [
+     {
+      "at": "about#1",
+      "focus": [
+       0.03,
+       0.45,
+       0.55,
+       0.55
+      ],
+      "frame": "center",
+      "y": "center",
+      "fill": 0.75,
+      "frames": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "arrived",
+   "start": "just#1",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "reveal": "all",
+   "shot": {
+    "type": "photo",
+    "image": "pair_hera",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.05,
+    "marks": [
+     {
+      "at": "arrived.+6f",
+      "point": [
+       0.6229,
+       0.1556
+      ],
+      "r": 64,
+      "label": "DIMORPHOS, SEEN BY HERA",
+      "until": "answer,-4f"
+     }
+    ],
+    "camera": [
+     {
+      "at": "answer,",
+      "focus": [
+       0.5885,
+       0.105,
+       0.07,
+       0.1
+      ],
+      "frame": "right",
+      "y": "top",
+      "fill": 0.095,
+      "frames": 64
+     }
+    ],
+    "headline": [
+     "*ALL THREE*",
+     "AT ONCE"
+    ],
+    "headline_at": [
+     "all",
+     "at#1"
+    ]
+   }
+  },
+  {
+   "id": "crater",
+   "start": "face",
+   "transition": {
+    "type": "morph",
+    "frames": 12
+   },
+   "reveal": "stadium.",
+   "shot": {
+    "type": "photo",
+    "image": "dimorphos_hera",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.05,
+    "marks": [
+     {
+      "at": "flattened",
+      "point": [
+       0.75,
+       0.426
+      ],
+      "r": 275,
+      "label": "THE FLATTENED FACE",
+      "until": "extends"
+     },
+     {
+      "at": "extends",
+      "point": [
+       0.75,
+       0.426
+      ],
+      "r": 275,
+      "label": "THE CRATER SPANS THE ENTIRE WIDTH"
+     }
+    ],
+    "headline": [
+     "A CRATER THE SIZE OF",
+     "A *SPORTS STADIUM*"
+    ],
+    "headline_at": [
+     "size#2",
+     "stadium."
+    ]
+   }
+  },
+  {
+   "id": "size",
+   "start": "Dimorphos#3",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "count",
+    "image": "dimorphos_hera",
+    "side": "right",
+    "r": 300,
+    "fill": 0.9,
+    "number": {
+     "value": 151,
+     "style": "slam",
+     "at": "151",
+     "data": "METERS ACROSS"
+    }
+   }
+  },
+  {
+   "id": "rest",
+   "start": "rest",
+   "transition": {
+    "type": "morph",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "pair_hera",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.15,
+    "push": 0.05,
+    "drift": "left",
+    "headline": [
+     "HERA'S VIEW"
+    ],
+    "headline_size": 40,
+    "camera": [
+     {
+      "at": "major",
+      "focus": [
+       0.57,
+       0.08,
+       0.2,
+       0.3
+      ],
+      "frame": "center",
+      "y": "center",
+      "fill": 0.34,
+      "frames": 30
+     }
+    ]
+   }
+  },
+  {
+   "id": "fields",
+   "start": "boulder",
+   "transition": {
+    "type": "push",
+    "frames": 12,
+    "dir": "left"
+   },
+   "shot": {
+    "type": "photo",
+    "image": "boulders_2022",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.05,
+    "push": 0.06,
+    "drift": "right",
+    "headline": [
+     "DART'S VIEW · 2022"
+    ],
+    "headline_size": 40,
+    "camera": [
+     {
+      "at": "DART's",
+      "focus": [
+       0.3,
+       0.5,
+       0.34,
+       0.3
+      ],
+      "frame": "center",
+      "y": "center",
+      "fill": 0.44,
+      "frames": 44
+     }
+    ]
+   }
+  },
+  {
+   "id": "tumble",
+   "start": "There",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "reveal": "tumbling",
+   "shot": {
+    "type": "photo",
+    "image": "tumble_strip",
+    "frame": "center",
+    "y": "center",
+    "fill": 0.94,
+    "push": 0.04,
+    "headline": [
+     "HERA TIME-LAPSE"
+    ],
+    "headline_size": 40,
+    "camera": [
+     {
+      "at": "The#13",
+      "focus": [
+       0.503,
+       0.296,
+       0.4813,
+       0.278
+      ],
+      "frame": "center",
+      "y": "center",
+      "fill": 0.94,
+      "frames": 30
+     }
+    ]
+   }
+  },
+  {
+   "id": "boulders",
+   "start": "And#4",
+   "transition": {
+    "type": "push",
+    "frames": 12,
+    "dir": "left"
+   },
+   "shot": {
+    "type": "photo",
+    "image": "boulder_trails",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.05,
+    "marks": [
+     {
+      "at": "hundreds",
+      "point": [
+       0.27,
+       0.17
+      ],
+      "r": 84,
+      "label": "DOT TRAILS: BOULDERS IN MOTION",
+      "until": "each-4f"
+     },
+     {
+      "at": "pair",
+      "point": [
+       0.585,
+       0.47
+      ],
+      "r": 250,
+      "label": "THE TWO ASTEROIDS, SUBTRACTED",
+      "until": "The#15-6f"
+     }
+    ],
+    "camera": [
+     {
+      "at": "each",
+      "focus": [
+       0.1,
+       0.08,
+       0.4,
+       0.4
+      ],
+      "frame": "center",
+      "y": "center",
+      "fill": 0.6,
+      "frames": 34
+     },
+     {
+      "at": "size,#3",
+      "focus": [
+       0.46,
+       0.3,
+       0.26,
+       0.36
+      ],
+      "frame": "right",
+      "y": "center",
+      "fill": 0.36,
+      "frames": 30
+     },
+     {
+      "at": "The#15",
+      "focus": [
+       0.2,
+       0.2,
+       0.6,
+       0.6
+      ],
+      "frame": "center",
+      "y": "center",
+      "fill": 0.6,
+      "frames": 46
+     },
+     {
+      "at": "moves",
+      "focus": [
+       0.44,
+       0.28,
+       0.3,
+       0.4
+      ],
+      "frame": "center",
+      "y": "center",
+      "fill": 0.42,
+      "frames": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "distance",
+   "start": "Right",
+   "transition": {
+    "type": "morph",
+    "frames": 12
+   },
+   "source": "ESA",
+   "shot": {
+    "type": "gauge",
+    "title": "Hera's distance from the asteroids",
+    "range": [
+     0,
+     35
+    ],
+    "ticks": 7,
+    "side": "right",
+    "text_size": 150,
+    "markers": [
+     {
+      "label": "Right now: about",
+      "text": "25-30 KM",
+      "value": 27.5,
+      "at": "25",
+      "color": "paper"
+     },
+     {
+      "label": "In December: around",
+      "text": "13 KM",
+      "value": 13,
+      "at": "13."
+     }
+    ],
+    "camera": [
+     {
+      "at": "In#6",
+      "range": [
+       0,
+       31
+      ],
+      "frames": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "cubesats",
+   "start": "And#5",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "cubesats_art",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.05,
+    "headline": [
+     "ARTIST'S CONCEPT"
+    ],
+    "headline_size": 40,
+    "marks": [
+     {
+      "at": "two",
+      "point": [
+       0.575,
+       0.12
+      ],
+      "r": 84,
+      "label": "TWO CUBESATS · JANUARY 2027"
+     },
+     {
+      "at": "CubeSats",
+      "point": [
+       0.76,
+       0.78
+      ],
+      "r": 96
+     }
+    ]
+   }
+  },
+  {
+   "id": "radar",
+   "start": "One",
+   "transition": {
+    "type": "push",
+    "frames": 12,
+    "dir": "left"
+   },
+   "shot": {
+    "type": "photo",
+    "image": "radar_art",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.06,
+    "headline": [
+     "ARTIST'S CONCEPT"
+    ],
+    "headline_size": 40,
+    "marks": [
+     {
+      "at": "radar,",
+      "point": [
+       0.5,
+       0.5
+      ],
+      "r": 60,
+      "label": "JUVENTAS: LOW-FREQUENCY RADAR",
+      "until": "probe-4f"
+     }
+    ],
+    "camera": [
+     {
+      "at": "probe",
+      "focus": [
+       0.3,
+       0.42,
+       0.4,
+       0.5
+      ],
+      "frame": "center",
+      "y": "center",
+      "fill": 0.6,
+      "frames": 60
+     }
+    ]
+   }
+  },
+  {
+   "id": "before",
+   "start": "DART#3",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "dimorphos_2022",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.06,
+    "headline": [
+     "DART · 2022"
+    ],
+    "headline_size": 40
+   }
+  },
+  {
+   "id": "after",
+   "start": "Hera#4",
+   "transition": {
+    "type": "push",
+    "frames": 12,
+    "dir": "left"
+   },
+   "shot": {
+    "type": "photo",
+    "image": "dimorphos_hera",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.06,
+    "headline": [
+     "HERA · NOW"
+    ],
+    "headline_size": 40,
+    "camera": [
+     {
+      "at": "happened",
+      "focus": [
+       0.62,
+       0.235,
+       0.265,
+       0.37
+      ],
+      "frame": "right",
+      "y": "center",
+      "fill": 0.33,
+      "frames": 50
+     }
+    ]
+   }
+  },
+  {
+   "id": "pebble",
+   "start": "And#6",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "pair_hera_far",
+    "frame": "center",
+    "y": "center",
+    "fill": 0.6,
+    "push": 0.05,
+    "camera": [
+     {
+      "at": "asteroid#6",
+      "focus": [
+       0.3,
+       0.15,
+       0.4,
+       0.6
+      ],
+      "frame": "center",
+      "y": "center",
+      "fill": 0.4,
+      "frames": 70
+     }
+    ]
+   }
+  }
+ ],
+ "cat": {
+  "scale": 0.3,
+  "moves": [
+   {
+    "at": "circles",
+    "do": "enter",
+    "how": "drop",
+    "to": "left"
+   },
+   {
+    "at": "Didymos,",
+    "do": "point",
+    "target": "el:mark1"
+   },
+   {
+    "at": "33",
+    "do": "gasp",
+    "target": "el:number"
+   },
+   {
+    "at": "Much",
+    "do": "expr",
+    "expr": "wow"
+   },
+   {
+    "at": "But",
+    "do": "hold",
+    "tool": "telescope"
+   },
+   {
+    "at": "telescopes",
+    "do": "use",
+    "target": "el:subject",
+    "until": "orbit.#2"
+   },
+   {
+    "at": "Nobody",
+    "do": "drop"
+   },
+   {
+    "at": "see",
+    "do": "shrug"
+   },
+   {
+    "at": "Did#1",
+    "do": "what"
+   },
+   {
+    "at": "Did#2",
+    "do": "tilt"
+   },
+   {
+    "at": "Or",
+    "do": "shrug"
+   },
+   {
+    "at": "same?+8f",
+    "do": "exit",
+    "how": "zip",
+    "to": "left"
+   },
+   {
+    "at": "arrived.",
+    "do": "enter",
+    "how": "skid",
+    "to": "left"
+   },
+   {
+    "at": "answer,",
+    "do": "listen"
+   },
+   {
+    "at": "all",
+    "do": "gasp",
+    "target": "el:subject"
+   },
+   {
+    "at": "face",
+    "do": "point",
+    "target": "el:subject"
+   },
+   {
+    "at": "flattened",
+    "do": "nod"
+   },
+   {
+    "at": "stadium.",
+    "do": "bounce"
+   },
+   {
+    "at": "It#9",
+    "do": "hold",
+    "tool": "ruler"
+   },
+   {
+    "at": "extends",
+    "do": "use",
+    "target": "el:subject",
+    "until": "width."
+   },
+   {
+    "at": "Dimorphos#3",
+    "do": "drop"
+   },
+   {
+    "at": "151",
+    "do": "thumbs"
+   },
+   {
+    "at": "across.#2",
+    "do": "exit",
+    "how": "jet",
+    "to": "up"
+   },
+   {
+    "at": "hundreds",
+    "do": "enter",
+    "how": "float",
+    "to": "left"
+   },
+   {
+    "at": "boulders,",
+    "do": "point",
+    "target": "el:mark0"
+   },
+   {
+    "at": "orbiting",
+    "do": "look",
+    "target": "el:subject"
+   },
+   {
+    "at": "The#15",
+    "do": "hold",
+    "tool": "clipboard"
+   },
+   {
+    "at": "account",
+    "do": "nod"
+   },
+   {
+    "at": "Right",
+    "do": "hold",
+    "tool": "pointer"
+   },
+   {
+    "at": "25",
+    "do": "use",
+    "target": "el:marker0"
+   },
+   {
+    "at": "December",
+    "do": "listen"
+   },
+   {
+    "at": "13.",
+    "do": "use",
+    "target": "el:marker1"
+   },
+   {
+    "at": "13.+14f",
+    "do": "exit",
+    "how": "zip",
+    "to": "left"
+   }
+  ]
+ }
+}

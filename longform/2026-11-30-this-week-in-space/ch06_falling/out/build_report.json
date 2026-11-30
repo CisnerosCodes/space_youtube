@@ -1,0 +1,916 @@
+{
+ "built": "2026-11-30T18:18:36.220Z",
+ "shortDir": "longform/2026-11-30-this-week-in-space/ch06_falling",
+ "style": "classic",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "ending": "cut",
+ "series": "HOW DOES THAT WORK",
+ "seriesColor": "#F5B83D",
+ "bed": "bedA_pluck",
+ "frames": 3829,
+ "seconds": 127.633,
+ "buildSeconds": 199.3,
+ "hook": {
+  "type": "reveal",
+  "text": "The space station is falling right now",
+  "lines": [
+   "THE SPACE STATION",
+   "IS *FALLING* RIGHT NOW"
+  ]
+ },
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 2207,
+  "photoMisses": 0,
+  "sourceFrames": 1622,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
+ "loop": null,
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 1.588,
+  "pictureHoldMaxS": 3.3,
+  "pictureHoldAtFrame": 742,
+  "pictureHoldLimitS": 6,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 2.31,
+  "reveals": [
+   {
+    "beat": "newton",
+    "frame": 1732,
+    "word": "never"
+   },
+   {
+    "beat": "together",
+    "frame": 2962,
+    "word": "Around"
+   },
+   {
+    "beat": "moon",
+    "frame": 3511,
+    "word": "falling"
+   }
+  ],
+  "lastWordEndS": 127.333,
+  "tailS": 0.3,
+  "beats120": 255.26666666666668,
+  "onBeatGrid": false
+ },
+ "next": [],
+ "beats": [
+  {
+   "i": 0,
+   "id": "station",
+   "type": "hook",
+   "word": 0,
+   "T0": 0,
+   "T1": 136,
+   "end": 148,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "nograv",
+   "type": "photo",
+   "word": 142,
+   "T0": 136,
+   "T1": 310,
+   "end": 322,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 2,
+   "id": "mistake",
+   "type": "photo",
+   "word": 317,
+   "T0": 310,
+   "T1": 460,
+   "end": 472,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 3,
+   "id": "altitude",
+   "type": "photo",
+   "word": 466,
+   "T0": 460,
+   "T1": 560,
+   "end": 572,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 4,
+   "id": "gravity",
+   "type": "gauge",
+   "word": 566,
+   "T0": 560,
+   "T1": 696,
+   "end": 708,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 5,
+   "id": "weight",
+   "type": "gauge",
+   "word": 702,
+   "T0": 696,
+   "T1": 886,
+   "end": 898,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 6,
+   "id": "why",
+   "type": "photo",
+   "word": 893,
+   "T0": 886,
+   "T1": 947,
+   "end": 959,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 7,
+   "id": "newton",
+   "type": "orbit",
+   "word": 953,
+   "T0": 947,
+   "T1": 1798,
+   "end": 1798,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 1732
+  },
+  {
+   "i": 8,
+   "id": "orbit",
+   "type": "photo",
+   "word": 1798,
+   "T0": 1798,
+   "T1": 1881,
+   "end": 1893,
+   "transition": {
+    "type": "cut",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 9,
+   "id": "speed",
+   "type": "orbit",
+   "word": 1887,
+   "T0": 1881,
+   "T1": 2129,
+   "end": 2141,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 10,
+   "id": "sunrise",
+   "type": "photo",
+   "word": 2136,
+   "T0": 2129,
+   "T1": 2264,
+   "end": 2274,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 11,
+   "id": "float2",
+   "type": "photo",
+   "word": 2269,
+   "T0": 2264,
+   "T1": 2320,
+   "end": 2332,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 10,
+    "N": 10
+   },
+   "reveal": null
+  },
+  {
+   "i": 12,
+   "id": "hammer",
+   "type": "photo",
+   "word": 2327,
+   "T0": 2320,
+   "T1": 2495,
+   "end": 2507,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 13,
+   "id": "ride",
+   "type": "gauge",
+   "word": 2501,
+   "T0": 2495,
+   "T1": 2683,
+   "end": 2695,
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 14,
+   "id": "bubble",
+   "type": "photo",
+   "word": 2690,
+   "T0": 2683,
+   "T1": 2795,
+   "end": 2807,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 15,
+   "id": "together",
+   "type": "orbit",
+   "word": 2801,
+   "T0": 2795,
+   "T1": 2989,
+   "end": 3001,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 2962
+  },
+  {
+   "i": 16,
+   "id": "facility",
+   "type": "photo",
+   "word": 2995,
+   "T0": 2989,
+   "T1": 3082,
+   "end": 3094,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 17,
+   "id": "shaft",
+   "type": "count",
+   "word": 3089,
+   "T0": 3082,
+   "T1": 3185,
+   "end": 3195,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 18,
+   "id": "plunge",
+   "type": "photo",
+   "word": 3190,
+   "T0": 3185,
+   "T1": 3299,
+   "end": 3311,
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 10,
+    "N": 10
+   },
+   "reveal": null
+  },
+  {
+   "i": 19,
+   "id": "neverends",
+   "type": "photo",
+   "word": 3306,
+   "T0": 3299,
+   "T1": 3377,
+   "end": 3377,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 20,
+   "id": "moon",
+   "type": "photo",
+   "word": 3377,
+   "T0": 3377,
+   "T1": 3550,
+   "end": 3562,
+   "transition": {
+    "type": "cut",
+    "N": 0
+   },
+   "reveal": 3511
+  },
+  {
+   "i": 21,
+   "id": "parked",
+   "type": "photo",
+   "word": 3556,
+   "T0": 3550,
+   "T1": 3680,
+   "end": 3694,
+   "transition": {
+    "type": "push",
+    "dir": "right",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 22,
+   "id": "lands",
+   "type": "photo",
+   "word": 3688,
+   "T0": 3680,
+   "T1": 3829,
+   "end": 3829,
+   "transition": {
+    "type": "iris",
+    "frames": 14,
+    "N": 14
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 0,
+   "f1": 46,
+   "aside": false,
+   "text": "The space station is falling."
+  },
+  {
+   "f0": 46,
+   "f1": 81,
+   "aside": false,
+   "text": "Right now."
+  },
+  {
+   "f0": 81,
+   "f1": 142,
+   "aside": false,
+   "text": "And so is everyone on it."
+  },
+  {
+   "f0": 142,
+   "f1": 259,
+   "aside": false,
+   "text": "That sounds wrong, because everybody / knows there is no gravity in space."
+  },
+  {
+   "f0": 259,
+   "f1": 317,
+   "aside": false,
+   "text": "Except there is."
+  },
+  {
+   "f0": 317,
+   "f1": 462,
+   "aside": false,
+   "text": "Many people think gravity does not exist up / there, and NASA calls that a mistake."
+  },
+  {
+   "f0": 462,
+   "f1": 566,
+   "aside": false,
+   "text": "The station orbits at an altitude between / 200 and 250 miles."
+  },
+  {
+   "f0": 566,
+   "f1": 595,
+   "aside": false,
+   "text": "At that altitude,"
+  },
+  {
+   "f0": 595,
+   "f1": 702,
+   "aside": false,
+   "text": "Earth's gravity is about 90 percent of what / it is on the surface."
+  },
+  {
+   "f0": 702,
+   "f1": 780,
+   "aside": false,
+   "text": "If you weighed 100 pounds on the ground, / and you could climb a ladder"
+  },
+  {
+   "f0": 780,
+   "f1": 893,
+   "aside": false,
+   "text": "all the way up to the station, / you would weigh 90 pounds at the top."
+  },
+  {
+   "f0": 893,
+   "f1": 953,
+   "aside": false,
+   "text": "So why do astronauts float?"
+  },
+  {
+   "f0": 953,
+   "f1": 1001,
+   "aside": false,
+   "text": "Start with something simpler."
+  },
+  {
+   "f0": 1001,
+   "f1": 1057,
+   "aside": false,
+   "text": "Drop an apple, and it falls."
+  },
+  {
+   "f0": 1057,
+   "f1": 1102,
+   "aside": false,
+   "text": "Throw it, and it still falls."
+  },
+  {
+   "f0": 1102,
+   "f1": 1152,
+   "aside": false,
+   "text": "It just lands farther away."
+  },
+  {
+   "f0": 1152,
+   "f1": 1220,
+   "aside": false,
+   "text": "Newton turned that into a / thought experiment."
+  },
+  {
+   "f0": 1220,
+   "f1": 1304,
+   "aside": false,
+   "text": "Imagine a cannon at the top / of a very tall mountain."
+  },
+  {
+   "f0": 1304,
+   "f1": 1385,
+   "aside": false,
+   "text": "Fire it, and the cannonball falls to Earth."
+  },
+  {
+   "f0": 1385,
+   "f1": 1477,
+   "aside": false,
+   "text": "The greater the speed, / the farther it travels before landing."
+  },
+  {
+   "f0": 1477,
+   "f1": 1520,
+   "aside": false,
+   "text": "Now keep going."
+  },
+  {
+   "f0": 1520,
+   "f1": 1667,
+   "aside": false,
+   "text": "There is a proper speed where the curve / of its fall matches the curve of Earth."
+  },
+  {
+   "f0": 1667,
+   "f1": 1778,
+   "aside": false,
+   "text": "The ball keeps falling toward the ground, / and it never hits it."
+  },
+  {
+   "f0": 1778,
+   "f1": 1819,
+   "aside": false,
+   "text": "That is an orbit."
+  },
+  {
+   "f0": 1819,
+   "f1": 1887,
+   "aside": false,
+   "text": "Continuous free fall, around the Earth."
+  },
+  {
+   "f0": 1887,
+   "f1": 1997,
+   "aside": false,
+   "text": "For the space station, / that speed is 17,500 miles per hour."
+  },
+  {
+   "f0": 1997,
+   "f1": 2057,
+   "aside": false,
+   "text": "Five miles every second."
+  },
+  {
+   "f0": 2057,
+   "f1": 2110,
+   "aside": false,
+   "text": "It circles the whole planet about every"
+  },
+  {
+   "f0": 2110,
+   "f1": 2269,
+   "aside": false,
+   "text": "90 minutes, so in 24 hours the crew / travels through 16 sunrises and sunsets."
+  },
+  {
+   "f0": 2269,
+   "f1": 2327,
+   "aside": false,
+   "text": "And this is why they float."
+  },
+  {
+   "f0": 2327,
+   "f1": 2419,
+   "aside": false,
+   "text": "In a vacuum, gravity makes all objects / fall at the same rate."
+  },
+  {
+   "f0": 2419,
+   "f1": 2501,
+   "aside": false,
+   "text": "A hammer and a feather, / with no air in the way, fall together."
+  },
+  {
+   "f0": 2501,
+   "f1": 2590,
+   "aside": false,
+   "text": "So picture a free-fall ride / at an amusement park."
+  },
+  {
+   "f0": 2590,
+   "f1": 2659,
+   "aside": false,
+   "text": "If you let go of something / at the start of the drop, it falls"
+  },
+  {
+   "f0": 2659,
+   "f1": 2761,
+   "aside": false,
+   "text": "right along with you, and it appears / to float in front of you."
+  },
+  {
+   "f0": 2761,
+   "f1": 2801,
+   "aside": false,
+   "text": "That is the station."
+  },
+  {
+   "f0": 2801,
+   "f1": 2925,
+   "aside": false,
+   "text": "The spacecraft, its crew, and everything / aboard are all falling together."
+  },
+  {
+   "f0": 2925,
+   "f1": 2962,
+   "aside": false,
+   "text": "Not toward the Earth."
+  },
+  {
+   "f0": 2962,
+   "f1": 2995,
+   "aside": false,
+   "text": "Around it."
+  },
+  {
+   "f0": 2995,
+   "f1": 3063,
+   "aside": false,
+   "text": "You can get the same effect / on the ground, for a moment."
+  },
+  {
+   "f0": 3063,
+   "f1": 3139,
+   "aside": false,
+   "text": "NASA has a shaft some 500 feet deep,"
+  },
+  {
+   "f0": 3139,
+   "f1": 3235,
+   "aside": false,
+   "text": "where a test package can fall / in a vacuum for just over 5 seconds."
+  },
+  {
+   "f0": 3235,
+   "f1": 3306,
+   "aside": false,
+   "text": "Five seconds of weightlessness."
+  },
+  {
+   "f0": 3306,
+   "f1": 3377,
+   "aside": false,
+   "text": "The station is the drop that never ends."
+  },
+  {
+   "f0": 3377,
+   "f1": 3399,
+   "aside": false,
+   "text": "One more thing."
+  },
+  {
+   "f0": 3399,
+   "f1": 3481,
+   "aside": false,
+   "text": "The Moon stays in orbit / for the same reason."
+  },
+  {
+   "f0": 3481,
+   "f1": 3556,
+   "aside": false,
+   "text": "The Moon is falling around the Earth too."
+  },
+  {
+   "f0": 3556,
+   "f1": 3688,
+   "aside": false,
+   "text": "So those two cargo ships were never flying / up to something parked in the sky."
+  },
+  {
+   "f0": 3688,
+   "f1": 3797,
+   "aside": false,
+   "text": "They were sent after something / that is falling,"
+  },
+  {
+   "f0": 3797,
+   "f1": 3829,
+   "aside": false,
+   "text": "and never lands."
+  }
+ ],
+ "cues": 18,
+ "cat": {
+  "opening": "stride",
+  "share": 0.402,
+  "framesOn": 1538,
+  "windows": [
+   [
+    0,
+    114
+   ],
+   [
+    569,
+    966
+   ],
+   [
+    1223,
+    1776
+   ],
+   [
+    2519,
+    2681
+   ],
+   [
+    3380,
+    3549
+   ],
+   [
+    3691,
+    3828
+   ]
+  ],
+  "moves": [
+   "open stride",
+   "point",
+   "exit zip",
+   "enter skid",
+   "hold pointer",
+   "use",
+   "gasp",
+   "skid",
+   "nod",
+   "what",
+   "enter drop",
+   "hold clicker",
+   "listen",
+   "bounce",
+   "exit jet",
+   "enter float",
+   "hold apple_float",
+   "float",
+   "hold telescope",
+   "wave"
+  ],
+  "tools": [
+   "pointer",
+   "clicker",
+   "apple_float",
+   "telescope"
+  ],
+  "customTools": [
+   "apple_float"
+  ],
+  "savedToLibrary": [],
+  "loopFrom": null,
+  "hits": 10,
+  "hardHits": 0,
+  "exemptHits": 2
+ },
+ "problems": [],
+ "notes": [
+  "cat crosses a subject mid-travel (hop, walk, skid...) on 8 frames: 706-713; look at these stills",
+  "18 cues; 44 to 66 expected for 127.6 s"
+ ],
+ "warnings": [
+  "beats[7] (id 'newton'): runs 28.2 s; give it inner moves (camera keys, marks, a count) so the picture changes at least every 1.5 s",
+  "beats[9] (id 'speed'): runs 8.3 s; give it inner moves (camera keys, marks, a count) so the picture changes at least every 1.5 s"
+ ],
+ "qaFrames": [
+  0,
+  68,
+  135,
+  136,
+  142,
+  148,
+  226,
+  309,
+  310,
+  317,
+  322,
+  389,
+  459,
+  460,
+  466,
+  472,
+  513,
+  559,
+  560,
+  566,
+  572,
+  631,
+  695,
+  696,
+  702,
+  708,
+  794,
+  885,
+  886,
+  893,
+  898,
+  920,
+  946,
+  947,
+  953,
+  959,
+  1376,
+  1732,
+  1735,
+  1797,
+  1798,
+  1840,
+  1880,
+  1881,
+  1887,
+  1893,
+  2008,
+  2128,
+  2129,
+  2136,
+  2141,
+  2200,
+  2263,
+  2264,
+  2269,
+  2274,
+  2295,
+  2319,
+  2320,
+  2327,
+  2332,
+  2411,
+  2494,
+  2495,
+  2501,
+  2507,
+  2592,
+  2682,
+  2683,
+  2690,
+  2695,
+  2743,
+  2794,
+  2795,
+  2801,
+  2807,
+  2895,
+  2962,
+  2965,
+  2988,
+  2989,
+  2995,
+  3001,
+  3039,
+  3081,
+  3082,
+  3089,
+  3094,
+  3137,
+  3184,
+  3185,
+  3190,
+  3195,
+  3245,
+  3298,
+  3299,
+  3306,
+  3311,
+  3342,
+  3376,
+  3377,
+  3464,
+  3511,
+  3514,
+  3549,
+  3550,
+  3556,
+  3562,
+  3618,
+  3679,
+  3680,
+  3688,
+  3694,
+  3759,
+  3828
+ ]
+}

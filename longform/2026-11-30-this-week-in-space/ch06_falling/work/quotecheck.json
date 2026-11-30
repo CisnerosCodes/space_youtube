@@ -158,5 +158,117 @@
   "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
   "match": true,
   "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Hook and closing photo: the International Space Station from Crew Dragon Endeavour, Nov. 8, 2021 (iss066e079547). Credit NASA.",
+  "quote": "The International Space Station is pictured from the SpaceX Crew Dragon Endeavour during a flyaround of the orbiting lab",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss066e079547",
+  "match": true,
+  "page_file": "source4.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Station photo from the same flyaround, with Earth's surface behind it (iss066e081311). Credit NASA.",
+  "quote": "The International Space Station is pictured from the SpaceX Crew Dragon Endeavour during a flyaround of the orbiting lab",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss066e081311",
+  "match": true,
+  "page_file": "source5.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Station photo from the same flyaround, above Earth's horizon (iss066e081189). Credit NASA.",
+  "quote": "The International Space Station is pictured from the SpaceX Crew Dragon Endeavour during a flyaround of the orbiting lab",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss066e081189",
+  "match": true,
+  "page_file": "source6.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The station against Earth's horizon, photographed from space shuttle Endeavour on STS-130 (s130e006575). Credit NASA.",
+  "quote": "the International Space Station is featured in this image photographed by an STS-130 crew member",
+  "url": "https://images-api.nasa.gov/search?nasa_id=s130e006575",
+  "match": true,
+  "page_file": "source7.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "An astronaut floating inside the station's Kibo laboratory (iss023e020654). Credit NASA.",
+  "quote": "enjoys her first in-space experience of weightlessness as she floats in the Kibo laboratory aboard the International Space Station",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss023e020654",
+  "match": true,
+  "page_file": "source8.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Expedition 67 crew members with fresh fruit floating around them (iss067e117728). Credit NASA.",
+  "quote": "Expedition 67 crew members pose with fresh fruit flying weightlessly in microgravity delivered recently aboard the Progress 81 (81P) cargo craft.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss067e117728",
+  "match": true,
+  "page_file": "source9.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Expedition 67 crew members with fresh fruit floating around them, second frame (iss067e117737). Credit NASA.",
+  "quote": "Expedition 67 crew members pose with fresh fruit flying weightlessly in microgravity delivered recently aboard the Progress 81 (81P) cargo craft.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss067e117737",
+  "match": true,
+  "page_file": "source10.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "A water bubble floating in front of an astronaut's face aboard the station (iss036e018295). Credit NASA.",
+  "quote": "watches a water bubble float freely between her and the camera",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss036e018295",
+  "match": true,
+  "page_file": "source11.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "An orbital sunrise photographed from the station (iss072e487315). Credit NASA.",
+  "quote": "An orbital sunrise illuminates the cloud tops in this photograph from the International Space Station",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss072e487315",
+  "match": true,
+  "page_file": "source12.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Apollo 15, on the Moon, 2 Aug. 1971: David Scott's hammer and feather demonstration, a still from the television transmission (S71-43788). Credit NASA.",
+  "quote": "S71-43788 (2 Aug. 1971) --- Astronaut David R. Scott, Apollo 15 commander, watches a geological hammer and a feather hit the lunar surface simultaneously",
+  "url": "https://images-api.nasa.gov/search?nasa_id=S71-43788",
+  "match": true,
+  "page_file": "source13.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The drop vehicle above the vacuum chamber of the Zero Gravity Research Facility at NASA Glenn (GRC-2004-C-00575). Credit NASA.",
+  "quote": "Mezzanine view of the drop vehicle and release mechanism being positioned over the vacuum chamber with a technician signaling the crane operator in the Zero Gravity Research Facility.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=GRC-2004-C-00575",
+  "match": true,
+  "page_file": "source14.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "A test package falling in the shaft of the Zero Gravity Research Facility (GRC-1966-C-03681). Credit NASA.",
+  "quote": "The experiments were enclosed in a large experiment package that was suspended inside the chamber. A vacuum was introduced to the chamber before the package was released.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=GRC-1966-C-03681",
+  "match": true,
+  "page_file": "source15.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "An experiment vehicle reaching the deceleration pit at the bottom of the Zero Gravity Research Facility (0003823). Credit NASA/Glenn Research Center.",
+  "quote": "An experiment vehicle plunges into the deceleration pit at the end of a 5.18-second drop in the Zero-Gravity Research Facility at NASA's Glenn Research Center.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=0003823",
+  "match": true,
+  "page_file": "source16.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The Moon crossing the face of Earth, seen by the EPIC camera on the DSCOVR spacecraft (2015). Credit NASA/NOAA.",
+  "quote": "This animation still image shows the far side of the moon, illuminated by the sun, as it crosses between the DISCOVR spacecraft's Earth Polychromatic Imaging Camera (EPIC) camera and telescope, and the Earth - one million miles away.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=from-a-million-miles-away-nasa-camera-shows-moon-crossing-face-of-earth_20129140980_o",
+  "match": true,
+  "page_file": "source17.txt"
  }
 ]

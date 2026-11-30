@@ -1,0 +1,138 @@
+[
+ {
+  "frame": 196,
+  "fps": 30,
+  "t": 6.533,
+  "type": "hard_cut",
+  "note": "hook leaves down, newimage arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 403,
+  "fps": 30,
+  "t": 13.433,
+  "type": "reveal_hit",
+  "note": "record: reveal on \"record.\" (punch-in zoom)"
+ },
+ {
+  "frame": 403,
+  "fps": 30,
+  "t": 13.433,
+  "type": "reveal",
+  "note": "record: swell into the reveal on \"record.\""
+ },
+ {
+  "frame": 451,
+  "fps": 30,
+  "t": 15.033,
+  "type": "cat_in",
+  "note": "the cat enters (drop)"
+ },
+ {
+  "frame": 529,
+  "fps": 30,
+  "t": 17.633,
+  "type": "impact",
+  "note": "layers: layer 1 opens (Hydrogen)",
+  "gain_db": -2
+ },
+ {
+  "frame": 564,
+  "fps": 30,
+  "t": 18.8,
+  "type": "impact",
+  "note": "layers: layer 2 opens (Helium)",
+  "gain_db": -2
+ },
+ {
+  "frame": 620,
+  "fps": 30,
+  "t": 20.667,
+  "type": "impact",
+  "note": "layers: layer 3 opens (Heavier elements)",
+  "gain_db": -2
+ },
+ {
+  "frame": 650,
+  "fps": 30,
+  "t": 21.667,
+  "type": "impact",
+  "note": "layers: layer 4 opens (Heavier again)",
+  "gain_db": -2
+ },
+ {
+  "frame": 713,
+  "fps": 30,
+  "t": 23.767,
+  "type": "impact",
+  "note": "layers: layer 5 opens (Iron core)",
+  "gain_db": 0
+ },
+ {
+  "frame": 1041,
+  "fps": 30,
+  "t": 34.7,
+  "type": "hard_cut",
+  "note": "supernova leaves left, map arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 1235,
+  "fps": 30,
+  "t": 41.167,
+  "type": "hard_cut",
+  "note": "hard cut on \"Webb\" into webb"
+ },
+ {
+  "frame": 1523,
+  "fps": 30,
+  "t": 50.767,
+  "type": "hard_cut",
+  "note": "regions leaves left, merger arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 1624,
+  "fps": 30,
+  "t": 54.133,
+  "type": "reveal_hit",
+  "note": "merger: reveal on \"shell\" (punch-in zoom)"
+ },
+ {
+  "frame": 1624,
+  "fps": 30,
+  "t": 54.133,
+  "type": "reveal",
+  "note": "merger: swell into the reveal on \"shell\""
+ },
+ {
+  "frame": 1664,
+  "fps": 30,
+  "t": 55.467,
+  "type": "impact",
+  "note": "mixed: layer 4 opens (Iron core)",
+  "gain_db": 0
+ },
+ {
+  "frame": 1699,
+  "fps": 30,
+  "t": 56.633,
+  "type": "impact",
+  "note": "mixed: layer 3 opens (Layers mixed)",
+  "gain_db": -2
+ },
+ {
+  "frame": 1991,
+  "fps": 30,
+  "t": 66.367,
+  "type": "reveal_hit",
+  "note": "hours: reveal on \"Hours.\" (punch-in zoom)"
+ },
+ {
+  "frame": 1991,
+  "fps": 30,
+  "t": 66.367,
+  "type": "reveal",
+  "note": "hours: swell into the reveal on \"Hours.\""
+ }
+]

@@ -1,0 +1,136 @@
+[
+ {
+  "frame": 516,
+  "fps": 30,
+  "t": 17.2,
+  "type": "number_slam",
+  "note": "altitude: 200–250 slams in"
+ },
+ {
+  "frame": 628,
+  "fps": 30,
+  "t": 20.933,
+  "type": "number_slam",
+  "note": "gravity: marker 2 settles (At the station: about 90%)",
+  "gain_db": -2
+ },
+ {
+  "frame": 719,
+  "fps": 30,
+  "t": 23.967,
+  "type": "number_slam",
+  "note": "weight: marker 1 settles (On the ground 100 POUNDS)",
+  "gain_db": -2
+ },
+ {
+  "frame": 845,
+  "fps": 30,
+  "t": 28.167,
+  "type": "number_slam",
+  "note": "weight: marker 2 settles (At the top of the ladder 90 POUNDS)",
+  "gain_db": -2
+ },
+ {
+  "frame": 1001,
+  "fps": 30,
+  "t": 33.367,
+  "type": "impact",
+  "note": "newton: the cannon fires (shot 1, 0.21 of orbital speed)"
+ },
+ {
+  "frame": 1732,
+  "fps": 30,
+  "t": 57.733,
+  "type": "reveal_hit",
+  "note": "newton: reveal on \"never\" (punch-in zoom)"
+ },
+ {
+  "frame": 1732,
+  "fps": 30,
+  "t": 57.733,
+  "type": "reveal",
+  "note": "newton: swell into the reveal on \"never\""
+ },
+ {
+  "frame": 1798,
+  "fps": 30,
+  "t": 59.933,
+  "type": "hard_cut",
+  "note": "hard cut on \"orbit.\" into orbit"
+ },
+ {
+  "frame": 1932,
+  "fps": 30,
+  "t": 64.4,
+  "type": "number_slam",
+  "note": "speed: 17,500 counts up",
+  "gain_db": -2
+ },
+ {
+  "frame": 2194,
+  "fps": 30,
+  "t": 73.133,
+  "type": "number_slam",
+  "note": "sunrise: 16 counts up",
+  "gain_db": -2
+ },
+ {
+  "frame": 2644,
+  "fps": 30,
+  "t": 88.133,
+  "type": "number_slam",
+  "note": "ride: marker 2 settles (The drop FREE FALL)",
+  "gain_db": -2
+ },
+ {
+  "frame": 2962,
+  "fps": 30,
+  "t": 98.733,
+  "type": "reveal_hit",
+  "note": "together: reveal on \"Around\" (punch-in zoom)"
+ },
+ {
+  "frame": 2962,
+  "fps": 30,
+  "t": 98.733,
+  "type": "reveal",
+  "note": "together: swell into the reveal on \"Around\""
+ },
+ {
+  "frame": 3106,
+  "fps": 30,
+  "t": 103.533,
+  "type": "number_slam",
+  "note": "shaft: 500 counts up",
+  "gain_db": -2
+ },
+ {
+  "frame": 3206,
+  "fps": 30,
+  "t": 106.867,
+  "type": "number_slam",
+  "note": "plunge: 5 counts up",
+  "gain_db": -2
+ },
+ {
+  "frame": 3377,
+  "fps": 30,
+  "t": 112.567,
+  "type": "hard_cut",
+  "note": "hard cut on \"One\" into moon"
+ },
+ {
+  "frame": 3511,
+  "fps": 30,
+  "t": 117.033,
+  "type": "reveal_hit",
+  "note": "moon: reveal on \"falling\" (punch-in zoom)"
+ },
+ {
+  "frame": 3511,
+  "fps": 30,
+  "t": 117.033,
+  "type": "reveal",
+  "note": "moon: swell into the reveal on \"falling\""
+ }
+]

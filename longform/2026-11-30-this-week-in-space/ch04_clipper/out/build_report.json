@@ -1,0 +1,760 @@
+{
+ "built": "2026-11-30T18:21:55.909Z",
+ "shortDir": "longform/2026-11-30-this-week-in-space/ch04_clipper",
+ "style": "classic",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "ending": "cut",
+ "series": "LAUNCH DAY",
+ "seriesColor": "#FF7A45",
+ "bed": "bedG_cinepulse",
+ "frames": 2697,
+ "seconds": 89.9,
+ "buildSeconds": 240.2,
+ "hook": {
+  "type": "reveal",
+  "text": "NASA's largest deep-space craft is coming back",
+  "lines": [
+   "NASA'S LARGEST",
+   "DEEP-SPACE CRAFT",
+   "IS COMING *BACK*"
+  ]
+ },
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 2325,
+  "photoMisses": 0,
+  "sourceFrames": 372,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
+ "loop": null,
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 2.555,
+  "pictureHoldMaxS": 3.33,
+  "pictureHoldAtFrame": 1462,
+  "pictureHoldLimitS": 6,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 2.955,
+  "reveals": [
+   {
+    "beat": "why",
+    "frame": 952,
+    "word": "speed."
+   },
+   {
+    "beat": "flyby",
+    "frame": 1352,
+    "word": "faster"
+   },
+   {
+    "beat": "jupiter",
+    "frame": 2477,
+    "word": "April"
+   }
+  ],
+  "lastWordEndS": 89.6,
+  "tailS": 0.3,
+  "beats120": 179.8,
+  "onBeatGrid": false
+ },
+ "next": [
+  {
+   "beat": "west",
+   "text": "EUROPA CLIPPER FLYBY",
+   "date": "THU 03 DEC"
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "id": "craft",
+   "type": "hook",
+   "word": 0,
+   "T0": 0,
+   "T1": 73,
+   "end": 85,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "liftoff",
+   "type": "photo",
+   "word": 80,
+   "T0": 73,
+   "T1": 140,
+   "end": 152,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 2,
+   "id": "back",
+   "type": "photo",
+   "word": 146,
+   "T0": 140,
+   "T1": 221,
+   "end": 233,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 3,
+   "id": "distance",
+   "type": "count",
+   "word": 227,
+   "T0": 221,
+   "T1": 380,
+   "end": 392,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 4,
+   "id": "west",
+   "type": "photo",
+   "word": 387,
+   "T0": 380,
+   "T1": 526,
+   "end": 538,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 5,
+   "id": "path",
+   "type": "photo",
+   "word": 532,
+   "T0": 526,
+   "T1": 610,
+   "end": 622,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 6,
+   "id": "journey",
+   "type": "count",
+   "word": 616,
+   "T0": 610,
+   "T1": 699,
+   "end": 711,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 7,
+   "id": "europa",
+   "type": "photo",
+   "word": 706,
+   "T0": 699,
+   "T1": 860,
+   "end": 872,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 8,
+   "id": "why",
+   "type": "photo",
+   "word": 866,
+   "T0": 860,
+   "T1": 963,
+   "end": 975,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 952
+  },
+  {
+   "i": 9,
+   "id": "flyby",
+   "type": "orbit",
+   "word": 969,
+   "T0": 963,
+   "T1": 1450,
+   "end": 1462,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 1352
+  },
+  {
+   "i": 10,
+   "id": "mars",
+   "type": "count",
+   "word": 1457,
+   "T0": 1450,
+   "T1": 1637,
+   "end": 1649,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 11,
+   "id": "brakes",
+   "type": "photo",
+   "word": 1644,
+   "T0": 1637,
+   "T1": 1719,
+   "end": 1731,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 12,
+   "id": "reshape",
+   "type": "photo",
+   "word": 1725,
+   "T0": 1719,
+   "T1": 1778,
+   "end": 1790,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 13,
+   "id": "gain",
+   "type": "photo",
+   "word": 1784,
+   "T0": 1778,
+   "T1": 1857,
+   "end": 1869,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 14,
+   "id": "instruments",
+   "type": "photo",
+   "word": 1864,
+   "T0": 1857,
+   "T1": 2034,
+   "end": 2046,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 15,
+   "id": "compare",
+   "type": "photo",
+   "word": 2040,
+   "T0": 2034,
+   "T1": 2099,
+   "end": 2111,
+   "transition": {
+    "type": "push",
+    "dir": "right",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 16,
+   "id": "rehearsal",
+   "type": "photo",
+   "word": 2106,
+   "T0": 2099,
+   "T1": 2161,
+   "end": 2173,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 17,
+   "id": "watch",
+   "type": "photo",
+   "word": 2167,
+   "T0": 2161,
+   "T1": 2401,
+   "end": 2413,
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 18,
+   "id": "jupiter",
+   "type": "photo",
+   "word": 2408,
+   "T0": 2401,
+   "T1": 2514,
+   "end": 2526,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 2477
+  },
+  {
+   "i": 19,
+   "id": "passing",
+   "type": "photo",
+   "word": 2520,
+   "T0": 2514,
+   "T1": 2572,
+   "end": 2584,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 20,
+   "id": "stays",
+   "type": "photo",
+   "word": 2579,
+   "T0": 2572,
+   "T1": 2697,
+   "end": 2697,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 0,
+   "f1": 67,
+   "aside": false,
+   "text": "On Thursday, December 3, the largest"
+  },
+  {
+   "f0": 67,
+   "f1": 208,
+   "aside": false,
+   "text": "spacecraft NASA has launched into deep / space comes back to Earth."
+  },
+  {
+   "f0": 208,
+   "f1": 227,
+   "aside": false,
+   "text": "Briefly."
+  },
+  {
+   "f0": 227,
+   "f1": 263,
+   "aside": false,
+   "text": "Europa Clipper will come within"
+  },
+  {
+   "f0": 263,
+   "f1": 457,
+   "aside": false,
+   "text": "about 1,950 to 2,133 miles of us, / with its closest approach west of Africa,"
+  },
+  {
+   "f0": 457,
+   "f1": 532,
+   "aside": false,
+   "text": "a little after three in the afternoon, / Eastern time."
+  },
+  {
+   "f0": 532,
+   "f1": 580,
+   "aside": false,
+   "text": "It is not stopping."
+  },
+  {
+   "f0": 580,
+   "f1": 607,
+   "aside": false,
+   "text": "It is in the middle"
+  },
+  {
+   "f0": 607,
+   "f1": 747,
+   "aside": false,
+   "text": "of a 1.8 billion-mile journey to Jupiter, / to find out whether the ocean under"
+  },
+  {
+   "f0": 747,
+   "f1": 866,
+   "aside": false,
+   "text": "the icy shell of the moon Europa has / the ingredients for life."
+  },
+  {
+   "f0": 866,
+   "f1": 948,
+   "aside": false,
+   "text": "So why swing back past Earth at all?"
+  },
+  {
+   "f0": 948,
+   "f1": 969,
+   "aside": false,
+   "text": "For speed."
+  },
+  {
+   "f0": 969,
+   "f1": 1058,
+   "aside": false,
+   "text": "A flyby like this is called / a gravity assist."
+  },
+  {
+   "f0": 1058,
+   "f1": 1131,
+   "aside": false,
+   "text": "The project scientist puts it this way:"
+  },
+  {
+   "f0": 1131,
+   "f1": 1269,
+   "aside": false,
+   "text": "the spacecraft comes down into the gravity / well of Earth, follows its curve, and shoots"
+  },
+  {
+   "f0": 1269,
+   "f1": 1399,
+   "aside": false,
+   "text": "out again, on a slightly changed trajectory, / moving faster than it was before."
+  },
+  {
+   "f0": 1399,
+   "f1": 1457,
+   "aside": false,
+   "text": "And it saves propellant."
+  },
+  {
+   "f0": 1457,
+   "f1": 1512,
+   "aside": false,
+   "text": "Clipper has done this once already."
+  },
+  {
+   "f0": 1512,
+   "f1": 1687,
+   "aside": false,
+   "text": "In March 2025 it sailed 550 miles above / the surface of Mars, and used that planet's"
+  },
+  {
+   "f0": 1687,
+   "f1": 1784,
+   "aside": false,
+   "text": "pull to pump the brakes and reshape / its orbit around the Sun."
+  },
+  {
+   "f0": 1784,
+   "f1": 1864,
+   "aside": false,
+   "text": "This time, the aim is to gain speed."
+  },
+  {
+   "f0": 1864,
+   "f1": 1915,
+   "aside": false,
+   "text": "The team is not wasting the visit."
+  },
+  {
+   "f0": 1915,
+   "f1": 2022,
+   "aside": false,
+   "text": "All nine of the spacecraft's instruments / will be turned on and collecting data,"
+  },
+  {
+   "f0": 2022,
+   "f1": 2106,
+   "aside": false,
+   "text": "and the teams will compare it with existing / data about Earth."
+  },
+  {
+   "f0": 2106,
+   "f1": 2167,
+   "aside": false,
+   "text": "It is a rehearsal for Europa."
+  },
+  {
+   "f0": 2167,
+   "f1": 2279,
+   "aside": false,
+   "text": "And if you are near the path, / in southern Europe or in Africa, NASA says"
+  },
+  {
+   "f0": 2279,
+   "f1": 2408,
+   "aside": false,
+   "text": "the spacecraft will even be observable / with a relatively large hobby telescope."
+  },
+  {
+   "f0": 2408,
+   "f1": 2477,
+   "aside": false,
+   "text": "After Thursday, the next stop is Jupiter."
+  },
+  {
+   "f0": 2477,
+   "f1": 2520,
+   "aside": false,
+   "text": "April 2030."
+  },
+  {
+   "f0": 2520,
+   "f1": 2579,
+   "aside": false,
+   "text": "Clipper is only passing through."
+  },
+  {
+   "f0": 2579,
+   "f1": 2697,
+   "aside": false,
+   "text": "Two other spacecraft this week were headed / for something that stays up there."
+  }
+ ],
+ "cues": 18,
+ "cat": {
+  "opening": "jet",
+  "share": 0.49,
+  "framesOn": 1322,
+  "windows": [
+   [
+    0,
+    93
+   ],
+   [
+    227,
+    408
+   ],
+   [
+    987,
+    1657
+   ],
+   [
+    2170,
+    2544
+   ]
+  ],
+  "moves": [
+   "open jet",
+   "point",
+   "exit zip",
+   "enter pop",
+   "gasp",
+   "exit tether",
+   "enter drop",
+   "hold pointer",
+   "listen",
+   "use",
+   "thumbs",
+   "tilt",
+   "enter skid",
+   "hold telescope",
+   "bounce",
+   "nod",
+   "exit jet"
+  ],
+  "tools": [
+   "pointer",
+   "telescope"
+  ],
+  "customTools": [],
+  "savedToLibrary": [],
+  "loopFrom": null,
+  "hits": 48,
+  "hardHits": 0,
+  "exemptHits": 48
+ },
+ "problems": [],
+ "notes": [
+  "18 cues; 31 to 46 expected for 89.9 s"
+ ],
+ "warnings": [
+  "beats[9] (id 'flyby'): runs 16.3 s; give it inner moves (camera keys, marks, a count) so the picture changes at least every 1.5 s",
+  "beats[17] (id 'watch'): runs 8.0 s; give it inner moves (camera keys, marks, a count) so the picture changes at least every 1.5 s"
+ ],
+ "qaFrames": [
+  0,
+  37,
+  72,
+  73,
+  80,
+  85,
+  110,
+  139,
+  140,
+  146,
+  152,
+  184,
+  220,
+  221,
+  227,
+  233,
+  304,
+  379,
+  380,
+  387,
+  392,
+  457,
+  525,
+  526,
+  532,
+  538,
+  571,
+  609,
+  610,
+  616,
+  622,
+  658,
+  698,
+  699,
+  706,
+  711,
+  783,
+  859,
+  860,
+  866,
+  872,
+  915,
+  952,
+  955,
+  962,
+  963,
+  969,
+  975,
+  1210,
+  1352,
+  1355,
+  1449,
+  1450,
+  1457,
+  1462,
+  1547,
+  1636,
+  1637,
+  1644,
+  1649,
+  1682,
+  1718,
+  1719,
+  1725,
+  1731,
+  1752,
+  1777,
+  1778,
+  1784,
+  1790,
+  1821,
+  1856,
+  1857,
+  1864,
+  1869,
+  1949,
+  2033,
+  2034,
+  2040,
+  2046,
+  2070,
+  2098,
+  2099,
+  2106,
+  2111,
+  2134,
+  2160,
+  2161,
+  2167,
+  2173,
+  2284,
+  2400,
+  2401,
+  2408,
+  2413,
+  2461,
+  2477,
+  2480,
+  2513,
+  2514,
+  2520,
+  2526,
+  2546,
+  2571,
+  2572,
+  2579,
+  2584,
+  2638,
+  2696
+ ]
+}

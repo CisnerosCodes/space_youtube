@@ -1,0 +1,19 @@
+frame 1176/2352 0 s
+frame 0/1176 0 s
+frame 1326/2352 39 s
+frame 150/1176 47 s
+frame 1476/2352 86 s
+frame 300/1176 104 s
+frame 1626/2352 146 s
+frame 450/1176 159 s
+frame 1776/2352 186 s
+frame 600/1176 188 s
+frame 750/1176 208 s
+frame 1926/2352 226 s
+frame 900/1176 239 s
+frame 2076/2352 273 s
+frame 1050/1176 299 s
+frame 2226/2352 324 s
+wrote longform/2026-11-30-this-week-in-space/ch03_webb/out/video.part0.mp4 (1176 frames in 330 s)
+wrote longform/2026-11-30-this-week-in-space/ch03_webb/out/video.part1.mp4 (1176 frames in 371 s)
+wrote longform/2026-11-30-this-week-in-space/ch03_webb/out/video.mp4 (2352 frames, 2 workers, 384 s)

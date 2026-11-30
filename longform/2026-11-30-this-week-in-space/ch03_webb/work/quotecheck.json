@@ -70,5 +70,53 @@
   "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
   "match": true,
   "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "MIRI image (img/casa.jpg, STScI-01M6PRXJ9A7S81CH1C9SJP1MB0): Webb's mid-infrared image of the dust of Cassiopeia A, the first image of the release.",
+  "quote": "Image: Dust In Cassiopeia A (MIRI Image)",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "What the MIRI image shows, from its caption on the page.",
+  "quote": "The composition of its dust provides clues to the structure of Cassiopeia A’s original star.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of the MIRI image and of its north-up version, as the page gives it under each.",
+  "quote": "Image: NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); Image Processing: Joseph DePasquale (STScI)",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "North-up version (img/casa_north.jpg, STScI-01M6PSJMR4QPJFZT3R0V745FPY): the same MIRI image of Cassiopeia A's dust, rotated so north is up; the black corners are part of the released image.",
+  "quote": "Image: Dust In Cassiopeia A, North Up (MIRI)",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Spitzer and Webb comparison (STScI-01M6PT7EF5KH628JM4PR035F5T; on screen: its Webb half, img/compare_webb.jpg): the remnant as Spitzer saw it and as Webb sees it, each with a boxed region and its enlarged pullout; the words \"Spitzer\" and \"Webb\" are printed in the image.",
+  "quote": "NASA’s retired Spitzer Space Telescope observed the supernova remnant Cassiopeia A, helping to identify key regions that NASA’s James Webb Space Telescope later examined. Webb’s higher resolution provides finer details into the chemistry of the remnant’s dust.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of the Spitzer and Webb comparison, as the page gives it under that image (it differs from the MIRI image's credit).",
+  "quote": "Image: NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI)",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
  }
 ]
