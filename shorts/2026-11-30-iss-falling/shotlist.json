@@ -1,0 +1,140 @@
+{
+ "version": 1,
+ "style": "classic",
+ "ending": "loop",
+ "series": "HOW DOES THAT WORK",
+ "title": "The Station Is Falling",
+ "bed": "bedA_pluck",
+ "facts": "factcheck.md",
+ "fourth_wall": true,
+ "hook": {
+  "type": "reveal",
+  "text": "The space station is falling right now",
+  "lines": ["THE SPACE", "STATION IS", "*FALLING*", "RIGHT NOW"]
+ },
+ "stress": ["falling.", "90", "float?", "cannon", "faster,", "curve", "never", "17,500", "together,"],
+ "assets": {
+  "station": {
+   "file": "img/station.jpg",
+   "credit": "NASA",
+   "focus": [0.41, 0.52, 0.17, 0.42],
+   "note": "iss066e079547: the International Space Station from Crew Dragon Endeavour, Nov. 8, 2021. The focus box is the lower module stack and the inner solar arrays."
+  },
+  "float": {
+   "file": "img/float.jpg",
+   "credit": "NASA",
+   "focus": [0.2, 0.22, 0.28, 0.4],
+   "note": "iss023e020654: an astronaut floating in the Kibo laboratory, April 7, 2010. Framed inside x 0.03 to 0.97, y 0.03 to 0.93 so the white border and the printed frame number never show. She is not named on screen."
+  }
+ },
+ "tools": {
+  "clicker": {
+   "svg": "<line x1=\"50\" y1=\"42\" x2=\"50\" y2=\"10\" stroke-width=\"5\"/><circle cx=\"50\" cy=\"8\" r=\"6\" fill=\"amber\" stroke=\"amber\"/><rect x=\"31\" y=\"42\" width=\"38\" height=\"54\"/><circle cx=\"50\" cy=\"62\" r=\"10\" fill=\"amber\" stroke=\"paper\" stroke-width=\"4\"/>",
+   "grip": [50, 86],
+   "tip": [50, 6],
+   "size": 150,
+   "angle": 0,
+   "note": "A firing remote: a box with one amber button and an aerial. Made for Newton's cannon (2026-11-30); he clicks it and the cannon fires."
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "start": "The#1",
+   "shot": { "type": "hook", "image": "station", "frame": "right", "y": "bottom", "zoom": 1.12, "push": 0.06, "drift": "down" }
+  },
+  {
+   "id": "gravity",
+   "start": "Up",
+   "transition": { "type": "push", "dir": "up", "frames": 12 },
+   "source": "NASA",
+   "reveal": "90",
+   "shot": {
+    "type": "gauge", "title": "Earth's gravity", "range": [0, 100], "ticks": 20, "side": "right",
+    "markers": [
+     { "label": "On the ground", "value": 100, "at": "Up", "color": "paper" },
+     { "label": "At the station: about", "text": "90%", "sub": "200 to 250 miles up", "value": 90, "at": "90" }
+    ]
+   }
+  },
+  {
+   "id": "float",
+   "start": "So",
+   "transition": { "type": "iris", "frames": 12 },
+   "shot": { "type": "photo", "image": "float", "frame": "center", "y": "bottom", "zoom": 1.25, "push": 0.05, "punch": ["float?"] }
+  },
+  {
+   "id": "cannon",
+   "start": "Newton's",
+   "hit": true,
+   "transition": { "type": "cut" },
+   "source": "NASA",
+   "reveal": "never",
+   "shot": {
+    "type": "orbit", "mode": "cannon", "period": 170,
+    "planet": { "label": "Earth", "r": 250 },
+    "mountain": { "h": 78, "at": "answer:" },
+    "cannon": { "at": "cannon" },
+    "shots": [
+     { "at": "Fire#1", "speed": 0.6 },
+     { "at": "Fire#2", "speed": 0.84 },
+     { "at": "proper", "speed": 1 }
+    ],
+    "fall": { "at": "curve#1", "until": "For" },
+    "become": { "at": "station,#2", "glyph": "station" },
+    "number": { "value": 17500, "style": "count", "at": "17,500", "land": "miles", "data": "MILES PER HOUR _·_ 28,000 KM PER HOUR", "exit_at": "The#7" },
+    "lens": { "image": "float", "at": "crew", "r": 240, "pos": [800, 545] },
+    "labels": [
+     { "text": "A very tall mountain", "on": "mountain", "at": "mountain.", "until": "At#1", "prefer": ["left", "nw"] },
+     { "text": "Falls to Earth", "on": "landing0", "at": "Earth.#1", "until": "At#1", "prefer": ["ne", "right", "above"] },
+     { "text": "Faster: farther", "on": "landing1", "at": "farther", "until": "the#4", "prefer": ["right", "ne", "se"] },
+     { "text": "It never lands", "on": [0, 334], "at": "lands.#2", "until": "For", "prefer": ["below", "above"] },
+     { "text": "Falling together", "on": "ball", "at": "together,", "prefer": ["left", "below", "above"] }
+    ],
+    "camera": [
+     { "at": "Newton's", "zoom": 1.55, "center": "cannon", "screen": [430, 560] },
+     { "at": "a#1", "zoom": 2.15, "center": "cannon", "screen": [400, 520], "frames": 64 },
+     { "at": "Fire#2", "zoom": 1.45, "center": [110, -250], "screen": [540, 640], "frames": 36 },
+     { "at": "At#1", "zoom": 1.15, "center": "planet", "screen": [540, 738], "frames": 40 },
+     { "at": "curve#1", "zoom": 2.1, "center": "ball", "screen": [540, 520], "roll": true, "frames": 40 },
+     { "at": "It#5", "zoom": 1.15, "center": "planet", "screen": [540, 738], "frames": 34 },
+     { "at": "For", "zoom": 0.76, "center": "planet", "screen": [540, 880], "frames": 30 },
+     { "at": "17,500", "zoom": 0.86, "center": "planet", "screen": [540, 868], "frames": 84 },
+     { "at": "The#7", "zoom": 0.85, "center": "planet", "screen": [345, 835], "frames": 28 }
+    ]
+   }
+  },
+  {
+   "id": "loop",
+   "start": "which",
+   "transition": { "type": "iris", "frames": 14 },
+   "shot": { "type": "loop", "text_at": "exact" }
+  }
+ ],
+ "cat": {
+  "scale": 0.3,
+  "opening": { "pose": "peek", "to": "left" },
+  "moves": [
+   { "at": "falling.#1", "do": "point", "target": "el:subject" },
+   { "at": "Right", "do": "expr", "expr": "excited" },
+   { "at": "Up", "do": "hold", "tool": "pointer" },
+   { "at": "gravity#1", "do": "use", "target": "el:marker0" },
+   { "at": "90", "do": "gasp", "target": "el:marker1" },
+   { "at": "percent", "do": "use", "target": "el:marker1" },
+   { "at": "strong.", "do": "exit", "how": "zip", "to": "left" },
+   { "at": "do#2", "do": "aside", "until": "it#1" },
+   { "at": "very", "do": "enter", "how": "pop", "box": "caption", "along": 0.12 },
+   { "at": "tall", "do": "hold", "tool": "clicker" },
+   { "at": "Fire#1", "do": "use", "target": "el:cannon" },
+   { "at": "falls", "do": "listen" },
+   { "at": "Fire#2", "do": "use", "target": "el:cannon" },
+   { "at": "farther", "do": "point", "target": "el:landing1" },
+   { "at": "proper", "do": "use", "target": "el:cannon" },
+   { "at": "speed,#1", "do": "drop" },
+   { "at": "curve#1", "do": "look", "target": "dot" },
+   { "at": "matches", "do": "nod" },
+   { "at": "keeps", "do": "gasp", "target": "dot" },
+      { "at": "It#6", "do": "exit", "how": "jet", "to": "up" }
+  ]
+ }
+}

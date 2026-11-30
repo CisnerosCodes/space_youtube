@@ -1,0 +1,373 @@
+{
+ "built": "2026-11-30T09:50:10.435Z",
+ "shortDir": "shorts/2026-11-30-iss-falling",
+ "style": "classic",
+ "ending": "loop",
+ "series": "HOW DOES THAT WORK",
+ "seriesColor": "#F5B83D",
+ "bed": "bedA_pluck",
+ "frames": 1200,
+ "seconds": 40,
+ "buildSeconds": 22.2,
+ "hook": {
+  "type": "reveal",
+  "text": "The space station is falling right now",
+  "lines": [
+   "THE SPACE",
+   "STATION IS",
+   "*FALLING*",
+   "RIGHT NOW"
+  ]
+ },
+ "fourthWall": true,
+ "aside": {
+  "f0": 265,
+  "f1": 350,
+  "end": 352,
+  "seconds": 2.83
+ },
+ "loop": {
+  "similarity": 0.9996,
+  "firstFrame": 0,
+  "lastFrame": 1199,
+  "threshold": 0.97,
+  "meanAbsDiff": 0.502,
+  "stepBefore": 0.481,
+  "stepAcross": 0.502,
+  "stepAfter": 0.519,
+  "firstPng": "out/loop_first.png",
+  "lastPng": "out/loop_last.png",
+  "captions": "hidden for the comparison",
+  "pngSize": "540 x 960 (half size)",
+  "continuous": true,
+  "ok": true
+ },
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.939,
+  "pictureHoldMaxS": 0.77,
+  "pictureHoldAtFrame": 110,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 1.929,
+  "reveals": [
+   {
+    "beat": "gravity",
+    "frame": 133,
+    "word": "90"
+   },
+   {
+    "beat": "cannon",
+    "frame": 805,
+    "word": "never"
+   }
+  ],
+  "lastWordEndS": 39.7,
+  "tailS": 0.3,
+  "beats120": 80,
+  "onBeatGrid": true
+ },
+ "next": [],
+ "beats": [
+  {
+   "i": 0,
+   "id": "hook",
+   "type": "hook",
+   "word": 0,
+   "T0": 0,
+   "T1": 81,
+   "end": 93,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "gravity",
+   "type": "gauge",
+   "word": 87,
+   "T0": 81,
+   "T1": 170,
+   "end": 182,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 133
+  },
+  {
+   "i": 2,
+   "id": "float",
+   "type": "photo",
+   "word": 177,
+   "T0": 170,
+   "T1": 352,
+   "end": 352,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 3,
+   "id": "cannon",
+   "type": "orbit",
+   "word": 352,
+   "T0": 352,
+   "T1": 1106,
+   "end": 1120,
+   "transition": {
+    "type": "cut",
+    "N": 0
+   },
+   "reveal": 805
+  },
+  {
+   "i": 4,
+   "id": "loop",
+   "type": "loop",
+   "word": 1114,
+   "T0": 1106,
+   "T1": 1200,
+   "end": 1200,
+   "transition": {
+    "type": "iris",
+    "frames": 14,
+    "N": 14
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 0,
+   "f1": 65,
+   "aside": false,
+   "text": "The space station / is falling."
+  },
+  {
+   "f0": 65,
+   "f1": 87,
+   "aside": false,
+   "text": "Right now."
+  },
+  {
+   "f0": 87,
+   "f1": 125,
+   "aside": false,
+   "text": "Up there, / gravity is still"
+  },
+  {
+   "f0": 125,
+   "f1": 177,
+   "aside": false,
+   "text": "about 90 percent / as strong."
+  },
+  {
+   "f0": 177,
+   "f1": 265,
+   "aside": false,
+   "text": "So why do / astronauts float?"
+  },
+  {
+   "f0": 265,
+   "f1": 304,
+   "aside": true,
+   "text": "Do not say / zero gravity."
+  },
+  {
+   "f0": 304,
+   "f1": 352,
+   "aside": true,
+   "text": "I can hear you / thinking it."
+  },
+  {
+   "f0": 352,
+   "f1": 385,
+   "aside": false,
+   "text": "Newton's answer:"
+  },
+  {
+   "f0": 385,
+   "f1": 446,
+   "aside": false,
+   "text": "a cannon on a / very tall mountain."
+  },
+  {
+   "f0": 446,
+   "f1": 471,
+   "aside": false,
+   "text": "Fire it,"
+  },
+  {
+   "f0": 471,
+   "f1": 512,
+   "aside": false,
+   "text": "and the ball falls / to Earth."
+  },
+  {
+   "f0": 512,
+   "f1": 554,
+   "aside": false,
+   "text": "Fire it faster,"
+  },
+  {
+   "f0": 554,
+   "f1": 602,
+   "aside": false,
+   "text": "and it lands / farther away."
+  },
+  {
+   "f0": 602,
+   "f1": 675,
+   "aside": false,
+   "text": "At the proper / speed, the curve"
+  },
+  {
+   "f0": 675,
+   "f1": 759,
+   "aside": false,
+   "text": "of its fall matches / the curve of Earth."
+  },
+  {
+   "f0": 759,
+   "f1": 797,
+   "aside": false,
+   "text": "It keeps falling."
+  },
+  {
+   "f0": 797,
+   "f1": 834,
+   "aside": false,
+   "text": "It never lands."
+  },
+  {
+   "f0": 834,
+   "f1": 877,
+   "aside": false,
+   "text": "For the station, / that speed"
+  },
+  {
+   "f0": 877,
+   "f1": 970,
+   "aside": false,
+   "text": "is 17,500 miles / per hour."
+  },
+  {
+   "f0": 970,
+   "f1": 1007,
+   "aside": false,
+   "text": "The crew / floats because"
+  },
+  {
+   "f0": 1007,
+   "f1": 1061,
+   "aside": false,
+   "text": "everything is / falling together,"
+  },
+  {
+   "f0": 1061,
+   "f1": 1135,
+   "aside": false,
+   "text": "around the Earth, / which is why,"
+  },
+  {
+   "f0": 1135,
+   "f1": 1200,
+   "aside": false,
+   "text": "at this exact / moment,"
+  }
+ ],
+ "cues": 18,
+ "cat": {
+  "opening": "peek",
+  "share": 0.566,
+  "framesOn": 679,
+  "windows": [
+   [
+    0,
+    177
+   ],
+   [
+    268,
+    349
+   ],
+   [
+    413,
+    822
+   ],
+   [
+    1191,
+    1199
+   ]
+  ],
+  "moves": [
+   "open peek",
+   "point",
+   "hold pointer",
+   "use",
+   "gasp",
+   "exit zip",
+   "aside",
+   "enter pop",
+   "hold clicker",
+   "listen",
+   "nod",
+   "exit jet"
+  ],
+  "tools": [
+   "pointer",
+   "clicker"
+  ],
+  "customTools": [
+   "clicker"
+  ],
+  "savedToLibrary": [],
+  "loopFrom": 1191,
+  "hits": 407,
+  "hardHits": 0,
+  "exemptHits": 406
+ },
+ "problems": [],
+ "notes": [
+  "cat leaves the safe zone on 1 frames outside entrances and exits: 784"
+ ],
+ "warnings": [
+  "beats[3] (id 'cannon'): runs 25.4 s; give it inner moves (camera keys, marks, a count) so the picture changes at least every 1.5 s"
+ ],
+ "qaFrames": [
+  0,
+  41,
+  80,
+  81,
+  87,
+  93,
+  129,
+  133,
+  136,
+  169,
+  170,
+  177,
+  182,
+  265,
+  273,
+  308,
+  351,
+  352,
+  353,
+  729,
+  805,
+  808,
+  1105,
+  1106,
+  1114,
+  1120,
+  1157,
+  1199
+ ]
+}

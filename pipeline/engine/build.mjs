@@ -13,13 +13,13 @@
 // Steps: validate the shot list against the narration (specific errors, nothing written on failure);
 // prepare images (WebP, at most 3200 px, inlined); assemble the page from runtime/ and shots/ plus the
 // v3 mascot bundle and the inlined fonts; then open it in headless Chromium to run the checks:
-// boot errors, the cat lint (caption words, photo subjects, safe zone), the cat's share of the runtime and
+// boot errors, every frame of the picture drawn once (a frame that throws fails the build), the cat lint (caption words, photo subjects, safe zone), the cat's share of the runtime and
 // number of different moves, text inside the safe zone, empty bottom halves, the curated cue list, and for
 // a loop ending the rhythm and loop checks (the first frame is moving, the longest static hold of the
 // picture, the length on the 120 BPM beat grid, the tail after the last word, and the loop similarity of
 // the last frame against frame 0). Exit 1 when a check fails (anim.html is still written so stills can be
 // looked at).
-import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync, readdirSync, renameSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -151,7 +151,7 @@ const res = await page.evaluate(async () => {
   const lint = window.SD.lintCat();
   return {
     NF: window.SD.NF, beats: window.SD.BEATS, cues: window.CUES, lint, ending: window.SD.ending, lastWordEnd: window.SD.lastWordEnd,
-    layout: window.SD.checkLayout(), fill: window.SD.checkFill(), motion: window.SD.pictureMotion(3),
+    layout: window.SD.checkLayout(), fill: window.SD.checkFill(), motion: window.SD.pictureMotion(1),
     chunks: window.SD.CHUNKS.map((c) => ({ f0: c.f0, f1: c.f1, aside: !!c.aside, text: c.lines.map((l) => l.map((w) => w.text).join(' ')).join(' / ') })),
   };
 });
@@ -183,9 +183,17 @@ if (loop) {
   loopReport = {
     similarity: +corr(pl, pf).toFixed(4), firstFrame: 0, lastFrame: NF - 1, threshold: LOOP_MIN_SIMILARITY, meanAbsDiff: +mad(pl, pf).toFixed(3),
     stepBefore: +mad(pa, pl).toFixed(3), stepAcross: +mad(pl, pf).toFixed(3), stepAfter: +mad(pf, pb).toFixed(3),
-    firstPng: path.relative(shortDir, firstPng), lastPng: path.relative(shortDir, lastPng), captions: 'hidden for the comparison',
+    firstPng: path.relative(shortDir, firstPng), lastPng: path.relative(shortDir, lastPng), captions: 'hidden for the comparison', pngSize: '540 x 960 (half size)',
   };
-  if (loopReport.similarity < LOOP_MIN_SIMILARITY) problems.push(`the loop is visible: the last frame (${NF - 1}) matches frame 0 with similarity ${loopReport.similarity} (at least ${LOOP_MIN_SIMILARITY}); look at out/loop_last.png and out/loop_first.png. The loop beat must bring the whole hook composition back (picture, hook text, the cat's opening pose) before the last frame`);
+  // the join passes when the two frames match (similarity at least 0.97), or, when something on screen is moving
+  // fast across the loop point (a cat entrance in progress), when they nearly match (at least 0.93) and the step
+  // across the join is no larger than the motion on either side of it
+  // keep the two frames for the reviewer at half size (the full-size screenshots are 3 MB each)
+  for (const f of [firstPng, lastPng]) { const t = f.replace(/\.png$/, '.half.png'); execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', f, '-vf', 'scale=540:960:flags=lanczos', t]); renameSync(t, f); }
+  const sideMax = Math.max(loopReport.stepBefore, loopReport.stepAfter);
+  loopReport.continuous = loopReport.stepAcross <= 1.6 * sideMax + 0.2;
+  loopReport.ok = loopReport.similarity >= LOOP_MIN_SIMILARITY || (loopReport.similarity >= 0.93 && loopReport.continuous);
+  if (!loopReport.ok) problems.push(`the loop is visible: the last frame (${NF - 1}) matches frame 0 with similarity ${loopReport.similarity} (at least ${LOOP_MIN_SIMILARITY}); look at out/loop_last.png and out/loop_first.png. The loop beat must bring the whole hook composition back (picture, hook text, the cat's opening pose) before the last frame`);
   const side = Math.max(0.05, (loopReport.stepBefore + loopReport.stepAfter) / 2);
   if (loopReport.stepAcross > 3 * side + 0.4) notes.push(`the step across the loop point (${loopReport.stepAcross}) is larger than the steps before (${loopReport.stepBefore}) and after it (${loopReport.stepAfter}); something still jumps at the join`);
 }
@@ -220,8 +228,8 @@ if (res.cues.length < cueMin || res.cues.length > cueMax) notes.push(`${res.cues
 const STILL = 0.03;                     // mean luminance change per frame (0..255, at 108 x 192) under which the picture is static
 const m = res.motion;
 let hold = { frames: 0, at: 0 }, run = 0, runAt = 0;
-for (const x of m) { if (x.d < STILL) { if (!run) runAt = x.f - 3; run += 3; if (run > hold.frames) hold = { frames: run, at: runAt }; } else run = 0; }
-const firstMotion = m.length ? Math.max(m[0].d, m[1]?.d ?? 0) : 0;
+for (const x of m) { if (x.d < STILL) { if (!run) runAt = x.f - 1; run += 1; if (run > hold.frames) hold = { frames: run, at: runAt }; } else run = 0; }
+const firstMotion = m.length ? Math.max(...m.slice(0, 6).map((x) => x.d)) : 0;
 const reveals = res.beats.filter((b) => b.reveal != null).map((b) => ({ beat: b.id, frame: b.reveal, word: captions.words.find((w) => Math.round(w.start * 30) === b.reveal)?.text ?? null }));
 const tailS = +((NF - res.lastWordEnd) / 30).toFixed(3);
 const rhythm = {

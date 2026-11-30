@@ -52,8 +52,10 @@ E.SHOTS.scale = (spec, b) => {
   const S = (wx, wy) => [CAM.sx + (wx - CAM.x) * CAM.z, CAM.sy + (wy - CAM.y) * CAM.z];
   const at = (o, f) => { const c0 = CAM; CAM = cam(f); const q = S(o.x, o.y), r = (o.d / 2) * CAM.z; CAM = c0; return [q[0], q[1], r]; };
   const labels = H.Labels();
-  O.forEach((o) => { if (o.label) labels.add({ text: o.label, value: o.value ?? null, f0: o.f0 + 6, settle: 34, prefer: o.prefer ?? ['above', 'nw', 'left', 'ne', 'right'], gap: 18,
-    anchor: (f) => { const q = at(o, f), r = Math.min(q[2], 300); return [q[0], q[2] > 300 ? Math.max(ST.y0 + 120, q[1] - q[2] * 0.2) : q[1], r]; } }); });
+  // a name sits above its object; when the object is the big one in view its top is near the top of the stage
+  // and the name sits just inside it; a small object gets its name beside it with a leader
+  O.forEach((o) => { if (o.label) labels.add({ text: o.label, value: o.value ?? null, f0: o.f0 + 6, fu: F && F.big === o ? F.f0 - 6 : null, settle: 34, gap: 16, prefer: o.prefer ?? ['above', 'nw', 'ne', 'left', 'right'],
+    anchor: (f) => { const q = at(o, f); return q[2] > 150 ? [q[0], Math.max(q[1] - q[2], ST.y0 + 96) + 2, 0] : [q[0], q[1], q[2] + 2]; } }); });
   const colorOf = (o) => H.col(o.color, o.i % 2 ? C.amber : C.second);
   function drawObj(g, o, f) {
     const q = S(o.x, o.y), u = o.i === 0 && b.i === 0 ? 1 : H.settle(f - o.f0, 0.55, 2.6), r = (o.d / 2) * CAM.z * u;

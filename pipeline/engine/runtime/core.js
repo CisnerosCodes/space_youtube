@@ -429,9 +429,12 @@ const E = (() => {
   const ASIDE = (() => {
     const m = (PLAN.cat?.moves ?? []).find((q) => q.do === 'aside'); if (!m) return null;
     const f0 = A(m.at), uw = m.until != null ? W.find((w) => w.f === A(m.until)) : null;
-    return { f0, f1: uw ? uw.fe : m.until != null ? A(m.until) : f0 + 60 };
+    const f1 = uw ? uw.fe : m.until != null ? A(m.until) : f0 + 60;
+    // everything snaps back on the next word: `end` is that word's frame (or 4 frames after the line when a pause follows)
+    const nw = W.find((w) => w.f >= f1);
+    return { f0, f1, end: Math.min(nw ? nw.f : f1 + 4, f1 + 4) };
   })();
-  const asideAmt = (f) => (!ASIDE || f < ASIDE.f0 || f >= ASIDE.f1 + 2 ? 0 : f >= ASIDE.f1 ? 1 - (f - ASIDE.f1 + 1) / 3 : clamp01((f - ASIDE.f0 + 1) / 4));
+  const asideAmt = (f) => (!ASIDE || f < ASIDE.f0 || f >= ASIDE.end ? 0 : f >= ASIDE.end - 2 ? (ASIDE.end - f) / 3 : clamp01((f - ASIDE.f0 + 1) / 4));
   const SHUTTER = 0.5;
   let BLUR_CAP = (f) => 16;
   function blurSamples(f) {
@@ -561,7 +564,7 @@ const E = (() => {
       c.rects = c.lines.map((ln, li) => [80, L.captionTop + li * 120, Math.ceil(wid(ln)) + 32, 112]);
       c.aside = !!ASIDE && c.f0 >= ASIDE.f0 && c.f0 < ASIDE.f1;
       c.el = document.createElement('div'); c.el.style.cssText = 'display:none;flex-direction:column;align-items:flex-start;gap:8px';
-      if (c.aside) { c.el.className = 'aside'; if (c.f1 > ASIDE.f1 + 2 && (!nxt || nxt.f0 > ASIDE.f1 + 2)) c.f1 = ASIDE.f1 + 2; }
+      if (c.aside) { c.el.className = 'aside'; if (c.f1 > ASIDE.end) c.f1 = ASIDE.end; }
       c.lineEls = c.lines.map((ln) => {
         const le = document.createElement('div'); le.className = 'line';
         ln.forEach((w, q) => { const s = document.createElement('span'); s.className = 'w'; s.textContent = (q ? ' ' : '') + w.text; le.appendChild(s); w.el = s; });
@@ -649,14 +652,14 @@ const E = (() => {
   // c: { to (standing spot), side (-1 left, 1 right), cap (the first caption box), subject, headline, K }
   const OPENINGS = {
     peek: (c) => ({ list: [{ t: -0.32, do: 'enter', how: 'pop', box: c.cap, at: c.side < 0 ? 0.18 : 0.82 }] }),
-    tether: (c) => ({ list: [{ t: -0.36, do: 'enter', how: 'drop', to: c.to, fall: 0.62 }] }),
-    dot_ride: (c) => ({ start: [c.side < 0 ? -140 : 1220, c.to[1]], list: [{ t: -0.55, do: 'scoot', to: c.to, ride: 1.1 }] }),
-    lean: (c) => ({ list: [{ t: -0.95, do: 'enter', how: 'skid', from: c.side < 0 ? 'left' : 'right', to: c.to, slide: 0.55 }, { t: -0.16, do: 'lean', at: c.headline ?? c.subject, dur: 2.6 }] }),
+    tether: (c) => ({ list: [{ t: -0.7, do: 'enter', how: 'drop', to: c.to, fall: 0.62 }] }),
+    dot_ride: (c) => ({ start: [c.side < 0 ? -140 : 1220, c.to[1]], list: [{ t: -0.95, do: 'scoot', to: [c.to[0] - c.side * 140, c.to[1]], ride: 1.1 }] }),
+    jump: (c) => ({ list: [{ t: -1.3, do: 'enter', how: 'skid', from: c.side < 0 ? 'left' : 'right', to: c.to, slide: 0.5 }, { t: -0.26, do: 'bounce', count: 3 }] }),
     magnifier: (c) => ({ list: [{ t: -1.1, do: 'enter', how: 'drop', to: c.to, fall: 0.4 }, { t: -1.1, do: 'hold', tool: 'magnifier' }, { t: -0.22, do: 'use', at: c.subject, dur: 2.4, face: 'curious' }] }),
-    zero_g: (c) => ({ list: [{ t: -0.78, do: 'enter', how: 'float', from: c.side < 0 ? 'left' : 'right', to: c.to, dur: 2.5, spin: c.side < 0 ? -1 : 1 }] }),
-    stride: (c) => ({ start: [c.side < 0 ? -150 : 1230, c.to[1]], list: [{ t: -0.6, do: 'walk', to: c.to, speed: 330 * (c.K / 0.34), face: 'happy' }] }),
+    zero_g: (c) => ({ list: [{ t: -0.78, do: 'enter', how: 'float', from: c.side < 0 ? 'left' : 'right', to: [c.to[0] - c.side * 150, c.to[1]], dur: 2.5, spin: c.side < 0 ? -4 : 4 }] }),
+    stride: (c) => ({ start: [c.side < 0 ? -130 : 1210, c.to[1]], list: [{ t: -1.2, do: 'walk', to: [c.to[0] - c.side * 110, c.to[1]], dur: 1.75, face: 'happy' }] }),
     point_up: (c) => ({ list: [{ t: -1.5, do: 'enter', how: 'pop', box: c.cap, at: c.side < 0 ? 0.18 : 0.82 }, { t: -1.5, do: 'hold', tool: 'pointer' }, { t: -0.2, do: 'use', at: [c.to[0] + c.side * 30, 380], dur: 2.2, face: 'excited' }] }),
-    jet: (c) => ({ start: [c.side < 0 ? -220 : 1300, c.to[1] - 420], list: [{ t: -0.62, do: 'fly', to: c.to, height: 220 }] }),
+    jet: (c) => ({ start: [c.side < 0 ? -220 : 1300, c.to[1] - 150], list: [{ t: -0.85, do: 'fly', to: [c.to[0] - c.side * 60, c.to[1]], height: 130 }] }),
     skid: (c) => ({ list: [{ t: -0.42, do: 'enter', how: 'skid', from: c.side < 0 ? 'left' : 'right', to: c.to }] }),
   };
   const HELD = new Set(['hold', 'use', 'draw']);
@@ -673,7 +676,8 @@ const E = (() => {
       const toSpec = op.to ?? 'right';
       const to = target(toSpec, 0, 'stand', K), a0 = anchorsAt(0).a;
       const side = to[0] < 540 ? -1 : 1;
-      const o = mk({ to, side, K, cap: (chunkAt(2) ?? CHUNKS[0]).rects[0], subject: centerOf(a0.subject ?? [540, 760]), headline: a0.headline ? centerOf(a0.headline) : null });
+      const cap0 = (chunkAt(2) ?? CHUNKS[0]).rects[0];
+      const o = mk({ to, side, K, cap: ENDING === 'loop' ? [cap0[0], cap0[1], cap0[2], HEI - cap0[1]] : cap0, subject: centerOf(a0.subject ?? [540, 760]), headline: a0.headline ? centerOf(a0.headline) : null });
       for (const e of o.list) TL.push({ ...e, scale: e.scale ?? K, __opening: true });
       start = o.start;
       CAT.opening = op.pose;
@@ -703,8 +707,9 @@ const E = (() => {
         continue;
       }
       if (d === 'aside') {
-        const hold = Math.max(0.5, ((untilF ?? f + 60) - f) / FPS - 0.2);
-        TL.push({ t, do: 'aside', hold, to: m.to ?? [770, 1640], scale: m.scale ?? 0.92, tap: m.tap ?? 2 });
+        // in 0.2 s, hold, and back in 0.1 s, so he is gone on the frame of the next word
+        const hold = Math.max(0.4, (ASIDE.end - 2 - f) / FPS - 0.3);
+        TL.push({ t, do: 'aside', hold, back: 0.1, to: m.to ?? [770, 1640], close: m.scale ?? 0.92, tap: m.tap ?? 2 });
         continue;
       }
       const e = { t, do: d, ...rest };
@@ -718,7 +723,7 @@ const E = (() => {
       }
       if (d === 'enter' && m.how === 'pop') {
         const r = typeof box === 'string' && box.startsWith('el:') ? null : (chunkAt(f + 2) ?? chunkAt(f) ?? CHUNKS[0]).rects[0];
-        e.box = r ?? target(box, f, 'look', sc); e.at = along ?? 0.2;
+        e.box = r ? (ENDING === 'loop' ? [r[0], r[1], r[2], HEI - r[1]] : r) : target(box, f, 'look', sc); e.at = along ?? 0.2;
       }
       if (d === 'enter' && !e.to && m.how !== 'pop') e.to = target('left', f, 'stand', sc);
       if (d === 'exit') holding = null;
@@ -822,7 +827,7 @@ const E = (() => {
     }
     const on = CAT.on.reduce((s, [a, b]) => s + Math.min(b, LAST) - a + 1, 0);
     return { windows: CAT.on, framesOn: on, share: +(on / NF).toFixed(3), hits, moves: CAT.moves, opening: CAT.opening, loopFrom: CAT.loopFrom, firstOn: CAT.firstOn, problems,
-      aside: ASIDE ? { f0: ASIDE.f0, f1: ASIDE.f1, seconds: +((ASIDE.f1 - ASIDE.f0) / FPS).toFixed(2) } : null };
+      aside: ASIDE ? { f0: ASIDE.f0, f1: ASIDE.f1, end: ASIDE.end, seconds: +((ASIDE.f1 - ASIDE.f0) / FPS).toFixed(2) } : null };
   }
 
   // ================================================================ sound cues (curated)
@@ -851,7 +856,7 @@ const E = (() => {
       if (ent[0]) c(Math.round(ent[0].t * FPS) + 6, 'cat_in', 'the cat enters (' + (ent[0].how ?? 'skid') + ')');
       const chirp = CAT.list.find((q) => ['thumbs', 'sign', 'what', 'gasp'].includes(q.do) && q.t >= 0);
       if (chirp && !ASIDE) c(Math.round(chirp.t * FPS) + 4, 'cat_chirp', 'the cat reacts (' + chirp.do + ')');
-      if (ASIDE) { c(ASIDE.f0, 'cat_chirp', 'the cat leans into the lens (fourth-wall aside)', { pri: 75 }); c(ASIDE.f1 + 1, 'hard_cut', 'the aside snaps back', { sfx: 'whoosh_short', gain_db: -2, pri: 60 }); }
+      if (ASIDE) { c(ASIDE.f0, 'cat_chirp', 'the cat leans into the lens (fourth-wall aside)', { pri: 75 }); c(ASIDE.end - 2, 'hard_cut', 'the aside snaps back', { sfx: 'whoosh_short', gain_db: -2, pri: 60 }); }
       for (const q of CAT.list.filter((x) => (x.do === 'use' || x.do === 'push') && x.t >= 0)) c(Math.round(q.t * FPS) + 3, 'chip_in', `the cat ${q.do === 'use' ? 'uses his tool' : 'pushes'}`, { sfx: 'tick', pri: 38 });
     }
     if (ENDING !== 'loop') c(WM, 'wordmark_echo', 'wordmark dot, then its echo ring 12 frames later (sonic logo)');
@@ -927,6 +932,7 @@ const E = (() => {
       for (let i = 0; i < cur.length; i++) cur[i] = (d[4 * i] * 77 + d[4 * i + 1] * 150 + d[4 * i + 2] * 29) >> 8;
       if (prev) { let sum = 0; for (let i = 0; i < cur.length; i++) sum += Math.abs(cur[i] - prev[i]); out.push({ f, d: +(sum / cur.length / step).toFixed(4), cat: catOn(f) ? 1 : 0 }); }
       prev = cur;
+      drawPicture(tctx, f + 0.5);        // the motion blur draws between frames too: a sub-frame time that throws must fail the build
     }
     return out;
   }

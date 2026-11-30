@@ -10,7 +10,7 @@ export const SERIES_COLORS = { 'LAUNCH DAY': '#FF7A45', 'JUST DISCOVERED': '#6FD
 export const HERO_SHOTS = ['orbit', 'scale', 'cutaway', 'gauge', 'graph'];
 export const SHOT_TYPES = ['hook', 'photo', 'lens', 'count', 'bars', 'diagram', 'points', 'fact', ...HERO_SHOTS, 'next', 'loop'];
 export const HOOK_TYPES = ['question', 'number', 'midthought', 'reveal'];
-export const OPENINGS = ['peek', 'tether', 'dot_ride', 'lean', 'magnifier', 'zero_g', 'stride', 'point_up', 'jet', 'skid'];
+export const OPENINGS = ['peek', 'tether', 'dot_ride', 'jump', 'magnifier', 'zero_g', 'stride', 'point_up', 'jet', 'skid'];
 export const ENDINGS = ['loop', 'next'];
 // a shot list without "ending" ends on the NEXT card when its last beat is one (older Shorts), else it loops
 export const endingOf = (S) => S.ending ?? (S.beats?.[S.beats.length - 1]?.shot?.type === 'next' ? 'next' : 'loop');
@@ -24,14 +24,14 @@ export const ENTER_HOW = ['skid', 'drop', 'float', 'pop'];
 export const EXIT_HOW = ['zip', 'float', 'jet', 'tether'];
 export const EXPRESSIONS = ['neutral', 'curious', 'excited', 'shocked', 'sad', 'skeptical', 'angry', 'happy', 'wink', 'keen', 'wow', 'doh', 'meh', 'focus', 'relief', 'dizzy'];
 export const GLYPHS = ['dish', 'dome', 'rocket', 'rover', 'spiral', 'blob', 'planet', 'binary'];
-const ANCHOR_KEYS = new Set(['start', 'end', 'at', 'land', 'until', 'exit_at', 'mute_at', 'image_at', 'date_at', 'by_at', 'data_at', 'text_at', 'label_at', 'value_at', 'depart', 'arrive', 'from_at']);
+const ANCHOR_KEYS = new Set(['start', 'end', 'at', 'land', 'until', 'exit_at', 'mute_at', 'image_at', 'date_at', 'by_at', 'data_at', 'text_at', 'label_at', 'value_at', 'depart', 'arrive', 'from_at', 'closest_at']);
 const ANCHOR_ARRAYS = new Set(['punch', 'pulse', 'headline_at']);
 const BANNED_TEXT = [/not\s+to\s+scale/i, /^\s*diagram\b/i, /\bprogress\b/i];
 const FPS = 30;
 // keys whose strings are drawn on screen (checked for filler labels and for numbers without a source)
 const TEXT_KEYS = new Set(['label', 'text', 'data', 'headline', 'lines', 'sub', 'by', 'unit', 'title', 'x_label', 'y_label', 'date', 'prefix', 'suffix', 'caption', 'name']);
 // number tokens of a text: "4,000°F" -> ["4000"], "MID-70s" -> ["70"], "FRI 23 OCT" -> ["23"]
-export const numbersIn = (s) => (String(s).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(?:\.\d+)?/g) || []).map((x) => x.replace(/^0+(?=\d)/, ''));
+export const numbersIn = (s) => (String(s).replace(/(\d),(?=\d{3}(?!\d))/g, '$1').match(/\d+(?:\.\d+)?/g) || []).map((x) => x.replace(/^0+(?=\d)/, ''));
 
 // ---------------------------------------------------------------- custom cat tools
 // A tool is line art in a 100 x 100 box, drawn pointing up: { svg, grip: [x, y], size (px), angle (deg), tip: [x, y] }.
@@ -59,7 +59,7 @@ export function validateTool(name, t, err, p = `tools.${name}`) {
   if (t.angle != null && (!isNum(t.angle) || Math.abs(t.angle) > 180)) err(`${p}.angle`, 'must be -180 to 180 degrees');
   if (typeof t.svg !== 'string' || !t.svg.trim()) { err(`${p}.svg`, 'is required: the drawing, using path, line, polyline, polygon, circle, ellipse, rect and g'); return; }
   if (t.svg.length > 3000) err(`${p}.svg`, `is ${t.svg.length} characters; keep a tool under 3000 (it is a small prop)`);
-  const tagRe = /<(\/?)([A-Za-z][A-Za-z0-9]*)((?:\s+[A-Za-z-]+="[^"<>]*")*)\s*(\/?)>/g;
+  const tagRe = /<(\/?)([A-Za-z][A-Za-z0-9]*)((?:\s+[A-Za-z][A-Za-z0-9-]*="[^"<>]*")*)\s*(\/?)>/g;
   let m, last = 0, depth = 0, shapes = 0;
   while ((m = tagRe.exec(t.svg))) {
     if (t.svg.slice(last, m.index).trim()) { err(`${p}.svg`, `text outside tags is not allowed: "${t.svg.slice(last, m.index).trim().slice(0, 30)}"`); return; }
@@ -68,7 +68,7 @@ export function validateTool(name, t, err, p = `tools.${name}`) {
     if (!TOOL_ELEMENTS.has(el)) { err(`${p}.svg`, `<${el}> is not allowed; a tool uses only ${[...TOOL_ELEMENTS].join(', ')}`); return; }
     if (close) { if (el !== 'g') { err(`${p}.svg`, `</${el}>: only <g> has a closing tag; write shapes as <${el} ... />`); return; } depth--; continue; }
     if (el === 'g') { if (!self) depth++; } else { if (!self) { err(`${p}.svg`, `<${el}> must close itself: <${el} ... />`); return; } shapes++; }
-    for (const am of attrs.matchAll(/([A-Za-z-]+)="([^"]*)"/g)) {
+    for (const am of attrs.matchAll(/([A-Za-z][A-Za-z0-9-]*)="([^"]*)"/g)) {
       const [, an, av] = am;
       if (!TOOL_ATTRS[an]) { err(`${p}.svg`, `attribute "${an}" on <${el}> is not allowed (no style, href, class, id or event attributes)`); return; }
       if (!TOOL_ATTRS[an](av.trim())) { err(`${p}.svg`, `${an}="${av}" on <${el}> is not valid${an === 'stroke' || an === 'fill' ? ': colors are ink, paper, amber, muted, series or none' : ''}`); return; }
@@ -202,10 +202,11 @@ export function validate(shotlist, captions, shortDir, { bedsJson, toolNames = [
   };
   const textCheck = (p, t) => { if (typeof t !== 'string') return; if (BANNED_TEXT.some((re) => re.test(t.replace(/[*_]/g, '')))) err(p, `"${t}" is a filler label; on-screen text carries facts only (no "not to scale", no "DIAGRAM" tags)`); };
   // every string drawn on screen under a beat: filler labels and numbers without a source
-  function walkText(node, p, key) {
-    if (typeof node === 'string') { if (TEXT_KEYS.has(key)) { textCheck(p, node); numCheck(p, node); } return; }
-    if (Array.isArray(node)) { node.forEach((x, i) => walkText(x, `${p}[${i}]`, key)); return; }
-    if (isObj(node)) for (const [kk, v] of Object.entries(node)) walkText(v, `${p}.${kk}`, kk);
+  // ("value" as a string is a value shown under a label; the signal delay chip's value is computed and carries its own source)
+  function walkText(node, p, key, parent) {
+    if (typeof node === 'string') { if (TEXT_KEYS.has(key) || (key === 'value' && parent !== 'chip')) { textCheck(p, node); numCheck(p, node); } return; }
+    if (Array.isArray(node)) { node.forEach((x, i) => walkText(x, `${p}[${i}]`, key, parent)); return; }
+    if (isObj(node)) for (const [kk, v] of Object.entries(node)) walkText(v, `${p}.${kk}`, kk, key);
   }
 
   // ---------------------------------------------------------------- number blocks, diagrams
@@ -292,6 +293,12 @@ export function validate(shotlist, captions, shortDir, { bedsJson, toolNames = [
         if (!isStr(n.text)) err(`${p}.next.text`, 'is required: the name of the upcoming event (for example "EUROPA CLIPPER FLYBY")');
         else if (n.text.length > 30) err(`${p}.next.text`, `is ${n.text.length} characters; keep it to 30 so it fits one line with the date`);
         if (!(isStr(n.date) && /^[A-Z]{3} \d{1,2} [A-Z]{3}$/.test(n.date))) err(`${p}.next.date`, 'must be "DDD DD MMM" (for example "THU 03 DEC") from Launch Library 2 or the source; never invent one (leave "next" out when no dated event exists)');
+        else {
+          // the date itself must be in the fact table or the narration (day and month together), never invented
+          const [, dd, mon] = /^[A-Z]{3} (\d{1,2}) ([A-Z]{3})$/.exec(n.date), day = String(Number(dd));
+          const re = new RegExp(`\\b${mon}[a-z]*\\.?,?\\s+0?${day}\\b|\\b0?${day}(st|nd|rd|th)?\\s+(of\\s+)?${mon}`, 'i');
+          if (!re.test(factText.join(' '))) err(`${p}.next.date`, `"${n.date}" is not in the narration or the fact table (looked for "${mon[0] + mon.slice(1).toLowerCase()} ${day}"); a dated event needs its source`);
+        }
         if (b.chip) err(`${p}.next`, 'a beat carries a signal delay chip or a next event, not both (they share one slot)');
         if (i === 0) err(`${p}.next`, 'the next event belongs on a payoff beat, not on the hook');
       }

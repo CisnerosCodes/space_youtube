@@ -47,7 +47,7 @@ E.H = (() => {
     g.restore();
   }
   // ---- labels: mono, uppercase, on an ink box; an optional value line in amber under the name
-  const LPX = 30, LH = 48;
+  const LPX = 34, LH = 54;
   const labelSize = (L) => {
     const w1 = monoWidth(L.text, LPX, 'label') + 24, w2 = L.value ? monoWidth(L.value, LPX, 'label') + 24 : 0;
     return [Math.max(w1, w2), L.value ? LH * 2 - 6 : LH];

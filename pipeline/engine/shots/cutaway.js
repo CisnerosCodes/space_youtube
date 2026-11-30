@@ -77,7 +77,8 @@ E.SHOTS.cutaway = (spec, b) => {
     layout, draw, drawsIn: true,
     dotIn: () => [cx, cy], dotOut: () => [cx, cy], focus: () => [cx, cy],
     credit: () => [b.spec.source ? `Source: ${b.spec.source}` : null, P ? P.credit : null].filter(Boolean),
-    subjects: (f) => [[cx - R * 0.62, cy - R * 0.62, R * 1.24, R * 1.24], ...LY.filter((l) => f >= l.f0 + 5).map(lrect)],
+    // what the cat must not cover: the open wedge and the labels (he may stand in front of the uncut body)
+    subjects: (f) => [(() => { const xs = [cx, cx + Math.cos(w0) * R, cx + Math.cos(w1) * R, cx + Math.cos(wMid) * R], ys = [cy, cy + Math.sin(w0) * R, cy + Math.sin(w1) * R, cy + Math.sin(wMid) * R]; return [Math.min(...xs), Math.min(...ys), Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)]; })(), ...LY.filter((l) => f >= l.f0 + 5).map(lrect)],
     anchors: (f) => { const a = { subject: [cx - R, cy - R, 2 * R, 2 * R], body: [cx - R, cy - R, 2 * R, 2 * R], wedge: [cx + Math.cos(wMid) * R * 0.75, cy + Math.sin(wMid) * R * 0.75] }; LY.forEach((l, i) => { a['layer' + i] = l.pt; if (l.id) a[l.id] = l.pt; }); return a; },
     cues: () => LY.map((l, i) => ({ frame: l.f0, type: 'impact', note: `layer ${i + 1} opens (${l.label})`, gain_db: i === LY.length - 1 ? 0 : -2, pri: i === LY.length - 1 ? 56 : 46 })),
   };

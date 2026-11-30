@@ -1,0 +1,70 @@
+{
+ "version": 1,
+ "style": "classic",
+ "ending": "loop",
+ "series": "BY THE NUMBERS",
+ "title": "Hero Shots Fixture",
+ "bed": "bedC_chip",
+ "facts": "facts.md",
+ "hook": { "type": "question", "text": "What does a hero diagram look like" },
+ "assets": {
+  "field": { "file": "../../../../lab/pilots/p2_webb_frb/img/field.webp", "credit": "Image: NASA, ESA, CSA, STScI, Themiya Nanayakkara (USYD); Image Processing: Joseph DePasquale (STScI)", "focus": [0.42, 0.34, 0.2, 0.2] }
+ },
+ "beats": [
+  { "id": "hook", "start": "A#1", "shot": { "type": "hook", "image": "field", "frame": "right", "push": 0.06 } },
+  { "id": "scale", "start": "Astronomers", "transition": { "type": "morph", "frames": 12 }, "source": "NASA",
+    "shot": { "type": "scale",
+      "objects": [
+       { "id": "earth", "label": "Earth", "d": 1, "color": "series" },
+       { "id": "jupiter", "label": "Jupiter", "d": 11.2, "color": "amber", "at": "confirmed" },
+       { "id": "sun", "label": "The Sun", "d": 109, "color": "paper", "at": "farthest" }
+      ],
+      "fill": { "of": "sun", "with": "earth", "count": 1300000, "at": "Nobody", "land": "bursts.", "label": "EARTHS FIT INSIDE THE SUN" } } },
+  { "id": "cutaway", "start": "So", "transition": { "type": "push", "dir": "left", "frames": 12 }, "source": "NASA", "reveal": "saw",
+    "shot": { "type": "cutaway", "body": { "label": "Jupiter" },
+      "layers": [
+       { "label": "Cloud tops", "r": 1, "at": "what#2" },
+       { "label": "Liquid hydrogen", "r": 0.86, "at": "out" },
+       { "label": "Metallic hydrogen", "r": 0.62, "at": "Ground" },
+       { "label": "A fuzzy core", "r": 0.3, "at": "saw" }
+      ] } },
+  { "id": "gauge", "start": "Webb", "transition": { "type": "iris", "frames": 12 }, "source": "NASA",
+    "shot": { "type": "gauge", "title": "Surface temperature", "range": [-200, 100], "ticks": 12, "side": "left",
+      "markers": [
+       { "label": "Mercury at night", "text": "-180°C", "value": -180, "at": "Webb", "color": "series" },
+       { "label": "Earth", "text": "15°C", "value": 15, "at": "found", "color": "paper" },
+       { "label": "Venus", "text": "465°C", "value": 465, "at": "A#4" }
+      ],
+      "camera": [ { "at": "galaxy.", "range": [-200, 500], "frames": 24 } ] } },
+  { "id": "transfer", "start": "one#2", "transition": { "type": "morph", "frames": 10 }, "source": "NASA",
+    "shot": { "type": "orbit", "mode": "transfer", "sun": { "label": "Sun" }, "inner": { "label": "Earth" }, "outer": { "label": "Mars" },
+      "depart": "times", "arrive": "expected.", "camera": [ { "at": "one#2", "zoom": 1.25, "center": "sun", "screen": [540, 730] } ] } },
+  { "id": "transit", "start": "That#2", "transition": { "type": "push", "dir": "up", "frames": 12 }, "source": "NASA",
+    "shot": { "type": "graph", "kind": "transit", "from_at": "makes#2", "until": "unlikely,", "star": { "label": "Star" }, "planet": { "label": "Planet", "ratio": 0.22 },
+      "y_label": "Brightness", "x_label": "Time", "marks": [ { "at": "merger", "label": "The dip" } ] } },
+  { "id": "flyby", "start": "MeerKAT", "transition": { "type": "morph", "frames": 10 }, "source": "NASA",
+    "shot": { "type": "orbit", "mode": "flyby", "planet": { "label": "Jupiter", "r": 40 }, "closest_at": "several", "rate": 0.9,
+      "labels": [ { "text": "Faster", "on": "craft", "at": "every" } ],
+      "camera": [ { "at": "MeerKAT", "zoom": 1.5, "center": [80, 20], "screen": [540, 740] } ] } },
+  { "id": "loop", "start": "Follow", "transition": { "type": "iris", "frames": 12 }, "shot": { "type": "loop" } }
+ ],
+ "cat": { "scale": 0.3, "opening": { "pose": "stride", "to": "left" },
+  "moves": [
+   { "at": "one#1", "do": "wave" },
+   { "at": "second", "do": "point", "target": "el:subject" },
+   { "at": "left", "do": "exit", "how": "zip", "to": "left" },
+   { "at": "what#2", "do": "enter", "how": "skid", "to": "left" },
+   { "at": "out", "do": "hold", "tool": "flashlight" },
+   { "at": "Ground", "do": "use", "target": "el:layer2", "until": "nothing" },
+   { "at": "nothing", "do": "drop" },
+   { "at": "at", "do": "push", "target": "el:wedge" },
+   { "at": "spot.", "do": "exit", "how": "zip", "to": "left" },
+   { "at": "galaxy.", "do": "enter", "how": "drop", "to": "right" },
+   { "at": "A#4", "do": "hold", "tool": "thermometer" },
+   { "at": "A#4", "do": "gasp", "target": "el:marker2" },
+   { "at": "dwarf,", "do": "exit", "how": "jet", "to": "up" },
+   { "at": "That#2", "do": "enter", "how": "skid", "to": "left" },
+   { "at": "makes#2", "do": "draw", "target": "el:line", "until": "unlikely," },
+   { "at": "the#3", "do": "exit", "how": "float", "to": "right" }
+  ] }
+}

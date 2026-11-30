@@ -148,7 +148,7 @@ def gates(d, when, skip_quotes=False, offline=False):
         ca = br.get("creditAudit")
         if ca is None:
             fails.append("build: the report has no credit audit (rebuild with the current engine)")
-        elif ca.get("photoMisses", 1) or ca.get("illustrationMisses", 0 if br.get("style") == "classic" else 1):
+        elif ca.get("photoMisses", 1) or (ca.get("sourceMisses", 1) if br.get("style") == "classic" else ca.get("illustrationMisses", 1)):
             fails.append(f"build: credit audit misses {ca}")
         if br.get("style") == "anime":
             cs = br.get("captionSync") or {}
@@ -175,7 +175,7 @@ def gates(d, when, skip_quotes=False, offline=False):
     video = d / "out" / "final.mp4"
     if loop:
         bl = (br or {}).get("loop") or {}
-        if bl.get("pass") is not True:
+        if bl.get("ok") is not True:
             fails.append(f"loop: the build's loop check did not pass ({bl})")
         mx = load(d / "out" / "mix.report.json") or {}
         if mx.get("loop") is not True:
@@ -189,7 +189,7 @@ def gates(d, when, skip_quotes=False, offline=False):
             fails.append("rhythm: out/rhythm.json missing (run pipeline/engine/tools/rhythm.py)")
         else:
             info["longest_static_hold_s"] = rh.get("longest_static_hold_s")
-            if rh.get("pass") is not True or (rh.get("longest_static_hold_s") or 99) > 3.0:
+            if rh.get("ok") is not True or (rh.get("longest_static_hold_s") or 99) > 3.0:
                 fails.append(f"rhythm: a static hold of {rh.get('longest_static_hold_s')} s (no hold longer than 3 s)")
 
     pse = load(d / "out" / "pse.json")

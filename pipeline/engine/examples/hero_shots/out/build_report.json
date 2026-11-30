@@ -1,0 +1,407 @@
+{
+ "built": "2026-11-30T09:47:18.969Z",
+ "shortDir": "pipeline/engine/examples/hero_shots",
+ "style": "classic",
+ "ending": "loop",
+ "series": "BY THE NUMBERS",
+ "seriesColor": "#B6E04C",
+ "bed": "bedC_chip",
+ "frames": 915,
+ "seconds": 30.5,
+ "buildSeconds": 15.8,
+ "hook": {
+  "type": "question",
+  "text": "What does a hero diagram look like",
+  "lines": null
+ },
+ "fourthWall": false,
+ "aside": null,
+ "loop": {
+  "similarity": 0.9854,
+  "firstFrame": 0,
+  "lastFrame": 914,
+  "threshold": 0.97,
+  "meanAbsDiff": 1.088,
+  "stepBefore": 1.289,
+  "stepAcross": 1.088,
+  "stepAfter": 1.194,
+  "firstPng": "out/loop_first.png",
+  "lastPng": "out/loop_last.png",
+  "captions": "hidden for the comparison",
+  "continuous": true,
+  "ok": true
+ },
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.254,
+  "pictureHoldMaxS": 1.43,
+  "pictureHoldAtFrame": 721,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 1.297,
+  "reveals": [
+   {
+    "beat": "cutaway",
+    "frame": 429,
+    "word": "saw"
+   }
+  ],
+  "lastWordEndS": 30,
+  "tailS": 0.5,
+  "beats120": 61,
+  "onBeatGrid": true
+ },
+ "next": [],
+ "beats": [
+  {
+   "i": 0,
+   "id": "hook",
+   "type": "hook",
+   "word": 3,
+   "T0": 0,
+   "T1": 166,
+   "end": 178,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "scale",
+   "type": "scale",
+   "word": 172,
+   "T0": 166,
+   "T1": 351,
+   "end": 363,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 2,
+   "id": "cutaway",
+   "type": "cutaway",
+   "word": 357,
+   "T0": 351,
+   "T1": 482,
+   "end": 494,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 429
+  },
+  {
+   "i": 3,
+   "id": "gauge",
+   "type": "gauge",
+   "word": 489,
+   "T0": 482,
+   "T1": 558,
+   "end": 568,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 4,
+   "id": "transfer",
+   "type": "orbit",
+   "word": 563,
+   "T0": 558,
+   "T1": 644,
+   "end": 656,
+   "transition": {
+    "type": "morph",
+    "frames": 10,
+    "N": 10
+   },
+   "reveal": null
+  },
+  {
+   "i": 5,
+   "id": "transit",
+   "type": "graph",
+   "word": 650,
+   "T0": 644,
+   "T1": 765,
+   "end": 775,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 6,
+   "id": "flyby",
+   "type": "orbit",
+   "word": 770,
+   "T0": 765,
+   "T1": 851,
+   "end": 863,
+   "transition": {
+    "type": "morph",
+    "frames": 10,
+    "N": 10
+   },
+   "reveal": null
+  },
+  {
+   "i": 7,
+   "id": "loop",
+   "type": "loop",
+   "word": 858,
+   "T0": 851,
+   "T1": 915,
+   "end": 915,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 3,
+   "f1": 65,
+   "aside": false,
+   "text": "A flash lasting / one thousandth"
+  },
+  {
+   "f0": 65,
+   "f1": 104,
+   "aside": false,
+   "text": "of a second left / when the universe"
+  },
+  {
+   "f0": 104,
+   "f1": 172,
+   "aside": false,
+   "text": "was only three / billion years old."
+  },
+  {
+   "f0": 172,
+   "f1": 227,
+   "aside": false,
+   "text": "Astronomers just / confirmed the"
+  },
+  {
+   "f0": 227,
+   "f1": 303,
+   "aside": false,
+   "text": "farthest fast radio / burst ever seen."
+  },
+  {
+   "f0": 303,
+   "f1": 327,
+   "aside": false,
+   "text": "Nobody knows"
+  },
+  {
+   "f0": 327,
+   "f1": 357,
+   "aside": false,
+   "text": "what makes / these bursts."
+  },
+  {
+   "f0": 357,
+   "f1": 399,
+   "aside": false,
+   "text": "So what was / out there?"
+  },
+  {
+   "f0": 399,
+   "f1": 441,
+   "aside": false,
+   "text": "Ground / telescopes saw"
+  },
+  {
+   "f0": 441,
+   "f1": 489,
+   "aside": false,
+   "text": "nothing at / that spot."
+  },
+  {
+   "f0": 489,
+   "f1": 540,
+   "aside": false,
+   "text": "Webb found / a galaxy."
+  },
+  {
+   "f0": 540,
+   "f1": 603,
+   "aside": false,
+   "text": "A dwarf, one / thousand times"
+  },
+  {
+   "f0": 603,
+   "f1": 650,
+   "aside": false,
+   "text": "less massive / than expected."
+  },
+  {
+   "f0": 650,
+   "f1": 669,
+   "aside": false,
+   "text": "That makes"
+  },
+  {
+   "f0": 669,
+   "f1": 703,
+   "aside": false,
+   "text": "a neutron / star merger"
+  },
+  {
+   "f0": 703,
+   "f1": 770,
+   "aside": false,
+   "text": "very unlikely, / the team says."
+  },
+  {
+   "f0": 770,
+   "f1": 793,
+   "aside": false,
+   "text": "MeerKAT may"
+  },
+  {
+   "f0": 793,
+   "f1": 858,
+   "aside": false,
+   "text": "find several more / every year."
+  },
+  {
+   "f0": 858,
+   "f1": 884,
+   "aside": false,
+   "text": "Follow / Downlink Cat"
+  },
+  {
+   "f0": 884,
+   "f1": 915,
+   "aside": false,
+   "text": "for the next one."
+  }
+ ],
+ "cues": 15,
+ "cat": {
+  "opening": "stride",
+  "share": 0.474,
+  "framesOn": 434,
+  "windows": [
+   [
+    0,
+    93
+   ],
+   [
+    369,
+    489
+   ],
+   [
+    523,
+    581
+   ],
+   [
+    652,
+    652
+   ],
+   [
+    654,
+    784
+   ],
+   [
+    887,
+    914
+   ]
+  ],
+  "moves": [
+   "open stride",
+   "wave",
+   "point",
+   "exit zip",
+   "enter skid",
+   "hold flashlight",
+   "use",
+   "push",
+   "enter drop",
+   "hold thermometer",
+   "gasp",
+   "exit jet",
+   "draw",
+   "exit float"
+  ],
+  "tools": [
+   "flashlight",
+   "thermometer"
+  ],
+  "customTools": [],
+  "savedToLibrary": [],
+  "loopFrom": 887,
+  "hits": 198,
+  "hardHits": 0,
+  "exemptHits": 120
+ },
+ "problems": [],
+ "notes": [
+  "cat crosses a subject mid-travel (hop, walk, skid...) on 45 frames: 695-705, 708-741; look at these stills",
+  "beat scale: more than 40% of the band y 640 to 1150 is empty (no picture, no line art, no cat) on frames 231 (fill the frame: a larger lens, a lower diagram, the cat)",
+  "beat flyby: more than 40% of the band y 640 to 1150 is empty (no picture, no line art, no cat) on frames 783 (fill the frame: a larger lens, a lower diagram, the cat)"
+ ],
+ "warnings": [],
+ "qaFrames": [
+  0,
+  3,
+  85,
+  165,
+  166,
+  172,
+  178,
+  262,
+  350,
+  351,
+  357,
+  363,
+  420,
+  429,
+  432,
+  481,
+  482,
+  489,
+  494,
+  524,
+  557,
+  558,
+  563,
+  568,
+  604,
+  643,
+  644,
+  650,
+  656,
+  708,
+  764,
+  765,
+  770,
+  775,
+  811,
+  850,
+  851,
+  858,
+  863,
+  887,
+  914
+ ]
+}

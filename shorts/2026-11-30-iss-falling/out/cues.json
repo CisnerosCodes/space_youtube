@@ -1,0 +1,135 @@
+[
+ {
+  "frame": 81,
+  "fps": 30,
+  "t": 2.7,
+  "type": "hard_cut",
+  "note": "hook leaves up, gravity arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 92,
+  "fps": 30,
+  "t": 3.067,
+  "type": "impact",
+  "note": "gravity: marker 1 settles (On the ground)",
+  "gain_db": -2
+ },
+ {
+  "frame": 133,
+  "fps": 30,
+  "t": 4.433,
+  "type": "reveal_hit",
+  "note": "gravity: reveal on \"90\" (punch-in zoom)"
+ },
+ {
+  "frame": 133,
+  "fps": 30,
+  "t": 4.433,
+  "type": "reveal",
+  "note": "gravity: swell into the reveal on \"90\""
+ },
+ {
+  "frame": 172,
+  "fps": 30,
+  "t": 5.733,
+  "type": "scene_move",
+  "note": "gravity irises into the dot, float opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 265,
+  "fps": 30,
+  "t": 8.833,
+  "type": "cat_chirp",
+  "note": "the cat leans into the lens (fourth-wall aside)"
+ },
+ {
+  "frame": 352,
+  "fps": 30,
+  "t": 11.733,
+  "type": "hard_cut",
+  "note": "hard cut on \"Newton's\" into cannon"
+ },
+ {
+  "frame": 419,
+  "fps": 30,
+  "t": 13.967,
+  "type": "cat_in",
+  "note": "the cat enters (pop)"
+ },
+ {
+  "frame": 446,
+  "fps": 30,
+  "t": 14.867,
+  "type": "impact",
+  "note": "cannon: the cannon fires (shot 1, 0.6 of orbital speed)"
+ },
+ {
+  "frame": 512,
+  "fps": 30,
+  "t": 17.067,
+  "type": "impact",
+  "note": "cannon: the cannon fires (shot 2, 0.84 of orbital speed)"
+ },
+ {
+  "frame": 619,
+  "fps": 30,
+  "t": 20.633,
+  "type": "impact",
+  "note": "cannon: the cannon fires (shot 3, 1 of orbital speed)"
+ },
+ {
+  "frame": 805,
+  "fps": 30,
+  "t": 26.833,
+  "type": "reveal_hit",
+  "note": "cannon: reveal on \"never\" (punch-in zoom)"
+ },
+ {
+  "frame": 805,
+  "fps": 30,
+  "t": 26.833,
+  "type": "reveal",
+  "note": "cannon: swell into the reveal on \"never\""
+ },
+ {
+  "frame": 847,
+  "fps": 30,
+  "t": 28.233,
+  "type": "impact",
+  "note": "cannon: the ball becomes the craft"
+ },
+ {
+  "frame": 887,
+  "fps": 30,
+  "t": 29.567,
+  "type": "number_slam",
+  "note": "cannon: 17,500 counts up",
+  "gain_db": -2
+ },
+ {
+  "frame": 983,
+  "fps": 30,
+  "t": 32.767,
+  "type": "scene_move",
+  "note": "cannon: a photo lens opens from the craft",
+  "gain_db": -2
+ },
+ {
+  "frame": 1108,
+  "fps": 30,
+  "t": 36.933,
+  "type": "scene_move",
+  "note": "cannon irises into the dot, loop opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 1159,
+  "fps": 30,
+  "t": 38.633,
+  "type": "impact",
+  "note": "loop: the hook line lands again (loop)",
+  "gain_db": -3
+ }
+]

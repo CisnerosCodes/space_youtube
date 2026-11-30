@@ -485,10 +485,10 @@ MOVES.skid = (a, ctx) => {
 };
 
 // Fourth-wall aside: he comes right up to the lens (large, low in the frame), half-lidded and smug, and may
-// tap the glass; then he snaps back to where he was. a: { hold (s), to: [x, y], scale, tap (count), back (s) }
+// tap the glass; then he snaps back to where he was. a: { hold (s), to: [x, y], close (the close-up scale), tap (count), back (s) }
 MOVES.aside = (a, { from, k }) => {
   const hold = a.hold ?? 2, IN = 0.2, OUT = a.back ?? 0.14, dur = IN + hold + OUT;
-  const K1 = a.scale ?? 0.95, to = a.to ?? [760, 2120];
+  const K1 = a.close ?? 0.95, to = a.to ?? [770, 1640];
   const off = from.x < -200 || from.x > 1280 || from.y > 2300 || from.y < 0;
   const home = off ? { x: to[0] + 80, y: to[1] + 900, k, rot: 0 } : from;
   const u = (lt) => (lt < IN ? spring(lt, 0.62, 3.4) * EASE.out(lt / IN) : 1 - EASE.exit(win(lt, IN + hold, dur)));
@@ -520,7 +520,7 @@ MOVES.aside = (a, { from, k }) => {
 // (the point being drawn, frame px), dur, offset: [dx, dy] from that point to his feet anchor (px at this scale) }
 MOVES.trace = (a, { from, k }) => {
   const dur = a.dur ?? 1.5, IN = Math.min(0.3, dur * 0.3);
-  const off = a.offset ?? [-190 * (k / 0.34), 330 * (k / 0.34)];
+  const off = a.offset ?? [-235 * (k / 0.34), 60 * (k / 0.34)];   // he flies up and to the left of the point, the marker reaching down to it
   const P = (lt) => { const p = a.path(clamp(lt, 0, dur)); return [p[0] + off[0], p[1] + off[1]]; };
   const V = (lt) => { const q0 = P(lt - 1 / 60), q1 = P(lt + 1 / 60); return [(q1[0] - q0[0]) * 30, (q1[1] - q0[1]) * 30]; };
   return {

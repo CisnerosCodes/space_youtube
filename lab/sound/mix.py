@@ -24,6 +24,19 @@ What it does:
     (linear mode) brings the mix to TARGET_LUFS with true peak <= TARGET_TP; the encoded file is
     measured again and the pass is repeated with more margin if the codec pushed a peak over.
   * Optional mux onto a video (video stream copied, audio AAC 256 kb/s 48 kHz).
+  * --loop (Shorts that loop: no outro): no sonic logo, no fade in and no fade out on the bed, and the
+    bed starts on a beat at the start of its loop region (beds.json loop_start_s, a region of 16 or
+    32 beats that repeats seamlessly), so the loop point lands on the beat. From there the bed is
+    periodic, so at the loop point it jumps back by (length mod loop region): nothing when the Short
+    is a multiple of the loop region, whole bars when the Short is a whole number of bars (the bar
+    phase is kept). beds.json does not say where the bed's downbeats are, so "starts on a bar line"
+    cannot be checked from it; the report gives the jump instead. The last 40 ms of the bed are
+    crossfaded into the 40 ms that come just before its first sample, so the waveform is continuous
+    across the loop point; the duck is keyed by the voice wrapped around the loop point; SFX tails
+    that run past the end wrap to the start (and lead-ins that would start before 0 wrap to the end).
+    The video length must be a whole number of beats (a multiple of 0.5 s). The report says "loop": true and gives head_silence_s and
+    tail_silence_s, measured on the final file with ffmpeg silencedetect at -45 dB; more than
+    LOOP_MAX_SILENCE_S of silence at either end fails the run (exit 2).
 """
 import argparse, json, os, re, subprocess, sys, tempfile
 import numpy as np, soundfile as sf, pyloudnorm as pyln
@@ -47,6 +60,7 @@ CUE_TYPES = {
     "wordmark_echo": {"sfx": "logo",          "db": -4},
     # extra types, used rarely
     "reveal":        {"sfx": "swell_reveal",  "db": -14},
+    "reveal_hit":    {"sfx": "impact_big",    "db": -9},
     "riser":         {"sfx": "riser_1s",      "db": -15},
     "big_riser":     {"sfx": "riser_2s",      "db": -14},
     "impact":        {"sfx": "impact_soft",   "db": -11},
@@ -66,6 +80,10 @@ LOGO_BED_TAIL_S = 0.35
 LOGO_AFTER_VOICE_S = 0.30
 END_TAIL_S = 0.15
 MIN_CUE_GAP_S = 0.25           # warn when two cue sounds peak closer than this
+LOOP_MAX_SILENCE_S = 0.4       # --loop: the longest silence allowed at either end of the final mix
+LOOP_SILENCE_DB = -45          # --loop: what counts as silence (ffmpeg silencedetect noise floor)
+LOOP_XFADE_S = 0.040           # --loop: crossfade that joins the bed's end to what precedes its start
+BAR_S = 2.0                    # one bar: four beats at 120 BPM
 
 
 def sh(cmd, capture=False):
@@ -174,14 +192,26 @@ def peaking_eq(f0, gain_db, q):
     return np.array(b) / a[0], np.array(a) / a[0]
 
 
-def load_bed(path, need_n):
+def load_bed(path, need_n, loop=False):
     x = decode(path, 2)
     meta = None
     if os.path.exists(BEDS_JSON):
         for b in json.load(open(BEDS_JSON))["beds"]:
-            if os.path.basename(b["file"]) == os.path.basename(path):
+            if os.path.splitext(os.path.basename(b["file"]))[0] == os.path.splitext(os.path.basename(path))[0]:
                 meta = b
-    start = int(round((meta or {}).get("beat_phase_s", 0.0) * SR))
+    start_s = (meta or {}).get("beat_phase_s", 0.0)
+    pre = None
+    if loop:
+        # start on a beat at the start of the loop region (the full groove, periodic from here on), one
+        # bar in at least, so there is real music before the first sample to crossfade the end into
+        ls = (meta or {}).get("loop_start_s")
+        first = ls if ls is not None else start_s
+        while first < BAR_S + LOOP_XFADE_S:
+            first += BAR_S
+        start_s = first
+    start = int(round(start_s * SR))
+    if loop:
+        pre = x[start - int(LOOP_XFADE_S * SR): start].copy()
     x = x[start:]
     if len(x) < need_n:
         if not meta:
@@ -197,7 +227,14 @@ def load_bed(path, need_n):
             out[s0 + xf:] = inc[xf:]
             out = np.concatenate([out, x[la:lb]])
         x = out
-    return x[:need_n], meta
+    x = x[:need_n].copy()
+    if loop and pre is not None and len(pre) == int(LOOP_XFADE_S * SR) and len(x) > len(pre):
+        # the end runs into what comes just before the start: the waveform is continuous at the loop point
+        n = len(pre); fade = (0.5 - 0.5 * np.cos(np.linspace(0, np.pi, n)))[:, None]
+        x[-n:] = x[-n:] * (1 - fade) + pre * fade
+    if meta is not None:
+        meta = dict(meta, start_used_s=round(start_s, 4))
+    return x, meta
 
 
 def load_sfx(name):
@@ -247,6 +284,23 @@ def ebur128(path):
     return dict(I=I, LRA=LRA, TP=TP)
 
 
+def end_silences(path):
+    """Silence at the head and at the tail of a file (seconds), with ffmpeg silencedetect."""
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                               capture_output=True, text=True, check=True).stdout.strip())
+    err = sh(["ffmpeg", "-nostats", "-i", path, "-vn", "-af", f"silencedetect=noise={LOOP_SILENCE_DB}dB:d=0.02", "-f", "null", "-"], capture=True)
+    starts = [float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", err)]
+    ends = [float(x) for x in re.findall(r"silence_end: (-?[\d.]+)", err)]
+    head = tail = 0.0
+    if starts and starts[0] <= 0.03:
+        head = (ends[0] if ends else dur) - max(0.0, starts[0])
+    if starts and len(starts) > len(ends):          # a silence that runs to the end of the file
+        tail = dur - starts[-1]
+    elif starts and ends and ends[-1] >= dur - 0.03:
+        tail = ends[-1] - starts[-1]
+    return max(0.0, head), max(0.0, tail), dur
+
+
 def loudnorm_two_pass(src, dst, codec_args, tp_target):
     flt = f"loudnorm=I={TARGET_LUFS}:TP={tp_target}:LRA=20"
     err = sh(["ffmpeg", "-nostats", "-i", src, "-af", flt + ":print_format=json", "-f", "null", "-"], capture=True)
@@ -274,6 +328,8 @@ def main():
     ap.add_argument("--gap-rise", type=float, default=GAP_RISE_DB)
     ap.add_argument("--report", help="write a JSON report (default: <out>.report.json)")
     ap.add_argument("--stems", help="also write voice / bed / sfx stems (before the final gain) to this folder")
+    ap.add_argument("--loop", action="store_true", help="the Short loops: no sonic logo, no bed fades, the bed starts on a bar line, "
+                    "silence at either end is measured and limited (needs --video, a multiple of 0.5 s long)")
     a = ap.parse_args()
 
     cues = json.load(open(a.cues))
@@ -292,7 +348,11 @@ def main():
     logo_x, logo_peak = load_sfx("logo")
     placed, warnings = [], []
     has_logo_cue = any(c.get("type") == "wordmark_echo" for c in cues)
-    if not has_logo_cue:
+    if a.loop:
+        if has_logo_cue:
+            warnings.append("--loop: the wordmark_echo cue (sonic logo) was dropped; a Short that loops has no outro")
+        cues = [c for c in cues if c.get("type") != "wordmark_echo"]
+    elif not has_logo_cue:
         f = int(np.ceil((voice_end + LOGO_AFTER_VOICE_S) * 30))
         cues = cues + [{"frame": f, "fps": 30, "type": "wordmark_echo", "auto": True}]
     for c in sorted(cues, key=lambda c: c["frame"] / c.get("fps", 30)):
@@ -310,19 +370,28 @@ def main():
                            t_peak=round(t_peak, 3), start=round(start, 3), x=x,
                            base_db=d["db"] + c.get("gain_db", 0.0), auto=c.get("auto", False)))
     for p, q in zip(placed, placed[1:]):
-        if q["t_peak"] - p["t_peak"] < MIN_CUE_GAP_S:
+        if q["t_peak"] - p["t_peak"] < MIN_CUE_GAP_S and {p["type"], q["type"]} != {"reveal", "reveal_hit"}:
             warnings.append(f"cues at {p['t_cue']} s and {q['t_cue']} s peak {1000*(q['t_peak']-p['t_peak']):.0f} ms apart")
     logo = [p for p in placed if p["sfx"] == "logo"]
-    logo_start = logo[-1]["start"] if logo else voice_end + LOGO_AFTER_VOICE_S
+    logo_start = logo[-1]["start"] if logo else (None if a.loop else voice_end + LOGO_AFTER_VOICE_S)
     end_t = max([voice_end + 0.2] + [p["start"] + len(p["x"]) / SR for p in placed]) + END_TAIL_S
     video_dur = None
     if a.video:
         video_dur = float(subprocess.run(
             ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", a.video],
             capture_output=True, text=True, check=True).stdout.strip())
-        if video_dur < end_t:
+        if video_dur < end_t and not a.loop:
             warnings.append(f"video ({video_dur:.2f} s) is shorter than the mix ({end_t:.2f} s); the end is cut")
         end_t = video_dur
+    if a.loop:
+        if video_dur is None:
+            sys.exit("--loop needs --video: the mix must be exactly as long as the picture")
+        beats = end_t / 0.5
+        if abs(beats - round(beats)) > 0.02:
+            sys.exit(f"--loop: the video is {end_t:.3f} s, not a whole number of beats at 120 BPM (a multiple of 0.5 s)")
+        end_t = round(beats) * 0.5
+        if voice_end > end_t + 0.02:
+            sys.exit(f"--loop: the voice ends at {voice_end:.2f} s, after the video ({end_t:.2f} s)")
     N = int(round(end_t * SR))
     voice = np.pad(voice, (0, max(0, N - len(voice))))[:N]
     act = np.pad(act, (0, max(0, N - len(act))))[:N]
@@ -331,24 +400,39 @@ def main():
     for p in placed:
         x = p["x"]
         s = int(round(p["start"] * SR))
+        wrap_head = wrap_tail = None
         if s < 0:
+            if a.loop:
+                wrap_head = x[:-s]          # the lead-in starts before 0: it plays at the end of the loop
             x = x[-s:]; s = 0
+        if a.loop and s + len(x) > N:
+            wrap_tail = x[max(0, N - s):]   # the tail runs past the end: it rings on at the start of the loop
         x = x[: max(0, N - s)]
         sfx_peak_db = float(rms_db(p["x"], 0.1).max())
         pk_i = min(N - 1, int(p["t_peak"] * SR))
         on_speech = bool(act[max(0, pk_i - int(0.05 * SR)): pk_i + int(0.05 * SR)].any()) and p["sfx"] != "logo"
         g_db = voice_ref + p["base_db"] - sfx_peak_db + (SPEECH_OVERLAP_DB if on_speech else 0.0)
         sfx_bus[s: s + len(x)] += x * 10 ** (g_db / 20)
-        p.update(gain_db=round(g_db, 1), on_speech=on_speech)
+        if wrap_head is not None and len(wrap_head) < N:
+            sfx_bus[N - len(wrap_head):] += wrap_head * 10 ** (g_db / 20)
+        if wrap_tail is not None and len(wrap_tail) < N:
+            sfx_bus[: len(wrap_tail)] += wrap_tail * 10 ** (g_db / 20)
+        p.update(gain_db=round(g_db, 1), on_speech=on_speech, wrapped=bool(wrap_head is not None or wrap_tail is not None))
 
     # --- bed
-    bed, bed_meta = load_bed(a.bed, N)
+    bed, bed_meta = load_bed(a.bed, N, loop=a.loop)
     b, aa = peaking_eq(2500, -3.0, 0.9)
     bed = signal.lfilter(b, aa, bed, axis=0)
     duck = duck_gain_db(voice, thr, a.gap_rise)
     env = np.ones(N)
-    fi = int(BED_FADE_IN_S * SR); env[:fi] = np.sin(np.linspace(0, np.pi / 2, fi)) ** 2
-    fo_end = int((logo_start + LOGO_BED_TAIL_S) * SR); fo_start = fo_end - int(BED_FADE_OUT_S * SR)
+    if a.loop:
+        # the duck must also be continuous across the loop point: key it with the voice wrapped around
+        vv = np.concatenate([voice[-SR:], voice, voice[:SR]])
+        duck = duck_gain_db(vv, thr, a.gap_rise)[SR: SR + N]
+        fo_start = -1
+    else:
+        fi = int(BED_FADE_IN_S * SR); env[:fi] = np.sin(np.linspace(0, np.pi / 2, fi)) ** 2
+        fo_end = int((logo_start + LOGO_BED_TAIL_S) * SR); fo_start = fo_end - int(BED_FADE_OUT_S * SR)
     if fo_start > 0:
         k = min(N, fo_end) - fo_start
         env[fo_start:fo_start + k] *= np.cos(np.linspace(0, np.pi / 2, fo_end - fo_start))[:k] ** 2
@@ -363,7 +447,8 @@ def main():
         g += (v_l - a.bed_under) - b_l
     bed_bus = shaped * 10 ** (g / 20)
     gaps = (~act) & (env > 0.99)
-    gaps[: int(0.5 * SR)] = False
+    if not a.loop:
+        gaps[: int(0.5 * SR)] = False
     bed_speech = loud(bed_bus, body); bed_gaps = loud(bed_bus, gaps)
 
     mix = bed_bus + (voice + sfx_bus)[:, None]
@@ -400,9 +485,26 @@ def main():
     if a.video and a.mux:
         sh(["ffmpeg", "-y", "-i", a.video, "-i", a.out, "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
             "-c:a", "aac", "-b:a", "256k", "-ar", str(SR), "-shortest", a.mux])
+    # --- loop: silence at either end of the final file (the muxed MP4 when there is one)
+    loop_info = None
+    if a.loop:
+        measured = a.mux if (a.video and a.mux) else a.out
+        head, tail, dur = end_silences(measured)
+        loop_info = dict(measured_file=measured, duration_s=round(dur, 3), head_silence_s=round(head, 3), tail_silence_s=round(tail, 3),
+                         silence_floor_db=LOOP_SILENCE_DB, max_allowed_s=LOOP_MAX_SILENCE_S,
+                         bed_start_s=(bed_meta or {}).get("start_used_s"), bed_starts_on_beat=True,
+                         bed_loop_beats=(bed_meta or {}).get("loop_beats"),
+                         beats_120bpm=round(N / SR / 0.5), whole_bars=bool(round(N / SR / 0.5) % 4 == 0),
+                         bed_jump_beats=(round(N / SR / 0.5) % (bed_meta or {}).get("loop_beats", 32)) if bed_meta else None,
+                         tail_after_voice_s=round(N / SR - voice_end, 3), sonic_logo=False, bed_fades=False,
+                         bed_join_crossfade_ms=int(LOOP_XFADE_S * 1000))
+        if not loop_info["whole_bars"]:
+            warnings.append(f"--loop: {loop_info['beats_120bpm']} beats is not a whole number of bars; the loop point lands on a beat, "
+                            f"but the bed's bar is cut {loop_info['beats_120bpm'] % 4} beat(s) short there")
 
     report = dict(
-        out=a.out, voice=a.voice, bed=a.bed, cues_file=a.cues, duration_s=round(N / SR, 3),
+        out=a.out, voice=a.voice, bed=a.bed, cues_file=a.cues, duration_s=round(N / SR, 3), loop=bool(a.loop),
+        **(dict(head_silence_s=loop_info["head_silence_s"], tail_silence_s=loop_info["tail_silence_s"], loop_details=loop_info) if loop_info else {}),
         final=dict(integrated_lufs=final["I"], true_peak_dbtp=final["TP"], lra=final["LRA"],
                    loudnorm_mode=m2.get("normalization_type"),
                    limiter=gr_stats(20 * np.log10(np.maximum(lim_gain, 1e-6)), act),
@@ -418,12 +520,16 @@ def main():
             note="measured on the stems before the shared final gain, so the differences hold in the final file"),
         bed_meta=dict(id=(bed_meta or {}).get("id"), bpm=(bed_meta or {}).get("bpm"),
                       start_offset_s=(bed_meta or {}).get("beat_phase_s")),
-        logo_start_s=round(logo_start, 3), voice_end_s=round(voice_end, 3),
+        logo_start_s=None if logo_start is None else round(logo_start, 3), voice_end_s=round(voice_end, 3),
         cues=[{k: v for k, v in p.items() if k != "x"} for p in placed],
         warnings=warnings)
     rp = a.report or os.path.splitext(a.out)[0] + ".report.json"
     json.dump(report, open(rp, "w"), indent=2)
-    print(json.dumps({k: report[k] for k in ("out", "duration_s", "final", "voice_vs_bed", "warnings")}, indent=1))
+    print(json.dumps({k: report[k] for k in ("out", "duration_s", "loop", "head_silence_s", "tail_silence_s", "final", "voice_vs_bed", "warnings") if k in report}, indent=1))
+    if loop_info and max(loop_info["head_silence_s"], loop_info["tail_silence_s"]) > LOOP_MAX_SILENCE_S:
+        print(f"--loop FAILED: {loop_info['head_silence_s']} s of silence at the head and {loop_info['tail_silence_s']} s at the tail "
+              f"(at most {LOOP_MAX_SILENCE_S} s at either end)", file=sys.stderr)
+        sys.exit(2)
 
 
 if __name__ == "__main__":
