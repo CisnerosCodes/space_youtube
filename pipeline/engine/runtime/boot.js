@@ -21,7 +21,7 @@
     get CHUNKS() { return E.CHUNKS; }, get BEATS() { return E.BEATS.map((b) => ({ i: b.i, id: b.id, type: b.spec.shot.type, word: b.w, T0: b.T0, T1: b.T1, end: b.end, transition: b.tr, reveal: b.reveal })); },
     captionsAt: (f) => E.captionsAt(f), lintCat: () => E.lintCat(), checkLayout: () => E.checkLayout(), checkFill: () => E.checkFill(),
     lastSamples: () => E.lastSamples(), get cat() { return E.CAT.actor; }, get catMoves() { return E.CAT.moves; },
-    ending: E.ENDING, pictureMotion: (step) => E.pictureMotion(step), lastWordEnd: E.W[E.W.length - 1].fe,
+    ending: E.ENDING, pictureMotion: (step) => E.pictureMotion(step), frameScan: () => E.frameScan(), lastWordEnd: E.W[E.W.length - 1].fe,
     hideCaptions: (on) => { document.getElementById('caps').style.visibility = on ? 'hidden' : 'visible'; },
   };
   const params = new URLSearchParams(location.search);

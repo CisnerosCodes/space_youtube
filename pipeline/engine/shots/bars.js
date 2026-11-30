@@ -37,6 +37,7 @@ E.SHOTS.bars = (spec, b) => {
   function drawSprite(g, P, x, yBottom, h, alpha = 1) {
     const cr = P.crop ?? [0, 0, P.w, P.h], w = (cr[2] / cr[3]) * h;
     if (E.track(g, x, yBottom - h / 2)) return [w, h];
+    E.regPhoto(g, P);
     g.save(); g.globalAlpha *= alpha; g.drawImage(P.img, cr[0], cr[1], cr[2], cr[3], x, yBottom - h, w, h); g.restore();
     return [w, h];
   }

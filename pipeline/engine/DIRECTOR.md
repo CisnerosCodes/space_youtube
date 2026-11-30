@@ -31,7 +31,7 @@ RHYTHM AND LOOP RULES (Shorts, 30-45 s)
 | Input | Where | What you take from it |
 |---|---|---|
 | Script | `<short>/script.md` (lines starting `> `) | The narration, the emphasis words, the series, the hook type and text, the loop line. |
-| Fact table | `<short>/factcheck.md` (name it in `"facts"`) | Every number, label and date you put on screen. The build refuses a number that is in neither the narration nor this file. |
+| Fact table | `<short>/factcheck.md` (name it in `"facts"`) | Every number, label and date you put on screen. The build refuses a number that is in neither the narration nor a Claim or Quote cell of a fact row (a table row whose last cell is a URL); numbers that appear only in notes or judgment calls do not count. |
 | Images | `<short>/img/` and `<short>/assets.md` | What each image shows and its credit; you must look at every image (Read tool) before using it. |
 | Word timings | `<short>/captions.json` (made by `align_captions.mjs`) | The words you anchor to. List them with their frames: `python3 -c "import json;[print(i,w['text'],round(w['start']*30)) for i,w in enumerate(json.load(open('captions.json'))['words'])]"`. |
 | Bed | `lab/sound/beds/beds.json` | Never the bed of the previous Short. |
@@ -170,7 +170,7 @@ Rules that apply to every choice:
 
 - Captions are automatic: every narration word, verbatim, on its frame, in the zone y 1160 to 1440.
 - The hook text, the kicker, labels, values, counters, the next event: every string you write is checked for filler labels and for numbers without a source.
-- Photos credit themselves. A hero diagram shows `Source: <source>`.
+- Photos credit themselves. A hero diagram shows `Source: <source>`. The build audits every frame: each image drawn must have its exact credit in the slot on that frame, and a frame of line art must show its source (`creditAudit` in the build report; any miss fails the build).
 
 ## A7. The cat: a small presenter with tools
 

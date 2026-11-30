@@ -2260,7 +2260,7 @@ const E = (() => {
   const imgPromises = [];
   for (const [name, I] of Object.entries(IMAGES)) {
     const im = new Image(); im.src = I.src;
-    IMG[name] = { ...I, img: im, lay: null };
+    IMG[name] = { ...I, name, img: im, lay: null };
     imgPromises.push(im.decode().then(() => { IMG[name].w = im.naturalWidth; IMG[name].h = im.naturalHeight; }));
   }
   // parallax layers: soft-masked copies of the regions nearer the camera, built once per photo.
@@ -2286,6 +2286,9 @@ const E = (() => {
   }
   // cam: { x, y (screen point of the image anchor), ax, ay (image anchor, 0..1), s (px per image px),
   //        push (extra scale on the near layers), drift: [dx, dy] px on the near layers, rot (deg), alpha }
+  // the credit audit's registry: every image actually drawn on the frame being checked (asset name -> credit)
+  const DRAWN = { on: false, photos: new Map(), beats: 0 };
+  const regPhoto = (g, P) => { if (DRAWN.on && !g.__probe && P) DRAWN.photos.set(P.name, { credit: P.credit, kind: P.kind ?? 'photo' }); };
   function photo(g, P, cam) {
     const ax = cam.ax * P.w, ay = cam.ay * P.h;
     if (g.__probe) {
@@ -2294,6 +2297,7 @@ const E = (() => {
       track(g, 0, 0, -ax, -ay, P.w - ax, P.h - ay); g.restore(); void m; return;
     }
     const push = cam.push || 0, [dx, dy] = cam.drift || [0, 0];
+    regPhoto(g, P);
     g.save(); g.globalAlpha *= cam.alpha ?? 1;
     const one = (src, d, sc = 1) => {
       g.save(); g.translate(cam.x + dx * d, cam.y + dy * d); if (cam.rot) g.rotate((cam.rot * Math.PI) / 180);
@@ -2431,6 +2435,7 @@ const E = (() => {
         if (z > 1.0005) { const c = b.shot.focus?.(f) ?? center; g.translate(c[0], c[1]); g.scale(z, z); g.translate(-c[0], -c[1]); g.__moving = true; }
       }
       track(g, 0, 0, WID, HEI, 540, 960);
+      if (DRAWN.on && !g.__probe) DRAWN.beats++;
       b.shot.draw(g, f, o);
       g.__moving = false;
       g.restore();
@@ -2523,12 +2528,14 @@ const E = (() => {
       for (const s of [].concat(cr)) if (s && !parts.includes(s)) parts.push(s);
     }
     const ce = $('credit');
-    // photo credits first; line-art sources only when they fit in two lines with them
-    let txt = parts.join(' · ');
-    if (txt.length > 64 * 2) txt = parts.filter((s) => !/^Source:/.test(s)).join(' · ') || parts[0];
-    // wrap between credits, never inside a short one (a long credit such as Webb's may wrap inside)
+    // photo credits first, then the sources of drawn beats, each once; a source is dropped only when the
+    // line would run past two lines with the photo credits (a photo credit is never dropped)
+    let list = [...parts.filter((q) => !/^Source:/.test(q)), ...parts.filter((q) => /^Source:/.test(q))];
+    if (list.join(' · ').length > 64 * 2) { const ph = list.filter((q) => !/^Source:/.test(q)); list = ph.length ? ph : [list[0]]; }
+    const txt = list.join(' · ');
+    // every credit is its own element (the credit audit reads them back); a short one never wraps inside
     const esc = (x) => x.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-    const html = txt.split(' · ').map((q) => (q.length <= 52 ? `<span style="white-space: nowrap">${esc(q)}</span>` : esc(q))).join(' · ');
+    const html = list.map((q) => `<span data-c${q.length <= 52 ? ' style="white-space: nowrap"' : ''}>${esc(q)}</span>`).join(' · ');
     if (ce.__html !== html) { ce.innerHTML = html; ce.__html = html; }
     show(ce, !!txt);
   }
@@ -2940,12 +2947,14 @@ const E = (() => {
 
   // rhythm: mean luminance change per frame of the picture layer (108 x 192), sampled every `step` frames.
   // The build uses it for "the first frame is already moving" and for the longest static hold of the picture.
-  function pictureMotion(step = 3) {
+  function pictureMotion(step = 3, audit = null) {
     const sm = document.createElement('canvas'); sm.width = 108; sm.height = 192;
     const sg = sm.getContext('2d', { willReadFrequently: true });
     let prev = null; const out = [];
     for (let f = 0; f < NF; f += step) {
+      if (audit) { DRAWN.on = true; DRAWN.photos = new Map(); DRAWN.beats = 0; }
       drawPicture(tctx, f); sg.drawImage(tmp, 0, 0, 108, 192);
+      if (audit) { DRAWN.on = false; auditFrame(f, audit); }
       const d = sg.getImageData(0, 0, 108, 192).data, cur = new Uint8Array(108 * 192);
       for (let i = 0; i < cur.length; i++) cur[i] = (d[4 * i] * 77 + d[4 * i + 1] * 150 + d[4 * i + 2] * 29) >> 8;
       if (prev) { let sum = 0; for (let i = 0; i < cur.length; i++) sum += Math.abs(cur[i] - prev[i]); out.push({ f, d: +(sum / cur.length / step).toFixed(4), cat: catOn(f) ? 1 : 0 }); }
@@ -2953,6 +2962,29 @@ const E = (() => {
       drawPicture(tctx, f + 0.5);        // the motion blur draws between frames too: a sub-frame time that throws must fail the build
     }
     return out;
+  }
+  // credit audit, one frame: every image drawn on this frame (a full-frame photo, a lens, a lens inside a hero
+  // shot, the loop beat's photo, a sourced graphic; transitions included) must have its exact credit as one of
+  // the credit slot's entries on the same frame; a frame that draws no image must show a "Source: ..." entry.
+  // It reads what was drawn (the registry filled by the drawing code) and what the slot shows (the DOM).
+  function auditFrame(f, A2) {
+    renderChrome(f);
+    const ce = $('credit'), shown = ce.style.display !== 'none' ? [...ce.querySelectorAll('[data-c]')].map((q) => q.textContent) : [];
+    const ex = (o) => { if (A2.examples.length < 8) A2.examples.push({ frame: f, ...o, slot: shown.join(' · ') || null }); };
+    if (new Set(shown).size !== shown.length) { A2.duplicateFrames++; }
+    if (DRAWN.photos.size) {
+      A2.photoFrames++;
+      // a photo needs its exact credit as an entry; a sourced graphic (the bars' icons) may carry the "icons " label the bars shot gives it
+      for (const [asset, { credit, kind }] of DRAWN.photos) if (!shown.includes(credit) && !(kind === 'graphic' && shown.includes('icons ' + credit))) { A2.photoMisses++; ex({ asset, credit }); }
+    } else if (DRAWN.beats) {
+      A2.sourceFrames++;
+      if (!shown.some((q) => /^Source: \S/.test(q))) { A2.sourceMisses++; ex({ asset: null, credit: null }); }
+    } else A2.emptyFrames++;
+  }
+  function frameScan() {
+    const A2 = { photoFrames: 0, photoMisses: 0, sourceFrames: 0, sourceMisses: 0, emptyFrames: 0, duplicateFrames: 0, examples: [] };
+    const motion = pictureMotion(1, A2);
+    return { motion, creditAudit: A2 };
   }
 
   // ================================================================ frame
@@ -2966,7 +2998,7 @@ const E = (() => {
   }
 
   return {
-    FPS, WID, HEI, C, L, NF, LAST, WM, W, A, Ao, IMG, BEATS, SHOTS, CAT, CHIPS, NEXTS, ENDING, ASIDE, BEAT, TOOLS, tint, mixHex, punchIn, pictureMotion, catT, anchorsAt, drawPicture,
+    FPS, WID, HEI, C, L, NF, LAST, WM, W, A, Ao, IMG, BEATS, SHOTS, CAT, CHIPS, NEXTS, ENDING, ASIDE, BEAT, TOOLS, tint, mixHex, punchIn, pictureMotion, frameScan, regPhoto, catT, anchorsAt, drawPicture,
     enter, move, exitE, clamp01, clamp, lerp, elerp, k, spring, sp, punch, countU, slam, rng,
     markup, plain, FONT, CAP, wrapHook, giantWidth, monoWidth, headlineWidth, drawGiant, drawMono, drawHeadline, mctx,
     track, dot, ring, line, inkDisc, polyLen, polyAt, polySlice, smooth, photo, photoPt, frameCam, frameX, frameY, buildLayers,
@@ -3219,6 +3251,7 @@ E.H = (() => {
   // a photo inside a circle (the "lens"): the asset's focus box fills the circle; an amber ring around it
   function lens(g, P, x, y, r, o = {}) {
     if (track(g, x, y)) return;
+    if (x + r < 0 || x - r > 1080 || y + r < 0 || y - r > 1920) return;       // out of frame: nothing is drawn, no credit is owed
     if (r < 6) { E.dot(g, x, y, Math.max(2, r), C.amber); return; }
     g.save(); g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fillStyle = C.ink; g.fill(); g.clip();
     const cam = E.frameCam(P, o.focus ?? P.focus, x, y, o.fill ?? 0.95, 1, r * 2, r * 2, false);
@@ -3438,6 +3471,7 @@ E.SHOTS.bars = (spec, b) => {
   function drawSprite(g, P, x, yBottom, h, alpha = 1) {
     const cr = P.crop ?? [0, 0, P.w, P.h], w = (cr[2] / cr[3]) * h;
     if (E.track(g, x, yBottom - h / 2)) return [w, h];
+    E.regPhoto(g, P);
     g.save(); g.globalAlpha *= alpha; g.drawImage(P.img, cr[0], cr[1], cr[2], cr[3], x, yBottom - h, w, h); g.restore();
     return [w, h];
   }
@@ -4323,7 +4357,7 @@ E.SHOTS.orbit = (spec, b) => {
   return {
     layout, draw, drawsIn: true,
     dotIn: (f) => craftPt(Math.max(f, b.T0)), dotOut: (f) => craftPt(f), dot: (f) => (world.craft(f).on ? craftPt(f) : null), focus: (f) => craftPt(f),
-    credit: (f) => [b.spec.source ? `Source: ${b.spec.source}` : null, LN && lensR(f) >= 12 ? LN.P.credit : null].filter(Boolean),
+    credit: (f) => [LN && lensR(f) >= 6 ? LN.P.credit : null, b.spec.source ? `Source: ${b.spec.source}` : null].filter(Boolean),
     subjects: (f) => [...bodyRects(f).filter((r) => r[2] < 150), ...labels.rects(f), ...(num && num.on(f) ? [num.rect()] : []), ...(LN && lensR(f) > 20 ? (() => { const lc = lensC(f), r = lensR(f); return [[lc[0] - r, lc[1] - r, 2 * r, 2 * r]]; })() : [])],
     anchors: (f) => {
       CAM = cam(f);
@@ -4787,7 +4821,7 @@ E.SHOTS.loop = (spec, b) => {
     get CHUNKS() { return E.CHUNKS; }, get BEATS() { return E.BEATS.map((b) => ({ i: b.i, id: b.id, type: b.spec.shot.type, word: b.w, T0: b.T0, T1: b.T1, end: b.end, transition: b.tr, reveal: b.reveal })); },
     captionsAt: (f) => E.captionsAt(f), lintCat: () => E.lintCat(), checkLayout: () => E.checkLayout(), checkFill: () => E.checkFill(),
     lastSamples: () => E.lastSamples(), get cat() { return E.CAT.actor; }, get catMoves() { return E.CAT.moves; },
-    ending: E.ENDING, pictureMotion: (step) => E.pictureMotion(step), lastWordEnd: E.W[E.W.length - 1].fe,
+    ending: E.ENDING, pictureMotion: (step) => E.pictureMotion(step), frameScan: () => E.frameScan(), lastWordEnd: E.W[E.W.length - 1].fe,
     hideCaptions: (on) => { document.getElementById('caps').style.visibility = on ? 'hidden' : 'visible'; },
   };
   const params = new URLSearchParams(location.search);

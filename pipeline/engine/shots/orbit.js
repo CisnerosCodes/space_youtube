@@ -327,7 +327,7 @@ E.SHOTS.orbit = (spec, b) => {
   return {
     layout, draw, drawsIn: true,
     dotIn: (f) => craftPt(Math.max(f, b.T0)), dotOut: (f) => craftPt(f), dot: (f) => (world.craft(f).on ? craftPt(f) : null), focus: (f) => craftPt(f),
-    credit: (f) => [b.spec.source ? `Source: ${b.spec.source}` : null, LN && lensR(f) >= 12 ? LN.P.credit : null].filter(Boolean),
+    credit: (f) => [LN && lensR(f) >= 6 ? LN.P.credit : null, b.spec.source ? `Source: ${b.spec.source}` : null].filter(Boolean),
     subjects: (f) => [...bodyRects(f).filter((r) => r[2] < 150), ...labels.rects(f), ...(num && num.on(f) ? [num.rect()] : []), ...(LN && lensR(f) > 20 ? (() => { const lc = lensC(f), r = lensR(f); return [[lc[0] - r, lc[1] - r, 2 * r, 2 * r]]; })() : [])],
     anchors: (f) => {
       CAM = cam(f);

@@ -33,6 +33,28 @@ const TEXT_KEYS = new Set(['label', 'text', 'data', 'headline', 'lines', 'sub', 
 // number tokens of a text: "4,000°F" -> ["4000"], "MID-70s" -> ["70"], "FRI 23 OCT" -> ["23"]
 export const numbersIn = (s) => (String(s).replace(/(\d),(?=\d{3}(?!\d))/g, '$1').match(/\d+(?:\.\d+)?/g) || []).map((x) => x.replace(/^0+(?=\d)/, ''));
 
+// The text of a fact table that may put numbers on screen: only the Claim and Quote cells of its fact rows
+// (table rows whose last cell is a URL). Notes, judgment calls, headings, line numbers and the URLs themselves
+// do not count, so a number that is only mentioned in passing ("the page also gives 88.8") cannot reach the screen.
+export function factCells(md) {
+  const out = []; let cols = null;
+  for (const line of String(md).split(/\r?\n/)) {
+    if (!/^\s*\|/.test(line)) { if (line.trim()) cols = cols; continue; }
+    const cells = line.trim().replace(/^\|/, '').replace(/\|\s*$/, '').split(/(?<!\\)\|/).map((c) => c.trim());
+    if (cells.every((c) => /^:?-{2,}:?$/.test(c))) continue;                                   // the header rule
+    const last = cells[cells.length - 1];
+    if (!/^<?https?:\/\/\S+>?$/.test(last) && !/^\[[^\]]*\]\(https?:\/\/[^)]+\)$/.test(last)) {
+      // a header row names the columns; any other row without a URL is not a fact row
+      const ci = cells.findIndex((c) => /^claim$/i.test(c)), qi = cells.findIndex((c) => /^quote$/i.test(c));
+      if (ci >= 0 || qi >= 0) cols = [ci, qi].filter((i) => i >= 0);
+      continue;
+    }
+    const use = cols ?? cells.map((_, i) => i).slice(1, -1);                                  // no header: every cell between the first and the URL
+    for (const i of use) if (cells[i]) out.push(cells[i]);
+  }
+  return out;
+}
+
 // ---------------------------------------------------------------- custom cat tools
 // A tool is line art in a 100 x 100 box, drawn pointing up: { svg, grip: [x, y], size (px), angle (deg), tip: [x, y] }.
 // The drawing may use only path, line, polyline, polygon, circle, ellipse, rect and g, and only the token
@@ -166,12 +188,15 @@ export function validate(shotlist, captions, shortDir, { bedsJson, toolNames = [
   const factText = [captions.words.map((w) => w.text).join(' ')];
   for (const fpath of [].concat(S.facts ?? [])) {
     const fp = path.resolve(shortDir, fpath);
-    if (!existsSync(fp)) err('facts', `file not found: ${fp}`); else factText.push(readFileSync(fp, 'utf8'));
+    if (!existsSync(fp)) { err('facts', `file not found: ${fp}`); continue; }
+    const cells = factCells(readFileSync(fp, 'utf8'));
+    if (!cells.length) warn('facts', `${fpath} has no fact rows (table rows with a Claim, a Quote and a URL in the last cell); only the narration's numbers can appear on screen`);
+    factText.push(...cells);
   }
   const checkNums = loop || S.facts != null;
   if (loop && !S.facts) warn('facts', 'no fact table given ("facts": "factcheck.md"); numbers on screen are checked against the narration only');
   const knownNums = new Set(numbersIn(factText.join(' ')));
-  const numCheck = (p, t) => { if (!checkNums || t == null) return; for (const n of numbersIn(t)) if (!knownNums.has(n)) err(p, `the number ${n} in "${t}" is not in the narration or the fact table; every number on screen needs a source`); };
+  const numCheck = (p, t) => { if (!checkNums || t == null) return; for (const n of numbersIn(t)) if (!knownNums.has(n)) err(p, `the number ${n} in "${t}" is not in the narration or in a Claim or Quote cell of the fact table; every number on screen needs a source`); };
   // custom cat tools
   if (S.tools != null) { if (!isObj(S.tools)) err('tools', 'must be an object of named tools'); else for (const [nm, t] of Object.entries(S.tools)) validateTool(nm, t, err); }
   const knownTools = new Set([...toolNames, ...Object.keys(isObj(S.tools) ? S.tools : {})]);

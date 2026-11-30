@@ -21,22 +21,42 @@ const from = Number(opt('from') ?? 0), to = Number(opt('to') ?? N);
 const usePng = flags.has('--png');
 const workers = Number(opt('workers') ?? 1);
 if (workers > 1 && !opt('from')) {
-  // parent: run K children on contiguous chunks, then concatenate the parts losslessly
-  const { writeFileSync, rmSync } = await import('node:fs');
+  // parent: run K children on contiguous chunks, then concatenate the parts losslessly.
+  // A failed worker fails the whole render: the other workers are stopped, every part file is deleted, nothing
+  // is joined and the exit code is 1. Leftover parts of an earlier run are removed before starting, so stale
+  // parts can never be joined.
+  const { writeFileSync, rmSync, readdirSync, existsSync } = await import('node:fs');
   const self = new URL(import.meta.url).pathname;
   const pass = args.filter((a) => a.startsWith('--') && !a.startsWith('--workers'));
-  const size = Math.ceil(N / workers), parts = [];
+  const size = Math.ceil(N / workers), parts = [], kids = [];
+  const stem = out.replace(/\.mp4$/, ''), dir = path.dirname(path.resolve(out)), base = path.basename(stem);
+  const sweep = () => { for (const f of readdirSync(dir)) if (f.startsWith(base + '.part') && f.endsWith('.mp4')) rmSync(path.join(dir, f), { force: true }); rmSync(out + '.parts.txt', { force: true }); };
+  sweep();
   const t0 = Date.now();
+  let failed = null;
   await Promise.all([...Array(workers).keys()].map((k) => {
     const a = k * size, b = Math.min(N, a + size); if (a >= b) return null;
-    const part = out.replace(/\.mp4$/, '') + `.part${k}.mp4`; parts.push(part);
-    return new Promise((res, rej) => spawn('node', [self, file, secs, fpsArg, part, ...pass, `--from=${a}`, `--to=${b}`, '--nocontact'], { stdio: 'inherit' })
-      .on('close', (c) => (c === 0 ? res() : rej(new Error('worker ' + k + ' failed')))));
+    const part = `${stem}.part${k}.mp4`; parts.push(part);
+    return new Promise((res) => {
+      const kid = spawn('node', [self, file, secs, fpsArg, part, ...pass, `--from=${a}`, `--to=${b}`, '--nocontact'], { stdio: 'inherit' });
+      kids.push(kid);
+      kid.on('close', (c) => {
+        if (c !== 0 && failed === null) { failed = k; for (const o of kids) if (o !== kid && o.exitCode === null) o.kill('SIGTERM'); }
+        res();
+      });
+    });
   }));
+  if (failed !== null || parts.some((p) => !existsSync(p))) {
+    sweep();
+    console.error(`render FAILED: worker ${failed ?? '?'} failed; the part files were deleted and ${out} was not written`);
+    process.exit(1);
+  }
   const list = out + '.parts.txt';
-  writeFileSync(list, parts.sort().map((p) => `file '${path.resolve(p)}'`).join('\n'));
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', '-movflags', '+faststart', out]);
-  parts.forEach((p) => rmSync(p)); rmSync(list);
+  writeFileSync(list, parts.map((p) => `file '${path.resolve(p)}'`).join('\n'));          // in worker order (frame order)
+  try {
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', '-movflags', '+faststart', out]);
+  } catch (e) { sweep(); console.error(`render FAILED: the parts could not be joined (${e.message})`); process.exit(1); }
+  sweep();
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', out, '-vf', `select='not(mod(n\\,${FPS}))',scale=180:-1,tile=6x6`, '-frames:v', '1', out.replace(/\.mp4$/, '') + '.contact.png']);
   console.log(`wrote ${out} (${N} frames, ${workers} workers, ${((Date.now() - t0) / 1000).toFixed(0)} s)`);
   process.exit(0);
@@ -58,6 +78,8 @@ const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-fr
 const write = (buf) => new Promise((res) => (ff.stdin.write(buf) ? res() : ff.stdin.once('drain', res)));
 
 const t0 = Date.now();
+// a frame that throws (a page error in renderAt) ends this process with exit code 1; ffmpeg is closed first
+process.on('unhandledRejection', (e) => { console.error(String(e && e.stack || e)); try { ff.stdin.destroy(); ff.kill('SIGKILL'); } catch {} process.exit(1); });
 for (let i = from; i < to; i++) {
   await page.evaluate(async (t) => {
     if (window.renderAt) { const r = window.renderAt(t); if (r && r.then) await r; }

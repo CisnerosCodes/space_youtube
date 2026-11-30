@@ -141,6 +141,7 @@ E.H = (() => {
   // a photo inside a circle (the "lens"): the asset's focus box fills the circle; an amber ring around it
   function lens(g, P, x, y, r, o = {}) {
     if (track(g, x, y)) return;
+    if (x + r < 0 || x - r > 1080 || y + r < 0 || y - r > 1920) return;       // out of frame: nothing is drawn, no credit is owed
     if (r < 6) { E.dot(g, x, y, Math.max(2, r), C.amber); return; }
     g.save(); g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fillStyle = C.ink; g.fill(); g.clip();
     const cam = E.frameCam(P, o.focus ?? P.focus, x, y, o.fill ?? 0.95, 1, r * 2, r * 2, false);

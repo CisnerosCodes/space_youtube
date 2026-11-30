@@ -148,10 +148,10 @@ await page.goto(pathToFileURL(htmlPath).href + '?t=0', { waitUntil: 'load' });
 const res = await page.evaluate(async () => {
   try { await window.__ready; } catch (e) { return { boot: String(e && e.stack || e) }; }
   if (window.__bootError) return { boot: window.__bootError };
-  const lint = window.SD.lintCat();
+  const lint = window.SD.lintCat(), scan = window.SD.frameScan();
   return {
     NF: window.SD.NF, beats: window.SD.BEATS, cues: window.CUES, lint, ending: window.SD.ending, lastWordEnd: window.SD.lastWordEnd,
-    layout: window.SD.checkLayout(), fill: window.SD.checkFill(), motion: window.SD.pictureMotion(1),
+    layout: window.SD.checkLayout(), fill: window.SD.checkFill(), motion: scan.motion, creditAudit: scan.creditAudit,
     chunks: window.SD.CHUNKS.map((c) => ({ f0: c.f0, f1: c.f1, aside: !!c.aside, text: c.lines.map((l) => l.map((w) => w.text).join(' ')).join(' / ') })),
   };
 });
@@ -218,6 +218,13 @@ if (lay.length) {
   const g = {}; for (const p of lay) (g[`${p.beat} ${p.kind}`] ??= []).push(p);
   for (const [k2, ps] of Object.entries(g)) problems.push(`text outside x 80 to 900 / y 240 to 1160 in beat ${k2.split(' ')[0]} (${k2.split(' ')[1]}): frames ${ranges(ps.map((p) => p.frame))}, e.g. ${JSON.stringify(ps[0].rect)}`);
 }
+// ---- credit audit: every image drawn on a frame has its exact credit in the slot on that frame; a frame of
+// line art shows its source (measured in the page from what is drawn and what the slot shows)
+const CA = res.creditAudit;
+const creditAudit = { photoFrames: CA.photoFrames, photoMisses: CA.photoMisses, sourceFrames: CA.sourceFrames, sourceMisses: CA.sourceMisses, examples: CA.examples, emptyFrames: CA.emptyFrames, duplicateFrames: CA.duplicateFrames };
+if (CA.photoMisses) problems.push(`credit audit: a photo is on screen without its exact credit on ${CA.photoMisses} frame${CA.photoMisses > 1 ? 's' : ''}, first at frame ${CA.examples.find((e) => e.asset)?.frame} (asset "${CA.examples.find((e) => e.asset)?.asset}", credit "${CA.examples.find((e) => e.asset)?.credit}"; the slot shows ${JSON.stringify(CA.examples.find((e) => e.asset)?.slot)})`);
+if (CA.sourceMisses) problems.push(`credit audit: ${CA.sourceMisses} frame${CA.sourceMisses > 1 ? 's' : ''} of line art show no "Source: ..." line, first at frame ${CA.examples.find((e) => !e.asset)?.frame}; give the beat a "source"`);
+if (CA.duplicateFrames) notes.push(`the credit slot repeats an entry on ${CA.duplicateFrames} frames`);
 const emptyB = {};
 for (const x of res.fill) if (x.emptyShare > 0.4) (emptyB[x.beat] ??= []).push(x.frame);
 for (const [b, fs] of Object.entries(emptyB)) notes.push(`beat ${b}: more than 40% of the band y 640 to 1150 is empty (no picture, no line art, no cat) on frames ${ranges(fs)} (fill the frame: a larger lens, a lower diagram, the cat)`);
@@ -265,6 +272,7 @@ const report = {
   frames: NF, seconds: +(NF / 30).toFixed(3), buildSeconds: +((Date.now() - t0) / 1000).toFixed(1),
   hook: shotlist.hook ? { type: shotlist.hook.type, text: shotlist.hook.text, lines: shotlist.hook.lines ?? null } : null,
   fourthWall: !!asideMove, aside: L.aside ?? null,
+  creditAudit,
   loop: loopReport, rhythm,
   next: shotlist.beats.filter((b) => b.next).map((b) => ({ beat: b.id, text: b.next.text, date: b.next.date })),
   beats: res.beats, chunks: res.chunks, cues: res.cues.length,
@@ -278,6 +286,7 @@ writeFileSync(path.join(outDir, 'build_report.json'), JSON.stringify(report, nul
 writeFileSync(path.join(outDir, 'cat_lint.json'), JSON.stringify(L, null, 1));
 console.log(`${NF} frames (${(NF / 30).toFixed(2)} s); ${res.beats.length} beats; ${res.cues.length} cues -> out/cues.json`);
 console.log(`cat: ${L.opening ? `opening "${L.opening}", ` : ''}${(L.share * 100).toFixed(1)}% on screen, ${L.moves.length} different moves (${L.moves.join(', ')}); lint ${hard.length} frames, ${L.hits.filter((h) => h.exempt).length} exempt (entrances/exits)`);
+console.log(`credits: ${CA.photoFrames} frames with a photo (${CA.photoMisses} without its credit), ${CA.sourceFrames} frames of line art (${CA.sourceMisses} without a source)`);
 if (loop) console.log(`loop: similarity ${loopReport.similarity} (frame ${NF - 1} against frame 0); steps before / across / after the join ${loopReport.stepBefore} / ${loopReport.stepAcross} / ${loopReport.stepAfter}; tail ${tailS} s; ${NF / 15} beats at 120 BPM`);
 console.log(`rhythm: first frame motion ${rhythm.firstFrameMotion}; longest static hold of the picture ${rhythm.pictureHoldMaxS} s (frame ${hold.at}); ${reveals.length} reveal${reveals.length === 1 ? '' : 's'}${shotlist.hook ? `; hook "${shotlist.hook.type}"` : ''}`);
 for (const sv of savedTools) console.log(`saved the custom tool "${sv}" to pipeline/engine/tools_library/${sv}.json`);

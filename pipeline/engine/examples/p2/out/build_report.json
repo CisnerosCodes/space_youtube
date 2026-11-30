@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T09:44:59.670Z",
+ "built": "2026-11-30T09:55:40.017Z",
  "shortDir": "pipeline/engine/examples/p2",
  "style": "classic",
  "ending": "next",
@@ -8,10 +8,19 @@
  "bed": "bedD_tense",
  "frames": 951,
  "seconds": 31.7,
- "buildSeconds": 16.2,
+ "buildSeconds": 17.2,
  "hook": null,
  "fourthWall": false,
  "aside": null,
+ "creditAudit": {
+  "photoFrames": 284,
+  "photoMisses": 0,
+  "sourceFrames": 667,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
  "loop": null,
  "rhythm": {
   "firstFrameMoving": false,
