@@ -1,0 +1,90 @@
+URL: https://science.nasa.gov/mission/europa-clipper/earth-flyby/
+FETCHED: 2026-11-30T17:34:25Z
+STATUS: 200
+
+Europa Clipper Earth Flyby
+Hello, Europa Clipper!
+This December, NASA’s Europa Clipper briefly comes home.
+The spacecraft launched Oct. 14, 2024, to explore Jupiter’s icy moon Europa and determine if there are places below its surface that could support life. The journey requires lots of speed. So, on Dec. 3, Europa Clipper will fly about 2,000 miles (3,200 kilometers) from Earth for a gravity assist — a maneuver that will change its path and increase its speed.
+The spacecraft made a similar pass at Mars on March 1, 2025, flying 550 miles (884 kilometers) above the surface. Together, these two flybys give the spacecraft the energy it needs to arrive in 2030 and conduct dozens of close flybys of Europa.
+NASA's Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon
+The flyby will offer a propellant-saving boost and an opportunity to prepare for the science-gathering that lies ahead.
+Read About the Flyby
+Depicted here in an artist’s concept, NASA’s Europa Clipper is flying by Earth Dec. 3, 2026, amid its 1.8 billion-mile (2.9 billion-kilometer) journey to the Jupiter system.
+NASA/JPL-Caltech
+Fly Along With Europa Clipper
+Unable to render the provided source
+Eyes on the Solar System gives you a simulated view of Europa Clipper as it makes its Earth flyby.
+Follow the Mission
+Europa Clipper launched Oct. 14, 2024, and will reach Jupiter in April 2030.
+Visit Our Mission Hub about Follow the Mission
+Explore Europa
+There is strong evidence that Jupiter's moon Europa has a saltwater ocean that may be one of the best places to look for environments where life could exist beyond Earth.
+Learn More about Explore Europa
+More to Do
+Watch the Documentary
+How NASA's largest planetary mission, Europa Clipper, evolved from concept to launch. Watch on NASA+.
+Download Posters
+Download the Journey to an Ocean World poster and wallpaper.
+Get Multimedia
+Get images and watch videos and animations on our multimedia page.
+Listen to the Podcast
+On NASA's Curious Universe, a planetary scientist explains how Europa Clipper will search Europa for the building blocks of life.
+Build Models
+Build your own version of Europa Clipper, learning how each part of the spacecraft fits together as you go.
+Read a Graphic Novel
+"Astrobiology" is a graphic novel series that explores the many facets of astrobiology: the study of the origin, evolution, and distribution of life in the Universe.
+Read the Poem
+The poem “In Praise of Mystery: A Poem for Europa,” written by U.S. Poet Laureate Ada Limón, is engraved on Europa Clipper’s vault plate in her own handwriting.
+Stay Connected on Social Media
+@NASASolarSystem
+@nasasolarsystem
+Europa Clipper News
+Blog
+6 Min Read
+NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon
+Article
+4 Min Read
+NASA+ Documentary Captures Europa Clipper’s Journey Into Deep Space
+Developing Robust Electronics That Can Withstand Harsh Conditions on Cold Planetary Bodies
+2 Min Read
+NASA’s Galileo Mission Points to Ammonia at Europa, Recent Study Shows
+NASA’s Europa Clipper Observes Comet 3I/ATLAS
+Europa Clipper Captures Uranus With Star Tracker Camera
+5 Min Read
+NASA’s Europa Clipper Radar Instrument Proves Itself at Mars
+Europa Clipper Team Produces Radargram From Mars Flyby Data
+Keep Exploring
+Discover More Topics From NASA
+Europa Clipper
+Europa Clipper is the first NASA mission designed to conduct a detailed study of Jupiter's moon Europa.
+Europa
+Europa may be one of the most promising places in our solar system to find environments suitable for some form…
+Solar System Exploration
+Join us as we explore our solar system.
+Jupiter
+Jupiter is the fifth planet from the Sun, and the largest in the solar system.
+
+IMAGES:
+https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24321/PIA24321.tif/jcr:content/renditions/cq5dam.web.1280.1280.jpeg | og:image
+https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/images/1-Clipper_EGA_still.jpg?w=1024&h=1024&fit=clip | Illustration of the Europa Clipper spacecraft with outstretched solar panels passing in front of a full Earth showing South America beneath swirling clouds agai
+https://images-assets.nasa.gov/image/KSC-20241014-SPX02_0004/KSC-20241014-SPX02_0004~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2024/07/pia25695-nasas-juno-mission-captures-images-of-europa.jpg?w=1275&h=1125&fit=clip | Europa has reddish brown lines and patches in this image from Juno.
+https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/spacecraft-illustrations/TheEuropaConceptPoster_DigitalAssets_KeyArt_1-1_NoTitle_FNL_Option1_Centered.jpg?w=150&h=150&fit=clip | Illustration of the Europa Clipper spacecraft with its wings of solar panels outstretched, positioned in front of Jupiter as it rises above the cracked, icy hor
+https://science.nasa.gov/wp-content/uploads/2024/05/deskeuropa-clipper-journey-to-an-ocean-world-desk-background-1024x768-png-1.png?w=150&h=150&crop=1 | An illustration of Europa Clipper over Europa with Jupiter in the background.
+https://science.nasa.gov/wp-content/uploads/2024/09/europas-mysterious-interior-artists-concept.jpg?w=150&h=150&crop=1 | A side view of what Europa what look like if we could slice into it. There's beige, and white crust with reddish streaks and plumes erupting. Below the crust is
+https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/multimedia/cu06-illustration-16x9-v01.png?w=150&h=150&fit=clip | This image shows a navy blue circle with a logo in the center that reads “NASA’s Curious Universe” in white letters with stars in the upper left and bottom righ
+https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/e/Europa_Clipper_3-D_Printer_Model-800x600-2.jpg?w=150&h=150&fit=clip | 
+https://science.nasa.gov/wp-content/uploads/2024/06/graphic-novels-cover-16x9-1.jpg?w=150&h=150&crop=1 | The top of the cover page for a digital graphic novel about astrobiology.
+https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/images/Ada_Limon_JPL-640x480.jpg?w=150&h=150&fit=clip | Poet Ada Limón is given a tour of JPL where Europa Clipper is under construction. She sees the spacecraft for the first time.
+https://www.nasa.gov/wp-content/uploads/2026/11/theeuropaconceptposter-digitalassets-keyart-1-1-notitle-fnl-option1-centered.jpg | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/images/Europa's Mysterious Interior (Artist's Concept)-1.jpg?w=1024&h=1024&fit=clip | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/images/PIA26546%20-%20Ammonia%20at%20Europa.png?w=1024&h=1024&fit=clip | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/news-items/images/1-IMAGE_-_UVS_3I_ATLAS_blog-DRAFT2.jpg?w=150&h=150&fit=clip | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26544/PIA26544.png?w=150&h=150&fit=clip | 
+https://www.nasa.gov/wp-content/uploads/2025/08/e1-pia26568-clipper-reason-radargram.png | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26568/PIA26568.jpg?w=150&h=150&fit=clip | 
+https://science.nasa.gov/wp-content/uploads/2017/12/europa-clipper-liftoff-hi-res-1920x640-1.jpg?w=1536 | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/e/EuropaStunningSurface1200w.jpg?w=1200&h=720&fit=clip | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia12/pia12114/PIA12114.jpg?w=1536&h=1536&fit=clip | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/internal_resources/4204/Jupiter_against_black_background_of_space.jpeg?w=1536&h=1536&fit=clip | 

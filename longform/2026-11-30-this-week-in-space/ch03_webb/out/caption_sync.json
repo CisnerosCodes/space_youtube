@@ -1,0 +1,1595 @@
+{
+ "maxAbsDiffFrames": 0.5,
+ "outsideTwoFrames": [],
+ "rows": [
+  {
+   "i": 0,
+   "text": "This",
+   "spokenFrame": 0,
+   "shownFrame": 0,
+   "diff": 0
+  },
+  {
+   "i": 1,
+   "text": "is",
+   "spokenFrame": 6.6,
+   "shownFrame": 7,
+   "diff": 0.4
+  },
+  {
+   "i": 2,
+   "text": "Cassiopeia",
+   "spokenFrame": 21,
+   "shownFrame": 21,
+   "diff": 0
+  },
+  {
+   "i": 3,
+   "text": "A.",
+   "spokenFrame": 51,
+   "shownFrame": 51,
+   "diff": 0
+  },
+  {
+   "i": 4,
+   "text": "It",
+   "spokenFrame": 61.8,
+   "shownFrame": 62,
+   "diff": 0.2
+  },
+  {
+   "i": 5,
+   "text": "is",
+   "spokenFrame": 76.8,
+   "shownFrame": 77,
+   "diff": 0.2
+  },
+  {
+   "i": 6,
+   "text": "what",
+   "spokenFrame": 81,
+   "shownFrame": 81,
+   "diff": 0
+  },
+  {
+   "i": 7,
+   "text": "remains",
+   "spokenFrame": 85.2,
+   "shownFrame": 85,
+   "diff": -0.2
+  },
+  {
+   "i": 8,
+   "text": "after",
+   "spokenFrame": 93,
+   "shownFrame": 93,
+   "diff": 0
+  },
+  {
+   "i": 9,
+   "text": "the",
+   "spokenFrame": 105,
+   "shownFrame": 105,
+   "diff": 0
+  },
+  {
+   "i": 10,
+   "text": "explosion",
+   "spokenFrame": 109.8,
+   "shownFrame": 110,
+   "diff": 0.2
+  },
+  {
+   "i": 11,
+   "text": "of",
+   "spokenFrame": 121.8,
+   "shownFrame": 122,
+   "diff": 0.2
+  },
+  {
+   "i": 12,
+   "text": "a",
+   "spokenFrame": 135,
+   "shownFrame": 135,
+   "diff": 0
+  },
+  {
+   "i": 13,
+   "text": "massive",
+   "spokenFrame": 140.4,
+   "shownFrame": 140,
+   "diff": -0.4
+  },
+  {
+   "i": 14,
+   "text": "star,",
+   "spokenFrame": 163.8,
+   "shownFrame": 164,
+   "diff": 0.2
+  },
+  {
+   "i": 15,
+   "text": "and",
+   "spokenFrame": 186,
+   "shownFrame": 186,
+   "diff": 0
+  },
+  {
+   "i": 16,
+   "text": "NASA's",
+   "spokenFrame": 201.6,
+   "shownFrame": 202,
+   "diff": 0.4
+  },
+  {
+   "i": 17,
+   "text": "Webb",
+   "spokenFrame": 215.4,
+   "shownFrame": 215,
+   "diff": -0.4
+  },
+  {
+   "i": 18,
+   "text": "telescope",
+   "spokenFrame": 222,
+   "shownFrame": 222,
+   "diff": 0
+  },
+  {
+   "i": 19,
+   "text": "has",
+   "spokenFrame": 232.8,
+   "shownFrame": 233,
+   "diff": 0.2
+  },
+  {
+   "i": 20,
+   "text": "a",
+   "spokenFrame": 243,
+   "shownFrame": 243,
+   "diff": 0
+  },
+  {
+   "i": 21,
+   "text": "new",
+   "spokenFrame": 247.2,
+   "shownFrame": 247,
+   "diff": -0.2
+  },
+  {
+   "i": 22,
+   "text": "image",
+   "spokenFrame": 253.8,
+   "shownFrame": 254,
+   "diff": 0.2
+  },
+  {
+   "i": 23,
+   "text": "of",
+   "spokenFrame": 264,
+   "shownFrame": 264,
+   "diff": 0
+  },
+  {
+   "i": 24,
+   "text": "its",
+   "spokenFrame": 270.6,
+   "shownFrame": 271,
+   "diff": 0.4
+  },
+  {
+   "i": 25,
+   "text": "hot",
+   "spokenFrame": 274.2,
+   "shownFrame": 274,
+   "diff": -0.2
+  },
+  {
+   "i": 26,
+   "text": "dust.",
+   "spokenFrame": 281.4,
+   "shownFrame": 281,
+   "diff": -0.4
+  },
+  {
+   "i": 27,
+   "text": "It",
+   "spokenFrame": 310.2,
+   "shownFrame": 310,
+   "diff": -0.2
+  },
+  {
+   "i": 28,
+   "text": "is",
+   "spokenFrame": 327.6,
+   "shownFrame": 328,
+   "diff": 0.4
+  },
+  {
+   "i": 29,
+   "text": "more",
+   "spokenFrame": 331.8,
+   "shownFrame": 332,
+   "diff": 0.2
+  },
+  {
+   "i": 30,
+   "text": "than",
+   "spokenFrame": 342,
+   "shownFrame": 342,
+   "diff": 0
+  },
+  {
+   "i": 31,
+   "text": "a",
+   "spokenFrame": 348.6,
+   "shownFrame": 349,
+   "diff": 0.4
+  },
+  {
+   "i": 32,
+   "text": "picture.",
+   "spokenFrame": 353.4,
+   "shownFrame": 353,
+   "diff": -0.4
+  },
+  {
+   "i": 33,
+   "text": "The",
+   "spokenFrame": 375.3,
+   "shownFrame": 375,
+   "diff": -0.3
+  },
+  {
+   "i": 34,
+   "text": "dust",
+   "spokenFrame": 378.9,
+   "shownFrame": 379,
+   "diff": 0.1
+  },
+  {
+   "i": 35,
+   "text": "is",
+   "spokenFrame": 386.7,
+   "shownFrame": 387,
+   "diff": 0.3
+  },
+  {
+   "i": 36,
+   "text": "a",
+   "spokenFrame": 399.3,
+   "shownFrame": 399,
+   "diff": -0.3
+  },
+  {
+   "i": 37,
+   "text": "record.",
+   "spokenFrame": 402.9,
+   "shownFrame": 403,
+   "diff": 0.1
+  },
+  {
+   "i": 38,
+   "text": "This",
+   "spokenFrame": 435,
+   "shownFrame": 435,
+   "diff": 0
+  },
+  {
+   "i": 39,
+   "text": "is",
+   "spokenFrame": 439.8,
+   "shownFrame": 440,
+   "diff": 0.2
+  },
+  {
+   "i": 40,
+   "text": "why.",
+   "spokenFrame": 444.6,
+   "shownFrame": 445,
+   "diff": 0.4
+  },
+  {
+   "i": 41,
+   "text": "A",
+   "spokenFrame": 454.2,
+   "shownFrame": 454,
+   "diff": -0.2
+  },
+  {
+   "i": 42,
+   "text": "big",
+   "spokenFrame": 466.3,
+   "shownFrame": 466,
+   "diff": -0.3
+  },
+  {
+   "i": 43,
+   "text": "star",
+   "spokenFrame": 474.1,
+   "shownFrame": 474,
+   "diff": -0.1
+  },
+  {
+   "i": 44,
+   "text": "burns",
+   "spokenFrame": 483.7,
+   "shownFrame": 484,
+   "diff": 0.3
+  },
+  {
+   "i": 45,
+   "text": "in",
+   "spokenFrame": 495.7,
+   "shownFrame": 496,
+   "diff": 0.3
+  },
+  {
+   "i": 46,
+   "text": "layers.",
+   "spokenFrame": 505.3,
+   "shownFrame": 505,
+   "diff": -0.3
+  },
+  {
+   "i": 47,
+   "text": "Hydrogen",
+   "spokenFrame": 528.7,
+   "shownFrame": 529,
+   "diff": 0.3
+  },
+  {
+   "i": 48,
+   "text": "fuses",
+   "spokenFrame": 546.1,
+   "shownFrame": 546,
+   "diff": -0.1
+  },
+  {
+   "i": 49,
+   "text": "into",
+   "spokenFrame": 557.5,
+   "shownFrame": 557,
+   "diff": -0.5
+  },
+  {
+   "i": 50,
+   "text": "helium.",
+   "spokenFrame": 564.1,
+   "shownFrame": 564,
+   "diff": -0.1
+  },
+  {
+   "i": 51,
+   "text": "Then",
+   "spokenFrame": 579.7,
+   "shownFrame": 580,
+   "diff": 0.3
+  },
+  {
+   "i": 52,
+   "text": "helium",
+   "spokenFrame": 589.3,
+   "shownFrame": 589,
+   "diff": -0.3
+  },
+  {
+   "i": 53,
+   "text": "fuses",
+   "spokenFrame": 601.3,
+   "shownFrame": 601,
+   "diff": -0.3
+  },
+  {
+   "i": 54,
+   "text": "into",
+   "spokenFrame": 613.9,
+   "shownFrame": 614,
+   "diff": 0.1
+  },
+  {
+   "i": 55,
+   "text": "heavier",
+   "spokenFrame": 619.9,
+   "shownFrame": 620,
+   "diff": 0.1
+  },
+  {
+   "i": 56,
+   "text": "elements,",
+   "spokenFrame": 631.3,
+   "shownFrame": 631,
+   "diff": -0.3
+  },
+  {
+   "i": 57,
+   "text": "and",
+   "spokenFrame": 643.3,
+   "shownFrame": 643,
+   "diff": -0.3
+  },
+  {
+   "i": 58,
+   "text": "heavier",
+   "spokenFrame": 649.9,
+   "shownFrame": 650,
+   "diff": 0.1
+  },
+  {
+   "i": 59,
+   "text": "again,",
+   "spokenFrame": 660.1,
+   "shownFrame": 660,
+   "diff": -0.1
+  },
+  {
+   "i": 60,
+   "text": "eventually",
+   "spokenFrame": 675.7,
+   "shownFrame": 676,
+   "diff": 0.3
+  },
+  {
+   "i": 61,
+   "text": "stopping",
+   "spokenFrame": 697.3,
+   "shownFrame": 697,
+   "diff": -0.3
+  },
+  {
+   "i": 62,
+   "text": "at",
+   "spokenFrame": 709.3,
+   "shownFrame": 709,
+   "diff": -0.3
+  },
+  {
+   "i": 63,
+   "text": "iron",
+   "spokenFrame": 713.5,
+   "shownFrame": 713,
+   "diff": -0.5
+  },
+  {
+   "i": 64,
+   "text": "in",
+   "spokenFrame": 725.5,
+   "shownFrame": 725,
+   "diff": -0.5
+  },
+  {
+   "i": 65,
+   "text": "the",
+   "spokenFrame": 734.5,
+   "shownFrame": 734,
+   "diff": -0.5
+  },
+  {
+   "i": 66,
+   "text": "core,",
+   "spokenFrame": 736.9,
+   "shownFrame": 737,
+   "diff": 0.1
+  },
+  {
+   "i": 67,
+   "text": "with",
+   "spokenFrame": 750.1,
+   "shownFrame": 750,
+   "diff": -0.1
+  },
+  {
+   "i": 68,
+   "text": "lighter",
+   "spokenFrame": 760.9,
+   "shownFrame": 761,
+   "diff": 0.1
+  },
+  {
+   "i": 69,
+   "text": "elements",
+   "spokenFrame": 772.9,
+   "shownFrame": 773,
+   "diff": 0.1
+  },
+  {
+   "i": 70,
+   "text": "fusing",
+   "spokenFrame": 782.5,
+   "shownFrame": 782,
+   "diff": -0.5
+  },
+  {
+   "i": 71,
+   "text": "in",
+   "spokenFrame": 795.1,
+   "shownFrame": 795,
+   "diff": -0.1
+  },
+  {
+   "i": 72,
+   "text": "the",
+   "spokenFrame": 800.5,
+   "shownFrame": 800,
+   "diff": -0.5
+  },
+  {
+   "i": 73,
+   "text": "layers",
+   "spokenFrame": 801.7,
+   "shownFrame": 802,
+   "diff": 0.3
+  },
+  {
+   "i": 74,
+   "text": "around",
+   "spokenFrame": 808.9,
+   "shownFrame": 809,
+   "diff": 0.1
+  },
+  {
+   "i": 75,
+   "text": "it.",
+   "spokenFrame": 820.3,
+   "shownFrame": 820,
+   "diff": -0.3
+  },
+  {
+   "i": 76,
+   "text": "When",
+   "spokenFrame": 834.1,
+   "shownFrame": 834,
+   "diff": -0.1
+  },
+  {
+   "i": 77,
+   "text": "the",
+   "spokenFrame": 850.9,
+   "shownFrame": 851,
+   "diff": 0.1
+  },
+  {
+   "i": 78,
+   "text": "star",
+   "spokenFrame": 853.3,
+   "shownFrame": 853,
+   "diff": -0.3
+  },
+  {
+   "i": 79,
+   "text": "goes",
+   "spokenFrame": 859.3,
+   "shownFrame": 859,
+   "diff": -0.3
+  },
+  {
+   "i": 80,
+   "text": "supernova,",
+   "spokenFrame": 865.3,
+   "shownFrame": 865,
+   "diff": -0.3
+  },
+  {
+   "i": 81,
+   "text": "those",
+   "spokenFrame": 894.1,
+   "shownFrame": 894,
+   "diff": -0.1
+  },
+  {
+   "i": 82,
+   "text": "elements",
+   "spokenFrame": 903.7,
+   "shownFrame": 904,
+   "diff": 0.3
+  },
+  {
+   "i": 83,
+   "text": "are",
+   "spokenFrame": 913.3,
+   "shownFrame": 913,
+   "diff": -0.3
+  },
+  {
+   "i": 84,
+   "text": "scattered",
+   "spokenFrame": 918.1,
+   "shownFrame": 918,
+   "diff": -0.1
+  },
+  {
+   "i": 85,
+   "text": "into",
+   "spokenFrame": 939.1,
+   "shownFrame": 939,
+   "diff": -0.1
+  },
+  {
+   "i": 86,
+   "text": "space,",
+   "spokenFrame": 948.7,
+   "shownFrame": 949,
+   "diff": 0.3
+  },
+  {
+   "i": 87,
+   "text": "and",
+   "spokenFrame": 964.3,
+   "shownFrame": 964,
+   "diff": -0.3
+  },
+  {
+   "i": 88,
+   "text": "some",
+   "spokenFrame": 978.7,
+   "shownFrame": 979,
+   "diff": 0.3
+  },
+  {
+   "i": 89,
+   "text": "of",
+   "spokenFrame": 984.7,
+   "shownFrame": 985,
+   "diff": 0.3
+  },
+  {
+   "i": 90,
+   "text": "them",
+   "spokenFrame": 987.7,
+   "shownFrame": 988,
+   "diff": 0.3
+  },
+  {
+   "i": 91,
+   "text": "condense",
+   "spokenFrame": 992.5,
+   "shownFrame": 992,
+   "diff": -0.5
+  },
+  {
+   "i": 92,
+   "text": "into",
+   "spokenFrame": 1005.1,
+   "shownFrame": 1005,
+   "diff": -0.1
+  },
+  {
+   "i": 93,
+   "text": "grains",
+   "spokenFrame": 1010.5,
+   "shownFrame": 1010,
+   "diff": -0.5
+  },
+  {
+   "i": 94,
+   "text": "of",
+   "spokenFrame": 1017.7,
+   "shownFrame": 1018,
+   "diff": 0.3
+  },
+  {
+   "i": 95,
+   "text": "dust.",
+   "spokenFrame": 1024.3,
+   "shownFrame": 1024,
+   "diff": -0.3
+  },
+  {
+   "i": 96,
+   "text": "So",
+   "spokenFrame": 1047.4,
+   "shownFrame": 1047,
+   "diff": -0.4
+  },
+  {
+   "i": 97,
+   "text": "if",
+   "spokenFrame": 1053.4,
+   "shownFrame": 1053,
+   "diff": -0.4
+  },
+  {
+   "i": 98,
+   "text": "you",
+   "spokenFrame": 1059.4,
+   "shownFrame": 1059,
+   "diff": -0.4
+  },
+  {
+   "i": 99,
+   "text": "map",
+   "spokenFrame": 1063.6,
+   "shownFrame": 1064,
+   "diff": 0.4
+  },
+  {
+   "i": 100,
+   "text": "which",
+   "spokenFrame": 1072,
+   "shownFrame": 1072,
+   "diff": 0
+  },
+  {
+   "i": 101,
+   "text": "dust",
+   "spokenFrame": 1079.2,
+   "shownFrame": 1079,
+   "diff": -0.2
+  },
+  {
+   "i": 102,
+   "text": "is",
+   "spokenFrame": 1087.6,
+   "shownFrame": 1088,
+   "diff": 0.4
+  },
+  {
+   "i": 103,
+   "text": "where,",
+   "spokenFrame": 1096,
+   "shownFrame": 1096,
+   "diff": 0
+  },
+  {
+   "i": 104,
+   "text": "you",
+   "spokenFrame": 1108.6,
+   "shownFrame": 1109,
+   "diff": 0.4
+  },
+  {
+   "i": 105,
+   "text": "are",
+   "spokenFrame": 1120,
+   "shownFrame": 1120,
+   "diff": 0
+  },
+  {
+   "i": 106,
+   "text": "reading",
+   "spokenFrame": 1125.4,
+   "shownFrame": 1125,
+   "diff": -0.4
+  },
+  {
+   "i": 107,
+   "text": "the",
+   "spokenFrame": 1136.2,
+   "shownFrame": 1136,
+   "diff": -0.2
+  },
+  {
+   "i": 108,
+   "text": "inside",
+   "spokenFrame": 1144,
+   "shownFrame": 1144,
+   "diff": 0
+  },
+  {
+   "i": 109,
+   "text": "of",
+   "spokenFrame": 1157.8,
+   "shownFrame": 1158,
+   "diff": 0.2
+  },
+  {
+   "i": 110,
+   "text": "a",
+   "spokenFrame": 1165.6,
+   "shownFrame": 1166,
+   "diff": 0.4
+  },
+  {
+   "i": 111,
+   "text": "star",
+   "spokenFrame": 1168,
+   "shownFrame": 1168,
+   "diff": 0
+  },
+  {
+   "i": 112,
+   "text": "that",
+   "spokenFrame": 1175.2,
+   "shownFrame": 1175,
+   "diff": -0.2
+  },
+  {
+   "i": 113,
+   "text": "no",
+   "spokenFrame": 1183,
+   "shownFrame": 1183,
+   "diff": 0
+  },
+  {
+   "i": 114,
+   "text": "longer",
+   "spokenFrame": 1191.4,
+   "shownFrame": 1191,
+   "diff": -0.4
+  },
+  {
+   "i": 115,
+   "text": "exists.",
+   "spokenFrame": 1203.4,
+   "shownFrame": 1203,
+   "diff": -0.4
+  },
+  {
+   "i": 116,
+   "text": "Webb",
+   "spokenFrame": 1234.6,
+   "shownFrame": 1235,
+   "diff": 0.4
+  },
+  {
+   "i": 117,
+   "text": "did",
+   "spokenFrame": 1250.2,
+   "shownFrame": 1250,
+   "diff": -0.2
+  },
+  {
+   "i": 118,
+   "text": "exactly",
+   "spokenFrame": 1255.6,
+   "shownFrame": 1256,
+   "diff": 0.4
+  },
+  {
+   "i": 119,
+   "text": "that,",
+   "spokenFrame": 1273.6,
+   "shownFrame": 1274,
+   "diff": 0.4
+  },
+  {
+   "i": 120,
+   "text": "down",
+   "spokenFrame": 1289.2,
+   "shownFrame": 1289,
+   "diff": -0.2
+  },
+  {
+   "i": 121,
+   "text": "to",
+   "spokenFrame": 1298.8,
+   "shownFrame": 1299,
+   "diff": 0.2
+  },
+  {
+   "i": 122,
+   "text": "individual",
+   "spokenFrame": 1303.6,
+   "shownFrame": 1304,
+   "diff": 0.4
+  },
+  {
+   "i": 123,
+   "text": "clumps",
+   "spokenFrame": 1313.2,
+   "shownFrame": 1313,
+   "diff": -0.2
+  },
+  {
+   "i": 124,
+   "text": "of",
+   "spokenFrame": 1325.8,
+   "shownFrame": 1326,
+   "diff": 0.2
+  },
+  {
+   "i": 125,
+   "text": "dust",
+   "spokenFrame": 1330,
+   "shownFrame": 1330,
+   "diff": 0
+  },
+  {
+   "i": 126,
+   "text": "the",
+   "spokenFrame": 1337.2,
+   "shownFrame": 1337,
+   "diff": -0.2
+  },
+  {
+   "i": 127,
+   "text": "size",
+   "spokenFrame": 1344.4,
+   "shownFrame": 1344,
+   "diff": -0.4
+  },
+  {
+   "i": 128,
+   "text": "of",
+   "spokenFrame": 1355.2,
+   "shownFrame": 1355,
+   "diff": -0.2
+  },
+  {
+   "i": 129,
+   "text": "a",
+   "spokenFrame": 1361.8,
+   "shownFrame": 1362,
+   "diff": 0.2
+  },
+  {
+   "i": 130,
+   "text": "solar",
+   "spokenFrame": 1366,
+   "shownFrame": 1366,
+   "diff": 0
+  },
+  {
+   "i": 131,
+   "text": "system.",
+   "spokenFrame": 1376.2,
+   "shownFrame": 1376,
+   "diff": -0.2
+  },
+  {
+   "i": 132,
+   "text": "One",
+   "spokenFrame": 1403.5,
+   "shownFrame": 1403,
+   "diff": -0.5
+  },
+  {
+   "i": 133,
+   "text": "region",
+   "spokenFrame": 1409.5,
+   "shownFrame": 1409,
+   "diff": -0.5
+  },
+  {
+   "i": 134,
+   "text": "was",
+   "spokenFrame": 1416.7,
+   "shownFrame": 1417,
+   "diff": 0.3
+  },
+  {
+   "i": 135,
+   "text": "mostly",
+   "spokenFrame": 1426.3,
+   "shownFrame": 1426,
+   "diff": -0.3
+  },
+  {
+   "i": 136,
+   "text": "silica",
+   "spokenFrame": 1439.5,
+   "shownFrame": 1439,
+   "diff": -0.5
+  },
+  {
+   "i": 137,
+   "text": "dust.",
+   "spokenFrame": 1451.5,
+   "shownFrame": 1451,
+   "diff": -0.5
+  },
+  {
+   "i": 138,
+   "text": "Another",
+   "spokenFrame": 1466.5,
+   "shownFrame": 1466,
+   "diff": -0.5
+  },
+  {
+   "i": 139,
+   "text": "was",
+   "spokenFrame": 1476.1,
+   "shownFrame": 1476,
+   "diff": -0.1
+  },
+  {
+   "i": 140,
+   "text": "dominated",
+   "spokenFrame": 1483.3,
+   "shownFrame": 1483,
+   "diff": -0.3
+  },
+  {
+   "i": 141,
+   "text": "by",
+   "spokenFrame": 1492.9,
+   "shownFrame": 1493,
+   "diff": 0.1
+  },
+  {
+   "i": 142,
+   "text": "carbon",
+   "spokenFrame": 1502.5,
+   "shownFrame": 1502,
+   "diff": -0.5
+  },
+  {
+   "i": 143,
+   "text": "dust.",
+   "spokenFrame": 1513.9,
+   "shownFrame": 1514,
+   "diff": 0.1
+  },
+  {
+   "i": 144,
+   "text": "And",
+   "spokenFrame": 1528.9,
+   "shownFrame": 1529,
+   "diff": 0.1
+  },
+  {
+   "i": 145,
+   "text": "the",
+   "spokenFrame": 1542.7,
+   "shownFrame": 1543,
+   "diff": 0.3
+  },
+  {
+   "i": 146,
+   "text": "map",
+   "spokenFrame": 1546.3,
+   "shownFrame": 1546,
+   "diff": -0.3
+  },
+  {
+   "i": 147,
+   "text": "holds",
+   "spokenFrame": 1554.1,
+   "shownFrame": 1554,
+   "diff": -0.1
+  },
+  {
+   "i": 148,
+   "text": "a",
+   "spokenFrame": 1563.1,
+   "shownFrame": 1563,
+   "diff": -0.1
+  },
+  {
+   "i": 149,
+   "text": "surprise:",
+   "spokenFrame": 1568.5,
+   "shownFrame": 1568,
+   "diff": -0.5
+  },
+  {
+   "i": 150,
+   "text": "evidence",
+   "spokenFrame": 1593.1,
+   "shownFrame": 1593,
+   "diff": -0.1
+  },
+  {
+   "i": 151,
+   "text": "of",
+   "spokenFrame": 1611.7,
+   "shownFrame": 1612,
+   "diff": 0.3
+  },
+  {
+   "i": 152,
+   "text": "a",
+   "spokenFrame": 1620.7,
+   "shownFrame": 1621,
+   "diff": 0.3
+  },
+  {
+   "i": 153,
+   "text": "shell",
+   "spokenFrame": 1623.7,
+   "shownFrame": 1624,
+   "diff": 0.3
+  },
+  {
+   "i": 154,
+   "text": "merger.",
+   "spokenFrame": 1633.9,
+   "shownFrame": 1634,
+   "diff": 0.1
+  },
+  {
+   "i": 155,
+   "text": "The",
+   "spokenFrame": 1650.1,
+   "shownFrame": 1650,
+   "diff": -0.1
+  },
+  {
+   "i": 156,
+   "text": "layers",
+   "spokenFrame": 1664.5,
+   "shownFrame": 1664,
+   "diff": -0.5
+  },
+  {
+   "i": 157,
+   "text": "inside",
+   "spokenFrame": 1671.7,
+   "shownFrame": 1672,
+   "diff": 0.3
+  },
+  {
+   "i": 158,
+   "text": "the",
+   "spokenFrame": 1685.5,
+   "shownFrame": 1685,
+   "diff": -0.5
+  },
+  {
+   "i": 159,
+   "text": "star",
+   "spokenFrame": 1692.1,
+   "shownFrame": 1692,
+   "diff": -0.1
+  },
+  {
+   "i": 160,
+   "text": "mixed",
+   "spokenFrame": 1699.3,
+   "shownFrame": 1699,
+   "diff": -0.3
+  },
+  {
+   "i": 161,
+   "text": "before",
+   "spokenFrame": 1716.1,
+   "shownFrame": 1716,
+   "diff": -0.1
+  },
+  {
+   "i": 162,
+   "text": "the",
+   "spokenFrame": 1725.1,
+   "shownFrame": 1725,
+   "diff": -0.1
+  },
+  {
+   "i": 163,
+   "text": "explosion.",
+   "spokenFrame": 1735.3,
+   "shownFrame": 1735,
+   "diff": -0.3
+  },
+  {
+   "i": 164,
+   "text": "How",
+   "spokenFrame": 1764.9,
+   "shownFrame": 1765,
+   "diff": 0.1
+  },
+  {
+   "i": 165,
+   "text": "long",
+   "spokenFrame": 1770.9,
+   "shownFrame": 1771,
+   "diff": 0.1
+  },
+  {
+   "i": 166,
+   "text": "before?",
+   "spokenFrame": 1777.5,
+   "shownFrame": 1778,
+   "diff": 0.5
+  },
+  {
+   "i": 167,
+   "text": "One",
+   "spokenFrame": 1809.1,
+   "shownFrame": 1809,
+   "diff": -0.1
+  },
+  {
+   "i": 168,
+   "text": "of",
+   "spokenFrame": 1813.9,
+   "shownFrame": 1814,
+   "diff": 0.1
+  },
+  {
+   "i": 169,
+   "text": "the",
+   "spokenFrame": 1817.5,
+   "shownFrame": 1817,
+   "diff": -0.5
+  },
+  {
+   "i": 170,
+   "text": "scientists",
+   "spokenFrame": 1819.3,
+   "shownFrame": 1819,
+   "diff": -0.3
+  },
+  {
+   "i": 171,
+   "text": "says",
+   "spokenFrame": 1829.5,
+   "shownFrame": 1829,
+   "diff": -0.5
+  },
+  {
+   "i": 172,
+   "text": "it",
+   "spokenFrame": 1855,
+   "shownFrame": 1855,
+   "diff": 0
+  },
+  {
+   "i": 173,
+   "text": "is",
+   "spokenFrame": 1861,
+   "shownFrame": 1861,
+   "diff": 0
+  },
+  {
+   "i": 174,
+   "text": "telling",
+   "spokenFrame": 1864.6,
+   "shownFrame": 1865,
+   "diff": 0.4
+  },
+  {
+   "i": 175,
+   "text": "us",
+   "spokenFrame": 1871.8,
+   "shownFrame": 1872,
+   "diff": 0.2
+  },
+  {
+   "i": 176,
+   "text": "what",
+   "spokenFrame": 1878.4,
+   "shownFrame": 1878,
+   "diff": -0.4
+  },
+  {
+   "i": 177,
+   "text": "was",
+   "spokenFrame": 1883.2,
+   "shownFrame": 1883,
+   "diff": -0.2
+  },
+  {
+   "i": 178,
+   "text": "happening,",
+   "spokenFrame": 1886.2,
+   "shownFrame": 1886,
+   "diff": -0.2
+  },
+  {
+   "i": 179,
+   "text": "they",
+   "spokenFrame": 1900,
+   "shownFrame": 1900,
+   "diff": 0
+  },
+  {
+   "i": 180,
+   "text": "think,",
+   "spokenFrame": 1906.6,
+   "shownFrame": 1907,
+   "diff": 0.4
+  },
+  {
+   "i": 181,
+   "text": "in",
+   "spokenFrame": 1918.6,
+   "shownFrame": 1919,
+   "diff": 0.4
+  },
+  {
+   "i": 182,
+   "text": "the",
+   "spokenFrame": 1924.6,
+   "shownFrame": 1925,
+   "diff": 0.4
+  },
+  {
+   "i": 183,
+   "text": "hours",
+   "spokenFrame": 1927.6,
+   "shownFrame": 1928,
+   "diff": 0.4
+  },
+  {
+   "i": 184,
+   "text": "leading",
+   "spokenFrame": 1938.4,
+   "shownFrame": 1938,
+   "diff": -0.4
+  },
+  {
+   "i": 185,
+   "text": "up",
+   "spokenFrame": 1951,
+   "shownFrame": 1951,
+   "diff": 0
+  },
+  {
+   "i": 186,
+   "text": "to",
+   "spokenFrame": 1960,
+   "shownFrame": 1960,
+   "diff": 0
+  },
+  {
+   "i": 187,
+   "text": "the",
+   "spokenFrame": 1964.2,
+   "shownFrame": 1964,
+   "diff": -0.2
+  },
+  {
+   "i": 188,
+   "text": "collapse.",
+   "spokenFrame": 1966,
+   "shownFrame": 1966,
+   "diff": 0
+  },
+  {
+   "i": 189,
+   "text": "Hours.",
+   "spokenFrame": 1991.1,
+   "shownFrame": 1991,
+   "diff": -0.1
+  },
+  {
+   "i": 190,
+   "text": "For",
+   "spokenFrame": 2021.7,
+   "shownFrame": 2022,
+   "diff": 0.3
+  },
+  {
+   "i": 191,
+   "text": "a",
+   "spokenFrame": 2026.5,
+   "shownFrame": 2027,
+   "diff": 0.5
+  },
+  {
+   "i": 192,
+   "text": "star.",
+   "spokenFrame": 2030.7,
+   "shownFrame": 2031,
+   "diff": 0.3
+  },
+  {
+   "i": 193,
+   "text": "Clouds",
+   "spokenFrame": 2058.1,
+   "shownFrame": 2058,
+   "diff": -0.1
+  },
+  {
+   "i": 194,
+   "text": "like",
+   "spokenFrame": 2073.1,
+   "shownFrame": 2073,
+   "diff": -0.1
+  },
+  {
+   "i": 195,
+   "text": "this",
+   "spokenFrame": 2074.9,
+   "shownFrame": 2075,
+   "diff": 0.1
+  },
+  {
+   "i": 196,
+   "text": "one",
+   "spokenFrame": 2080.9,
+   "shownFrame": 2081,
+   "diff": 0.1
+  },
+  {
+   "i": 197,
+   "text": "will",
+   "spokenFrame": 2085.7,
+   "shownFrame": 2086,
+   "diff": 0.3
+  },
+  {
+   "i": 198,
+   "text": "eventually",
+   "spokenFrame": 2091.1,
+   "shownFrame": 2091,
+   "diff": -0.1
+  },
+  {
+   "i": 199,
+   "text": "seed",
+   "spokenFrame": 2099.5,
+   "shownFrame": 2099,
+   "diff": -0.5
+  },
+  {
+   "i": 200,
+   "text": "a",
+   "spokenFrame": 2111.5,
+   "shownFrame": 2111,
+   "diff": -0.5
+  },
+  {
+   "i": 201,
+   "text": "new",
+   "spokenFrame": 2116.9,
+   "shownFrame": 2117,
+   "diff": 0.1
+  },
+  {
+   "i": 202,
+   "text": "generation",
+   "spokenFrame": 2124.1,
+   "shownFrame": 2124,
+   "diff": -0.1
+  },
+  {
+   "i": 203,
+   "text": "of",
+   "spokenFrame": 2135.5,
+   "shownFrame": 2135,
+   "diff": -0.5
+  },
+  {
+   "i": 204,
+   "text": "stars",
+   "spokenFrame": 2148.7,
+   "shownFrame": 2149,
+   "diff": 0.3
+  },
+  {
+   "i": 205,
+   "text": "and",
+   "spokenFrame": 2156.5,
+   "shownFrame": 2156,
+   "diff": -0.5
+  },
+  {
+   "i": 206,
+   "text": "planets.",
+   "spokenFrame": 2164.3,
+   "shownFrame": 2164,
+   "diff": -0.3
+  },
+  {
+   "i": 207,
+   "text": "From",
+   "spokenFrame": 2198.3,
+   "shownFrame": 2198,
+   "diff": -0.3
+  },
+  {
+   "i": 208,
+   "text": "a",
+   "spokenFrame": 2204.9,
+   "shownFrame": 2205,
+   "diff": 0.1
+  },
+  {
+   "i": 209,
+   "text": "star",
+   "spokenFrame": 2207.3,
+   "shownFrame": 2207,
+   "diff": -0.3
+  },
+  {
+   "i": 210,
+   "text": "that",
+   "spokenFrame": 2212.1,
+   "shownFrame": 2212,
+   "diff": -0.1
+  },
+  {
+   "i": 211,
+   "text": "is",
+   "spokenFrame": 2216.3,
+   "shownFrame": 2216,
+   "diff": -0.3
+  },
+  {
+   "i": 212,
+   "text": "gone,",
+   "spokenFrame": 2219.9,
+   "shownFrame": 2220,
+   "diff": 0.1
+  },
+  {
+   "i": 213,
+   "text": "to",
+   "spokenFrame": 2225.3,
+   "shownFrame": 2225,
+   "diff": -0.3
+  },
+  {
+   "i": 214,
+   "text": "a",
+   "spokenFrame": 2236.7,
+   "shownFrame": 2237,
+   "diff": 0.3
+  },
+  {
+   "i": 215,
+   "text": "spacecraft",
+   "spokenFrame": 2240.9,
+   "shownFrame": 2241,
+   "diff": 0.1
+  },
+  {
+   "i": 216,
+   "text": "that",
+   "spokenFrame": 2251.1,
+   "shownFrame": 2251,
+   "diff": -0.1
+  },
+  {
+   "i": 217,
+   "text": "is",
+   "spokenFrame": 2260.7,
+   "shownFrame": 2261,
+   "diff": 0.3
+  },
+  {
+   "i": 218,
+   "text": "very",
+   "spokenFrame": 2266.1,
+   "shownFrame": 2266,
+   "diff": -0.1
+  },
+  {
+   "i": 219,
+   "text": "much",
+   "spokenFrame": 2278.7,
+   "shownFrame": 2279,
+   "diff": 0.3
+  },
+  {
+   "i": 220,
+   "text": "on",
+   "spokenFrame": 2287.1,
+   "shownFrame": 2287,
+   "diff": -0.1
+  },
+  {
+   "i": 221,
+   "text": "its",
+   "spokenFrame": 2293.7,
+   "shownFrame": 2294,
+   "diff": 0.3
+  },
+  {
+   "i": 222,
+   "text": "way.",
+   "spokenFrame": 2300.9,
+   "shownFrame": 2301,
+   "diff": 0.1
+  },
+  {
+   "i": 223,
+   "text": "It",
+   "spokenFrame": 2319.9,
+   "shownFrame": 2320,
+   "diff": 0.1
+  },
+  {
+   "i": 224,
+   "text": "gets",
+   "spokenFrame": 2324.1,
+   "shownFrame": 2324,
+   "diff": -0.1
+  },
+  {
+   "i": 225,
+   "text": "here",
+   "spokenFrame": 2330.1,
+   "shownFrame": 2330,
+   "diff": -0.1
+  },
+  {
+   "i": 226,
+   "text": "Thursday.",
+   "spokenFrame": 2332.5,
+   "shownFrame": 2332,
+   "diff": -0.5
+  }
+ ]
+}

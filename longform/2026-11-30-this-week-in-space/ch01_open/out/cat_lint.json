@@ -1,0 +1,99 @@
+{
+ "windows": [
+  [
+   162,
+   277
+  ],
+  [
+   727,
+   943
+  ]
+ ],
+ "framesOn": 333,
+ "share": 0.353,
+ "hits": [
+  {
+   "frame": 272,
+   "kind": "subject",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    173,
+    270
+   ]
+  },
+  {
+   "frame": 273,
+   "kind": "subject",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    188,
+    268
+   ]
+  },
+  {
+   "frame": 274,
+   "kind": "subject",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    209,
+    262
+   ]
+  },
+  {
+   "frame": 275,
+   "kind": "subject",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    194,
+    248
+   ]
+  },
+  {
+   "frame": 276,
+   "kind": "subject",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    148,
+    223
+   ]
+  },
+  {
+   "frame": 277,
+   "kind": "subject",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    29,
+    186
+   ]
+  }
+ ],
+ "moves": [
+  "enter drop",
+  "point",
+  "tilt",
+  "gasp",
+  "exit zip",
+  "enter skid",
+  "what",
+  "thumbs",
+  "nod",
+  "wave"
+ ],
+ "opening": null,
+ "loopFrom": null,
+ "firstOn": null,
+ "problems": [],
+ "aside": null
+}

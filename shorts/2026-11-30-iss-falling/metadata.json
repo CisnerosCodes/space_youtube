@@ -1,0 +1,30 @@
+{
+ "title": "The space station is falling right now",
+ "description": "The International Space Station is not floating above gravity. At its height, 200 to 250 miles up, Earth's gravity is still about 90 percent of what it is on the surface. The station stays up because it moves sideways at 17,500 miles per hour, so the curve of its fall matches the curve of Earth: it keeps falling and never hits the ground. Newton pictured it as a cannon on a very tall mountain. The crew floats because the station, the crew and everything aboard are falling together.\n\nSources:\nhttps://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/\nhttps://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/\n\nCredits:\nThe International Space Station from Crew Dragon Endeavour, Nov. 8, 2021 (iss066e079547, iss066e081311): NASA\nAstronaut floating in the Kibo laboratory, April 7, 2010 (iss023e020654): NASA\nLine art: Downlink Cat, from the NASA sources above.\n\nNarration: AI voice. Music: AI-generated (Google Lyria). Mascot: original animation.",
+ "tags": [
+  "space station",
+  "ISS",
+  "orbit",
+  "free fall",
+  "microgravity",
+  "Newton's cannonball",
+  "NASA",
+  "astronauts",
+  "space explained",
+  "How Does That Work",
+  "Downlink Cat"
+ ],
+ "series": "How Does That Work",
+ "show": "Space Explained",
+ "story_key": "explainer:iss-free-fall",
+ "subjects": [
+  "space station"
+ ],
+ "hook_type": "reveal",
+ "fourth_wall": true,
+ "tone": "normal",
+ "format": "short",
+ "ai_disclosure": true,
+ "related_long_form": null,
+ "made_for_kids": false
+}

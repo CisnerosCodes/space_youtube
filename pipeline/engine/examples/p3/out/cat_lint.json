@@ -1519,7 +1519,7 @@
    "frame": 923,
    "kind": "safe",
    "during": "walk",
-   "exempt": false,
+   "exempt": true,
    "transit": false,
    "overlap": null
   },
@@ -1527,7 +1527,7 @@
    "frame": 924,
    "kind": "safe",
    "during": "walk",
-   "exempt": false,
+   "exempt": true,
    "transit": false,
    "overlap": null
   },
@@ -1535,7 +1535,7 @@
    "frame": 925,
    "kind": "safe",
    "during": "walk",
-   "exempt": false,
+   "exempt": true,
    "transit": false,
    "overlap": null
   },
@@ -1543,7 +1543,7 @@
    "frame": 926,
    "kind": "safe",
    "during": "walk",
-   "exempt": false,
+   "exempt": true,
    "transit": false,
    "overlap": null
   },
@@ -1551,7 +1551,7 @@
    "frame": 927,
    "kind": "safe",
    "during": "walk",
-   "exempt": false,
+   "exempt": true,
    "transit": false,
    "overlap": null
   },
@@ -1559,7 +1559,7 @@
    "frame": 928,
    "kind": "safe",
    "during": "walk",
-   "exempt": false,
+   "exempt": true,
    "transit": false,
    "overlap": null
   },
@@ -1567,7 +1567,7 @@
    "frame": 929,
    "kind": "safe",
    "during": "walk",
-   "exempt": false,
+   "exempt": true,
    "transit": false,
    "overlap": null
   },
@@ -1575,7 +1575,7 @@
    "frame": 930,
    "kind": "safe",
    "during": "walk",
-   "exempt": false,
+   "exempt": true,
    "transit": false,
    "overlap": null
   },
@@ -1583,7 +1583,7 @@
    "frame": 931,
    "kind": "safe",
    "during": "walk",
-   "exempt": false,
+   "exempt": true,
    "transit": false,
    "overlap": null
   }
@@ -1603,5 +1603,10 @@
   "enter skid",
   "walk",
   "bounce"
- ]
+ ],
+ "opening": null,
+ "loopFrom": null,
+ "firstOn": null,
+ "problems": [],
+ "aside": null
 }

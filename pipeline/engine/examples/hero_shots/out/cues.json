@@ -1,0 +1,114 @@
+[
+ {
+  "frame": 199,
+  "fps": 30,
+  "t": 6.633,
+  "type": "scene_move",
+  "note": "scale: the camera pulls back: Jupiter dwarfs the last"
+ },
+ {
+  "frame": 223,
+  "fps": 30,
+  "t": 7.433,
+  "type": "scene_move",
+  "note": "scale: the camera pulls back: The Sun dwarfs the last"
+ },
+ {
+  "frame": 303,
+  "fps": 30,
+  "t": 10.1,
+  "type": "riser",
+  "note": "scale: the fill pours in",
+  "sfx": "riser_1s"
+ },
+ {
+  "frame": 346,
+  "fps": 30,
+  "t": 11.533,
+  "type": "number_slam",
+  "note": "scale: 1,300,000 counts up",
+  "gain_db": -2
+ },
+ {
+  "frame": 372,
+  "fps": 30,
+  "t": 12.4,
+  "type": "cat_in",
+  "note": "the cat enters (skid)"
+ },
+ {
+  "frame": 429,
+  "fps": 30,
+  "t": 14.3,
+  "type": "reveal_hit",
+  "note": "cutaway: reveal on \"saw\" (punch-in zoom)"
+ },
+ {
+  "frame": 429,
+  "fps": 30,
+  "t": 14.3,
+  "type": "reveal",
+  "note": "cutaway: swell into the reveal on \"saw\""
+ },
+ {
+  "frame": 494,
+  "fps": 30,
+  "t": 16.467,
+  "type": "number_slam",
+  "note": "gauge: marker 1 settles (Mercury at night -180°C)",
+  "gain_db": -2
+ },
+ {
+  "frame": 508,
+  "fps": 30,
+  "t": 16.933,
+  "type": "number_slam",
+  "note": "gauge: marker 2 settles (Earth 15°C)",
+  "gain_db": -2
+ },
+ {
+  "frame": 545,
+  "fps": 30,
+  "t": 18.167,
+  "type": "number_slam",
+  "note": "gauge: marker 3 settles (Venus 465°C)",
+  "gain_db": -2
+ },
+ {
+  "frame": 597,
+  "fps": 30,
+  "t": 19.9,
+  "type": "impact",
+  "note": "transfer: the craft departs"
+ },
+ {
+  "frame": 632,
+  "fps": 30,
+  "t": 21.067,
+  "type": "impact",
+  "note": "transfer: the craft arrives where the planet is"
+ },
+ {
+  "frame": 721,
+  "fps": 30,
+  "t": 24.033,
+  "type": "impact",
+  "note": "transit: the line lands",
+  "gain_db": -2
+ },
+ {
+  "frame": 800,
+  "fps": 30,
+  "t": 26.667,
+  "type": "scene_move",
+  "note": "flyby: closest approach: the path bends"
+ },
+ {
+  "frame": 901,
+  "fps": 30,
+  "t": 30.033,
+  "type": "impact",
+  "note": "loop: the hook line lands again (loop)",
+  "gain_db": -3
+ }
+]

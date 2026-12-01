@@ -1,0 +1,506 @@
+{
+ "version": 1,
+ "style": "classic",
+ "ending": "loop",
+ "series": "WHAT IF",
+ "title": "What Six Months in Space Does to Your Bones",
+ "bed": "bedC_chip",
+ "facts": "factcheck.md",
+ "fourth_wall": true,
+ "hook": {
+  "type": "number",
+  "text": "What space takes from your bones",
+  "lines": [
+   "WHAT SPACE TAKES",
+   "FROM YOUR *BONES*"
+  ]
+ },
+ "stress": [
+  "One",
+  "six",
+  "gravity,",
+  "1.5",
+  "Muscle",
+  "faster",
+  "head,",
+  "exercise",
+  "strong."
+ ],
+ "assets": {
+  "cycle": {
+   "file": "img/cycle.jpg",
+   "credit": "NASA",
+   "focus": [
+    0.46,
+    0.2,
+    0.24,
+    0.32
+   ],
+   "note": "iss073e0702307: an astronaut pedaling on the International Space Station's exercise cycle (CEVIS), Sept. 17, 2025. https://images.nasa.gov/details/iss073e0702307. No photographer in the record (center JSC), so the credit is NASA. He is not named on screen."
+  },
+  "ared": {
+   "file": "img/ared.jpg",
+   "credit": "NASA",
+   "focus": [
+    0.36,
+    0.2,
+    0.3,
+    0.42
+   ],
+   "note": "iss067e180952: an astronaut working out on the Advanced Resistive Exercise Device (ARED) in the station's Tranquility module, July 8, 2022. https://images.nasa.gov/details/iss067e180952. No photographer in the record (center JSC), so the credit is NASA. He is not named on screen."
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "start": "One",
+   "shot": {
+    "type": "hook",
+    "image": "cycle",
+    "frame": "right",
+    "y": "bottom",
+    "zoom": 1.45,
+    "push": 0.06,
+    "drift": "down"
+   }
+  },
+  {
+   "id": "bones",
+   "start": "Up",
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12
+   },
+   "source": "NASA",
+   "reveal": "1.5",
+   "shot": {
+    "type": "gauge",
+    "title": "Bone mineral density",
+    "range": [
+     94,
+     100
+    ],
+    "ticks": 12,
+    "side": "right",
+    "markers": [
+     {
+      "label": "Launch day",
+      "value": 100,
+      "at": "Up",
+      "color": "paper"
+     },
+     {
+      "label": "One month up there: on average",
+      "text": "1 to 1.5%",
+      "sub": "less \u00b7 weight-bearing bones",
+      "value": 98.75,
+      "at": "1"
+     },
+     {
+      "label": "The month after: again",
+      "value": 97.5,
+      "at": "month.#2",
+      "color": "series"
+     }
+    ]
+   }
+  },
+  {
+   "id": "body",
+   "start": "Muscle",
+   "transition": {
+    "type": "iris",
+    "frames": 10
+   },
+   "source": "NASA",
+   "shot": {
+    "type": "diagram",
+    "size": [
+     1000,
+     800
+    ],
+    "elements": [
+     {
+      "circle": [
+       330,
+       120,
+       85
+      ],
+      "id": "head",
+      "draw": 12
+     },
+     {
+      "path": [
+       [
+        330,
+        205
+       ],
+       [
+        330,
+        470
+       ]
+      ],
+      "id": "torso",
+      "smooth": false,
+      "draw": 12
+     },
+     {
+      "path": [
+       [
+        170,
+        340
+       ],
+       [
+        330,
+        255
+       ],
+       [
+        490,
+        340
+       ]
+      ],
+      "id": "arms",
+      "smooth": false,
+      "draw": 12
+     },
+     {
+      "path": [
+       [
+        330,
+        470
+       ],
+       [
+        245,
+        620
+       ],
+       [
+        230,
+        790
+       ]
+      ],
+      "id": "leg_l",
+      "smooth": false,
+      "draw": 12
+     },
+     {
+      "path": [
+       [
+        330,
+        470
+       ],
+       [
+        415,
+        620
+       ],
+       [
+        430,
+        790
+       ]
+      ],
+      "id": "leg_r",
+      "smooth": false,
+      "draw": 12
+     },
+     {
+      "ellipse": [
+       288,
+       545,
+       40,
+       85,
+       30
+      ],
+      "id": "thigh_l",
+      "at": "goes",
+      "mute_at": "faster",
+      "draw": 10
+     },
+     {
+      "ellipse": [
+       372,
+       545,
+       40,
+       85,
+       -30
+      ],
+      "id": "thigh_r",
+      "at": "goes",
+      "mute_at": "faster",
+      "draw": 10
+     },
+     {
+      "ring": [
+       330,
+       545,
+       135
+      ],
+      "id": "muscle_ring",
+      "at": "goes",
+      "until": "Fluids",
+      "pulse": [
+       "goes",
+       "lose#2",
+       "faster"
+      ]
+     },
+     {
+      "label": "Muscle: lost *faster*",
+      "pos": [
+       500,
+       440
+      ],
+      "anchor": "right",
+      "at": "lose#2",
+      "until": "Fluids"
+     },
+     {
+      "path": [
+       [
+        430,
+        790
+       ],
+       [
+        415,
+        620
+       ],
+       [
+        330,
+        470
+       ],
+       [
+        330,
+        205
+       ],
+       [
+        330,
+        120
+       ]
+      ],
+      "id": "fluid",
+      "style": "route",
+      "smooth": false,
+      "at": "Fluids",
+      "draw": 14
+     },
+     {
+      "label": "Fluids shift *upward*",
+      "pos": [
+       500,
+       300
+      ],
+      "anchor": "right",
+      "at": "upward"
+     },
+     {
+      "ring": [
+       330,
+       120,
+       125
+      ],
+      "id": "pressure",
+      "at": "pressure",
+      "pulse": [
+       "pressure",
+       "eyes."
+      ]
+     },
+     {
+      "label": "*May* press on the eyes",
+      "pos": [
+       480,
+       120
+      ],
+      "anchor": "right",
+      "at": "pressure"
+     }
+    ],
+    "dot": {
+     "path": "fluid",
+     "keys": [
+      {
+       "at": "Muscle",
+       "u": 0
+      },
+      {
+       "at": "Fluids",
+       "u": 0
+      },
+      {
+       "at": "head,",
+       "u": 1
+      }
+     ],
+     "pulse": [
+      "head,"
+     ]
+    },
+    "camera": [
+     {
+      "at": "Muscle",
+      "center": [
+       480,
+       415
+      ],
+      "zoom": 1.04
+     },
+     {
+      "at": "without#2",
+      "center": [
+       480,
+       420
+      ],
+      "zoom": 1.1,
+      "frames": 100
+     },
+     {
+      "at": "Fluids",
+      "center": [
+       480,
+       415
+      ],
+      "zoom": 1.06,
+      "frames": 30
+     },
+     {
+      "at": "head,",
+      "center": [
+       500,
+       280
+      ],
+      "zoom": 1.4,
+      "frames": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "workout",
+   "start": "countermeasure?",
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12
+   },
+   "reveal": "exercise#2",
+   "shot": {
+    "type": "photo",
+    "image": "ared",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.0,
+    "push": 0.05,
+    "drift": "up"
+   }
+  },
+  {
+   "id": "loop",
+   "start": "Which#2",
+   "transition": {
+    "type": "iris",
+    "frames": 14
+   },
+   "shot": {
+    "type": "loop",
+    "text_at": "with"
+   }
+  }
+ ],
+ "cat": {
+  "scale": 0.3,
+  "opening": {
+   "pose": "zero_g",
+   "to": "left"
+  },
+  "moves": [
+   {
+    "at": "bone",
+    "do": "point",
+    "target": "el:subject"
+   },
+   {
+    "at": "Every",
+    "do": "expr",
+    "expr": "excited"
+   },
+   {
+    "at": "A#1",
+    "do": "exit",
+    "how": "zip",
+    "to": "left"
+   },
+   {
+    "at": "gravity,",
+    "do": "enter",
+    "how": "pop",
+    "box": "caption",
+    "along": 0.12
+   },
+   {
+    "at": "weight-bearing",
+    "do": "hold",
+    "tool": "ruler"
+   },
+   {
+    "at": "lose#1",
+    "do": "use",
+    "target": "el:marker0"
+   },
+   {
+    "at": "1",
+    "do": "gasp",
+    "target": "el:marker1"
+   },
+   {
+    "at": "percent#2",
+    "do": "use",
+    "target": "el:marker1"
+   },
+   {
+    "at": "mineral",
+    "do": "exit",
+    "how": "zip",
+    "to": "left"
+   },
+   {
+    "at": "I",
+    "do": "aside",
+    "until": "Anyway."
+   },
+   {
+    "at": "goes",
+    "do": "enter",
+    "how": "drop",
+    "to": "right"
+   },
+   {
+    "at": "too:",
+    "do": "hold",
+    "tool": "flashlight"
+   },
+   {
+    "at": "without#2",
+    "do": "use",
+    "target": "el:muscle_ring",
+    "until": "Earth."
+   },
+   {
+    "at": "Fluids",
+    "do": "use",
+    "target": "dot",
+    "follow": true,
+    "until": "head,"
+   },
+   {
+    "at": "which#1",
+    "do": "look",
+    "target": "dot"
+   },
+   {
+    "at": "pressure",
+    "do": "exit",
+    "how": "jet",
+    "to": "up"
+   }
+  ]
+ }
+}

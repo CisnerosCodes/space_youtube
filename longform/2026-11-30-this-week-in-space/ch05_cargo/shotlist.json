@@ -1,0 +1,251 @@
+{
+ "version": 1,
+ "style": "classic",
+ "format": "long",
+ "ending": "cut",
+ "series": "LAUNCH DAY",
+ "title": "Two cargo ships for the space station (chapter)",
+ "bed": "bedF_house",
+ "facts": "factcheck.md",
+ "hook": {
+  "type": "reveal",
+  "text": "Two cargo ships. One has to be caught.",
+  "lines": ["TWO CARGO SHIPS.", "ONE HAS TO BE *CAUGHT.*"]
+ },
+ "stress": ["two", "Thanksgiving", "three", "eight", "11,000", "caught.", "17,500", "falling.", "trick."],
+ "assets": {
+  "approach": {
+   "file": "img/approach.jpg",
+   "credit": "NASA",
+   "focus": [0.44, 0.42, 0.13, 0.18],
+   "note": "iss075e0279522: Progress 97 approaching the station above Algeria, Nov. 26, 2026. The focus box is the cargo ship; the dark shape on the right is part of the station."
+  },
+  "dock": {
+   "file": "img/dock.jpg",
+   "credit": "NASA+",
+   "focus": [0.32, 0.2, 0.2, 0.6],
+   "note": "The blog post's NASA+ frame: Progress 97 docking to the Rassvet module, Nov. 26, 2026. Framed so the broadcast mark in the top right corner stays out of the picture."
+  },
+  "docked": {
+   "file": "img/docked.jpg",
+   "credit": "NASA",
+   "focus": [0.38, 0.1, 0.19, 0.85],
+   "note": "iss075e0279527: Progress 97 docked to the Rassvet module, Nov. 27, 2026."
+  },
+  "docked_limb": {
+   "file": "img/docked_limb.jpg",
+   "credit": "NASA",
+   "focus": [0.25, 0.14, 0.38, 0.6],
+   "note": "iss075e0279444: Progress 97 docked to the Rassvet module, seen from the side, Nov. 27, 2026. The Soyuz MS-29 is at lower right."
+  },
+  "launch_site": {
+   "file": "img/launch_site.jpg",
+   "credit": "NASA",
+   "kind": "graphic",
+   "focus": [0.45, 0.45, 0.4, 0.5],
+   "note": "NASA's launch site graphic from the CRS-25 mission overview: Space Launch Complex 40, Cape Canaveral Space Force Station, Florida. The focus box is the southeast of the map with Florida; the beat starts there so the graphic's own title does not run under the kicker."
+  },
+  "cygnus_caught": {
+   "file": "img/cygnus_caught.jpg",
+   "credit": "NASA",
+   "focus": [0.2, 0.1, 0.5, 0.5],
+   "note": "iss074e0458279: an EARLIER flight. A Cygnus XL in the grips of Canadarm2 after its capture, April 13, 2026. Always shown with the label that gives that date."
+  },
+  "crew_graphic": {
+   "file": "img/crew_graphic.jpg",
+   "credit": "NASA",
+   "kind": "graphic",
+   "focus": [0.471, 0.225, 0.182, 0.477],
+   "note": "NASA's Cygnus Monitoring graphic from the CRS-25 mission overview (Jessica Watkins, Luke Delaney), scaled down and set on the right of a dark 16:9 canvas so the names clear the captions and the left third is free for the time. The focus box is the left portrait with its name."
+  },
+  "workstation": {
+   "file": "img/workstation.jpg",
+   "credit": "NASA/Anil Menon",
+   "focus": [0.4, 0.15, 0.5, 0.5],
+   "note": "iss075e0254172: Delaney and Watkins practicing Canadarm2 maneuvers at the robotics workstation in Destiny, Nov. 2, 2026 (an earlier session than Monday's; the label gives the date). Neither is named individually on screen."
+  },
+  "cygnus_arm": {
+   "file": "img/cygnus_arm.jpg",
+   "credit": "NASA/Jessica Meir",
+   "focus": [0.34, 0.33, 0.34, 0.33],
+   "note": "iss074e0458241: an EARLIER flight. A Cygnus XL at its capture point as Canadarm2 prepares to grapple it, April 13, 2026. Always shown with the label that gives that date."
+  },
+  "station_wide": {
+   "file": "img/station_wide.jpg",
+   "credit": "NASA",
+   "focus": [0.3, 0.12, 0.42, 0.72],
+   "note": "iss066e081311: the International Space Station from Crew Dragon Endeavour, Nov. 8, 2021."
+  },
+  "station": {
+   "file": "img/station.jpg",
+   "credit": "NASA",
+   "focus": [0.4, 0.3, 0.2, 0.55],
+   "note": "iss066e079547: the International Space Station from Crew Dragon Endeavour, Nov. 8, 2021. The same photo and focus box as the explainer's hook, so the chapter can cut into it."
+  }
+ },
+ "beats": [
+  {
+   "id": "approach",
+   "start": "The#1",
+   "shot": {
+    "type": "hook", "image": "approach", "frame": "right", "y": "center", "zoom": 1.25, "push": 0.06, "drift": "left", "headline_size": 96, "punch": ["two#1"],
+    "camera": [ { "at": "deliveries", "zoom": 1.75, "frame": "right", "y": "center", "frames": 44 } ]
+   }
+  },
+  {
+   "id": "docking",
+   "start": "first",
+   "transition": { "type": "iris", "frames": 12 },
+   "shot": {
+    "type": "photo", "image": "dock", "frame": "right", "y": "center", "zoom": 1.2, "push": 0.05, "punch": ["Thanksgiving"],
+    "camera": [ { "at": "docked", "focus": [0.3, 0.5, 0.25, 0.4], "zoom": 1.45, "frame": "right", "y": "center", "frames": 24 } ],
+    "marks": [ { "at": "after", "point": [0.43, 0.77], "r": 60, "label": "RASSVET MODULE" } ],
+    "number": { "text": "7:08", "style": "slam", "at": "seven", "data": "A.M. EST _·_ THANKSGIVING DAY", "size": 200 }
+   }
+  },
+  {
+   "id": "tons",
+   "start": "carrying",
+   "transition": { "type": "push", "dir": "left", "frames": 12 },
+   "shot": {
+    "type": "photo", "image": "docked", "frame": "right", "y": "center", "zoom": 1.3, "push": 0.05, "drift": "up",
+    "headline": ["ABOUT *THREE TONS*", "FOOD, FUEL,", "SUPPLIES"], "headline_at": ["three", "food,", "supplies."], "headline_size": 70
+   }
+  },
+  {
+   "id": "stay",
+   "start": "stay",
+   "transition": { "type": "iris", "frames": 12 },
+   "shot": {
+    "type": "photo", "image": "docked_limb", "frame": "right", "y": "center", "zoom": 1.25, "push": 0.05, "punch": ["trash."],
+    "headline": ["ABOUT *EIGHT MONTHS*", "THEN A PLANNED", "DESTRUCTIVE *RE-ENTRY*"], "headline_at": ["eight", "leave", "destructive"], "headline_size": 72,
+    "camera": [
+     { "at": "leave", "focus": [0.38, 0.08, 0.34, 0.5], "zoom": 1.4, "frame": "right", "y": "center", "frames": 30 },
+     { "at": "disposes", "focus": [0.45, 0.06, 0.3, 0.4], "zoom": 1.6, "frame": "right", "y": "center", "frames": 30 }
+    ]
+   }
+  },
+  {
+   "id": "florida",
+   "start": "second",
+   "transition": { "type": "push", "dir": "left", "frames": 12 },
+   "shot": {
+    "type": "photo", "image": "launch_site", "frame": "center", "y": "center", "zoom": 1.3, "push": 0.04, "layers": 0,
+    "camera": [
+     { "at": "Florida", "focus": [0.62, 0.7, 0.14, 0.22], "zoom": 1.9, "frame": "right", "y": "center", "frames": 24 },
+     { "at": "Falcon", "focus": [0.68, 0.72, 0.1, 0.14], "zoom": 2.5, "frame": "right", "y": "center", "frames": 26 }
+    ],
+    "marks": [ { "at": "Sunday.", "point": [0.731, 0.775], "r": 56, "label": "SPACE LAUNCH COMPLEX 40 · FLORIDA" } ],
+    "number": { "value": 11000, "style": "count", "at": "11,000", "land": "pounds", "data": "POUNDS, APPROXIMATELY _·_ SCIENCE AND CARGO", "size": 200 }
+   }
+  },
+  {
+   "id": "caught",
+   "start": "This",
+   "hit": true,
+   "transition": { "type": "cut" },
+   "reveal": "caught.",
+   "shot": {
+    "type": "photo", "image": "cygnus_caught", "frame": "right", "y": "center", "zoom": 1.1, "push": 0.06,
+    "marks": [ { "at": "one", "point": [0.63, 0.56], "r": 84, "label": "CANADARM2 · EARLIER FLIGHT, APRIL 13, 2026" } ],
+    "camera": [ { "at": "Two#2", "focus": [0.48, 0.34, 0.26, 0.4], "zoom": 1.5, "frame": "right", "y": "center", "frames": 26 } ]
+   }
+  },
+  {
+   "id": "crew",
+   "start": "Jessica",
+   "transition": { "type": "push", "dir": "left", "frames": 12 },
+   "next": { "text": "CYGNUS XL CAPTURE", "date": "TUE 01 DEC", "at": "Tuesday," },
+   "shot": {
+    "type": "photo", "image": "crew_graphic", "frame": "center", "y": "center", "zoom": 1.3, "push": 0.03, "layers": 0,
+    "camera": [
+     { "at": "Luke", "focus": [0.667, 0.225, 0.182, 0.477], "zoom": 1.3, "frame": "center", "y": "center", "frames": 16 },
+     { "at": "capture", "focus": [0.471, 0.225, 0.378, 0.477], "zoom": 1.0, "frame": "right", "y": "center", "frames": 26 }
+    ],
+    "number": { "text": "2:35", "style": "slam", "at": "early", "data": "A.M. EST _·_ PLANNED", "size": 200 }
+   }
+  },
+  {
+   "id": "training",
+   "start": "They",
+   "transition": { "type": "iris", "frames": 12 },
+   "shot": {
+    "type": "photo", "image": "workstation", "frame": "center", "y": "center", "zoom": 1.0, "push": 0.05, "punch": ["ready."],
+    "marks": [ { "at": "They", "point": [0.68, 0.37], "r": 70, "label": "ROBOTICS PRACTICE · NOV. 2, 2026" } ],
+    "camera": [ { "at": "training", "focus": [0.6, 0.1, 0.38, 0.55], "zoom": 1.4, "frame": "right", "y": "center", "frames": 26 } ]
+   }
+  },
+  {
+   "id": "research",
+   "start": "board",
+   "transition": { "type": "push", "dir": "down", "frames": 12 },
+   "shot": {
+    "type": "photo", "image": "cygnus_arm", "frame": "right", "y": "bottom", "zoom": 1.2, "push": 0.05, "drift": "right", "punch": ["particles."],
+    "marks": [ { "at": "is#1", "point": [0.51, 0.47], "r": 120, "label": "EARLIER CYGNUS XL ARRIVAL · APRIL 13, 2026" } ],
+    "headline": ["CANCER CELL *MOVEMENT*", "ENGINEERED *MUSCLE* TISSUES", "*DNA-INSPIRED* PARTICLES"], "headline_at": ["cancer", "engineered", "DNA-inspired"], "headline_size": 56
+   }
+  },
+  {
+   "id": "speed",
+   "start": "Now,",
+   "hit": true,
+   "transition": { "type": "cut" },
+   "reveal": "17,500",
+   "shot": {
+    "type": "photo", "image": "station_wide", "frame": "right", "y": "center", "zoom": 1.15, "push": 0.06, "drift": "right",
+    "camera": [ { "at": "thing", "focus": [0.4, 0.1, 0.22, 0.75], "zoom": 1.35, "frame": "right", "y": "center", "frames": 40 } ],
+    "number": { "value": 17500, "style": "count", "at": "17,500", "land": "miles", "data": "MILES PER HOUR" }
+   }
+  },
+  {
+   "id": "falling",
+   "start": "And#6",
+   "transition": { "type": "iris", "frames": 14 },
+   "reveal": "falling.",
+   "shot": {
+    "type": "photo", "image": "station", "frame": "right", "y": "center", "zoom": 1.3, "push": 0.06, "drift": "down", "punch": ["trick."],
+    "headline": ["IT IS *FALLING*"], "headline_at": ["falling."], "headline_size": 120,
+    "camera": [
+     { "at": "crew.", "focus": [0.44, 0.55, 0.2, 0.35], "zoom": 1.55, "frame": "right", "y": "center", "frames": 22 },
+     { "at": "problem.", "focus": [0.4, 0.3, 0.2, 0.55], "zoom": 1.08, "frame": "right", "y": "center", "frames": 44 }
+    ]
+   }
+  }
+ ],
+ "cat": {
+  "scale": 0.3,
+  "opening": { "pose": "tether", "to": "left" },
+  "moves": [
+   { "at": "deliveries", "do": "hold", "tool": "telescope" },
+   { "at": "way", "do": "use", "target": "el:subject", "until": "week." },
+   { "at": "first", "do": "drop" },
+   { "at": "Thanksgiving", "do": "bounce" },
+   { "at": "after", "do": "point", "target": "el:mark0" },
+   { "at": "seven", "do": "thumbs" },
+   { "at": "time,", "do": "exit", "how": "zip", "to": "left" },
+
+   { "at": "Northrop", "do": "enter", "how": "skid", "to": "left" },
+   { "at": "Cygnus", "do": "point", "target": "el:mark0" },
+   { "at": "lifted", "do": "exit", "how": "jet", "to": "up" },
+
+   { "at": "This", "do": "enter", "how": "drop", "to": "left" },
+   { "at": "caught.", "do": "gasp", "target": "el:mark0" },
+   { "at": "Jessica", "do": "point", "target": "el:subject" },
+   { "at": "Luke", "do": "listen" },
+   { "at": "capture", "do": "hold", "tool": "clipboard" },
+   { "at": "robotic", "do": "use", "target": "el:subject", "until": "That#1" },
+   { "at": "early", "do": "point", "target": "el:number" },
+   { "at": "December", "do": "nod" },
+   { "at": "1.", "do": "exit", "how": "zip", "to": "left" },
+
+   { "at": "sent", "do": "enter", "how": "pop", "to": "left" },
+   { "at": "17,500", "do": "gasp", "target": "el:number" },
+   { "at": "hour.", "do": "expr", "expr": "wow" },
+   { "at": "not", "do": "what" },
+   { "at": "falling.", "do": "gasp", "target": "el:subject" },
+   { "at": "crew.", "do": "listen" },
+   { "at": "problem.", "do": "shrug" },
+   { "at": "actually", "do": "exit", "how": "jet", "to": "up" }
+  ]
+ }
+}

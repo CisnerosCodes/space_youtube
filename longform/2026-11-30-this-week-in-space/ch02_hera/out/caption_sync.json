@@ -1,0 +1,2197 @@
+{
+ "maxAbsDiffFrames": 0.5,
+ "outsideTwoFrames": [],
+ "rows": [
+  {
+   "i": 0,
+   "text": "In",
+   "spokenFrame": 0,
+   "shownFrame": 0,
+   "diff": 0
+  },
+  {
+   "i": 1,
+   "text": "September",
+   "spokenFrame": 0,
+   "shownFrame": 0,
+   "diff": 0
+  },
+  {
+   "i": 2,
+   "text": "2022,",
+   "spokenFrame": 9.6,
+   "shownFrame": 10,
+   "diff": 0.4
+  },
+  {
+   "i": 3,
+   "text": "NASA's",
+   "spokenFrame": 39,
+   "shownFrame": 39,
+   "diff": 0
+  },
+  {
+   "i": 4,
+   "text": "DART",
+   "spokenFrame": 58.8,
+   "shownFrame": 59,
+   "diff": 0.2
+  },
+  {
+   "i": 5,
+   "text": "spacecraft",
+   "spokenFrame": 69,
+   "shownFrame": 69,
+   "diff": 0
+  },
+  {
+   "i": 6,
+   "text": "flew",
+   "spokenFrame": 79.2,
+   "shownFrame": 79,
+   "diff": -0.2
+  },
+  {
+   "i": 7,
+   "text": "straight",
+   "spokenFrame": 97.2,
+   "shownFrame": 97,
+   "diff": -0.2
+  },
+  {
+   "i": 8,
+   "text": "into",
+   "spokenFrame": 111,
+   "shownFrame": 111,
+   "diff": 0
+  },
+  {
+   "i": 9,
+   "text": "a",
+   "spokenFrame": 126,
+   "shownFrame": 126,
+   "diff": 0
+  },
+  {
+   "i": 10,
+   "text": "small",
+   "spokenFrame": 131.4,
+   "shownFrame": 131,
+   "diff": -0.4
+  },
+  {
+   "i": 11,
+   "text": "asteroid",
+   "spokenFrame": 136.2,
+   "shownFrame": 136,
+   "diff": -0.2
+  },
+  {
+   "i": 12,
+   "text": "called",
+   "spokenFrame": 151.2,
+   "shownFrame": 151,
+   "diff": -0.2
+  },
+  {
+   "i": 13,
+   "text": "Dimorphos.",
+   "spokenFrame": 157.2,
+   "shownFrame": 157,
+   "diff": -0.2
+  },
+  {
+   "i": 14,
+   "text": "On",
+   "spokenFrame": 172.8,
+   "shownFrame": 173,
+   "diff": 0.2
+  },
+  {
+   "i": 15,
+   "text": "purpose.",
+   "spokenFrame": 187.8,
+   "shownFrame": 188,
+   "diff": 0.2
+  },
+  {
+   "i": 16,
+   "text": "It",
+   "spokenFrame": 205.2,
+   "shownFrame": 205,
+   "diff": -0.2
+  },
+  {
+   "i": 17,
+   "text": "was",
+   "spokenFrame": 218.4,
+   "shownFrame": 218,
+   "diff": -0.4
+  },
+  {
+   "i": 18,
+   "text": "a",
+   "spokenFrame": 222,
+   "shownFrame": 222,
+   "diff": 0
+  },
+  {
+   "i": 19,
+   "text": "test:",
+   "spokenFrame": 228,
+   "shownFrame": 228,
+   "diff": 0
+  },
+  {
+   "i": 20,
+   "text": "can",
+   "spokenFrame": 240.6,
+   "shownFrame": 241,
+   "diff": 0.4
+  },
+  {
+   "i": 21,
+   "text": "we",
+   "spokenFrame": 251.4,
+   "shownFrame": 251,
+   "diff": -0.4
+  },
+  {
+   "i": 22,
+   "text": "push",
+   "spokenFrame": 255.6,
+   "shownFrame": 256,
+   "diff": 0.4
+  },
+  {
+   "i": 23,
+   "text": "an",
+   "spokenFrame": 266.4,
+   "shownFrame": 266,
+   "diff": -0.4
+  },
+  {
+   "i": 24,
+   "text": "asteroid",
+   "spokenFrame": 272.4,
+   "shownFrame": 272,
+   "diff": -0.4
+  },
+  {
+   "i": 25,
+   "text": "off",
+   "spokenFrame": 283.8,
+   "shownFrame": 284,
+   "diff": 0.2
+  },
+  {
+   "i": 26,
+   "text": "its",
+   "spokenFrame": 291,
+   "shownFrame": 291,
+   "diff": 0
+  },
+  {
+   "i": 27,
+   "text": "path?",
+   "spokenFrame": 297,
+   "shownFrame": 297,
+   "diff": 0
+  },
+  {
+   "i": 28,
+   "text": "It",
+   "spokenFrame": 322.2,
+   "shownFrame": 322,
+   "diff": -0.2
+  },
+  {
+   "i": 29,
+   "text": "worked.",
+   "spokenFrame": 326.4,
+   "shownFrame": 326,
+   "diff": -0.4
+  },
+  {
+   "i": 30,
+   "text": "Dimorphos",
+   "spokenFrame": 349.8,
+   "shownFrame": 350,
+   "diff": 0.2
+  },
+  {
+   "i": 31,
+   "text": "circles",
+   "spokenFrame": 369,
+   "shownFrame": 369,
+   "diff": 0
+  },
+  {
+   "i": 32,
+   "text": "a",
+   "spokenFrame": 375,
+   "shownFrame": 375,
+   "diff": 0
+  },
+  {
+   "i": 33,
+   "text": "bigger",
+   "spokenFrame": 384,
+   "shownFrame": 384,
+   "diff": 0
+  },
+  {
+   "i": 34,
+   "text": "asteroid,",
+   "spokenFrame": 395.4,
+   "shownFrame": 395,
+   "diff": -0.4
+  },
+  {
+   "i": 35,
+   "text": "Didymos,",
+   "spokenFrame": 415.2,
+   "shownFrame": 415,
+   "diff": -0.2
+  },
+  {
+   "i": 36,
+   "text": "and",
+   "spokenFrame": 431.4,
+   "shownFrame": 431,
+   "diff": -0.4
+  },
+  {
+   "i": 37,
+   "text": "the",
+   "spokenFrame": 444,
+   "shownFrame": 444,
+   "diff": 0
+  },
+  {
+   "i": 38,
+   "text": "hit",
+   "spokenFrame": 447,
+   "shownFrame": 447,
+   "diff": 0
+  },
+  {
+   "i": 39,
+   "text": "shortened",
+   "spokenFrame": 454.2,
+   "shownFrame": 454,
+   "diff": -0.2
+  },
+  {
+   "i": 40,
+   "text": "that",
+   "spokenFrame": 468.6,
+   "shownFrame": 469,
+   "diff": 0.4
+  },
+  {
+   "i": 41,
+   "text": "orbit",
+   "spokenFrame": 475.2,
+   "shownFrame": 475,
+   "diff": -0.2
+  },
+  {
+   "i": 42,
+   "text": "by",
+   "spokenFrame": 484.8,
+   "shownFrame": 485,
+   "diff": 0.2
+  },
+  {
+   "i": 43,
+   "text": "33",
+   "spokenFrame": 493.8,
+   "shownFrame": 494,
+   "diff": 0.2
+  },
+  {
+   "i": 44,
+   "text": "minutes.",
+   "spokenFrame": 512.4,
+   "shownFrame": 512,
+   "diff": -0.4
+  },
+  {
+   "i": 45,
+   "text": "Much",
+   "spokenFrame": 538.2,
+   "shownFrame": 538,
+   "diff": -0.2
+  },
+  {
+   "i": 46,
+   "text": "more",
+   "spokenFrame": 551.4,
+   "shownFrame": 551,
+   "diff": -0.4
+  },
+  {
+   "i": 47,
+   "text": "than",
+   "spokenFrame": 555.6,
+   "shownFrame": 556,
+   "diff": 0.4
+  },
+  {
+   "i": 48,
+   "text": "predicted.",
+   "spokenFrame": 559.8,
+   "shownFrame": 560,
+   "diff": 0.2
+  },
+  {
+   "i": 49,
+   "text": "But",
+   "spokenFrame": 577.2,
+   "shownFrame": 577,
+   "diff": -0.2
+  },
+  {
+   "i": 50,
+   "text": "telescopes",
+   "spokenFrame": 589.8,
+   "shownFrame": 590,
+   "diff": 0.2
+  },
+  {
+   "i": 51,
+   "text": "on",
+   "spokenFrame": 602.4,
+   "shownFrame": 602,
+   "diff": -0.4
+  },
+  {
+   "i": 52,
+   "text": "Earth",
+   "spokenFrame": 610.2,
+   "shownFrame": 610,
+   "diff": -0.2
+  },
+  {
+   "i": 53,
+   "text": "could",
+   "spokenFrame": 616.8,
+   "shownFrame": 617,
+   "diff": 0.2
+  },
+  {
+   "i": 54,
+   "text": "only",
+   "spokenFrame": 623.4,
+   "shownFrame": 623,
+   "diff": -0.4
+  },
+  {
+   "i": 55,
+   "text": "measure",
+   "spokenFrame": 630,
+   "shownFrame": 630,
+   "diff": 0
+  },
+  {
+   "i": 56,
+   "text": "the",
+   "spokenFrame": 639,
+   "shownFrame": 639,
+   "diff": 0
+  },
+  {
+   "i": 57,
+   "text": "orbit.",
+   "spokenFrame": 644.4,
+   "shownFrame": 644,
+   "diff": -0.4
+  },
+  {
+   "i": 58,
+   "text": "Nobody",
+   "spokenFrame": 660.6,
+   "shownFrame": 661,
+   "diff": 0.4
+  },
+  {
+   "i": 59,
+   "text": "could",
+   "spokenFrame": 674.4,
+   "shownFrame": 674,
+   "diff": -0.4
+  },
+  {
+   "i": 60,
+   "text": "see",
+   "spokenFrame": 680.4,
+   "shownFrame": 680,
+   "diff": -0.4
+  },
+  {
+   "i": 61,
+   "text": "what",
+   "spokenFrame": 687,
+   "shownFrame": 687,
+   "diff": 0
+  },
+  {
+   "i": 62,
+   "text": "the",
+   "spokenFrame": 691.8,
+   "shownFrame": 692,
+   "diff": 0.2
+  },
+  {
+   "i": 63,
+   "text": "hit",
+   "spokenFrame": 694.8,
+   "shownFrame": 695,
+   "diff": 0.2
+  },
+  {
+   "i": 64,
+   "text": "had",
+   "spokenFrame": 702.6,
+   "shownFrame": 703,
+   "diff": 0.4
+  },
+  {
+   "i": 65,
+   "text": "done",
+   "spokenFrame": 706.2,
+   "shownFrame": 706,
+   "diff": -0.2
+  },
+  {
+   "i": 66,
+   "text": "to",
+   "spokenFrame": 714,
+   "shownFrame": 714,
+   "diff": 0
+  },
+  {
+   "i": 67,
+   "text": "the",
+   "spokenFrame": 721.2,
+   "shownFrame": 721,
+   "diff": -0.2
+  },
+  {
+   "i": 68,
+   "text": "asteroid",
+   "spokenFrame": 723.6,
+   "shownFrame": 724,
+   "diff": 0.4
+  },
+  {
+   "i": 69,
+   "text": "itself.",
+   "spokenFrame": 733.2,
+   "shownFrame": 733,
+   "diff": -0.2
+  },
+  {
+   "i": 70,
+   "text": "Did",
+   "spokenFrame": 750.6,
+   "shownFrame": 751,
+   "diff": 0.4
+  },
+  {
+   "i": 71,
+   "text": "it",
+   "spokenFrame": 764.4,
+   "shownFrame": 764,
+   "diff": -0.4
+  },
+  {
+   "i": 72,
+   "text": "leave",
+   "spokenFrame": 768.6,
+   "shownFrame": 769,
+   "diff": 0.4
+  },
+  {
+   "i": 73,
+   "text": "a",
+   "spokenFrame": 777,
+   "shownFrame": 777,
+   "diff": 0
+  },
+  {
+   "i": 74,
+   "text": "crater?",
+   "spokenFrame": 780.6,
+   "shownFrame": 781,
+   "diff": 0.4
+  },
+  {
+   "i": 75,
+   "text": "Did",
+   "spokenFrame": 795.6,
+   "shownFrame": 796,
+   "diff": 0.4
+  },
+  {
+   "i": 76,
+   "text": "it",
+   "spokenFrame": 808.2,
+   "shownFrame": 808,
+   "diff": -0.2
+  },
+  {
+   "i": 77,
+   "text": "change",
+   "spokenFrame": 811.8,
+   "shownFrame": 812,
+   "diff": 0.2
+  },
+  {
+   "i": 78,
+   "text": "shape?",
+   "spokenFrame": 816.6,
+   "shownFrame": 817,
+   "diff": 0.4
+  },
+  {
+   "i": 79,
+   "text": "Or",
+   "spokenFrame": 832.8,
+   "shownFrame": 833,
+   "diff": 0.2
+  },
+  {
+   "i": 80,
+   "text": "did",
+   "spokenFrame": 846.6,
+   "shownFrame": 847,
+   "diff": 0.4
+  },
+  {
+   "i": 81,
+   "text": "it",
+   "spokenFrame": 855,
+   "shownFrame": 855,
+   "diff": 0
+  },
+  {
+   "i": 82,
+   "text": "stay",
+   "spokenFrame": 858.6,
+   "shownFrame": 859,
+   "diff": 0.4
+  },
+  {
+   "i": 83,
+   "text": "the",
+   "spokenFrame": 864,
+   "shownFrame": 864,
+   "diff": 0
+  },
+  {
+   "i": 84,
+   "text": "same?",
+   "spokenFrame": 867.6,
+   "shownFrame": 868,
+   "diff": 0.4
+  },
+  {
+   "i": 85,
+   "text": "So",
+   "spokenFrame": 883.6,
+   "shownFrame": 884,
+   "diff": 0.4
+  },
+  {
+   "i": 86,
+   "text": "the",
+   "spokenFrame": 889.6,
+   "shownFrame": 890,
+   "diff": 0.4
+  },
+  {
+   "i": 87,
+   "text": "European",
+   "spokenFrame": 895,
+   "shownFrame": 895,
+   "diff": 0
+  },
+  {
+   "i": 88,
+   "text": "Space",
+   "spokenFrame": 905.2,
+   "shownFrame": 905,
+   "diff": -0.2
+  },
+  {
+   "i": 89,
+   "text": "Agency",
+   "spokenFrame": 916,
+   "shownFrame": 916,
+   "diff": 0
+  },
+  {
+   "i": 90,
+   "text": "sent",
+   "spokenFrame": 926.8,
+   "shownFrame": 927,
+   "diff": 0.2
+  },
+  {
+   "i": 91,
+   "text": "a",
+   "spokenFrame": 939.4,
+   "shownFrame": 939,
+   "diff": -0.4
+  },
+  {
+   "i": 92,
+   "text": "second",
+   "spokenFrame": 947.2,
+   "shownFrame": 947,
+   "diff": -0.2
+  },
+  {
+   "i": 93,
+   "text": "spacecraft",
+   "spokenFrame": 961.6,
+   "shownFrame": 962,
+   "diff": 0.4
+  },
+  {
+   "i": 94,
+   "text": "to",
+   "spokenFrame": 973,
+   "shownFrame": 973,
+   "diff": 0
+  },
+  {
+   "i": 95,
+   "text": "go",
+   "spokenFrame": 983.2,
+   "shownFrame": 983,
+   "diff": -0.2
+  },
+  {
+   "i": 96,
+   "text": "and",
+   "spokenFrame": 988,
+   "shownFrame": 988,
+   "diff": 0
+  },
+  {
+   "i": 97,
+   "text": "look.",
+   "spokenFrame": 995.2,
+   "shownFrame": 995,
+   "diff": -0.2
+  },
+  {
+   "i": 98,
+   "text": "It",
+   "spokenFrame": 1007.2,
+   "shownFrame": 1007,
+   "diff": -0.2
+  },
+  {
+   "i": 99,
+   "text": "is",
+   "spokenFrame": 1022.2,
+   "shownFrame": 1022,
+   "diff": -0.2
+  },
+  {
+   "i": 100,
+   "text": "called",
+   "spokenFrame": 1025.2,
+   "shownFrame": 1025,
+   "diff": -0.2
+  },
+  {
+   "i": 101,
+   "text": "Hera,",
+   "spokenFrame": 1031.2,
+   "shownFrame": 1031,
+   "diff": -0.2
+  },
+  {
+   "i": 102,
+   "text": "it",
+   "spokenFrame": 1056.4,
+   "shownFrame": 1056,
+   "diff": -0.4
+  },
+  {
+   "i": 103,
+   "text": "is",
+   "spokenFrame": 1060,
+   "shownFrame": 1060,
+   "diff": 0
+  },
+  {
+   "i": 104,
+   "text": "about",
+   "spokenFrame": 1063,
+   "shownFrame": 1063,
+   "diff": 0
+  },
+  {
+   "i": 105,
+   "text": "the",
+   "spokenFrame": 1067.2,
+   "shownFrame": 1067,
+   "diff": -0.2
+  },
+  {
+   "i": 106,
+   "text": "size",
+   "spokenFrame": 1070.8,
+   "shownFrame": 1071,
+   "diff": 0.2
+  },
+  {
+   "i": 107,
+   "text": "of",
+   "spokenFrame": 1078,
+   "shownFrame": 1078,
+   "diff": 0
+  },
+  {
+   "i": 108,
+   "text": "a",
+   "spokenFrame": 1082.8,
+   "shownFrame": 1083,
+   "diff": 0.2
+  },
+  {
+   "i": 109,
+   "text": "small",
+   "spokenFrame": 1085.8,
+   "shownFrame": 1086,
+   "diff": 0.2
+  },
+  {
+   "i": 110,
+   "text": "car,",
+   "spokenFrame": 1094.2,
+   "shownFrame": 1094,
+   "diff": -0.2
+  },
+  {
+   "i": 111,
+   "text": "and",
+   "spokenFrame": 1107.4,
+   "shownFrame": 1107,
+   "diff": -0.4
+  },
+  {
+   "i": 112,
+   "text": "it",
+   "spokenFrame": 1114,
+   "shownFrame": 1114,
+   "diff": 0
+  },
+  {
+   "i": 113,
+   "text": "has",
+   "spokenFrame": 1116.4,
+   "shownFrame": 1116,
+   "diff": -0.4
+  },
+  {
+   "i": 114,
+   "text": "just",
+   "spokenFrame": 1121.2,
+   "shownFrame": 1121,
+   "diff": -0.2
+  },
+  {
+   "i": 115,
+   "text": "arrived.",
+   "spokenFrame": 1129.6,
+   "shownFrame": 1130,
+   "diff": 0.4
+  },
+  {
+   "i": 116,
+   "text": "The",
+   "spokenFrame": 1157.2,
+   "shownFrame": 1157,
+   "diff": -0.2
+  },
+  {
+   "i": 117,
+   "text": "answer,",
+   "spokenFrame": 1165.6,
+   "shownFrame": 1166,
+   "diff": 0.4
+  },
+  {
+   "i": 118,
+   "text": "says",
+   "spokenFrame": 1177,
+   "shownFrame": 1177,
+   "diff": 0
+  },
+  {
+   "i": 119,
+   "text": "Hera's",
+   "spokenFrame": 1184.2,
+   "shownFrame": 1184,
+   "diff": -0.2
+  },
+  {
+   "i": 120,
+   "text": "principal",
+   "spokenFrame": 1193.8,
+   "shownFrame": 1194,
+   "diff": 0.2
+  },
+  {
+   "i": 121,
+   "text": "investigator,",
+   "spokenFrame": 1201,
+   "shownFrame": 1201,
+   "diff": 0
+  },
+  {
+   "i": 122,
+   "text": "turns",
+   "spokenFrame": 1223.8,
+   "shownFrame": 1224,
+   "diff": 0.2
+  },
+  {
+   "i": 123,
+   "text": "out",
+   "spokenFrame": 1236.4,
+   "shownFrame": 1236,
+   "diff": -0.4
+  },
+  {
+   "i": 124,
+   "text": "to",
+   "spokenFrame": 1242.4,
+   "shownFrame": 1242,
+   "diff": -0.4
+  },
+  {
+   "i": 125,
+   "text": "be",
+   "spokenFrame": 1246,
+   "shownFrame": 1246,
+   "diff": 0
+  },
+  {
+   "i": 126,
+   "text": "all",
+   "spokenFrame": 1248.4,
+   "shownFrame": 1248,
+   "diff": -0.4
+  },
+  {
+   "i": 127,
+   "text": "three",
+   "spokenFrame": 1255.6,
+   "shownFrame": 1256,
+   "diff": 0.4
+  },
+  {
+   "i": 128,
+   "text": "at",
+   "spokenFrame": 1266.4,
+   "shownFrame": 1266,
+   "diff": -0.4
+  },
+  {
+   "i": 129,
+   "text": "once.",
+   "spokenFrame": 1273,
+   "shownFrame": 1273,
+   "diff": 0
+  },
+  {
+   "i": 130,
+   "text": "The",
+   "spokenFrame": 1299.4,
+   "shownFrame": 1299,
+   "diff": -0.4
+  },
+  {
+   "i": 131,
+   "text": "face",
+   "spokenFrame": 1303.6,
+   "shownFrame": 1304,
+   "diff": 0.4
+  },
+  {
+   "i": 132,
+   "text": "that",
+   "spokenFrame": 1310.8,
+   "shownFrame": 1311,
+   "diff": 0.2
+  },
+  {
+   "i": 133,
+   "text": "DART",
+   "spokenFrame": 1316.2,
+   "shownFrame": 1316,
+   "diff": -0.2
+  },
+  {
+   "i": 134,
+   "text": "struck",
+   "spokenFrame": 1322.8,
+   "shownFrame": 1323,
+   "diff": 0.2
+  },
+  {
+   "i": 135,
+   "text": "has",
+   "spokenFrame": 1329.4,
+   "shownFrame": 1329,
+   "diff": -0.4
+  },
+  {
+   "i": 136,
+   "text": "been",
+   "spokenFrame": 1342.6,
+   "shownFrame": 1343,
+   "diff": 0.4
+  },
+  {
+   "i": 137,
+   "text": "flattened",
+   "spokenFrame": 1348,
+   "shownFrame": 1348,
+   "diff": 0
+  },
+  {
+   "i": 138,
+   "text": "into",
+   "spokenFrame": 1361.8,
+   "shownFrame": 1362,
+   "diff": 0.2
+  },
+  {
+   "i": 139,
+   "text": "an",
+   "spokenFrame": 1365.4,
+   "shownFrame": 1365,
+   "diff": -0.4
+  },
+  {
+   "i": 140,
+   "text": "impact",
+   "spokenFrame": 1370.2,
+   "shownFrame": 1370,
+   "diff": -0.2
+  },
+  {
+   "i": 141,
+   "text": "crater",
+   "spokenFrame": 1380.4,
+   "shownFrame": 1380,
+   "diff": -0.4
+  },
+  {
+   "i": 142,
+   "text": "the",
+   "spokenFrame": 1391.8,
+   "shownFrame": 1392,
+   "diff": 0.2
+  },
+  {
+   "i": 143,
+   "text": "size",
+   "spokenFrame": 1400.2,
+   "shownFrame": 1400,
+   "diff": -0.2
+  },
+  {
+   "i": 144,
+   "text": "of",
+   "spokenFrame": 1409.2,
+   "shownFrame": 1409,
+   "diff": -0.2
+  },
+  {
+   "i": 145,
+   "text": "a",
+   "spokenFrame": 1415.8,
+   "shownFrame": 1416,
+   "diff": 0.2
+  },
+  {
+   "i": 146,
+   "text": "sports",
+   "spokenFrame": 1419.4,
+   "shownFrame": 1419,
+   "diff": -0.4
+  },
+  {
+   "i": 147,
+   "text": "stadium.",
+   "spokenFrame": 1432.6,
+   "shownFrame": 1433,
+   "diff": 0.4
+  },
+  {
+   "i": 148,
+   "text": "It",
+   "spokenFrame": 1453,
+   "shownFrame": 1453,
+   "diff": 0
+  },
+  {
+   "i": 149,
+   "text": "extends",
+   "spokenFrame": 1464.4,
+   "shownFrame": 1464,
+   "diff": -0.4
+  },
+  {
+   "i": 150,
+   "text": "across",
+   "spokenFrame": 1469.8,
+   "shownFrame": 1470,
+   "diff": 0.2
+  },
+  {
+   "i": 151,
+   "text": "the",
+   "spokenFrame": 1477,
+   "shownFrame": 1477,
+   "diff": 0
+  },
+  {
+   "i": 152,
+   "text": "asteroid's",
+   "spokenFrame": 1483.6,
+   "shownFrame": 1484,
+   "diff": 0.4
+  },
+  {
+   "i": 153,
+   "text": "entire",
+   "spokenFrame": 1498.6,
+   "shownFrame": 1499,
+   "diff": 0.4
+  },
+  {
+   "i": 154,
+   "text": "width.",
+   "spokenFrame": 1506.4,
+   "shownFrame": 1506,
+   "diff": -0.4
+  },
+  {
+   "i": 155,
+   "text": "Dimorphos",
+   "spokenFrame": 1536.4,
+   "shownFrame": 1536,
+   "diff": -0.4
+  },
+  {
+   "i": 156,
+   "text": "is",
+   "spokenFrame": 1554.4,
+   "shownFrame": 1554,
+   "diff": -0.4
+  },
+  {
+   "i": 157,
+   "text": "only",
+   "spokenFrame": 1558,
+   "shownFrame": 1558,
+   "diff": 0
+  },
+  {
+   "i": 158,
+   "text": "151",
+   "spokenFrame": 1564,
+   "shownFrame": 1564,
+   "diff": 0
+  },
+  {
+   "i": 159,
+   "text": "meters",
+   "spokenFrame": 1589.8,
+   "shownFrame": 1590,
+   "diff": 0.2
+  },
+  {
+   "i": 160,
+   "text": "across.",
+   "spokenFrame": 1597,
+   "shownFrame": 1597,
+   "diff": 0
+  },
+  {
+   "i": 161,
+   "text": "The",
+   "spokenFrame": 1615.6,
+   "shownFrame": 1616,
+   "diff": 0.4
+  },
+  {
+   "i": 162,
+   "text": "rest",
+   "spokenFrame": 1625.6,
+   "shownFrame": 1626,
+   "diff": 0.4
+  },
+  {
+   "i": 163,
+   "text": "of",
+   "spokenFrame": 1631.6,
+   "shownFrame": 1632,
+   "diff": 0.4
+  },
+  {
+   "i": 164,
+   "text": "it",
+   "spokenFrame": 1634.6,
+   "shownFrame": 1635,
+   "diff": 0.4
+  },
+  {
+   "i": 165,
+   "text": "does",
+   "spokenFrame": 1637.6,
+   "shownFrame": 1638,
+   "diff": 0.4
+  },
+  {
+   "i": 166,
+   "text": "not",
+   "spokenFrame": 1643,
+   "shownFrame": 1643,
+   "diff": 0
+  },
+  {
+   "i": 167,
+   "text": "show",
+   "spokenFrame": 1650.8,
+   "shownFrame": 1651,
+   "diff": 0.2
+  },
+  {
+   "i": 168,
+   "text": "major",
+   "spokenFrame": 1658,
+   "shownFrame": 1658,
+   "diff": 0
+  },
+  {
+   "i": 169,
+   "text": "changes.",
+   "spokenFrame": 1665.2,
+   "shownFrame": 1665,
+   "diff": -0.2
+  },
+  {
+   "i": 170,
+   "text": "Its",
+   "spokenFrame": 1690.4,
+   "shownFrame": 1690,
+   "diff": -0.4
+  },
+  {
+   "i": 171,
+   "text": "boulder",
+   "spokenFrame": 1696.4,
+   "shownFrame": 1696,
+   "diff": -0.4
+  },
+  {
+   "i": 172,
+   "text": "fields",
+   "spokenFrame": 1702.4,
+   "shownFrame": 1702,
+   "diff": -0.4
+  },
+  {
+   "i": 173,
+   "text": "look",
+   "spokenFrame": 1708.4,
+   "shownFrame": 1708,
+   "diff": -0.4
+  },
+  {
+   "i": 174,
+   "text": "just",
+   "spokenFrame": 1716.2,
+   "shownFrame": 1716,
+   "diff": -0.2
+  },
+  {
+   "i": 175,
+   "text": "like",
+   "spokenFrame": 1724.6,
+   "shownFrame": 1725,
+   "diff": 0.4
+  },
+  {
+   "i": 176,
+   "text": "they",
+   "spokenFrame": 1730,
+   "shownFrame": 1730,
+   "diff": 0
+  },
+  {
+   "i": 177,
+   "text": "did",
+   "spokenFrame": 1733.6,
+   "shownFrame": 1734,
+   "diff": 0.4
+  },
+  {
+   "i": 178,
+   "text": "in",
+   "spokenFrame": 1739.6,
+   "shownFrame": 1740,
+   "diff": 0.4
+  },
+  {
+   "i": 179,
+   "text": "DART's",
+   "spokenFrame": 1744.4,
+   "shownFrame": 1744,
+   "diff": -0.4
+  },
+  {
+   "i": 180,
+   "text": "2022",
+   "spokenFrame": 1752.8,
+   "shownFrame": 1753,
+   "diff": 0.2
+  },
+  {
+   "i": 181,
+   "text": "images.",
+   "spokenFrame": 1763,
+   "shownFrame": 1763,
+   "diff": 0
+  },
+  {
+   "i": 182,
+   "text": "There",
+   "spokenFrame": 1792,
+   "shownFrame": 1792,
+   "diff": 0
+  },
+  {
+   "i": 183,
+   "text": "is",
+   "spokenFrame": 1797.4,
+   "shownFrame": 1797,
+   "diff": -0.4
+  },
+  {
+   "i": 184,
+   "text": "more.",
+   "spokenFrame": 1803.4,
+   "shownFrame": 1803,
+   "diff": -0.4
+  },
+  {
+   "i": 185,
+   "text": "The",
+   "spokenFrame": 1823.2,
+   "shownFrame": 1823,
+   "diff": -0.2
+  },
+  {
+   "i": 186,
+   "text": "impact",
+   "spokenFrame": 1834,
+   "shownFrame": 1834,
+   "diff": 0
+  },
+  {
+   "i": 187,
+   "text": "left",
+   "spokenFrame": 1841.8,
+   "shownFrame": 1842,
+   "diff": 0.2
+  },
+  {
+   "i": 188,
+   "text": "Dimorphos",
+   "spokenFrame": 1849.6,
+   "shownFrame": 1850,
+   "diff": 0.4
+  },
+  {
+   "i": 189,
+   "text": "tumbling",
+   "spokenFrame": 1864,
+   "shownFrame": 1864,
+   "diff": 0
+  },
+  {
+   "i": 190,
+   "text": "wildly",
+   "spokenFrame": 1873.6,
+   "shownFrame": 1874,
+   "diff": 0.4
+  },
+  {
+   "i": 191,
+   "text": "in",
+   "spokenFrame": 1888,
+   "shownFrame": 1888,
+   "diff": 0
+  },
+  {
+   "i": 192,
+   "text": "its",
+   "spokenFrame": 1900,
+   "shownFrame": 1900,
+   "diff": 0
+  },
+  {
+   "i": 193,
+   "text": "orbit.",
+   "spokenFrame": 1903,
+   "shownFrame": 1903,
+   "diff": 0
+  },
+  {
+   "i": 194,
+   "text": "And",
+   "spokenFrame": 1915.6,
+   "shownFrame": 1916,
+   "diff": 0.4
+  },
+  {
+   "i": 195,
+   "text": "Hera",
+   "spokenFrame": 1929.4,
+   "shownFrame": 1929,
+   "diff": -0.4
+  },
+  {
+   "i": 196,
+   "text": "found",
+   "spokenFrame": 1937.2,
+   "shownFrame": 1937,
+   "diff": -0.2
+  },
+  {
+   "i": 197,
+   "text": "hundreds",
+   "spokenFrame": 1941.4,
+   "shownFrame": 1941,
+   "diff": -0.4
+  },
+  {
+   "i": 198,
+   "text": "of",
+   "spokenFrame": 1956.4,
+   "shownFrame": 1956,
+   "diff": -0.4
+  },
+  {
+   "i": 199,
+   "text": "boulders,",
+   "spokenFrame": 1962.4,
+   "shownFrame": 1962,
+   "diff": -0.4
+  },
+  {
+   "i": 200,
+   "text": "each",
+   "spokenFrame": 1976.8,
+   "shownFrame": 1977,
+   "diff": 0.2
+  },
+  {
+   "i": 201,
+   "text": "just",
+   "spokenFrame": 1982.8,
+   "shownFrame": 1983,
+   "diff": 0.2
+  },
+  {
+   "i": 202,
+   "text": "a",
+   "spokenFrame": 1989.4,
+   "shownFrame": 1989,
+   "diff": -0.4
+  },
+  {
+   "i": 203,
+   "text": "few",
+   "spokenFrame": 1994.2,
+   "shownFrame": 1994,
+   "diff": -0.2
+  },
+  {
+   "i": 204,
+   "text": "meters",
+   "spokenFrame": 1999.6,
+   "shownFrame": 2000,
+   "diff": 0.4
+  },
+  {
+   "i": 205,
+   "text": "in",
+   "spokenFrame": 2007.4,
+   "shownFrame": 2007,
+   "diff": -0.4
+  },
+  {
+   "i": 206,
+   "text": "size,",
+   "spokenFrame": 2012.8,
+   "shownFrame": 2013,
+   "diff": 0.2
+  },
+  {
+   "i": 207,
+   "text": "orbiting",
+   "spokenFrame": 2025.4,
+   "shownFrame": 2025,
+   "diff": -0.4
+  },
+  {
+   "i": 208,
+   "text": "the",
+   "spokenFrame": 2041,
+   "shownFrame": 2041,
+   "diff": 0
+  },
+  {
+   "i": 209,
+   "text": "pair",
+   "spokenFrame": 2049.4,
+   "shownFrame": 2049,
+   "diff": -0.4
+  },
+  {
+   "i": 210,
+   "text": "of",
+   "spokenFrame": 2054.8,
+   "shownFrame": 2055,
+   "diff": 0.2
+  },
+  {
+   "i": 211,
+   "text": "asteroids.",
+   "spokenFrame": 2060.2,
+   "shownFrame": 2060,
+   "diff": -0.2
+  },
+  {
+   "i": 212,
+   "text": "The",
+   "spokenFrame": 2091.4,
+   "shownFrame": 2091,
+   "diff": -0.4
+  },
+  {
+   "i": 213,
+   "text": "team",
+   "spokenFrame": 2096.8,
+   "shownFrame": 2097,
+   "diff": 0.2
+  },
+  {
+   "i": 214,
+   "text": "has",
+   "spokenFrame": 2102.2,
+   "shownFrame": 2102,
+   "diff": -0.2
+  },
+  {
+   "i": 215,
+   "text": "to",
+   "spokenFrame": 2105.8,
+   "shownFrame": 2106,
+   "diff": 0.2
+  },
+  {
+   "i": 216,
+   "text": "take",
+   "spokenFrame": 2108.8,
+   "shownFrame": 2109,
+   "diff": 0.2
+  },
+  {
+   "i": 217,
+   "text": "those",
+   "spokenFrame": 2114.2,
+   "shownFrame": 2114,
+   "diff": -0.2
+  },
+  {
+   "i": 218,
+   "text": "into",
+   "spokenFrame": 2118.4,
+   "shownFrame": 2118,
+   "diff": -0.4
+  },
+  {
+   "i": 219,
+   "text": "account",
+   "spokenFrame": 2123.8,
+   "shownFrame": 2124,
+   "diff": 0.2
+  },
+  {
+   "i": 220,
+   "text": "as",
+   "spokenFrame": 2130.4,
+   "shownFrame": 2130,
+   "diff": -0.4
+  },
+  {
+   "i": 221,
+   "text": "it",
+   "spokenFrame": 2138.2,
+   "shownFrame": 2138,
+   "diff": -0.2
+  },
+  {
+   "i": 222,
+   "text": "moves",
+   "spokenFrame": 2141.2,
+   "shownFrame": 2141,
+   "diff": -0.2
+  },
+  {
+   "i": 223,
+   "text": "in",
+   "spokenFrame": 2147.2,
+   "shownFrame": 2147,
+   "diff": -0.2
+  },
+  {
+   "i": 224,
+   "text": "closer.",
+   "spokenFrame": 2150.8,
+   "shownFrame": 2151,
+   "diff": 0.2
+  },
+  {
+   "i": 225,
+   "text": "Right",
+   "spokenFrame": 2166.4,
+   "shownFrame": 2166,
+   "diff": -0.4
+  },
+  {
+   "i": 226,
+   "text": "now",
+   "spokenFrame": 2179.7,
+   "shownFrame": 2180,
+   "diff": 0.3
+  },
+  {
+   "i": 227,
+   "text": "Hera",
+   "spokenFrame": 2185.7,
+   "shownFrame": 2186,
+   "diff": 0.3
+  },
+  {
+   "i": 228,
+   "text": "is",
+   "spokenFrame": 2191.7,
+   "shownFrame": 2192,
+   "diff": 0.3
+  },
+  {
+   "i": 229,
+   "text": "flying",
+   "spokenFrame": 2194.7,
+   "shownFrame": 2195,
+   "diff": 0.3
+  },
+  {
+   "i": 230,
+   "text": "about",
+   "spokenFrame": 2201.3,
+   "shownFrame": 2201,
+   "diff": -0.3
+  },
+  {
+   "i": 231,
+   "text": "25",
+   "spokenFrame": 2207.9,
+   "shownFrame": 2208,
+   "diff": 0.1
+  },
+  {
+   "i": 232,
+   "text": "to",
+   "spokenFrame": 2224.7,
+   "shownFrame": 2225,
+   "diff": 0.3
+  },
+  {
+   "i": 233,
+   "text": "30",
+   "spokenFrame": 2237.3,
+   "shownFrame": 2237,
+   "diff": -0.3
+  },
+  {
+   "i": 234,
+   "text": "kilometers",
+   "spokenFrame": 2248.1,
+   "shownFrame": 2248,
+   "diff": -0.1
+  },
+  {
+   "i": 235,
+   "text": "away.",
+   "spokenFrame": 2259.5,
+   "shownFrame": 2260,
+   "diff": 0.5
+  },
+  {
+   "i": 236,
+   "text": "In",
+   "spokenFrame": 2275.7,
+   "shownFrame": 2276,
+   "diff": 0.3
+  },
+  {
+   "i": 237,
+   "text": "December",
+   "spokenFrame": 2291.3,
+   "shownFrame": 2291,
+   "diff": -0.3
+  },
+  {
+   "i": 238,
+   "text": "it",
+   "spokenFrame": 2309.3,
+   "shownFrame": 2309,
+   "diff": -0.3
+  },
+  {
+   "i": 239,
+   "text": "is",
+   "spokenFrame": 2315.3,
+   "shownFrame": 2315,
+   "diff": -0.3
+  },
+  {
+   "i": 240,
+   "text": "scheduled",
+   "spokenFrame": 2317.7,
+   "shownFrame": 2318,
+   "diff": 0.3
+  },
+  {
+   "i": 241,
+   "text": "to",
+   "spokenFrame": 2324.9,
+   "shownFrame": 2325,
+   "diff": 0.1
+  },
+  {
+   "i": 242,
+   "text": "approach",
+   "spokenFrame": 2330.9,
+   "shownFrame": 2331,
+   "diff": 0.1
+  },
+  {
+   "i": 243,
+   "text": "to",
+   "spokenFrame": 2339.9,
+   "shownFrame": 2340,
+   "diff": 0.1
+  },
+  {
+   "i": 244,
+   "text": "around",
+   "spokenFrame": 2347.1,
+   "shownFrame": 2347,
+   "diff": -0.1
+  },
+  {
+   "i": 245,
+   "text": "13.",
+   "spokenFrame": 2353.7,
+   "shownFrame": 2354,
+   "diff": 0.3
+  },
+  {
+   "i": 246,
+   "text": "And",
+   "spokenFrame": 2382.5,
+   "shownFrame": 2383,
+   "diff": 0.5
+  },
+  {
+   "i": 247,
+   "text": "in",
+   "spokenFrame": 2397.5,
+   "shownFrame": 2398,
+   "diff": 0.5
+  },
+  {
+   "i": 248,
+   "text": "January,",
+   "spokenFrame": 2400.5,
+   "shownFrame": 2401,
+   "diff": 0.5
+  },
+  {
+   "i": 249,
+   "text": "it",
+   "spokenFrame": 2421.5,
+   "shownFrame": 2422,
+   "diff": 0.5
+  },
+  {
+   "i": 250,
+   "text": "plans",
+   "spokenFrame": 2431.7,
+   "shownFrame": 2432,
+   "diff": 0.3
+  },
+  {
+   "i": 251,
+   "text": "to",
+   "spokenFrame": 2438.3,
+   "shownFrame": 2438,
+   "diff": -0.3
+  },
+  {
+   "i": 252,
+   "text": "release",
+   "spokenFrame": 2443.1,
+   "shownFrame": 2443,
+   "diff": -0.1
+  },
+  {
+   "i": 253,
+   "text": "two",
+   "spokenFrame": 2447.9,
+   "shownFrame": 2448,
+   "diff": 0.1
+  },
+  {
+   "i": 254,
+   "text": "shoebox-sized",
+   "spokenFrame": 2455.7,
+   "shownFrame": 2456,
+   "diff": 0.3
+  },
+  {
+   "i": 255,
+   "text": "CubeSats",
+   "spokenFrame": 2480.3,
+   "shownFrame": 2480,
+   "diff": -0.3
+  },
+  {
+   "i": 256,
+   "text": "to",
+   "spokenFrame": 2495.9,
+   "shownFrame": 2496,
+   "diff": 0.1
+  },
+  {
+   "i": 257,
+   "text": "venture",
+   "spokenFrame": 2504.3,
+   "shownFrame": 2504,
+   "diff": -0.3
+  },
+  {
+   "i": 258,
+   "text": "closer",
+   "spokenFrame": 2512.1,
+   "shownFrame": 2512,
+   "diff": -0.1
+  },
+  {
+   "i": 259,
+   "text": "still.",
+   "spokenFrame": 2524.7,
+   "shownFrame": 2525,
+   "diff": 0.3
+  },
+  {
+   "i": 260,
+   "text": "One",
+   "spokenFrame": 2547.5,
+   "shownFrame": 2548,
+   "diff": 0.5
+  },
+  {
+   "i": 261,
+   "text": "of",
+   "spokenFrame": 2557.3,
+   "shownFrame": 2557,
+   "diff": -0.3
+  },
+  {
+   "i": 262,
+   "text": "them",
+   "spokenFrame": 2559.7,
+   "shownFrame": 2560,
+   "diff": 0.3
+  },
+  {
+   "i": 263,
+   "text": "carries",
+   "spokenFrame": 2563.3,
+   "shownFrame": 2563,
+   "diff": -0.3
+  },
+  {
+   "i": 264,
+   "text": "radar,",
+   "spokenFrame": 2567.5,
+   "shownFrame": 2568,
+   "diff": 0.5
+  },
+  {
+   "i": 265,
+   "text": "to",
+   "spokenFrame": 2580.7,
+   "shownFrame": 2581,
+   "diff": 0.3
+  },
+  {
+   "i": 266,
+   "text": "probe",
+   "spokenFrame": 2591.5,
+   "shownFrame": 2592,
+   "diff": 0.5
+  },
+  {
+   "i": 267,
+   "text": "an",
+   "spokenFrame": 2599.3,
+   "shownFrame": 2599,
+   "diff": -0.3
+  },
+  {
+   "i": 268,
+   "text": "asteroid's",
+   "spokenFrame": 2602.9,
+   "shownFrame": 2603,
+   "diff": 0.1
+  },
+  {
+   "i": 269,
+   "text": "interior",
+   "spokenFrame": 2617.3,
+   "shownFrame": 2617,
+   "diff": -0.3
+  },
+  {
+   "i": 270,
+   "text": "for",
+   "spokenFrame": 2623.3,
+   "shownFrame": 2623,
+   "diff": -0.3
+  },
+  {
+   "i": 271,
+   "text": "the",
+   "spokenFrame": 2635.3,
+   "shownFrame": 2635,
+   "diff": -0.3
+  },
+  {
+   "i": 272,
+   "text": "first",
+   "spokenFrame": 2639.5,
+   "shownFrame": 2640,
+   "diff": 0.5
+  },
+  {
+   "i": 273,
+   "text": "time.",
+   "spokenFrame": 2652.1,
+   "shownFrame": 2652,
+   "diff": -0.1
+  },
+  {
+   "i": 274,
+   "text": "DART",
+   "spokenFrame": 2685.4,
+   "shownFrame": 2685,
+   "diff": -0.4
+  },
+  {
+   "i": 275,
+   "text": "showed",
+   "spokenFrame": 2699.8,
+   "shownFrame": 2700,
+   "diff": 0.2
+  },
+  {
+   "i": 276,
+   "text": "that",
+   "spokenFrame": 2704.6,
+   "shownFrame": 2705,
+   "diff": 0.4
+  },
+  {
+   "i": 277,
+   "text": "we",
+   "spokenFrame": 2711.8,
+   "shownFrame": 2712,
+   "diff": 0.2
+  },
+  {
+   "i": 278,
+   "text": "can",
+   "spokenFrame": 2715.4,
+   "shownFrame": 2715,
+   "diff": -0.4
+  },
+  {
+   "i": 279,
+   "text": "change",
+   "spokenFrame": 2719,
+   "shownFrame": 2719,
+   "diff": 0
+  },
+  {
+   "i": 280,
+   "text": "an",
+   "spokenFrame": 2727.4,
+   "shownFrame": 2727,
+   "diff": -0.4
+  },
+  {
+   "i": 281,
+   "text": "asteroid's",
+   "spokenFrame": 2731,
+   "shownFrame": 2731,
+   "diff": 0
+  },
+  {
+   "i": 282,
+   "text": "orbit.",
+   "spokenFrame": 2744.2,
+   "shownFrame": 2744,
+   "diff": -0.2
+  },
+  {
+   "i": 283,
+   "text": "Hera",
+   "spokenFrame": 2759.8,
+   "shownFrame": 2760,
+   "diff": 0.2
+  },
+  {
+   "i": 284,
+   "text": "is",
+   "spokenFrame": 2775.4,
+   "shownFrame": 2775,
+   "diff": -0.4
+  },
+  {
+   "i": 285,
+   "text": "now",
+   "spokenFrame": 2779.6,
+   "shownFrame": 2780,
+   "diff": 0.4
+  },
+  {
+   "i": 286,
+   "text": "showing",
+   "spokenFrame": 2784.4,
+   "shownFrame": 2784,
+   "diff": -0.4
+  },
+  {
+   "i": 287,
+   "text": "what",
+   "spokenFrame": 2791,
+   "shownFrame": 2791,
+   "diff": 0
+  },
+  {
+   "i": 288,
+   "text": "happened",
+   "spokenFrame": 2796.4,
+   "shownFrame": 2796,
+   "diff": -0.4
+  },
+  {
+   "i": 289,
+   "text": "to",
+   "spokenFrame": 2805.4,
+   "shownFrame": 2805,
+   "diff": -0.4
+  },
+  {
+   "i": 290,
+   "text": "the",
+   "spokenFrame": 2809.6,
+   "shownFrame": 2810,
+   "diff": 0.4
+  },
+  {
+   "i": 291,
+   "text": "asteroid",
+   "spokenFrame": 2811.4,
+   "shownFrame": 2811,
+   "diff": -0.4
+  },
+  {
+   "i": 292,
+   "text": "itself.",
+   "spokenFrame": 2824,
+   "shownFrame": 2824,
+   "diff": 0
+  },
+  {
+   "i": 293,
+   "text": "And",
+   "spokenFrame": 2858.2,
+   "shownFrame": 2858,
+   "diff": -0.2
+  },
+  {
+   "i": 294,
+   "text": "an",
+   "spokenFrame": 2869.6,
+   "shownFrame": 2870,
+   "diff": 0.4
+  },
+  {
+   "i": 295,
+   "text": "asteroid",
+   "spokenFrame": 2874.4,
+   "shownFrame": 2874,
+   "diff": -0.4
+  },
+  {
+   "i": 296,
+   "text": "is",
+   "spokenFrame": 2887,
+   "shownFrame": 2887,
+   "diff": 0
+  },
+  {
+   "i": 297,
+   "text": "a",
+   "spokenFrame": 2896.6,
+   "shownFrame": 2897,
+   "diff": 0.4
+  },
+  {
+   "i": 298,
+   "text": "pebble",
+   "spokenFrame": 2900.2,
+   "shownFrame": 2900,
+   "diff": -0.2
+  },
+  {
+   "i": 299,
+   "text": "next",
+   "spokenFrame": 2917,
+   "shownFrame": 2917,
+   "diff": 0
+  },
+  {
+   "i": 300,
+   "text": "to",
+   "spokenFrame": 2926.6,
+   "shownFrame": 2927,
+   "diff": 0.4
+  },
+  {
+   "i": 301,
+   "text": "what",
+   "spokenFrame": 2930.8,
+   "shownFrame": 2931,
+   "diff": 0.2
+  },
+  {
+   "i": 302,
+   "text": "Webb",
+   "spokenFrame": 2935,
+   "shownFrame": 2935,
+   "diff": 0
+  },
+  {
+   "i": 303,
+   "text": "looked",
+   "spokenFrame": 2940.4,
+   "shownFrame": 2940,
+   "diff": -0.4
+  },
+  {
+   "i": 304,
+   "text": "at",
+   "spokenFrame": 2945.2,
+   "shownFrame": 2945,
+   "diff": -0.2
+  },
+  {
+   "i": 305,
+   "text": "this",
+   "spokenFrame": 2951.2,
+   "shownFrame": 2951,
+   "diff": -0.2
+  },
+  {
+   "i": 306,
+   "text": "week:",
+   "spokenFrame": 2956,
+   "shownFrame": 2956,
+   "diff": 0
+  },
+  {
+   "i": 307,
+   "text": "the",
+   "spokenFrame": 2966.8,
+   "shownFrame": 2967,
+   "diff": 0.2
+  },
+  {
+   "i": 308,
+   "text": "wreck",
+   "spokenFrame": 2978.2,
+   "shownFrame": 2978,
+   "diff": -0.2
+  },
+  {
+   "i": 309,
+   "text": "of",
+   "spokenFrame": 2986,
+   "shownFrame": 2986,
+   "diff": 0
+  },
+  {
+   "i": 310,
+   "text": "an",
+   "spokenFrame": 2995,
+   "shownFrame": 2995,
+   "diff": 0
+  },
+  {
+   "i": 311,
+   "text": "exploded",
+   "spokenFrame": 2998.6,
+   "shownFrame": 2999,
+   "diff": 0.4
+  },
+  {
+   "i": 312,
+   "text": "star.",
+   "spokenFrame": 3010,
+   "shownFrame": 3010,
+   "diff": 0
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "audio": "longform/2026-11-30-this-week-in-space/ch04_clipper/voice.mp3",
+ "checked": "2026-11-30T17:43:47Z",
+ "stt_usd": 0.000712,
+ "gaps": [
+  {
+   "from": 64.57,
+   "to": 67.71,
+   "clip": "verify.gap_64.57.mp3",
+   "clip_text": "All nine of the spacecraft's instruments will be turned on and collecting data",
+   "inserted": "All nine of the spacecraft's instruments will be turned on and collecting",
+   "kind": "dropped words"
+  }
+ ],
+ "diff": {
+  "ok": true,
+  "counts": {
+   "content": 0,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 0,
+   "contraction": 1
+  },
+  "script_tokens": 272,
+  "heard_tokens": 271,
+  "differences": [
+   {
+    "script": "you are",
+    "heard": "you're",
+    "script_index": [
+     220
+    ],
+    "heard_index": [
+     222
+    ],
+    "kind": "contraction"
+   }
+  ],
+  "joined": []
+ }
+}

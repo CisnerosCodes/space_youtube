@@ -1,0 +1,49 @@
+URL: https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit-grades-5-8/
+FETCHED: 2026-11-30T08:44:22Z
+STATUS: 200
+
+4 Min Read
+What Is an Orbit?
+NASA STEM Team
+Jul 07, 2010
+Article
+Contents
+What Shape Is an Orbit?
+How Do Objects Stay in Orbit?
+Where Do Satellites Orbit Earth?
+More About Orbits
+This article is for students.
+An orbit is a regular, repeating path that one object in space takes around another one. An object in an orbit is called a satellite. A satellite can be natural, like Earth or the moon. Many planets have moons that orbit them. A satellite can also be man-made, like the International Space Station.
+Planets, comets, asteroids and other objects in the solar system orbit the sun. Most of the objects orbiting the sun move along or close to an imaginary flat surface. This imaginary surface is called the ecliptic plane.
+____________________________________________________________________________________________
+Words to Know
+ellipse: A flattened circle or oval.
+orbital plane: An imaginary, gigantic flat plate containing an Earth satellite’s orbit. The orbital plane passes through the center of Earth.
+Orbits come in different shapes. All orbits are elliptical, which means they are an ellipse, similar to an oval. For the planets, the orbits are almost circular. The orbits of comets have a different shape. They are highly eccentric or “squashed.” They look more like thin ellipses than circles.
+Satellites that orbit Earth, including the moon, do not always stay the same distance from Earth. Sometimes they are closer, and at other times they are farther away. The closest point a satellite comes to Earth is called its perigee. The farthest point is the apogee. For planets, the point in their orbit closest to the sun is perihelion. The farthest point is called aphelion. Earth reaches its aphelion during summer in the Northern Hemisphere. The time it takes a satellite to make one full orbit is called its period. For example, Earth has an orbital period of one year. The inclination is the angle the orbital plane makes when compared with Earth’s equator.
+An object in motion will stay in motion unless something pushes or pulls on it. This statement is called Newton’s first law of motion. Without gravity, an Earth-orbiting satellite would go off into space along a straight line. With gravity, it is pulled back toward Earth. A constant tug-of-war takes place between the satellite’s tendency to move in a straight line, or momentum, and the tug of gravity pulling the satellite back.
+An object’s momentum and the force of gravity have to be balanced for an orbit to happen. If the forward momentum of one object is too great, it will speed past and not enter into orbit. If momentum is too small, the object will be pulled down and crash. When these forces are balanced, the object is always falling toward the planet, but because it’s moving sideways fast enough, it never hits the planet. Orbital velocity is the speed needed to stay in orbit. At an altitude of 150 miles (242 kilometers) above Earth, orbital velocity is about 17,000 miles per hour. Satellites that have higher orbits have slower orbital velocities.
+momentum: The mass of an object multiplied by its velocity.
+parallel: Extending in the same direction, everywhere equidistant, and not meeting.
+The International Space Station is in low Earth orbit, or LEO. LEO is the first 100 to 200 miles (161 to 322 km) of space. LEO is the easiest orbit to get to and stay in. One complete orbit in LEO takes about 90 minutes.
+Satellites that stay above a location on Earth are in geosynchronous Earth orbit, or GEO. These satellites orbit about 23,000 miles (37,015 km) above the equator and complete one revolution around Earth precisely every 24 hours. Satellites headed for GEO first go to an elliptical orbit with an apogee about 37,015 km. Firing the rocket engines at apogee then makes the orbit round. Geosynchronous orbits are also called geostationary.
+Any satellite with an orbital path going over or near the poles maintains a polar orbit. Polar orbits are usually low Earth orbits. Eventually, Earth’s entire surface passes under a satellite in polar orbit. When a satellite orbits Earth, the path it takes makes an angle with the equator. This angle is called the inclination. A satellite that orbits parallel to the equator has a zero-degree orbital inclination. A satellite in a polar orbit has a 90-degree inclination.
+What Is a Satellite?
+Read What Is an Orbit? (Grades K-4)
+Keep Exploring
+Discover More Topics From NASA
+NASA Knows for Students
+For Students Grades 9-12
+Career Spotlight
+Next Gen STEM for Careers
+
+IMAGES:
+https://www.nasa.gov/wp-content/uploads/2024/01/iss070e059891.jpg | og:image
+https://www.nasa.gov/wp-content/uploads/2025/11/sentinal-6b-key-art-v2-16x9-final1.jpg?w=1536 | In this artist’s concept, the ocean-observing satellite Sentinel-6B orbits Earth with its deployable solar panels extended.
+https://www.nasa.gov/wp-content/uploads/2023/12/nasainsigniargb150px.png | Default profile image for NASA STEM Team
+https://www.nasa.gov/wp-content/uploads/2024/01/iss070e059891.jpg?w=2048 | The Special Purpose Dexterous Manipulator (also known as Dextre), a fine-tuned robotic hand designed and built by the Canadian Space Agency, is pictured in fron
+https://www.nasa.gov/wp-content/uploads/2015/06/orbit-3.jpg?w=491 | Diagram depicting Earth's oval orbit
+https://www.nasa.gov/wp-content/uploads/2024/12/sun-helio-small.gif?w=600 | 
+https://www.nasa.gov/wp-content/uploads/2022/06/mic_0915.jpg?w=1536 | 
+https://www.nasa.gov/wp-content/uploads/2025/02/e1-pia26427-cadre-carrying.jpg?w=1536 | 
+https://www.nasa.gov/wp-content/uploads/2023/03/dsc_7046.jpg?w=1041 | 

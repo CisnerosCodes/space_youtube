@@ -1,9 +1,47 @@
 {
- "built": "2026-10-19T16:44:04.283Z",
+ "built": "2026-12-01T07:59:22.232Z",
  "shortDir": "pipeline/engine/examples/p3",
+ "style": "classic",
+ "format": "short",
+ "size": [
+  1080,
+  1920
+ ],
+ "ending": "next",
+ "series": "BY THE NUMBERS",
+ "seriesColor": "#B6E04C",
+ "bed": "bedF_house",
  "frames": 1113,
  "seconds": 37.1,
- "buildSeconds": 10.1,
+ "buildSeconds": 13.6,
+ "hook": null,
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 634,
+  "photoMisses": 0,
+  "sourceFrames": 479,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
+ "loop": null,
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 1.485,
+  "pictureHoldMaxS": 2.1,
+  "pictureHoldAtFrame": 258,
+  "pictureHoldLimitS": 3,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 1.296,
+  "reveals": [],
+  "lastWordEndS": 35.4,
+  "tailS": 1.7,
+  "beats120": 74.2,
+  "onBeatGrid": false
+ },
+ "next": [],
  "beats": [
   {
    "i": 0,
@@ -16,7 +54,8 @@
    "transition": {
     "type": "none",
     "N": 0
-   }
+   },
+   "reveal": null
   },
   {
    "i": 1,
@@ -30,7 +69,8 @@
     "type": "morph",
     "frames": 14,
     "N": 14
-   }
+   },
+   "reveal": null
   },
   {
    "i": 2,
@@ -45,7 +85,8 @@
     "dir": "up",
     "frames": 14,
     "N": 14
-   }
+   },
+   "reveal": null
   },
   {
    "i": 3,
@@ -59,7 +100,8 @@
     "type": "iris",
     "frames": 14,
     "N": 14
-   }
+   },
+   "reveal": null
   },
   {
    "i": 4,
@@ -73,7 +115,8 @@
     "type": "morph",
     "frames": 14,
     "N": 14
-   }
+   },
+   "reveal": null
   },
   {
    "i": 5,
@@ -87,7 +130,8 @@
     "type": "morph",
     "frames": 14,
     "N": 14
-   }
+   },
+   "reveal": null
   },
   {
    "i": 6,
@@ -102,7 +146,8 @@
     "dir": "down",
     "frames": 14,
     "N": 14
-   }
+   },
+   "reveal": null
   },
   {
    "i": 7,
@@ -115,128 +160,153 @@
    "transition": {
     "type": "cut",
     "N": 0
-   }
+   },
+   "reveal": null
   }
  ],
  "chunks": [
   {
    "f0": 2,
    "f1": 31,
+   "aside": false,
    "text": "A robot on Mars"
   },
   {
    "f0": 31,
    "f1": 82,
+   "aside": false,
    "text": "just out-drove / every vehicle"
   },
   {
    "f0": 82,
    "f1": 145,
+   "aside": false,
    "text": "ever sent / to another world."
   },
   {
    "f0": 145,
    "f1": 169,
+   "aside": false,
    "text": "On October"
   },
   {
    "f0": 169,
    "f1": 252,
+   "aside": false,
    "text": "11 it passed / 28.10 miles."
   },
   {
    "f0": 252,
    "f1": 287,
+   "aside": false,
    "text": "The old / record, set"
   },
   {
    "f0": 287,
    "f1": 374,
+   "aside": false,
    "text": "by Opportunity, / was 28.06."
   },
   {
    "f0": 374,
    "f1": 421,
+   "aside": false,
    "text": "Opportunity / needed almost"
   },
   {
    "f0": 421,
    "f1": 470,
+   "aside": false,
    "text": "fifteen years."
   },
   {
    "f0": 470,
    "f1": 519,
+   "aside": false,
    "text": "Perseverance / took five and"
   },
   {
    "f0": 519,
    "f1": 534,
+   "aside": false,
    "text": "a half."
   },
   {
    "f0": 534,
    "f1": 560,
+   "aside": false,
    "text": "How?"
   },
   {
    "f0": 560,
    "f1": 610,
+   "aside": false,
    "text": "It drives itself,"
   },
   {
    "f0": 610,
    "f1": 679,
+   "aside": false,
    "text": "mapping hazards / while rolling."
   },
   {
    "f0": 679,
    "f1": 698,
+   "aside": false,
    "text": "Sojourner"
   },
   {
    "f0": 698,
    "f1": 740,
+   "aside": false,
    "text": "checked 20 points / ahead."
   },
   {
    "f0": 740,
    "f1": 836,
+   "aside": false,
    "text": "Perseverance / checked 600,000."
   },
   {
    "f0": 836,
    "f1": 880,
+   "aside": false,
    "text": "Next stop, / Idubi, to look"
   },
   {
    "f0": 880,
    "f1": 929,
+   "aside": false,
    "text": "for ancient hot / water systems."
   },
   {
    "f0": 929,
    "f1": 959,
+   "aside": false,
    "text": "NASA expects"
   },
   {
    "f0": 959,
    "f1": 1023,
+   "aside": false,
    "text": "the record / to keep growing."
   },
   {
    "f0": 1023,
    "f1": 1048,
+   "aside": false,
    "text": "Follow / Downlink Cat"
   },
   {
    "f0": 1048,
    "f1": 1113,
+   "aside": false,
    "text": "to watch."
   }
  ],
  "cues": 18,
  "cat": {
+  "opening": null,
   "share": 0.547,
   "framesOn": 609,
   "windows": [
@@ -273,13 +343,17 @@
    "walk",
    "bounce"
   ],
+  "tools": [],
+  "customTools": [],
+  "savedToLibrary": [],
+  "loopFrom": null,
   "hits": 146,
   "hardHits": 0,
-  "exemptHits": 133
+  "exemptHits": 142
  },
  "problems": [],
  "notes": [
-  "cat leaves the safe zone on 13 frames outside entrances and exits: 577-580, 923-931",
+  "cat leaves the safe zone on 4 frames outside entrances and exits: 577-580",
   "beat years: more than 40% of the band y 640 to 1150 is empty (no picture, no line art, no cat) on frames 389, 394, 399, 404, 409, 414, 419, 424, 429, 434, 439, 444, 449, 454, 459, 464, 469 (fill the frame: a larger lens, a lower diagram, the cat)",
   "beat next: more than 40% of the band y 640 to 1150 is empty (no picture, no line art, no cat) on frames 844, 849, 854, 859, 864, 869, 874, 879, 884, 984, 994 (fill the frame: a larger lens, a lower diagram, the cat)"
  ],

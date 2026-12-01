@@ -1,197 +1,1916 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://downlinkcat/pipeline/engine/schema.json",
-  "title": "Downlink Cat shot list (v1, classic style)",
-  "description": "What a director model writes for one Short. The builder (pipeline/engine/build.mjs) checks it with lib/validate.mjs, which applies this schema plus the rules that depend on the narration (anchors, beat order, cat choreography) and reports each problem with its path. Word anchors: \"word\", \"word#2\" (second occurrence), \"word@end\" (end of the word), \"word+4f\" / \"word-6f\" (frame offset), or a frame number. A word that occurs more than once must carry #n.",
-  "type": "object",
-  "required": ["version", "series", "title", "bed", "assets", "beats", "cat"],
-  "additionalProperties": false,
-  "properties": {
-    "version": { "const": 1 },
-    "style": { "const": "classic", "description": "This schema is the classic style. Anime (the house style and the default when \"style\" is missing and there is no \"cat\") is described in schema_anime.json." },
-    "series": { "enum": ["LAUNCH DAY", "JUST DISCOVERED", "HOW DOES THAT WORK", "BY THE NUMBERS"] },
-    "title": { "type": "string", "description": "Page title: a name of two to four words." },
-    "bed": { "type": "string", "description": "Music bed id from lab/sound/beds/beds.json (rotate: never the same bed two Shorts in a row)." },
-    "captions": { "type": "string", "default": "captions.json", "description": "The aligner output, relative to the Short folder." },
-    "voice": { "type": "string", "default": "voice.mp3" },
-    "stress": { "type": "array", "items": { "type": "string" }, "description": "Emphasis words of the script: the cat's mouth and head stress them." },
-    "assets": {
-      "type": "object",
-      "description": "Every image the Short shows, by name.",
-      "additionalProperties": { "$ref": "#/$defs/asset" }
-    },
-    "beats": {
-      "type": "array", "minItems": 3,
-      "description": "In narration order. The first is the hook, the last the NEXT card.",
-      "items": { "$ref": "#/$defs/beat" }
-    },
-    "cat": { "$ref": "#/$defs/cat" }
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://downlinkcat/pipeline/engine/schema.json",
+ "title": "Downlink Cat shot list (v1, classic style)",
+ "description": "A director's shot list for one Downlink Cat Short in the classic house style. pipeline/engine/build.mjs validates it against the narration (captions.json) and the fact table and builds anim.html. Classic is the default style; \"style\": \"anime\" is the archive (schema_anime.json).",
+ "type": "object",
+ "required": [
+  "version",
+  "series",
+  "title",
+  "bed",
+  "assets",
+  "beats",
+  "cat"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "version": {
+   "const": 1
   },
-  "$defs": {
-    "anchor": {
-      "description": "A narration word (see the top description) or a frame number.",
-      "oneOf": [{ "type": "string", "pattern": "^.+?(#\\d+)?(@end)?([+-]\\d+f)?$" }, { "type": "integer", "minimum": 0 }]
+  "style": {
+   "enum": [
+    "classic",
+    "anime"
+   ],
+   "default": "classic",
+   "description": "classic: the house style (this schema). anime: the archive, built by lib/build_anime.mjs (schema_anime.json)."
+  },
+  "series": {
+   "enum": [
+    "LAUNCH DAY",
+    "JUST DISCOVERED",
+    "HOW DOES THAT WORK",
+    "BY THE NUMBERS",
+    "WHAT IF",
+    "SPACE HISTORY"
+   ],
+   "description": "Each series has one flat series color (flame #FF7A45, ice #6FD3EE, amber #F5B83D, lime #B6E04C, violet #B79CFF, sand #D9C7A0) for the kicker mark, the hook accent and secondary diagram strokes."
+  },
+  "title": {
+   "type": "string",
+   "description": "Page title: a name of two to four words."
+  },
+  "bed": {
+   "type": "string",
+   "description": "Music bed id from lab/sound/beds/beds.json (rotate: never the same bed two Shorts in a row)."
+  },
+  "captions": {
+   "type": "string",
+   "default": "captions.json",
+   "description": "The aligner output, relative to the Short folder."
+  },
+  "voice": {
+   "type": "string",
+   "default": "voice.mp3"
+  },
+  "stress": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "Emphasis words of the script: the cat's mouth and head stress them."
+  },
+  "assets": {
+   "type": "object",
+   "description": "Every image the Short shows, by name.",
+   "additionalProperties": {
+    "$ref": "#/$defs/asset"
+   }
+  },
+  "beats": {
+   "type": "array",
+   "minItems": 3,
+   "description": "In narration order. The first is the hook, the last the NEXT card.",
+   "items": {
+    "$ref": "#/$defs/beat"
+   }
+  },
+  "cat": {
+   "$ref": "#/$defs/cat"
+  },
+  "ending": {
+   "enum": [
+    "loop",
+    "next",
+    "cut"
+   ],
+   "description": "loop (the default for a Short): no outro, the last beat is a loop beat and the last frame runs into frame 0; the length is a whole number of beats at 120 BPM. next: the older NEXT card ending (the default when the last beat is a NEXT card). cut (only with \"format\": \"long\", and its default): the chapter ends 0.3 s after its last word, with no loop beat and no NEXT card."
+  },
+  "facts": {
+   "oneOf": [
+    {
+     "type": "string"
     },
-    "markup": { "type": "string", "description": "On-screen text. *word* is amber, _word_ is muted. Facts only: no filler labels such as \"not to scale\"." },
-    "asset": {
-      "type": "object", "required": ["file", "credit"], "additionalProperties": false,
-      "properties": {
-        "file": { "type": "string", "description": "Path relative to the Short folder (jpg, png or webp; larger than 3200 px is downscaled)." },
-        "credit": { "type": "string", "description": "Exactly as the source gives it (NASA/JPL-Caltech; ESA with its required line)." },
-        "kind": { "enum": ["photo", "graphic"], "default": "photo", "description": "graphic: a cut-out such as an infographic icon (no parallax layers)." },
-        "focus": { "type": "array", "items": { "type": "number", "minimum": 0, "maximum": 1 }, "minItems": 4, "maxItems": 4, "description": "The subject box [x, y, w, h] as fractions of the image. Required for photos: framing, parallax and the cat's keep-out all come from it." },
-        "crop": { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4, "description": "Pixel box [x, y, w, h] of the file to use (icons riding bars)." },
-        "note": { "type": "string", "description": "Where the image comes from (asset id, page)." }
-      }
+    {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   ],
+   "description": "The fact table (factcheck.md). Every number on screen must be in the narration or in this file."
+  },
+  "hook": {
+   "type": "object",
+   "required": [
+    "type",
+    "text"
+   ],
+   "description": "Required when the ending is loop. Recorded in the build report; the publish gate refuses a repeat of the previous Short's hook type.",
+   "properties": {
+    "type": {
+     "enum": [
+      "question",
+      "number",
+      "midthought",
+      "reveal"
+     ]
     },
-    "number": {
-      "type": "object", "additionalProperties": false,
-      "description": "The giant number block. On a photo it sits on an ink box (amber on ink).",
-      "properties": {
-        "value": { "type": "number", "exclusiveMinimum": 0 },
-        "text": { "type": "string", "description": "Instead of value, for a non-numeric slam (\"1/1000\")." },
-        "decimals": { "type": "integer", "minimum": 0 },
-        "prefix": { "type": "string" }, "suffix": { "type": "string", "description": "For example \"x\"." },
-        "style": { "enum": ["count", "slam", "roll"], "default": "count", "description": "count: spring count-up from the first nonzero step; slam: the whole value; roll: an odometer from `from` to `value`." },
-        "from": { "type": "number" },
-        "at": { "$ref": "#/$defs/anchor" }, "land": { "$ref": "#/$defs/anchor" }, "exit_at": { "$ref": "#/$defs/anchor" },
-        "data": { "description": "The mono line under the number (units in _muted_).", "oneOf": [{ "$ref": "#/$defs/markup" }, { "type": "array", "items": { "type": "object", "required": ["text"], "properties": { "at": { "$ref": "#/$defs/anchor" }, "text": { "$ref": "#/$defs/markup" } } } }] },
-        "size": { "type": "number", "description": "Font px; default fits x 40 to 900, at most 340." }
-      }
+    "text": {
+     "type": "string",
+     "description": "The on-screen text hook: 4 to 8 words (6 to 8 is the target) that open a question, never a label."
     },
-    "diagram": {
-      "type": "object",
-      "description": "Flat amber line art in diagram units: a `size` box (default [1000, 800]) fitted into the content zone or its left or right part.",
-      "properties": {
-        "region": { "enum": ["full", "left", "right"], "default": "full" },
-        "size": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
-        "subject": { "description": "What the cat must not cover: a unit box, \"none\", or (default) every drawn element.", "oneOf": [{ "const": "none" }, { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4 }] },
-        "elements": { "type": "array", "items": { "$ref": "#/$defs/element" } },
-        "dot": {
-          "type": "object", "required": ["keys"], "description": "The persistent amber dot inside the drawing.",
-          "properties": {
-            "path": { "type": "string", "description": "id of a path element the dot travels along (keys then give u, 0..1)." },
-            "keys": { "type": "array", "items": { "type": "object", "required": ["at"], "properties": { "at": { "$ref": "#/$defs/anchor" }, "u": { "type": "number" }, "pos": { "type": "array", "items": { "type": "number" } } } } },
-            "ease": { "enum": ["move", "linear", "drive"] },
-            "pulse": { "type": "array", "items": { "$ref": "#/$defs/anchor" } }
-          }
-        },
-        "camera": {
-          "description": "Camera keys over the drawing, or follow the dot.",
-          "oneOf": [
-            { "type": "array", "items": { "type": "object", "required": ["at"], "properties": { "at": { "$ref": "#/$defs/anchor" }, "center": { "type": "array" }, "zoom": { "type": "number" }, "frames": { "type": "integer" } } } },
-            { "type": "object", "properties": { "follow": { "const": "dot" }, "lead": { "type": "number" } } }
-          ]
-        },
-        "number": { "$ref": "#/$defs/number" }
-      }
+    "lines": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 4,
+     "items": {
+      "$ref": "#/$defs/markup"
+     },
+     "description": "The same words split into headline lines; *word* takes the series color."
+    }
+   }
+  },
+  "fourth_wall": {
+   "type": "boolean",
+   "description": "true allows one cat \"aside\" move (about one Short every two weeks)."
+  },
+  "tools": {
+   "type": "object",
+   "description": "Custom cat tools, by name (2 to 24 lowercase letters, digits or underscores; not a built-in name). A tool that builds cleanly is saved to pipeline/engine/tools_library/<name>.json.",
+   "additionalProperties": {
+    "$ref": "#/$defs/tool"
+   }
+  },
+  "format": {
+   "enum": [
+    "short",
+    "long"
+   ],
+   "default": "short",
+   "description": "short: 1080 x 1920 (a Short). long: 1920 x 1080, one chapter of a long-form video (the landscape zones are in README.md, \"Long format\"); it needs \"ending\": \"cut\" and allows the shots hook (with a photo), photo, lens, count (with a lens photo), bars, fact (without line art), orbit, scale, cutaway, gauge, graph."
+  }
+ },
+ "$defs": {
+  "anchor": {
+   "description": "A narration word (see the top description) or a frame number.",
+   "oneOf": [
+    {
+     "type": "string",
+     "pattern": "^.+?(#\\d+)?(@end)?([+-]\\d+f)?$"
     },
-    "element": {
-      "type": "object",
-      "description": "Exactly one of path, circle, ellipse, marker, ring, craft, label, glyph, hazards, fan. Every element also takes at, until, draw (frames to draw in, default 16), mute_at (turns muted and dashed), id.",
-      "properties": {
-        "path": { "type": "array", "items": { "type": "array", "items": { "type": "number" } } },
-        "style": { "enum": ["solid", "dashed", "thin", "route"], "description": "route: dashed behind the dot, solid ahead." },
-        "smooth": { "type": "boolean", "default": true },
-        "grow": { "type": "object", "properties": { "at": { "$ref": "#/$defs/anchor" }, "to": { "type": "array" } } },
-        "circle": { "type": "array" }, "ellipse": { "type": "array" },
-        "marker": { "type": "array", "description": "Filled amber event marker [x, y]." },
-        "ring": { "type": "array", "description": "[x, y, r]; pulse: words; ink: fill inside." },
-        "craft": { "type": "array", "description": "Spacecraft: a paper square [x, y]." },
-        "label": { "$ref": "#/$defs/markup" }, "pos": { "type": "array" }, "anchor": { "enum": ["right", "left", "above", "below", "center"] },
-        "glyph": { "enum": ["dish", "dome", "rocket", "rover", "spiral", "blob", "planet", "binary"] }, "size": { "type": "number" }, "rot": { "type": "number" }, "seed": { "type": "integer" },
-        "hazards": { "type": "array", "description": "[x, y, w, h]: seeded rocks, revealed when the dot's fan reaches them." }, "count": { "type": "integer" }, "reveal": { "enum": ["fan", "at"] },
-        "fan": { "type": "number", "description": "A view fan on the dot, range in units." }, "half": { "type": "number" },
-        "at": { "$ref": "#/$defs/anchor" }, "until": { "$ref": "#/$defs/anchor" }, "mute_at": { "$ref": "#/$defs/anchor" },
-        "pulse": { "type": "array", "items": { "$ref": "#/$defs/anchor" } },
-        "draw": { "type": "integer" }, "id": { "type": "string" }, "cue": { "type": "string" }
-      }
+    {
+     "type": "integer",
+     "minimum": 0
+    }
+   ]
+  },
+  "markup": {
+   "type": "string",
+   "description": "On-screen text. *word* is amber, _word_ is muted. Facts only: no filler labels such as \"not to scale\"."
+  },
+  "asset": {
+   "type": "object",
+   "required": [
+    "file",
+    "credit"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "file": {
+     "type": "string",
+     "description": "Path relative to the Short folder (jpg, png or webp; larger than 3200 px is downscaled)."
     },
-    "beat": {
-      "type": "object", "required": ["id", "start", "shot"],
-      "properties": {
-        "id": { "type": "string" },
-        "start": { "$ref": "#/$defs/anchor", "description": "The word the beat lands on (the transition is centred on it)." },
-        "end": { "$ref": "#/$defs/anchor" },
-        "hit": { "type": "boolean", "description": "The start word is a hit word: allows a hard cut." },
-        "transition": {
-          "type": "object", "description": "How this beat enters (none on the hook).",
-          "properties": {
-            "type": { "enum": ["push", "iris", "morph", "cut"], "description": "push: both shots travel together (camera move); iris: the outgoing closes into the amber dot, the incoming opens from it; morph: the outgoing shrinks into the dot, the incoming grows or draws in from it; cut: hit words only." },
-            "dir": { "enum": ["up", "down", "left", "right"] },
-            "frames": { "type": "integer", "minimum": 6, "maximum": 16, "default": 12 }
-          }
-        },
-        "source": { "type": "string", "description": "Source of the facts on line art (\"NASA\"); shown as \"Source: NASA\" in the credit slot. Required for line-art beats." },
-        "chip": {
-          "type": "object", "required": ["body", "value", "source"],
-          "properties": {
-            "body": { "type": "string" }, "value": { "type": "string", "description": "Computed from a real distance for the story date (\"12 min 59 s\")." },
-            "source": { "type": "string" }, "at": { "$ref": "#/$defs/anchor" }, "until": { "$ref": "#/$defs/anchor" },
-            "seconds": { "type": "number", "description": "The real delay; at 1.6 s or less the echo ring lands exactly that late." },
-            "echo_frames": { "type": "integer" }
-          }
-        },
-        "shot": {
-          "type": "object", "required": ["type"],
-          "description": "Parameters by type. hook: image (photo) or elements (line art) + number or headline. photo: image, frame, y, fill, zoom, push, drift, punch, layers, camera, marks, number. lens: image, side, r, fill, number. count: number + image (lens) or diagram. bars: rows, max, ticks, race, at, land, mark, dot_row. diagram: see $defs/diagram. points: stages (two). fact: lines, by, by_at, size, art. next: headline, headline_at, date (or null), date_at, lines, pointer, art.",
-          "properties": {
-            "type": { "enum": ["hook", "photo", "lens", "count", "bars", "diagram", "points", "fact", "next"] },
-            "image": { "type": "string" },
-            "frame": { "enum": ["left", "center", "right"] }, "y": { "enum": ["top", "center", "bottom"] },
-            "fill": { "type": "number" }, "zoom": { "type": "number" },
-            "push": { "type": "number", "minimum": 0.03, "maximum": 0.07 },
-            "drift": { "enum": ["left", "right", "up", "down"] },
-            "punch": { "type": "array", "items": { "$ref": "#/$defs/anchor" } },
-            "layers": { "type": "integer", "minimum": 0, "maximum": 2 },
-            "camera": { "type": "array" },
-            "marks": { "type": "array", "items": { "type": "object", "required": ["at", "point"], "properties": { "at": { "$ref": "#/$defs/anchor" }, "point": { "type": "array" }, "r": { "type": "number" }, "label": { "$ref": "#/$defs/markup" }, "until": { "$ref": "#/$defs/anchor" } } } },
-            "headline": { "type": "array", "items": { "$ref": "#/$defs/markup" }, "maxItems": 4 },
-            "headline_at": { "type": "array", "items": { "$ref": "#/$defs/anchor" } },
-            "headline_size": { "type": "number" },
-            "number": { "$ref": "#/$defs/number" },
-            "side": { "enum": ["left", "center", "right"] },
-            "diagram": { "$ref": "#/$defs/diagram" },
-            "rows": { "type": "array", "items": { "type": "object", "required": ["value"], "properties": { "value": { "type": "number" }, "at": { "$ref": "#/$defs/anchor" }, "land": { "$ref": "#/$defs/anchor" }, "label": { "$ref": "#/$defs/markup" }, "data": { "$ref": "#/$defs/markup" }, "data_at": { "$ref": "#/$defs/anchor" }, "icon": { "type": "string" }, "decimals": { "type": "integer" } } } },
-            "race": { "type": "boolean" }, "max": { "type": "number" }, "ticks": { "type": "number" },
-            "mark": { "type": "object", "properties": { "row": { "type": "integer" }, "at": { "$ref": "#/$defs/anchor" } } },
-            "dot_row": { "type": "integer" },
-            "stages": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "object", "required": ["at", "value"], "properties": { "at": { "$ref": "#/$defs/anchor" }, "value": { "type": "integer" }, "data": { "$ref": "#/$defs/markup" }, "image": { "type": "string" }, "image_at": { "$ref": "#/$defs/anchor" } } } },
-            "lines": { "type": "array", "items": { "type": "object", "required": ["text"], "properties": { "at": { "$ref": "#/$defs/anchor" }, "text": { "$ref": "#/$defs/markup" } } } },
-            "by": { "$ref": "#/$defs/markup" }, "by_at": { "$ref": "#/$defs/anchor" }, "size": { "type": "number" },
-            "art": { "$ref": "#/$defs/diagram" },
-            "date": { "oneOf": [{ "type": "string", "pattern": "^[A-Z]{3} \\d{1,2} [A-Z]{3}$" }, { "type": "null" }] },
-            "date_at": { "$ref": "#/$defs/anchor" },
-            "pointer": { "type": "object", "required": ["text"], "properties": { "at": { "$ref": "#/$defs/anchor" }, "text": { "$ref": "#/$defs/markup" } } },
-            "elements": { "type": "array", "items": { "$ref": "#/$defs/element" } },
-            "dot": { "type": "object" }, "region": { "enum": ["full", "left", "right"] }, "subject": {}
-          }
+    "credit": {
+     "type": "string",
+     "description": "Exactly as the source gives it (NASA/JPL-Caltech; ESA with its required line)."
+    },
+    "kind": {
+     "enum": [
+      "photo",
+      "graphic"
+     ],
+     "default": "photo",
+     "description": "graphic: a cut-out such as an infographic icon (no parallax layers)."
+    },
+    "focus": {
+     "type": "array",
+     "items": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+     },
+     "minItems": 4,
+     "maxItems": 4,
+     "description": "The subject box [x, y, w, h] as fractions of the image. Required for photos: framing, parallax and the cat's keep-out all come from it."
+    },
+    "crop": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     },
+     "minItems": 4,
+     "maxItems": 4,
+     "description": "Pixel box [x, y, w, h] of the file to use (icons riding bars)."
+    },
+    "note": {
+     "type": "string",
+     "description": "Where the image comes from (asset id, page)."
+    }
+   }
+  },
+  "number": {
+   "type": "object",
+   "additionalProperties": false,
+   "description": "The giant number block. On a photo it sits on an ink box (amber on ink).",
+   "properties": {
+    "value": {
+     "type": "number",
+     "exclusiveMinimum": 0
+    },
+    "text": {
+     "type": "string",
+     "description": "Instead of value, for a non-numeric slam (\"1/1000\")."
+    },
+    "decimals": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "prefix": {
+     "type": "string"
+    },
+    "suffix": {
+     "type": "string",
+     "description": "For example \"x\"."
+    },
+    "style": {
+     "enum": [
+      "count",
+      "slam",
+      "roll"
+     ],
+     "default": "count",
+     "description": "count: spring count-up from the first nonzero step; slam: the whole value; roll: an odometer from `from` to `value`."
+    },
+    "from": {
+     "type": "number"
+    },
+    "at": {
+     "$ref": "#/$defs/anchor"
+    },
+    "land": {
+     "$ref": "#/$defs/anchor"
+    },
+    "exit_at": {
+     "$ref": "#/$defs/anchor"
+    },
+    "data": {
+     "description": "The mono line under the number (units in _muted_).",
+     "oneOf": [
+      {
+       "$ref": "#/$defs/markup"
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "text"
+        ],
+        "properties": {
+         "at": {
+          "$ref": "#/$defs/anchor"
+         },
+         "text": {
+          "$ref": "#/$defs/markup"
+         }
         }
+       }
       }
+     ]
     },
-    "cat": {
-      "type": "object", "required": ["moves"],
-      "properties": {
-        "scale": { "type": "number", "minimum": 0.2, "maximum": 0.45, "default": 0.34 },
-        "seed": { "type": "integer" },
-        "moves": {
+    "size": {
+     "type": "number",
+     "description": "Font px; default fits x 40 to 900, at most 340."
+    }
+   }
+  },
+  "diagram": {
+   "type": "object",
+   "description": "Flat amber line art in diagram units: a `size` box (default [1000, 800]) fitted into the content zone or its left or right part.",
+   "properties": {
+    "region": {
+     "enum": [
+      "full",
+      "left",
+      "right"
+     ],
+     "default": "full"
+    },
+    "size": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "subject": {
+     "description": "What the cat must not cover: a unit box, \"none\", or (default) every drawn element.",
+     "oneOf": [
+      {
+       "const": "none"
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": "number"
+       },
+       "minItems": 4,
+       "maxItems": 4
+      }
+     ]
+    },
+    "elements": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/element"
+     }
+    },
+    "dot": {
+     "type": "object",
+     "required": [
+      "keys"
+     ],
+     "description": "The persistent amber dot inside the drawing.",
+     "properties": {
+      "path": {
+       "type": "string",
+       "description": "id of a path element the dot travels along (keys then give u, 0..1)."
+      },
+      "keys": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "at"
+        ],
+        "properties": {
+         "at": {
+          "$ref": "#/$defs/anchor"
+         },
+         "u": {
+          "type": "number"
+         },
+         "pos": {
           "type": "array",
           "items": {
-            "type": "object", "required": ["at", "do"],
-            "description": "Extra keys pass to the v3 actor (dur, count, period, text, sub, size, spin, height, scale, from).",
-            "properties": {
-              "at": { "$ref": "#/$defs/anchor" },
-              "do": { "enum": ["enter", "exit", "hop", "walk", "scoot", "swing", "fly", "float", "skid", "point", "what", "facepalm", "shrug", "thumbs", "sign", "card", "bounce", "gasp", "nod", "listen", "tilt", "wave", "emote", "idle", "expr", "look"] },
-              "how": { "enum": ["skid", "drop", "float", "pop", "zip", "jet", "tether"] },
-              "to": { "description": "Travel destination (feet): caption, caption:0.3, left, right, center, dot, el:<name>, el:<name>:0.3, el:<beat id>.<name>, or [x, y]. For exit zip/jet: left, right, up.", "oneOf": [{ "type": "string" }, { "type": "array" }] },
-              "target": { "description": "What a point, gasp or look aims at (same forms as to, plus camera).", "oneOf": [{ "type": "string" }, { "type": "array" }] },
-              "box": { "type": "string", "description": "enter pop: the box he pops up from (caption)." },
-              "along": { "type": "number", "description": "enter pop: 0..1 across the box." },
-              "expr": { "enum": ["neutral", "curious", "excited", "shocked", "sad", "skeptical", "angry", "happy", "wink", "keen", "wow", "doh", "meh", "focus", "relief", "dizzy"] }
-            }
+           "type": "number"
           }
+         }
         }
+       }
+      },
+      "ease": {
+       "enum": [
+        "move",
+        "linear",
+        "drive"
+       ]
+      },
+      "pulse": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/anchor"
+       }
       }
+     }
+    },
+    "camera": {
+     "description": "Camera keys over the drawing, or follow the dot.",
+     "oneOf": [
+      {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "at"
+        ],
+        "properties": {
+         "at": {
+          "$ref": "#/$defs/anchor"
+         },
+         "center": {
+          "type": "array"
+         },
+         "zoom": {
+          "type": "number"
+         },
+         "frames": {
+          "type": "integer"
+         }
+        }
+       }
+      },
+      {
+       "type": "object",
+       "properties": {
+        "follow": {
+         "const": "dot"
+        },
+        "lead": {
+         "type": "number"
+        }
+       }
+      }
+     ]
+    },
+    "number": {
+     "$ref": "#/$defs/number"
     }
+   }
+  },
+  "element": {
+   "type": "object",
+   "description": "Exactly one of path, circle, ellipse, marker, ring, craft, label, glyph, hazards, fan. Every element also takes at, until, draw (frames to draw in, default 16), mute_at (turns muted and dashed), id.",
+   "properties": {
+    "path": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {
+       "type": "number"
+      }
+     }
+    },
+    "style": {
+     "enum": [
+      "solid",
+      "dashed",
+      "thin",
+      "route"
+     ],
+     "description": "route: dashed behind the dot, solid ahead."
+    },
+    "smooth": {
+     "type": "boolean",
+     "default": true
+    },
+    "grow": {
+     "type": "object",
+     "properties": {
+      "at": {
+       "$ref": "#/$defs/anchor"
+      },
+      "to": {
+       "type": "array"
+      }
+     }
+    },
+    "circle": {
+     "type": "array"
+    },
+    "ellipse": {
+     "type": "array"
+    },
+    "marker": {
+     "type": "array",
+     "description": "Filled amber event marker [x, y]."
+    },
+    "ring": {
+     "type": "array",
+     "description": "[x, y, r]; pulse: words; ink: fill inside."
+    },
+    "craft": {
+     "type": "array",
+     "description": "Spacecraft: a paper square [x, y]."
+    },
+    "label": {
+     "$ref": "#/$defs/markup"
+    },
+    "pos": {
+     "type": "array"
+    },
+    "anchor": {
+     "enum": [
+      "right",
+      "left",
+      "above",
+      "below",
+      "center"
+     ]
+    },
+    "glyph": {
+     "enum": [
+      "dish",
+      "dome",
+      "rocket",
+      "rover",
+      "spiral",
+      "blob",
+      "planet",
+      "binary"
+     ]
+    },
+    "size": {
+     "type": "number"
+    },
+    "rot": {
+     "type": "number"
+    },
+    "seed": {
+     "type": "integer"
+    },
+    "hazards": {
+     "type": "array",
+     "description": "[x, y, w, h]: seeded rocks, revealed when the dot's fan reaches them."
+    },
+    "count": {
+     "type": "integer"
+    },
+    "reveal": {
+     "enum": [
+      "fan",
+      "at"
+     ]
+    },
+    "fan": {
+     "type": "number",
+     "description": "A view fan on the dot, range in units."
+    },
+    "half": {
+     "type": "number"
+    },
+    "at": {
+     "$ref": "#/$defs/anchor"
+    },
+    "until": {
+     "$ref": "#/$defs/anchor"
+    },
+    "mute_at": {
+     "$ref": "#/$defs/anchor"
+    },
+    "pulse": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/anchor"
+     }
+    },
+    "draw": {
+     "type": "integer"
+    },
+    "id": {
+     "type": "string"
+    },
+    "cue": {
+     "type": "string"
+    }
+   }
+  },
+  "beat": {
+   "type": "object",
+   "required": [
+    "id",
+    "start",
+    "shot"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "start": {
+     "$ref": "#/$defs/anchor",
+     "description": "The word the beat lands on (the transition is centred on it)."
+    },
+    "end": {
+     "$ref": "#/$defs/anchor"
+    },
+    "hit": {
+     "type": "boolean",
+     "description": "The start word is a hit word: allows a hard cut."
+    },
+    "transition": {
+     "type": "object",
+     "description": "How this beat enters (none on the hook).",
+     "properties": {
+      "type": {
+       "enum": [
+        "push",
+        "iris",
+        "morph",
+        "cut"
+       ],
+       "description": "push: both shots travel together (camera move); iris: the outgoing closes into the amber dot, the incoming opens from it; morph: the outgoing shrinks into the dot, the incoming grows or draws in from it; cut: hit words only."
+      },
+      "dir": {
+       "enum": [
+        "up",
+        "down",
+        "left",
+        "right"
+       ]
+      },
+      "frames": {
+       "type": "integer",
+       "minimum": 6,
+       "maximum": 16,
+       "default": 12
+      }
+     }
+    },
+    "source": {
+     "type": "string",
+     "description": "Source of the facts on line art (\"NASA\"); shown as \"Source: NASA\" in the credit slot. Required for line-art beats."
+    },
+    "cutin": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "at",
+      "face"
+     ],
+     "description": "The reaction cut-in: a hard cut to the cat's face filling the frame, then a hard cut back. For its frames the picture is a flat ground and his face (a 2-frame squash, the face springing in with an overshoot, one double take); the beat's shot keeps its clock underneath, the overlay cat is hidden, captions, kicker and chips stay on top, the credit slot is empty (no photo is drawn), and a 'cutin' sound cue plays on the cut. At most one per Short (two per long-form chapter), never in the first 2 s, never on the hook or the loop beat, never on or over a reveal word (a beat's reveal or a giant number's 'at' word: put it on the word after the number lands), never over the fourth-wall aside, inside its beat.",
+     "properties": {
+      "at": {
+       "$ref": "#/$defs/anchor",
+       "description": "The word the cut lands on: the word after the reveal lands (\"miles\" after \"17,500\")."
+      },
+      "face": {
+       "enum": [
+        "jawdrop",
+        "stunned",
+        "delighted",
+        "deadpan"
+       ],
+       "description": "jawdrop: the jaw drops, the pupils shrink to pins, the brows go up (the biggest number). stunned: wide eyes, a flat open mouth. delighted: a big grin, the eyes curved up. deadpan: flat lids, a flat mouth, one brow up."
+      },
+      "for": {
+       "type": "number",
+       "minimum": 0.5,
+       "maximum": 1.2,
+       "default": 1.0,
+       "description": "Seconds on screen (0.5 to 1.2)."
+      },
+      "ground": {
+       "enum": [
+        "amber",
+        "ink",
+        "series"
+       ],
+       "default": "amber",
+       "description": "The flat ground behind his face: amber (the default, an explicit exception to the black ground for this element only), ink, or the series color."
+      },
+      "note": {
+       "type": "string"
+      }
+     }
+    },
+    "chip": {
+     "type": "object",
+     "required": [
+      "body",
+      "value",
+      "source"
+     ],
+     "properties": {
+      "body": {
+       "type": "string"
+      },
+      "value": {
+       "type": "string",
+       "description": "Computed from a real distance for the story date (\"12 min 59 s\")."
+      },
+      "source": {
+       "type": "string"
+      },
+      "at": {
+       "$ref": "#/$defs/anchor"
+      },
+      "until": {
+       "$ref": "#/$defs/anchor"
+      },
+      "seconds": {
+       "type": "number",
+       "description": "The real delay; at 1.6 s or less the echo ring lands exactly that late."
+      },
+      "echo_frames": {
+       "type": "integer"
+      }
+     }
+    },
+    "shot": {
+     "type": "object",
+     "required": [
+      "type"
+     ],
+     "description": "Parameters by type. hook: image (photo) or elements (line art) + number or headline. photo: image, frame, y, fill, zoom, push, drift, punch, layers, camera, marks, number. lens: image, side, r, fill, number. count: number + image (lens) or diagram. bars: rows, max, ticks, race, at, land, mark, dot_row. diagram: see $defs/diagram. points: stages (two). fact: lines, by, by_at, size, art. next: headline, headline_at, date (or null), date_at, lines, pointer, art. Types: hook, photo, lens, count, bars, diagram, points, fact (see README), the hero diagrams orbit, scale, cutaway, gauge, graph ($defs hero_*), loop (the last beat when the ending is loop), next (the last beat when the ending is next).",
+     "properties": {
+      "type": {
+       "enum": [
+        "hook",
+        "photo",
+        "lens",
+        "count",
+        "bars",
+        "diagram",
+        "points",
+        "fact",
+        "orbit",
+        "scale",
+        "cutaway",
+        "gauge",
+        "graph",
+        "next",
+        "loop"
+       ]
+      },
+      "image": {
+       "type": "string"
+      },
+      "frame": {
+       "enum": [
+        "left",
+        "center",
+        "right"
+       ]
+      },
+      "y": {
+       "enum": [
+        "top",
+        "center",
+        "bottom"
+       ]
+      },
+      "fill": {
+       "type": "number"
+      },
+      "zoom": {
+       "type": "number"
+      },
+      "push": {
+       "type": "number",
+       "minimum": 0.03,
+       "maximum": 0.07
+      },
+      "drift": {
+       "enum": [
+        "left",
+        "right",
+        "up",
+        "down"
+       ]
+      },
+      "punch": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/anchor"
+       }
+      },
+      "layers": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 2
+      },
+      "camera": {
+       "type": "array"
+      },
+      "marks": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "at",
+         "point"
+        ],
+        "properties": {
+         "at": {
+          "$ref": "#/$defs/anchor"
+         },
+         "point": {
+          "type": "array"
+         },
+         "r": {
+          "type": "number"
+         },
+         "label": {
+          "$ref": "#/$defs/markup"
+         },
+         "until": {
+          "$ref": "#/$defs/anchor"
+         }
+        }
+       }
+      },
+      "headline": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/markup"
+       },
+       "maxItems": 4
+      },
+      "headline_at": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/anchor"
+       }
+      },
+      "headline_size": {
+       "type": "number"
+      },
+      "number": {
+       "$ref": "#/$defs/number"
+      },
+      "side": {
+       "enum": [
+        "left",
+        "center",
+        "right"
+       ]
+      },
+      "diagram": {
+       "$ref": "#/$defs/diagram"
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "value"
+        ],
+        "properties": {
+         "value": {
+          "type": "number"
+         },
+         "at": {
+          "$ref": "#/$defs/anchor"
+         },
+         "land": {
+          "$ref": "#/$defs/anchor"
+         },
+         "label": {
+          "$ref": "#/$defs/markup"
+         },
+         "data": {
+          "$ref": "#/$defs/markup"
+         },
+         "data_at": {
+          "$ref": "#/$defs/anchor"
+         },
+         "icon": {
+          "type": "string"
+         },
+         "decimals": {
+          "type": "integer"
+         }
+        }
+       }
+      },
+      "race": {
+       "type": "boolean"
+      },
+      "max": {
+       "type": "number"
+      },
+      "ticks": {
+       "type": "number"
+      },
+      "mark": {
+       "type": "object",
+       "properties": {
+        "row": {
+         "type": "integer"
+        },
+        "at": {
+         "$ref": "#/$defs/anchor"
+        }
+       }
+      },
+      "dot_row": {
+       "type": "integer"
+      },
+      "stages": {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 2,
+       "items": {
+        "type": "object",
+        "required": [
+         "at",
+         "value"
+        ],
+        "properties": {
+         "at": {
+          "$ref": "#/$defs/anchor"
+         },
+         "value": {
+          "type": "integer"
+         },
+         "data": {
+          "$ref": "#/$defs/markup"
+         },
+         "image": {
+          "type": "string"
+         },
+         "image_at": {
+          "$ref": "#/$defs/anchor"
+         }
+        }
+       }
+      },
+      "lines": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "text"
+        ],
+        "properties": {
+         "at": {
+          "$ref": "#/$defs/anchor"
+         },
+         "text": {
+          "$ref": "#/$defs/markup"
+         }
+        }
+       }
+      },
+      "by": {
+       "$ref": "#/$defs/markup"
+      },
+      "by_at": {
+       "$ref": "#/$defs/anchor"
+      },
+      "size": {
+       "type": "number"
+      },
+      "art": {
+       "$ref": "#/$defs/diagram"
+      },
+      "date": {
+       "oneOf": [
+        {
+         "type": "string",
+         "pattern": "^[A-Z]{3} \\d{1,2} [A-Z]{3}$"
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "date_at": {
+       "$ref": "#/$defs/anchor"
+      },
+      "pointer": {
+       "type": "object",
+       "required": [
+        "text"
+       ],
+       "properties": {
+        "at": {
+         "$ref": "#/$defs/anchor"
+        },
+        "text": {
+         "$ref": "#/$defs/markup"
+        }
+       }
+      },
+      "elements": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/element"
+       }
+      },
+      "dot": {
+       "type": "object"
+      },
+      "region": {
+       "enum": [
+        "full",
+        "left",
+        "right"
+       ]
+      },
+      "subject": {}
+     }
+    },
+    "reveal": {
+     "$ref": "#/$defs/anchor",
+     "description": "The word a reveal lands on: a punch-in zoom and two sound cues (a swell that peaks on the word, a hit on it). Must lie inside the beat."
+    },
+    "next": {
+     "type": "object",
+     "required": [
+      "text",
+      "date"
+     ],
+     "description": "A dated upcoming event shown in the chip slot during this beat (the old NEXT card content). Not on the hook; not together with a chip.",
+     "properties": {
+      "text": {
+       "type": "string",
+       "maxLength": 30
+      },
+      "date": {
+       "type": "string",
+       "pattern": "^[A-Z]{3} \\d{1,2} [A-Z]{3}$",
+       "description": "DDD DD MMM, from the source; it must be in the fact table. Never invented."
+      },
+      "at": {
+       "$ref": "#/$defs/anchor"
+      },
+      "until": {
+       "$ref": "#/$defs/anchor"
+      }
+     }
+    }
+   }
+  },
+  "cat": {
+   "type": "object",
+   "required": [
+    "moves"
+   ],
+   "properties": {
+    "scale": {
+     "type": "number",
+     "minimum": 0.2,
+     "maximum": 0.45,
+     "description": "Pixels per rig unit. 0.28 to 0.36 when the ending is loop (a small presenter); 0.2 to 0.45 for the older Shorts."
+    },
+    "seed": {
+     "type": "integer"
+    },
+    "moves": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "at",
+       "do"
+      ],
+      "description": "Extra keys pass to the v3 actor (dur, count, period, text, sub, size, spin, height, scale, from). Tools: hold (tool), drop, use (target, until, jab, follow), draw (target: the path he traces with the marker). Operating: push (target), lean. aside: the fourth-wall move (only with \"fourth_wall\": true; once; at most 3 s; never on beat 0 or a reveal word).",
+      "properties": {
+       "at": {
+        "$ref": "#/$defs/anchor"
+       },
+       "do": {
+        "enum": [
+         "enter",
+         "exit",
+         "hop",
+         "walk",
+         "scoot",
+         "swing",
+         "fly",
+         "float",
+         "skid",
+         "point",
+         "what",
+         "facepalm",
+         "shrug",
+         "thumbs",
+         "sign",
+         "card",
+         "bounce",
+         "gasp",
+         "nod",
+         "listen",
+         "tilt",
+         "wave",
+         "emote",
+         "idle",
+         "expr",
+         "look",
+         "use",
+         "push",
+         "lean",
+         "hold",
+         "drop",
+         "draw",
+         "aside"
+        ]
+       },
+       "how": {
+        "enum": [
+         "skid",
+         "drop",
+         "float",
+         "pop",
+         "zip",
+         "jet",
+         "tether"
+        ]
+       },
+       "to": {
+        "description": "Travel destination (feet): caption, caption:0.3, left, right, center, dot, el:<name>, el:<name>:0.3, el:<beat id>.<name>, or [x, y]. For exit zip/jet: left, right, up.",
+        "oneOf": [
+         {
+          "type": "string"
+         },
+         {
+          "type": "array"
+         }
+        ]
+       },
+       "target": {
+        "description": "What a point, gasp or look aims at (same forms as to, plus camera).",
+        "oneOf": [
+         {
+          "type": "string"
+         },
+         {
+          "type": "array"
+         }
+        ]
+       },
+       "box": {
+        "type": "string",
+        "description": "enter pop: the box he pops up from (caption)."
+       },
+       "along": {
+        "type": "number",
+        "description": "enter pop: 0..1 across the box."
+       },
+       "expr": {
+        "enum": [
+         "neutral",
+         "curious",
+         "excited",
+         "shocked",
+         "sad",
+         "skeptical",
+         "angry",
+         "happy",
+         "wink",
+         "keen",
+         "wow",
+         "doh",
+         "meh",
+         "focus",
+         "relief",
+         "dizzy"
+        ]
+       },
+       "tool": {
+        "type": "string",
+        "description": "hold, use, draw: a built-in tool (pointer, magnifier, wrench, clipboard, telescope, flashlight, ruler, thermometer, marker), a library tool (pipeline/engine/tools_library), or a custom tool defined under \"tools\"."
+       },
+       "until": {
+        "$ref": "#/$defs/anchor",
+        "description": "use: hold the aim until this word. draw: the word the drawing ends on. aside: the last word of the line he says to the viewer (at most 3 s)."
+       },
+       "follow": {
+        "type": "boolean",
+        "description": "use, point: track a moving target."
+       },
+       "jab": {
+        "description": "use: true (or a rate in thrusts per second) repeats a short thrust.",
+        "oneOf": [
+         {
+          "type": "boolean"
+         },
+         {
+          "type": "number"
+         }
+        ]
+       }
+      }
+     }
+    },
+    "opening": {
+     "description": "His first pose, a move already in progress on frame 0. Required when the ending is loop; recorded in the build report (cat.opening).",
+     "oneOf": [
+      {
+       "enum": [
+        "peek",
+        "tether",
+        "dot_ride",
+        "jump",
+        "magnifier",
+        "zero_g",
+        "stride",
+        "point_up",
+        "jet",
+        "skid"
+       ]
+      },
+      {
+       "type": "object",
+       "required": [
+        "pose"
+       ],
+       "properties": {
+        "pose": {
+         "enum": [
+          "peek",
+          "tether",
+          "dot_ride",
+          "jump",
+          "magnifier",
+          "zero_g",
+          "stride",
+          "point_up",
+          "jet",
+          "skid"
+         ]
+        },
+        "to": {
+         "description": "left, right, center, caption:0.3 or [x, y]."
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  "tool": {
+   "type": "object",
+   "required": [
+    "svg",
+    "grip",
+    "size"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "svg": {
+     "type": "string",
+     "maxLength": 3000,
+     "description": "Line art in a 100 x 100 box, drawn pointing up. Only path, line, polyline, polygon, circle, ellipse, rect and g; stroke and fill are ink, paper, amber, muted, series or none. No script, text, images, links, style or event attributes; at most 40 shapes."
+    },
+    "grip": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     },
+     "minItems": 2,
+     "maxItems": 2,
+     "description": "The point that sits in his paw."
+    },
+    "tip": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     },
+     "minItems": 2,
+     "maxItems": 2,
+     "description": "The working end, aimed at the target of a use."
+    },
+    "size": {
+     "type": "number",
+     "minimum": 60,
+     "maximum": 320,
+     "description": "On-screen length of the 100-unit box in pixels at cat scale 0.34."
+    },
+    "angle": {
+     "type": "number",
+     "minimum": -180,
+     "maximum": 180
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "hero_orbit": {
+   "type": "object",
+   "description": "shot.type \"orbit\": bodies and craft on computed paths. World units are pixels at zoom 1, origin at the main body, y down.",
+   "properties": {
+    "mode": {
+     "enum": [
+      "cannon",
+      "flyby",
+      "transfer"
+     ],
+     "default": "cannon"
+    },
+    "planet": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "r": {
+       "type": "number",
+       "minimum": 120,
+       "maximum": 340
+      }
+     }
+    },
+    "mountain": {
+     "type": "object",
+     "properties": {
+      "h": {
+       "type": "number",
+       "minimum": 30,
+       "maximum": 140
+      },
+      "at": {
+       "$ref": "#/$defs/anchor"
+      }
+     }
+    },
+    "cannon": {
+     "type": "object",
+     "properties": {
+      "at": {
+       "$ref": "#/$defs/anchor"
+      }
+     }
+    },
+    "period": {
+     "type": "number",
+     "minimum": 60,
+     "maximum": 600,
+     "description": "cannon: frames of one orbit."
+    },
+    "shots": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "at",
+       "speed"
+      ],
+      "properties": {
+       "at": {
+        "$ref": "#/$defs/anchor"
+       },
+       "speed": {
+        "type": "number",
+        "minimum": 0.2,
+        "maximum": 1.6,
+        "description": "1 = the speed of a circular orbit at the muzzle; under 1 lands."
+       }
+      }
+     }
+    },
+    "fall": {
+     "type": "object",
+     "required": [
+      "at"
+     ],
+     "properties": {
+      "at": {
+       "$ref": "#/$defs/anchor"
+      },
+      "until": {
+       "$ref": "#/$defs/anchor"
+      }
+     }
+    },
+    "become": {
+     "type": "object",
+     "required": [
+      "at"
+     ],
+     "properties": {
+      "at": {
+       "$ref": "#/$defs/anchor"
+      },
+      "glyph": {
+       "enum": [
+        "station"
+       ]
+      }
+     }
+    },
+    "closest_at": {
+     "$ref": "#/$defs/anchor",
+     "description": "flyby: the word of the closest approach."
+    },
+    "rate": {
+     "type": "number",
+     "minimum": 0.3,
+     "maximum": 2
+    },
+    "sun": {
+     "type": "object"
+    },
+    "inner": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "r": {
+       "type": "number"
+      },
+      "orbit": {
+       "type": "number",
+       "minimum": 90,
+       "maximum": 400
+      }
+     }
+    },
+    "outer": {
+     "type": "object"
+    },
+    "depart": {
+     "$ref": "#/$defs/anchor"
+    },
+    "arrive": {
+     "$ref": "#/$defs/anchor"
+    },
+    "camera": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "at": {
+        "$ref": "#/$defs/anchor"
+       },
+       "zoom": {
+        "type": "number",
+        "minimum": 0.4,
+        "maximum": 4
+       },
+       "center": {
+        "description": "planet, sun, cannon, ball, craft or [x, y] in world units."
+       },
+       "screen": {
+        "type": "array",
+        "items": {
+         "type": "number"
+        },
+        "minItems": 2,
+        "maxItems": 2
+       },
+       "roll": {
+        "type": "boolean",
+        "description": "cannon: the camera rides with the ball."
+       },
+       "frames": {
+        "type": "integer"
+       }
+      }
+     }
+    },
+    "labels": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "text",
+       "on"
+      ],
+      "properties": {
+       "text": {
+        "$ref": "#/$defs/markup"
+       },
+       "value": {
+        "type": "string"
+       },
+       "at": {
+        "$ref": "#/$defs/anchor"
+       },
+       "until": {
+        "$ref": "#/$defs/anchor"
+       },
+       "on": {
+        "description": "planet, ball, craft, cannon, mountain, landing0.., sun, inner, outer, or [x, y] in world units."
+       },
+       "prefer": {
+        "type": "array",
+        "items": {
+         "enum": [
+          "right",
+          "left",
+          "above",
+          "below",
+          "ne",
+          "nw",
+          "se",
+          "sw"
+         ]
+        }
+       },
+       "color": {
+        "enum": [
+         "amber",
+         "paper",
+         "muted",
+         "series",
+         "second"
+        ]
+       }
+      }
+     }
+    },
+    "number": {
+     "$ref": "#/$defs/number"
+    },
+    "arrow": {
+     "type": "boolean"
+    },
+    "globe": {
+     "type": "boolean"
+    },
+    "drift": {
+     "type": "number"
+    },
+    "lens": {
+     "type": "object",
+     "required": [
+      "image",
+      "at"
+     ],
+     "properties": {
+      "image": {
+       "type": "string"
+      },
+      "at": {
+       "$ref": "#/$defs/anchor"
+      },
+      "until": {
+       "$ref": "#/$defs/anchor"
+      },
+      "r": {
+       "type": "number",
+       "minimum": 80,
+       "maximum": 320
+      },
+      "pos": {
+       "type": "array",
+       "items": {
+        "type": "number"
+       },
+       "minItems": 2,
+       "maxItems": 2
+      }
+     }
+    }
+   }
+  },
+  "hero_scale": {
+   "type": "object",
+   "description": "shot.type \"scale\": a size comparison by one continuous zoom-out.",
+   "required": [
+    "objects"
+   ],
+   "properties": {
+    "objects": {
+     "type": "array",
+     "minItems": 2,
+     "items": {
+      "type": "object",
+      "required": [
+       "id",
+       "d"
+      ],
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "value": {
+        "type": "string",
+        "description": "A sourced value shown under the name."
+       },
+       "d": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "description": "True diameter in one unit for all objects; sets the drawn size, never shown. Smallest first, each at least 1.3 times the one before."
+       },
+       "color": {
+        "enum": [
+         "amber",
+         "paper",
+         "muted",
+         "series",
+         "second"
+        ]
+       },
+       "image": {
+        "type": "string"
+       },
+       "at": {
+        "$ref": "#/$defs/anchor"
+       }
+      }
+     }
+    },
+    "fill": {
+     "type": "object",
+     "required": [
+      "of",
+      "with",
+      "count",
+      "at",
+      "land"
+     ],
+     "properties": {
+      "of": {
+       "type": "string"
+      },
+      "with": {
+       "type": "string"
+      },
+      "count": {
+       "type": "number",
+       "description": "The sourced number of small objects that fit; the counter climbs to it."
+      },
+      "at": {
+       "$ref": "#/$defs/anchor"
+      },
+      "land": {
+       "$ref": "#/$defs/anchor"
+      },
+      "label": {
+       "type": "string"
+      },
+      "dots": {
+       "type": "integer"
+      }
+     }
+    }
+   }
+  },
+  "hero_cutaway": {
+   "type": "object",
+   "description": "shot.type \"cutaway\": a body opens into concentric layers, one per word.",
+   "required": [
+    "layers"
+   ],
+   "properties": {
+    "body": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "image": {
+       "type": "string"
+      }
+     }
+    },
+    "at": {
+     "$ref": "#/$defs/anchor"
+    },
+    "side": {
+     "enum": [
+      "left",
+      "right"
+     ]
+    },
+    "wedge": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "layers": {
+     "type": "array",
+     "minItems": 2,
+     "maxItems": 6,
+     "items": {
+      "type": "object",
+      "required": [
+       "label",
+       "r",
+       "at"
+      ],
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "value": {
+        "type": "string"
+       },
+       "r": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "maximum": 1,
+        "description": "Outer radius as a fraction of the body; the first layer is 1."
+       },
+       "at": {
+        "$ref": "#/$defs/anchor"
+       },
+       "color": {
+        "enum": [
+         "amber",
+         "paper",
+         "muted",
+         "series",
+         "second"
+        ]
+       },
+       "id": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   }
+  },
+  "hero_gauge": {
+   "type": "object",
+   "description": "shot.type \"gauge\": a vertical scale with markers that settle on their values.",
+   "required": [
+    "range",
+    "markers"
+   ],
+   "properties": {
+    "title": {
+     "type": "string"
+    },
+    "scale": {
+     "enum": [
+      "linear",
+      "log"
+     ]
+    },
+    "range": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "ticks": {
+     "type": "integer"
+    },
+    "fill": {
+     "type": "boolean"
+    },
+    "side": {
+     "enum": [
+      "left",
+      "right"
+     ]
+    },
+    "text_size": {
+     "type": "number"
+    },
+    "markers": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 5,
+     "items": {
+      "type": "object",
+      "required": [
+       "label",
+       "value",
+       "at"
+      ],
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string",
+        "description": "The value as it reads, in giant type; from the facts."
+       },
+       "sub": {
+        "type": "string"
+       },
+       "value": {
+        "type": "number",
+        "description": "Where the marker sits; never shown."
+       },
+       "at": {
+        "$ref": "#/$defs/anchor"
+       },
+       "color": {
+        "enum": [
+         "amber",
+         "paper",
+         "muted",
+         "series",
+         "second"
+        ]
+       },
+       "id": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "camera": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "at",
+       "range"
+      ],
+      "properties": {
+       "at": {
+        "$ref": "#/$defs/anchor"
+       },
+       "range": {
+        "type": "array",
+        "items": {
+         "type": "number"
+        },
+        "minItems": 2,
+        "maxItems": 2
+       },
+       "frames": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "hero_graph": {
+   "type": "object",
+   "description": "shot.type \"graph\": a line that draws in step with a small diagram above it.",
+   "properties": {
+    "kind": {
+     "enum": [
+      "transit",
+      "curve"
+     ],
+     "default": "transit"
+    },
+    "from_at": {
+     "$ref": "#/$defs/anchor"
+    },
+    "until": {
+     "$ref": "#/$defs/anchor"
+    },
+    "star": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      }
+     }
+    },
+    "planet": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "ratio": {
+       "type": "number",
+       "minimum": 0.05,
+       "maximum": 0.6
+      }
+     }
+    },
+    "points": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {
+       "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+     }
+    },
+    "a": {
+     "type": "object"
+    },
+    "b": {
+     "type": "object"
+    },
+    "x_label": {
+     "type": "string"
+    },
+    "y_label": {
+     "type": "string"
+    },
+    "marks": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "at",
+       "label"
+      ],
+      "properties": {
+       "at": {
+        "$ref": "#/$defs/anchor"
+       },
+       "label": {
+        "type": "string"
+       },
+       "value": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   }
+  },
+  "hero_loop": {
+   "type": "object",
+   "description": "shot.type \"loop\": the last beat of a Short that loops. The hook picture comes back and runs into frame 0.",
+   "properties": {
+    "text_at": {
+     "$ref": "#/$defs/anchor",
+     "description": "The word the hook text lands on again (at least 18 frames before the end)."
+    }
+   }
   }
+ }
 }

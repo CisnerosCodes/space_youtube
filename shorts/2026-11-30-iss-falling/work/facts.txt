@@ -1,0 +1,75 @@
+URL: https://www.nasa.gov/international-space-station/space-station-facts-and-figures/
+FETCHED: 2026-11-30T08:44:22Z
+STATUS: 200
+
+Station Facts
+The International Space Station is larger than a six-bedroom house with six sleeping quarters, two bathrooms, a gym, and a 360-degree view bay window.
+Quick Facts
+Five space agencies including NASA, Roscosmos, ESA (European Space Agency), JAXA (Japan Aerospace Exploration Agency), and CSA (Canadian Space Agency), have contributed to the station’s assembly.
+Commercial modules installed on the station include BEAM, also known as the Bigelow Expandable Activity Module, and the NanoRacks Bishop airlock.
+The most recent module installed on the station is the Prichal docking module added on Nov. 26, 2021.
+The crew is installing new IROSAs, or International Space Station Roll-Out Solar Arrays, to augment the orbiting lab’s eight main solar arrays.
+Drawing of the International Space Station with all of the elements labeled.
+NASA
+International Space Station Facts
+An international partnership of five space agencies from 15 countries operates the International Space Station. Learn more about visitors to the space station by country.
+The space station has been continuously occupied since November 2000.
+An international crew of seven people live and work while traveling at a speed of five miles per second, orbiting Earth about every 90 minutes. Sometimes more are aboard the station during a crew handover.
+In 24 hours, the space station makes 16 orbits of Earth, traveling through 16 sunrises and sunsets.
+Peggy Whitson set the U.S. record for spending the most total time living and working in space at 665 days on Sept. 2, 2017.
+The living and working space in the station is larger than a six-bedroom house (and has six sleeping quarters, two bathrooms, a gym, and a 360-degree view bay window).
+To mitigate the loss of muscle and bone mass in the human body in microgravity, the astronauts work out at least two hours a day.
+Astronauts and cosmonauts regularly conduct spacewalks for space station construction, maintenance and upgrades.
+The solar array wingspan (356 feet, 109 meters) is longer than the world’s largest passenger aircraft, the Airbus A380 (262 feet, 80 meters).
+The International Space Station has been continuously occupied for two decades, and the astronauts and cosmonauts aboard have taken more than 3.5 million photographs of our home planet from space.
+The large modules and other pieces of the station were delivered on 42 assembly flights, 37 on the U.S. space shuttles and five on Russian Proton/Soyuz rockets.
+The space station is 356 feet (109 meters) end-to-end, one yard shy of the full length of an American football field including the end zones.
+Eight miles of wire connects the electrical power system aboard the space station.
+The 55-foot robotic Canadarm2 has seven different joints and two end-effectors, or hands, and is used to move entire modules, deploy science experiments and even transport spacewalking astronauts.
+Eight spaceships can be connected to the space station at once.
+A spacecraft can arrive at the space station as soon as four hours after launching from Earth.
+Four different cargo spacecraft deliver science, cargo and supplies: Northrop Grumman’s Cygnus, SpaceX’s Dragon, JAXA’s HTV, and the Russian Progress.
+Through Expedition 60, the microgravity laboratory has hosted nearly 3,000 research investigations from researchers in more than 108 countries.
+The station’s orbital path takes it over 90 percent of the Earth’s population, with astronauts taking millions of images of the planet below. Check them out at https://eol.jsc.nasa.gov.
+Anchored to a foot restraint on the Space Station Remote Manipulator System (SSRMS) or Canadarm2, astronaut David A. Wolf, STS-112 mission specialist, participates in the mission’s first session of extravehicular activity (EVA).
+More than 20 different research payloads can be hosted outside the station at once, including Earth sensing equipment, materials science payloads, particle physics experiments like the Alpha Magnetic Spectrometer-02 and more.
+The space station travels an equivalent distance to the Moon and back in about a day.
+The Water Recovery System reduces crew dependence on water delivered by a cargo spacecraft by 65 percent – from about 1 gallon a day to a third of a gallon.
+On-orbit software monitors approximately 350,000 sensors, ensuring station and crew health and safety.
+The space station has an internal pressurized volume equal that of a Boeing 747.
+More than 50 computers control the systems on the space station.
+More than 3 million lines of software code on the ground support more than 1.5 million lines of flight software code.
+In the International Space Station’s U.S. segment alone, more than 1.5 million lines of flight software code run on 44 computers communicating via 100 data networks transferring 400,000 signals (e.g. pressure or temperature measurements, valve positions, etc.).
+International Space Station Size & Mass
+Pressurized Module Length: 218 feet along the major axis (67 meters)
+Truss Length: 310 feet (94 meters)
+Solar Array Length: 239 feet across both longitudinally aligned arrays (73 meters)
+Mass: 925,335 pounds (419,725 kilograms)
+Habitable Volume: 13,696 cubic feet (388 cubic meters) not including visiting vehicles
+Pressurized Volume: 35,491 cubic feet (1,005 cubic meters)
+Power Generation: 8 solar arrays provide 75 to 90 kilowatts of power
+Lines of Computer Code: approximately 1.5 million
+Spot the ISS
+The acre of solar panels that power the station means sometimes you can look up in the sky at dawn or dusk and see the spaceship flying over your home, even if you live in a big city. Find sighting opportunities at https://spotthestation.nasa.gov.
+Visit Spot the Station about Spot the ISS
+Keep Exploring
+More Humans in Space Topics
+Commercial Crew Program Overview
+Space Station Research and Technology
+Station Benefits for Humanity
+Artemis
+
+IMAGES:
+https://www.nasa.gov/wp-content/uploads/2023/05/iss-blowout-updated-view-2023-300.png | og:image
+https://www.nasa.gov/wp-content/uploads/2023/05/iss068e045241.jpg?w=1024 | Five space agencies including NASA, Roscosmos, ESA (European Space Agency), JAXA (Japan Aerospace Exploration Agency), and CSA (Canadian Space Agency), have con
+/wp-content/plugins/nasa-blocks/assets/images/image-carousel-example-02.jpeg | Commercial modules installed on the station include BEAM, also known as the Bigelow Expandable Activity Module, and the NanoRacks Bishop airlock.
+https://www.nasa.gov/wp-content/uploads/2023/03/iss067e362302.jpg?w=575 | The most recent module installed on the station is the Prichal docking module added on Nov. 26, 2021.
+https://www.nasa.gov/wp-content/uploads/2023/03/iss065e116519.jpg?w=1024 | The crew is installing new IROSAs, or International Space Station Roll-Out Solar Arrays, to augment the orbiting lab's eight main solar arrays.
+https://www.nasa.gov/wp-content/uploads/2023/05/iss-blowout-updated-view-2023-300.png?w=2048 | International Space Station Configuration
+https://www.nasa.gov/wp-content/uploads/2020/11/iss-7.jpg?w=2048 | A photograph from space of the International Space Station orbiting Earth. The station is a graceful horizontal cylinder with four rectangular solar panels orie
+https://images-assets.nasa.gov/image/0302381/0302381~large.jpg?w=1920&h=1920&fit=clip&crop=faces%2Cfocalpoint | Anchored to a foot restraint on the Space Station Remote Manipulator System (SSRMS) or Canadarm2, astronaut David A. Wolf, STS-112 mission specialist, participa
+https://images-assets.nasa.gov/image/s130e006575/s130e006575~large.jpg?w=1920&h=1311&fit=clip&crop=faces%2Cfocalpoint | Backdropped by Earth’s horizon and the blackness of space, the International Space Station is featured in this image photographed by an STS-130 crew member as s
+https://www.nasa.gov/wp-content/uploads/2015/03/Launch-America-Banner-on-VAB.jpg?w=1536 | 
+https://www.nasa.gov/wp-content/uploads/2023/03/iss064e015250.jpg?w=1024 | 
+https://www.nasa.gov/wp-content/uploads/2023/01/benefits-cover-cupola-for-web-mod.png?w=1536 | 
+https://www.nasa.gov/wp-content/uploads/2022/12/art002e021110large.jpg?w=1536 | 

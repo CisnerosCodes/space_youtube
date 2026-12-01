@@ -1,0 +1,169 @@
+{
+ "windows": [
+  [
+   0,
+   114
+  ],
+  [
+   569,
+   966
+  ],
+  [
+   1223,
+   1776
+  ],
+  [
+   2519,
+   2681
+  ],
+  [
+   3380,
+   3549
+  ],
+  [
+   3691,
+   3828
+  ]
+ ],
+ "framesOn": 1538,
+ "share": 0.402,
+ "hits": [
+  {
+   "frame": 111,
+   "kind": "caption",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    205,
+    17
+   ]
+  },
+  {
+   "frame": 706,
+   "kind": "subject",
+   "during": "skid",
+   "exempt": false,
+   "transit": true,
+   "overlap": [
+    16,
+    262
+   ]
+  },
+  {
+   "frame": 707,
+   "kind": "subject",
+   "during": "skid",
+   "exempt": false,
+   "transit": true,
+   "overlap": [
+    44,
+    265
+   ]
+  },
+  {
+   "frame": 708,
+   "kind": "subject",
+   "during": "skid",
+   "exempt": false,
+   "transit": true,
+   "overlap": [
+    69,
+    266
+   ]
+  },
+  {
+   "frame": 709,
+   "kind": "subject",
+   "during": "skid",
+   "exempt": false,
+   "transit": true,
+   "overlap": [
+    105,
+    266
+   ]
+  },
+  {
+   "frame": 710,
+   "kind": "subject",
+   "during": "skid",
+   "exempt": false,
+   "transit": true,
+   "overlap": [
+    156,
+    266
+   ]
+  },
+  {
+   "frame": 711,
+   "kind": "subject",
+   "during": "skid",
+   "exempt": false,
+   "transit": true,
+   "overlap": [
+    225,
+    266
+   ]
+  },
+  {
+   "frame": 712,
+   "kind": "subject",
+   "during": "skid",
+   "exempt": false,
+   "transit": true,
+   "overlap": [
+    164,
+    265
+   ]
+  },
+  {
+   "frame": 713,
+   "kind": "subject",
+   "during": "skid",
+   "exempt": false,
+   "transit": true,
+   "overlap": [
+    10,
+    265
+   ]
+  },
+  {
+   "frame": 3546,
+   "kind": "caption",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    162,
+    14
+   ]
+  }
+ ],
+ "moves": [
+  "open stride",
+  "point",
+  "exit zip",
+  "enter skid",
+  "hold pointer",
+  "use",
+  "gasp",
+  "skid",
+  "nod",
+  "what",
+  "enter drop",
+  "hold clicker",
+  "listen",
+  "bounce",
+  "exit jet",
+  "enter float",
+  "hold apple_float",
+  "float",
+  "hold telescope",
+  "wave"
+ ],
+ "opening": "stride",
+ "loopFrom": null,
+ "firstOn": null,
+ "problems": [],
+ "aside": null
+}

@@ -1,0 +1,576 @@
+{
+ "windows": [
+  [
+   0,
+   93
+  ],
+  [
+   227,
+   408
+  ],
+  [
+   987,
+   1657
+  ],
+  [
+   2170,
+   2544
+  ]
+ ],
+ "framesOn": 1322,
+ "share": 0.49,
+ "hits": [
+  {
+   "frame": 0,
+   "kind": "subject",
+   "during": "fly",
+   "exempt": true,
+   "transit": true,
+   "overlap": [
+    200,
+    59
+   ]
+  },
+  {
+   "frame": 1,
+   "kind": "subject",
+   "during": "fly",
+   "exempt": true,
+   "transit": true,
+   "overlap": [
+    192,
+    31
+   ]
+  },
+  {
+   "frame": 8,
+   "kind": "caption",
+   "during": "fly",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    192,
+    26
+   ]
+  },
+  {
+   "frame": 9,
+   "kind": "caption",
+   "during": "fly",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    192,
+    27
+   ]
+  },
+  {
+   "frame": 10,
+   "kind": "caption",
+   "during": "fly",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    193,
+    19
+   ]
+  },
+  {
+   "frame": 11,
+   "kind": "caption",
+   "during": "fly",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    216,
+    22
+   ]
+  },
+  {
+   "frame": 12,
+   "kind": "caption",
+   "during": "fly",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    216,
+    25
+   ]
+  },
+  {
+   "frame": 13,
+   "kind": "caption",
+   "during": "fly",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    209,
+    29
+   ]
+  },
+  {
+   "frame": 90,
+   "kind": "caption",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    211,
+    18
+   ]
+  },
+  {
+   "frame": 227,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    137,
+    27
+   ]
+  },
+  {
+   "frame": 228,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    135,
+    64
+   ]
+  },
+  {
+   "frame": 229,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    132,
+    64
+   ]
+  },
+  {
+   "frame": 230,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    190,
+    64
+   ]
+  },
+  {
+   "frame": 231,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    190,
+    64
+   ]
+  },
+  {
+   "frame": 232,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    190,
+    64
+   ]
+  },
+  {
+   "frame": 233,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    190,
+    64
+   ]
+  },
+  {
+   "frame": 234,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    189,
+    64
+   ]
+  },
+  {
+   "frame": 235,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    189,
+    64
+   ]
+  },
+  {
+   "frame": 236,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    188,
+    64
+   ]
+  },
+  {
+   "frame": 237,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    184,
+    64
+   ]
+  },
+  {
+   "frame": 238,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    132,
+    64
+   ]
+  },
+  {
+   "frame": 239,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    132,
+    64
+   ]
+  },
+  {
+   "frame": 240,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    132,
+    64
+   ]
+  },
+  {
+   "frame": 241,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    132,
+    64
+   ]
+  },
+  {
+   "frame": 242,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    129,
+    64
+   ]
+  },
+  {
+   "frame": 243,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    127,
+    64
+   ]
+  },
+  {
+   "frame": 244,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    146,
+    64
+   ]
+  },
+  {
+   "frame": 245,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    189,
+    64
+   ]
+  },
+  {
+   "frame": 246,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    168,
+    64
+   ]
+  },
+  {
+   "frame": 247,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    167,
+    64
+   ]
+  },
+  {
+   "frame": 248,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    166,
+    64
+   ]
+  },
+  {
+   "frame": 249,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    166,
+    64
+   ]
+  },
+  {
+   "frame": 250,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    166,
+    64
+   ]
+  },
+  {
+   "frame": 251,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    166,
+    64
+   ]
+  },
+  {
+   "frame": 252,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    167,
+    64
+   ]
+  },
+  {
+   "frame": 253,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    167,
+    64
+   ]
+  },
+  {
+   "frame": 254,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    168,
+    64
+   ]
+  },
+  {
+   "frame": 255,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    168,
+    64
+   ]
+  },
+  {
+   "frame": 256,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    168,
+    64
+   ]
+  },
+  {
+   "frame": 257,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    168,
+    64
+   ]
+  },
+  {
+   "frame": 258,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    173,
+    64
+   ]
+  },
+  {
+   "frame": 259,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    175,
+    64
+   ]
+  },
+  {
+   "frame": 260,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    173,
+    64
+   ]
+  },
+  {
+   "frame": 261,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    162,
+    64
+   ]
+  },
+  {
+   "frame": 262,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    156,
+    64
+   ]
+  },
+  {
+   "frame": 263,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    150,
+    44
+   ]
+  },
+  {
+   "frame": 1654,
+   "kind": "caption",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    205,
+    14
+   ]
+  },
+  {
+   "frame": 2532,
+   "kind": "caption",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    188,
+    12
+   ]
+  }
+ ],
+ "moves": [
+  "open jet",
+  "point",
+  "exit zip",
+  "enter pop",
+  "gasp",
+  "exit tether",
+  "enter drop",
+  "hold pointer",
+  "listen",
+  "use",
+  "thumbs",
+  "tilt",
+  "enter skid",
+  "hold telescope",
+  "bounce",
+  "nod",
+  "exit jet"
+ ],
+ "opening": "jet",
+ "loopFrom": null,
+ "firstOn": null,
+ "problems": [],
+ "aside": null
+}

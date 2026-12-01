@@ -195,6 +195,20 @@ Then remove the old `catClip` rectangle: `enter pop` clips him behind the box it
 
 `drawCat(params, opt)` still takes the v2 parameters (`expression`, `pose` including `'peek'` with `edgeY` and `'point'` with `pointAngle`, `lookX`, `lookY`, `blink`, `mouthOpen`, `earTwitch`, `tail`, `state`). It adds `legs` (`'stand' | 'dangle' | 'tuck' | 'spread' | 'wide'`) and `props`. `pose` also accepts any `ARMS` preset: `up`, `what`, `shrug`, `facepalm`, `thumb`, `card`, `balance`, `fly`, `grab`, `starfish`, `scoot`, `tuck`, `windup`, `pump`, `hips`, `hip1`, `wave`, `cheeks`, `chin`, `limp`, `relaxed`, `down`. `draw(state)` takes a full state from `state()`, `merge()` or `Actor.stateAt(t).s`.
 
+## Additions for the render engine (Nov 30, 2026)
+
+The classic render engine (`pipeline/engine/`) uses him as a small presenter with tools. These were added to the rig for it; every older call behaves as before.
+
+| Addition | Where | What it does |
+|---|---|---|
+| `{ t, do: 'hold', tool, hand }` and `{ t, do: 'drop' }` | `actor.mjs`, a track like `expr` | From `hold` until `drop` (or his exit) the holding arm rests raised with a closed fist. The prop itself is drawn by the page, not by the rig. `holdAt(t)` returns `{ w, hand, tool }` (`w` blends in over 4 frames and out over 3). |
+| `hand(t, side)` | `actor.mjs` | `{ paw, elbow, shoulder, k, rot }` in frame pixels, so a page can attach a prop to the paw and line it up with the forearm. `keyPoints` in `catA.mjs` now also returns `elbowL` and `elbowR`. |
+| `use` | gesture: `at` (a point, or a function of the time since the gesture began), `hand`, `jab`, `face`, `dur` | Aims the holding arm at a target with a wind-up and an overshoot; `jab` repeats a short thrust. |
+| `push` | gesture: `at` | Both paws thrust toward a target (he pushes a craft, a layer, a marker). |
+| `lean` | gesture: `at` or `side` | Props an elbow beside him and crosses his legs. |
+| `aside` | travel move: `hold` (s), `to`, `close` (the close-up scale), `tap` (count), `back` (s) | The fourth-wall move: he comes right up to the lens, half-lidded and smug, taps the glass (a flat amber ring where the paw meets the screen), then snaps back to where he was (or out of frame when he was not on screen). |
+| `trace` | travel move: `path` (a function of the time since the move began, returning the point being drawn), `dur`, `offset` | He flies along with the jet pack, the raised arm aimed at the moving point, so a page can keep a marker tip on a line while it draws. |
+
 ## Demo (`demo.mp4`, 15 s)
 
 All on the ink ground. One photo shot: Mars, PIA00407, credit "NASA/JPL/USGS" on screen while it is visible. The kicker names the move in progress. Fourteen moves, plus talking and idle throughout:

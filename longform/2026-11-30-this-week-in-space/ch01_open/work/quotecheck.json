@@ -1,0 +1,234 @@
+[
+ {
+  "line": "1",
+  "claim": "DART deliberately hit Dimorphos on 26 September 2022 and shortened its orbit by 33 minutes, much more than predicted.",
+  "quote": "On 26 September 2022 Dimorphos entered the history books when NASA’s DART spacecraft deliberately impacted it, shortening its orbit by a much greater than predicted 33 minutes.",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "The struck face is flattened into a crater the size of a sports stadium, across the asteroid's entire width; the answer is all three at once.",
+  "quote": "“Much to our surprise the answer turns out to be all three at once! The face struck by DART has been flattened into an impact crater the size of a sports stadium, which extends across the asteroid’s entire width.”",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "The impact left Dimorphos tumbling wildly in its orbit.",
+  "quote": "it became clear that the DART impact has left Dimorphos tumbling wildly in its orbit",
+  "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "The Webb data support a change inside the star possibly just hours before it exploded.",
+  "quote": "The Webb data supports a scenario in which the interior of the star underwent a dramatic change, possibly just hours before its demise.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "3",
+  "claim": "The spacecraft weighs 12,800 pounds and reaches Jupiter orbit in April 2030.",
+  "quote": "Harnessing our planet’s gravity will effectively slingshot the 12,800-pound (6,000-kilogram) spacecraft toward Jupiter, where it will begin orbiting the gas giant in April 2030.",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Europa Clipper, the largest spacecraft NASA has launched into deep space, passes within about 1,950 to 2,133 miles of Earth on Thursday, Dec. 3, closest west of Africa at 3:14 p.m. EST.",
+  "quote": "The largest spacecraft NASA has launched into deep space, Europa Clipper will come within about 1,950 to 2,133 miles (3,140 to 3,450 kilometers) of Earth on Thursday, Dec. 3, with its closest approach west of Africa at 3:14 p.m. EST.",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Progress 97 docked at 7:08 a.m. EST Thursday (Thanksgiving Day).",
+  "quote": "The Roscosmos Progress 97 spacecraft docked to the Earth-facing port of the International Space Station’s Rassvet module at 7:08 a.m. EST Thursday.",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/",
+  "match": true,
+  "page_file": "source4.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Cygnus XL launched with approximately 11,000 pounds of science and cargo on a Falcon 9.",
+  "quote": "At 10:47 a.m. EST, approximately 11,000 pounds of scientific investigations and cargo launched to the International Space Station aboard Northrop Grumman’s Cygnus XL spacecraft",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+  "match": true,
+  "page_file": "source5.txt"
+ },
+ {
+  "line": "4",
+  "claim": "The station is constantly falling toward Earth's surface.",
+  "quote": "Gravity pulls on the space station, too. As a result, it is constantly falling toward Earth’s surface.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source6.txt"
+ },
+ {
+  "line": "5",
+  "claim": "The curve of its fall matches the curve of Earth; it keeps falling and never hits the ground.",
+  "quote": "An orbiting spacecraft moves at the right speed so the curve of its fall matches the curve of Earth. Because of this, the spacecraft keeps falling toward the ground but never hits it.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source6.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "dimorphos_2022 and boulders_2022: DART's DRACO image of the whole of Dimorphos, taken 11 seconds before impact.",
+  "quote": "Asteroid moonlet Dimorphos as seen by the DART spacecraft 11 seconds before impact.",
+  "url": "https://www.nasa.gov/solar-system/darts-final-images-prior-to-impact/",
+  "match": true,
+  "page_file": "source7.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "impact_2s: DRACO's last complete image of Dimorphos (boulders on its surface).",
+  "quote": "The last complete image of asteroid moonlet Dimorphos, taken by the DRACO imager on NASA’s DART mission",
+  "url": "https://www.nasa.gov/solar-system/darts-final-images-prior-to-impact/",
+  "match": true,
+  "page_file": "source7.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of the four DRACO images.",
+  "quote": "Credits: NASA/Johns Hopkins APL",
+  "url": "https://www.nasa.gov/solar-system/darts-final-images-prior-to-impact/",
+  "match": true,
+  "page_file": "source7.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "pair_hera, pair_hera_far and dimorphos_hera: Hera's Asteroid Framing Camera image of Dimorphos in orbit around Didymos, with the DART crater visible.",
+  "quote": "This Hera Asteroid Framing Camera image shows Dimorphos in orbit around Didymos, with the crater caused by the 2022 DART impact clearly visible.",
+  "url": "https://www.esa.int/media/didymos-and-dimorphos-with-dart-impact-site-visible",
+  "match": true,
+  "page_file": "source8.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The same image: one side of Dimorphos is flattened by a crater as wide as the impacted face (the labels \"the flattened face\" and \"the crater spans the entire width\").",
+  "quote": "The impact appears to have flattened one side of Dimorphos, leaving a crater that seems as wide as the impacted face of the asteroid",
+  "url": "https://www.esa.int/media/didymos-and-dimorphos-with-dart-impact-site-visible",
+  "match": true,
+  "page_file": "source8.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of the Asteroid Framing Camera image.",
+  "quote": "Credits ESA",
+  "url": "https://www.esa.int/media/didymos-and-dimorphos-with-dart-impact-site-visible",
+  "match": true,
+  "page_file": "source8.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "tumble_strip: frames of Hera's animation of Dimorphos orbiting Didymos, in which Dimorphos is seen tumbling.",
+  "quote": "Note the tumbling of Dimorphos, made obvious by its large impact crater",
+  "url": "https://www.esa.int/media/dimorphos-orbiting-didymos-seen-from-the-south",
+  "match": true,
+  "page_file": "source9.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of the animation.",
+  "quote": "Credits ESA",
+  "url": "https://www.esa.int/media/dimorphos-orbiting-didymos-seen-from-the-south",
+  "match": true,
+  "page_file": "source9.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Terms of use for ESA images: informational and educational use is allowed with the credit.",
+  "quote": "Images and videos available on the ESA Website can be used, reproduced, broadcasted and publicly performed for educational, editorial or informational purposes",
+  "url": "https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos",
+  "match": true,
+  "page_file": "source10.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "MIRI image (img/casa.jpg, STScI-01M6PRXJ9A7S81CH1C9SJP1MB0): Webb's mid-infrared image of the dust of Cassiopeia A, the first image of the release.",
+  "quote": "Image: Dust In Cassiopeia A (MIRI Image)",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "What the MIRI image shows, from its caption on the page.",
+  "quote": "The composition of its dust provides clues to the structure of Cassiopeia A’s original star.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of the MIRI image and of its north-up version, as the page gives it under each.",
+  "quote": "Image: NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); Image Processing: Joseph DePasquale (STScI)",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "North-up version (img/casa_north.jpg, STScI-01M6PSJMR4QPJFZT3R0V745FPY): the same MIRI image of Cassiopeia A's dust, rotated so north is up; the black corners are part of the released image.",
+  "quote": "Image: Dust In Cassiopeia A, North Up (MIRI)",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Clean room photo: Europa Clipper in the main clean room of JPL's Spacecraft Assembly Facility (PIA26061). Credit NASA/JPL-Caltech.",
+  "quote": "NASA's Europa Clipper spacecraft is seen in the main clean room of the Spacecraft Assembly Facility at the agency's Jet Propulsion Laboratory in Southern California",
+  "url": "https://images-api.nasa.gov/search?nasa_id=PIA26061",
+  "match": true,
+  "page_file": "source11.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "ARTIST'S CONCEPT, labeled on screen: Europa Clipper passing Earth, the lead image of the flyby post (1-Clipper_EGA_still). Credit NASA/JPL-Caltech.",
+  "quote": "Depicted here in an artist’s concept, NASA’s Europa Clipper is flying by Earth",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The credit of that artist's concept, as its caption gives it.",
+  "quote": "Credit: NASA/JPL-Caltech",
+  "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Opening photo: Progress 97 approaching the station on Nov. 26, 2026 (iss075e0279522). Credit NASA.",
+  "quote": "iss075e0279522 (Nov. 26, 2026) --- The Progress 97 cargo spacecraft from Roscosmos, carrying about three tons of food, fuel, and supplies for the Expedition 75 crew, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria's Saoura Valley. Credit: NASA",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss075e0279522",
+  "match": true,
+  "page_file": "source12.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Station photo: the International Space Station from Crew Dragon Endeavour, Nov. 8, 2021 (iss066e079547). Credit NASA.",
+  "quote": "The International Space Station is pictured from the SpaceX Crew Dragon Endeavour during a flyaround of the orbiting lab",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss066e079547",
+  "match": true,
+  "page_file": "source13.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Station photo from the same flyaround, with Earth's surface behind it (iss066e081311). Credit NASA.",
+  "quote": "The International Space Station is pictured from the SpaceX Crew Dragon Endeavour during a flyaround of the orbiting lab",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss066e081311",
+  "match": true,
+  "page_file": "source14.txt"
+ }
+]

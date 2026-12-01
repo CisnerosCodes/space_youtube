@@ -1,0 +1,992 @@
+{
+ "audio": "voice.mp3",
+ "duration": 67.83,
+ "text": "The International Space Station had two deliveries on the way in a single week.  The first arrived on Thanksgiving Day.  A Russian Progress cargo ship docked just after 7 in the morning Eastern time, carrying about three tons of food, fuel, and supplies.  It will stay for about eight months and then leave for a planned destructive reentry that disposes of the trash.  The second left Florida on Sunday.  Northrop Grumman's Cygnus XL lifted off on a Falcon 9 rocket with approximately 11,000 pounds of science and cargo.  This one gets caught.  Two NASA astronauts, Jessica Watkins and Luke Delaney, capture it with the station's robotic arm.  That is planned for the early hours of Tuesday, December 1st.  They spent Monday in a robotics training session getting ready.  On board is new research on cancer cell movement, engineered muscle tissues, and DNA-inspired particles.  Now, the part worth stopping on, the thing those two ships were sent to meet is moving at 17,500 miles per hour.  And it is not floating up there.  It is falling.  So is the crew, so is the cargo. That sounds like a problem. It is actually the whole trick.",
+ "words": [
+  {
+   "w": "The",
+   "start": 0.0,
+   "end": 0.04
+  },
+  {
+   "w": "International",
+   "start": 0.04,
+   "end": 0.36
+  },
+  {
+   "w": "Space",
+   "start": 0.36,
+   "end": 0.76
+  },
+  {
+   "w": "Station",
+   "start": 0.76,
+   "end": 1.12
+  },
+  {
+   "w": "had",
+   "start": 1.12,
+   "end": 1.46
+  },
+  {
+   "w": "two",
+   "start": 1.46,
+   "end": 1.86
+  },
+  {
+   "w": "deliveries",
+   "start": 1.86,
+   "end": 2.42
+  },
+  {
+   "w": "on",
+   "start": 2.42,
+   "end": 2.64
+  },
+  {
+   "w": "the",
+   "start": 2.64,
+   "end": 2.72
+  },
+  {
+   "w": "way",
+   "start": 2.72,
+   "end": 2.88
+  },
+  {
+   "w": "in",
+   "start": 2.88,
+   "end": 3.06
+  },
+  {
+   "w": "a",
+   "start": 3.06,
+   "end": 3.16
+  },
+  {
+   "w": "single",
+   "start": 3.16,
+   "end": 3.54
+  },
+  {
+   "w": "week.",
+   "start": 3.54,
+   "end": 4.04
+  },
+  {
+   "w": "The",
+   "start": 4.04,
+   "end": 4.58
+  },
+  {
+   "w": "first",
+   "start": 4.58,
+   "end": 4.92
+  },
+  {
+   "w": "arrived",
+   "start": 4.92,
+   "end": 5.22
+  },
+  {
+   "w": "on",
+   "start": 5.22,
+   "end": 5.6
+  },
+  {
+   "w": "Thanksgiving",
+   "start": 5.6,
+   "end": 6.06
+  },
+  {
+   "w": "Day.",
+   "start": 6.06,
+   "end": 6.58
+  },
+  {
+   "w": "A",
+   "start": 6.58,
+   "end": 6.92
+  },
+  {
+   "w": "Russian",
+   "start": 6.92,
+   "end": 7.22
+  },
+  {
+   "w": "Progress",
+   "start": 7.22,
+   "end": 7.48
+  },
+  {
+   "w": "cargo",
+   "start": 7.48,
+   "end": 7.92
+  },
+  {
+   "w": "ship",
+   "start": 7.92,
+   "end": 8.18
+  },
+  {
+   "w": "docked",
+   "start": 8.18,
+   "end": 8.58
+  },
+  {
+   "w": "just",
+   "start": 8.58,
+   "end": 8.78
+  },
+  {
+   "w": "after",
+   "start": 8.78,
+   "end": 9.06
+  },
+  {
+   "w": "7",
+   "start": 9.06,
+   "end": 9.42
+  },
+  {
+   "w": "in",
+   "start": 9.42,
+   "end": 9.62
+  },
+  {
+   "w": "the",
+   "start": 9.62,
+   "end": 9.68
+  },
+  {
+   "w": "morning",
+   "start": 9.68,
+   "end": 9.9
+  },
+  {
+   "w": "Eastern",
+   "start": 9.9,
+   "end": 10.18
+  },
+  {
+   "w": "time,",
+   "start": 10.18,
+   "end": 10.56
+  },
+  {
+   "w": "carrying",
+   "start": 10.56,
+   "end": 11.12
+  },
+  {
+   "w": "about",
+   "start": 11.12,
+   "end": 11.34
+  },
+  {
+   "w": "three",
+   "start": 11.34,
+   "end": 11.78
+  },
+  {
+   "w": "tons",
+   "start": 11.78,
+   "end": 12.16
+  },
+  {
+   "w": "of",
+   "start": 12.16,
+   "end": 12.44
+  },
+  {
+   "w": "food,",
+   "start": 12.44,
+   "end": 12.94
+  },
+  {
+   "w": "fuel,",
+   "start": 12.94,
+   "end": 13.36
+  },
+  {
+   "w": "and",
+   "start": 13.36,
+   "end": 13.62
+  },
+  {
+   "w": "supplies.",
+   "start": 13.62,
+   "end": 14.18
+  },
+  {
+   "w": "It",
+   "start": 14.18,
+   "end": 14.66
+  },
+  {
+   "w": "will",
+   "start": 14.66,
+   "end": 14.86
+  },
+  {
+   "w": "stay",
+   "start": 14.86,
+   "end": 15.1
+  },
+  {
+   "w": "for",
+   "start": 15.1,
+   "end": 15.3
+  },
+  {
+   "w": "about",
+   "start": 15.3,
+   "end": 15.52
+  },
+  {
+   "w": "eight",
+   "start": 15.52,
+   "end": 15.84
+  },
+  {
+   "w": "months",
+   "start": 15.84,
+   "end": 16.1
+  },
+  {
+   "w": "and",
+   "start": 16.1,
+   "end": 16.38
+  },
+  {
+   "w": "then",
+   "start": 16.38,
+   "end": 16.54
+  },
+  {
+   "w": "leave",
+   "start": 16.54,
+   "end": 16.76
+  },
+  {
+   "w": "for",
+   "start": 16.76,
+   "end": 16.92
+  },
+  {
+   "w": "a",
+   "start": 16.92,
+   "end": 17.04
+  },
+  {
+   "w": "planned",
+   "start": 17.04,
+   "end": 17.38
+  },
+  {
+   "w": "destructive",
+   "start": 17.38,
+   "end": 17.92
+  },
+  {
+   "w": "reentry",
+   "start": 17.92,
+   "end": 18.6
+  },
+  {
+   "w": "that",
+   "start": 18.6,
+   "end": 18.9
+  },
+  {
+   "w": "disposes",
+   "start": 18.9,
+   "end": 19.4
+  },
+  {
+   "w": "of",
+   "start": 19.4,
+   "end": 19.6
+  },
+  {
+   "w": "the",
+   "start": 19.6,
+   "end": 19.72
+  },
+  {
+   "w": "trash.",
+   "start": 19.72,
+   "end": 20.16
+  },
+  {
+   "w": "The",
+   "start": 20.16,
+   "end": 20.74
+  },
+  {
+   "w": "second",
+   "start": 20.74,
+   "end": 21.1
+  },
+  {
+   "w": "left",
+   "start": 21.1,
+   "end": 21.48
+  },
+  {
+   "w": "Florida",
+   "start": 21.48,
+   "end": 21.88
+  },
+  {
+   "w": "on",
+   "start": 21.88,
+   "end": 22.14
+  },
+  {
+   "w": "Sunday.",
+   "start": 22.14,
+   "end": 22.6
+  },
+  {
+   "w": "Northrop",
+   "start": 22.911,
+   "end": 23.351
+  },
+  {
+   "w": "Grumman's",
+   "start": 23.351,
+   "end": 23.791
+  },
+  {
+   "w": "Cygnus",
+   "start": 23.791,
+   "end": 24.251
+  },
+  {
+   "w": "XL",
+   "start": 24.251,
+   "end": 24.591
+  },
+  {
+   "w": "lifted",
+   "start": 24.591,
+   "end": 25.071
+  },
+  {
+   "w": "off",
+   "start": 25.071,
+   "end": 25.331
+  },
+  {
+   "w": "on",
+   "start": 25.331,
+   "end": 25.471
+  },
+  {
+   "w": "a",
+   "start": 25.471,
+   "end": 25.551
+  },
+  {
+   "w": "Falcon",
+   "start": 25.551,
+   "end": 25.911
+  },
+  {
+   "w": "9",
+   "start": 25.911,
+   "end": 26.131
+  },
+  {
+   "w": "rocket",
+   "start": 26.131,
+   "end": 26.471
+  },
+  {
+   "w": "with",
+   "start": 26.471,
+   "end": 26.731
+  },
+  {
+   "w": "approximately",
+   "start": 26.731,
+   "end": 27.251
+  },
+  {
+   "w": "11",
+   "start": 27.251,
+   "end": 27.851
+  },
+  {
+   "w": ",000",
+   "start": 27.851,
+   "end": 28.671
+  },
+  {
+   "w": "pounds",
+   "start": 28.671,
+   "end": 28.891
+  },
+  {
+   "w": "of",
+   "start": 28.891,
+   "end": 29.151
+  },
+  {
+   "w": "science",
+   "start": 29.151,
+   "end": 29.391
+  },
+  {
+   "w": "and",
+   "start": 29.391,
+   "end": 29.571
+  },
+  {
+   "w": "cargo.",
+   "start": 29.571,
+   "end": 30.091
+  },
+  {
+   "w": "This",
+   "start": 30.091,
+   "end": 30.711
+  },
+  {
+   "w": "one",
+   "start": 30.711,
+   "end": 30.891
+  },
+  {
+   "w": "gets",
+   "start": 30.891,
+   "end": 31.211
+  },
+  {
+   "w": "caught.",
+   "start": 31.211,
+   "end": 31.952
+  },
+  {
+   "w": "Two",
+   "start": 31.952,
+   "end": 32.151
+  },
+  {
+   "w": "NASA",
+   "start": 32.151,
+   "end": 32.471
+  },
+  {
+   "w": "astronauts,",
+   "start": 32.471,
+   "end": 33.091
+  },
+  {
+   "w": "Jessica",
+   "start": 33.091,
+   "end": 33.351
+  },
+  {
+   "w": "Watkins",
+   "start": 33.351,
+   "end": 33.831
+  },
+  {
+   "w": "and",
+   "start": 33.831,
+   "end": 34.051
+  },
+  {
+   "w": "Luke",
+   "start": 34.051,
+   "end": 34.271
+  },
+  {
+   "w": "Delaney,",
+   "start": 34.271,
+   "end": 34.711
+  },
+  {
+   "w": "capture",
+   "start": 34.711,
+   "end": 35.071
+  },
+  {
+   "w": "it",
+   "start": 35.071,
+   "end": 35.271
+  },
+  {
+   "w": "with",
+   "start": 35.271,
+   "end": 35.411
+  },
+  {
+   "w": "the",
+   "start": 35.411,
+   "end": 35.471
+  },
+  {
+   "w": "station's",
+   "start": 35.471,
+   "end": 35.911
+  },
+  {
+   "w": "robotic",
+   "start": 35.911,
+   "end": 36.131
+  },
+  {
+   "w": "arm.",
+   "start": 36.131,
+   "end": 36.651
+  },
+  {
+   "w": "That",
+   "start": 36.811,
+   "end": 37.291
+  },
+  {
+   "w": "is",
+   "start": 37.291,
+   "end": 37.431
+  },
+  {
+   "w": "planned",
+   "start": 37.431,
+   "end": 37.611
+  },
+  {
+   "w": "for",
+   "start": 37.611,
+   "end": 37.791
+  },
+  {
+   "w": "the",
+   "start": 37.791,
+   "end": 37.871
+  },
+  {
+   "w": "early",
+   "start": 37.871,
+   "end": 38.111
+  },
+  {
+   "w": "hours",
+   "start": 38.111,
+   "end": 38.431
+  },
+  {
+   "w": "of",
+   "start": 38.431,
+   "end": 38.631
+  },
+  {
+   "w": "Tuesday,",
+   "start": 38.631,
+   "end": 39.111
+  },
+  {
+   "w": "December",
+   "start": 39.111,
+   "end": 39.371
+  },
+  {
+   "w": "1st.",
+   "start": 39.371,
+   "end": 39.851
+  },
+  {
+   "w": "They",
+   "start": 40.011,
+   "end": 40.491
+  },
+  {
+   "w": "spent",
+   "start": 40.491,
+   "end": 40.671
+  },
+  {
+   "w": "Monday",
+   "start": 40.671,
+   "end": 41.031
+  },
+  {
+   "w": "in",
+   "start": 41.031,
+   "end": 41.231
+  },
+  {
+   "w": "a",
+   "start": 41.231,
+   "end": 41.311
+  },
+  {
+   "w": "robotics",
+   "start": 41.311,
+   "end": 41.691
+  },
+  {
+   "w": "training",
+   "start": 41.691,
+   "end": 41.951
+  },
+  {
+   "w": "session",
+   "start": 41.951,
+   "end": 42.311
+  },
+  {
+   "w": "getting",
+   "start": 42.311,
+   "end": 42.711
+  },
+  {
+   "w": "ready.",
+   "start": 42.711,
+   "end": 43.151
+  },
+  {
+   "w": "On",
+   "start": 43.462,
+   "end": 43.742
+  },
+  {
+   "w": "board",
+   "start": 43.742,
+   "end": 43.902
+  },
+  {
+   "w": "is",
+   "start": 43.902,
+   "end": 44.162
+  },
+  {
+   "w": "new",
+   "start": 44.162,
+   "end": 44.362
+  },
+  {
+   "w": "research",
+   "start": 44.362,
+   "end": 44.722
+  },
+  {
+   "w": "on",
+   "start": 44.722,
+   "end": 44.942
+  },
+  {
+   "w": "cancer",
+   "start": 44.942,
+   "end": 45.342
+  },
+  {
+   "w": "cell",
+   "start": 45.342,
+   "end": 45.542
+  },
+  {
+   "w": "movement,",
+   "start": 45.542,
+   "end": 46.082
+  },
+  {
+   "w": "engineered",
+   "start": 46.082,
+   "end": 46.622
+  },
+  {
+   "w": "muscle",
+   "start": 46.622,
+   "end": 46.962
+  },
+  {
+   "w": "tissues,",
+   "start": 46.962,
+   "end": 47.482
+  },
+  {
+   "w": "and",
+   "start": 47.482,
+   "end": 47.742
+  },
+  {
+   "w": "DNA",
+   "start": 47.742,
+   "end": 48.202
+  },
+  {
+   "w": "-inspired",
+   "start": 48.202,
+   "end": 48.702
+  },
+  {
+   "w": "particles.",
+   "start": 48.702,
+   "end": 49.362
+  },
+  {
+   "w": "Now,",
+   "start": 50.032,
+   "end": 50.292
+  },
+  {
+   "w": "the",
+   "start": 50.292,
+   "end": 50.592
+  },
+  {
+   "w": "part",
+   "start": 50.592,
+   "end": 50.812
+  },
+  {
+   "w": "worth",
+   "start": 50.812,
+   "end": 51.032
+  },
+  {
+   "w": "stopping",
+   "start": 51.032,
+   "end": 51.372
+  },
+  {
+   "w": "on,",
+   "start": 51.372,
+   "end": 51.812
+  },
+  {
+   "w": "the",
+   "start": 51.812,
+   "end": 52.272
+  },
+  {
+   "w": "thing",
+   "start": 52.272,
+   "end": 52.592
+  },
+  {
+   "w": "those",
+   "start": 52.592,
+   "end": 52.792
+  },
+  {
+   "w": "two",
+   "start": 52.792,
+   "end": 53.012
+  },
+  {
+   "w": "ships",
+   "start": 53.012,
+   "end": 53.312
+  },
+  {
+   "w": "were",
+   "start": 53.312,
+   "end": 53.512
+  },
+  {
+   "w": "sent",
+   "start": 53.512,
+   "end": 53.732
+  },
+  {
+   "w": "to",
+   "start": 53.732,
+   "end": 53.912
+  },
+  {
+   "w": "meet",
+   "start": 53.912,
+   "end": 54.092
+  },
+  {
+   "w": "is",
+   "start": 54.092,
+   "end": 54.312
+  },
+  {
+   "w": "moving",
+   "start": 54.312,
+   "end": 54.532
+  },
+  {
+   "w": "at",
+   "start": 54.532,
+   "end": 54.832
+  },
+  {
+   "w": "17",
+   "start": 54.832,
+   "end": 55.412
+  },
+  {
+   "w": ",500",
+   "start": 55.412,
+   "end": 56.732
+  },
+  {
+   "w": "miles",
+   "start": 56.732,
+   "end": 57.192
+  },
+  {
+   "w": "per",
+   "start": 57.192,
+   "end": 57.452
+  },
+  {
+   "w": "hour.",
+   "start": 57.452,
+   "end": 57.892
+  },
+  {
+   "w": "And",
+   "start": 57.892,
+   "end": 58.372
+  },
+  {
+   "w": "it",
+   "start": 58.372,
+   "end": 58.472
+  },
+  {
+   "w": "is",
+   "start": 58.472,
+   "end": 58.632
+  },
+  {
+   "w": "not",
+   "start": 58.632,
+   "end": 58.912
+  },
+  {
+   "w": "floating",
+   "start": 58.912,
+   "end": 59.552
+  },
+  {
+   "w": "up",
+   "start": 59.552,
+   "end": 59.732
+  },
+  {
+   "w": "there.",
+   "start": 59.732,
+   "end": 60.052
+  },
+  {
+   "w": "It",
+   "start": 60.052,
+   "end": 60.572
+  },
+  {
+   "w": "is",
+   "start": 60.572,
+   "end": 60.712
+  },
+  {
+   "w": "falling.",
+   "start": 60.712,
+   "end": 61.232
+  },
+  {
+   "w": "So",
+   "start": 61.792,
+   "end": 61.992
+  },
+  {
+   "w": "is",
+   "start": 61.992,
+   "end": 62.132
+  },
+  {
+   "w": "the",
+   "start": 62.132,
+   "end": 62.232
+  },
+  {
+   "w": "crew,",
+   "start": 62.232,
+   "end": 62.572
+  },
+  {
+   "w": "so",
+   "start": 62.572,
+   "end": 63.052
+  },
+  {
+   "w": "is",
+   "start": 63.052,
+   "end": 63.172
+  },
+  {
+   "w": "the",
+   "start": 63.172,
+   "end": 63.272
+  },
+  {
+   "w": "cargo.",
+   "start": 63.272,
+   "end": 63.752
+  },
+  {
+   "w": "That",
+   "start": 63.832,
+   "end": 64.171
+  },
+  {
+   "w": "sounds",
+   "start": 64.171,
+   "end": 64.531
+  },
+  {
+   "w": "like",
+   "start": 64.531,
+   "end": 64.731
+  },
+  {
+   "w": "a",
+   "start": 64.731,
+   "end": 64.831
+  },
+  {
+   "w": "problem.",
+   "start": 64.831,
+   "end": 65.451
+  },
+  {
+   "w": "It",
+   "start": 65.571,
+   "end": 66.211
+  },
+  {
+   "w": "is",
+   "start": 66.211,
+   "end": 66.331
+  },
+  {
+   "w": "actually",
+   "start": 66.331,
+   "end": 66.811
+  },
+  {
+   "w": "the",
+   "start": 66.811,
+   "end": 67.131
+  },
+  {
+   "w": "whole",
+   "start": 67.131,
+   "end": 67.331
+  },
+  {
+   "w": "trick.",
+   "start": 67.331,
+   "end": 67.671
+  }
+ ]
+}

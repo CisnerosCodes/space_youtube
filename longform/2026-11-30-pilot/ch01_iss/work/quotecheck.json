@@ -1,0 +1,130 @@
+[
+ {
+  "line": "1",
+  "claim": "The space station is falling all the time.",
+  "quote": "Gravity pulls on the space station, too. As a result, it is constantly falling toward Earth’s surface.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "Gravity at the station's height is about 90 percent as strong as on the surface.",
+  "quote": "At that altitude, Earth’s gravity is about 90 percent of what it is on the planet’s surface.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "The station orbits 200 to 250 miles up (on-screen label only).",
+  "quote": "The International Space Station orbits Earth at an altitude between 200 and 250 miles.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "The question: with that much gravity, why do astronauts float?",
+  "quote": "If 90 percent of Earth’s gravity reaches the space station, then why do astronauts float there? The answer is because they are in free fall.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "\"Zero gravity\" is the loose name; gravity is not absent.",
+  "quote": "Many people mistakenly think that gravity does not exist in space.",
+  "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "4",
+  "claim": "Newton's thought experiment: a cannon on a very tall mountain.",
+  "quote": "Newton developed a thought experiment to demonstrate this concept. Imagine placing a cannon at the top of a very tall mountain.",
+  "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "4",
+  "claim": "The ball falls to Earth; the faster the shot, the farther it lands.",
+  "quote": "Once fired, a cannonball falls to Earth. The greater the speed, the farther it will travel before landing.",
+  "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "5",
+  "claim": "At the proper speed the ball is in continuous free fall around Earth: an orbit.",
+  "quote": "If fired with the proper speed, the cannonball would achieve a state of continuous free-fall around Earth, which we call orbit.",
+  "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "5",
+  "claim": "The curve of the fall matches the curve of Earth; it keeps falling and never hits the ground.",
+  "quote": "An orbiting spacecraft moves at the right speed so the curve of its fall matches the curve of Earth. Because of this, the spacecraft keeps falling toward the ground but never hits it.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "The station moves at 17,500 miles per hour.",
+  "quote": "It also is moving at a very fast speed – 17,500 miles per hour.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "The same speed in metric (on-screen label only).",
+  "quote": "17,500 miles per hour (28,000 km per hour)!",
+  "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "7",
+  "claim": "The crew floats because the station, crew and objects all fall together.",
+  "quote": "Since they are all falling together, the crew and objects appear to float when compared with the spacecraft.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "7",
+  "claim": "They fall around Earth, not into it.",
+  "quote": "But they’re not falling towards Earth, they’re falling around it.",
+  "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Hook photo: the space station seen from Crew Dragon Endeavour, Nov. 8, 2021 (iss066e079547). Credit NASA.",
+  "quote": "The International Space Station is pictured from the SpaceX Crew Dragon Endeavour during a flyaround of the orbiting lab",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss066e079547",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Second station photo from the same flyaround (iss066e081311). Credit NASA.",
+  "quote": "The International Space Station is pictured from the SpaceX Crew Dragon Endeavour during a flyaround of the orbiting lab",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss066e081311",
+  "match": true,
+  "page_file": "source4.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Crew photo: an astronaut floating inside the station (iss023e020654). Credit NASA.",
+  "quote": "enjoys her first in-space experience of weightlessness as she floats in the Kibo laboratory aboard the International Space Station",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss023e020654",
+  "match": true,
+  "page_file": "source5.txt"
+ }
+]

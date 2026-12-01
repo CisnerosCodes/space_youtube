@@ -1,0 +1,14 @@
+{
+ "svg": "<circle cx=\"50\" cy=\"26\" r=\"15\" fill=\"amber\" stroke=\"paper\" stroke-width=\"4\"/><line x1=\"50\" y1=\"12\" x2=\"54\" y2=\"3\" stroke-width=\"4\"/><path d=\"M54 7 Q64 0 69 8 Q59 13 54 7 Z\" fill=\"paper\" stroke-width=\"2\"/>",
+ "grip": [
+  50,
+  92
+ ],
+ "tip": [
+  50,
+  26
+ ],
+ "size": 190,
+ "angle": 0,
+ "note": "An apple that floats a little way off his open paw: the thing you let go of on a free-fall ride (2026-11-30, This Week in Space, the falling chapter). Nothing joins it to the grip on purpose."
+}

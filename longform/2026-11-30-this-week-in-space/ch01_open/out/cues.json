@@ -1,0 +1,123 @@
+[
+ {
+  "frame": 87,
+  "fps": 30,
+  "t": 2.9,
+  "type": "hard_cut",
+  "note": "hard cut on \"purpose.\" into impact"
+ },
+ {
+  "frame": 132,
+  "fps": 30,
+  "t": 4.4,
+  "type": "scene_move",
+  "note": "impact irises into the dot, seen opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 165,
+  "fps": 30,
+  "t": 5.5,
+  "type": "cat_in",
+  "note": "the cat enters (drop)"
+ },
+ {
+  "frame": 182,
+  "fps": 30,
+  "t": 6.067,
+  "type": "scene_move",
+  "note": "seen shrinks into the dot, crater opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 259,
+  "fps": 30,
+  "t": 8.633,
+  "type": "reveal_hit",
+  "note": "crater: reveal on \"stadium.\" (punch-in zoom)"
+ },
+ {
+  "frame": 259,
+  "fps": 30,
+  "t": 8.633,
+  "type": "reveal",
+  "note": "crater: swell into the reveal on \"stadium.\""
+ },
+ {
+  "frame": 272,
+  "fps": 30,
+  "t": 9.067,
+  "type": "hard_cut",
+  "note": "crater leaves left, tumble arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 361,
+  "fps": 30,
+  "t": 12.033,
+  "type": "scene_move",
+  "note": "tumble irises into the dot, star opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 419,
+  "fps": 30,
+  "t": 13.967,
+  "type": "hard_cut",
+  "note": "star leaves up, hours arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 533,
+  "fps": 30,
+  "t": 17.767,
+  "type": "number_slam",
+  "note": "clipper: 12,800 slams in"
+ },
+ {
+  "frame": 593,
+  "fps": 30,
+  "t": 19.767,
+  "type": "hard_cut",
+  "note": "clipper leaves left, flyby arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 648,
+  "fps": 30,
+  "t": 21.6,
+  "type": "scene_move",
+  "note": "flyby irises into the dot, cargo opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 710,
+  "fps": 30,
+  "t": 23.667,
+  "type": "hard_cut",
+  "note": "cargo leaves down, falling arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 770,
+  "fps": 30,
+  "t": 25.667,
+  "type": "reveal_hit",
+  "note": "falling: reveal on \"falling.\" (punch-in zoom)"
+ },
+ {
+  "frame": 770,
+  "fps": 30,
+  "t": 25.667,
+  "type": "reveal",
+  "note": "falling: swell into the reveal on \"falling.\""
+ },
+ {
+  "frame": 801,
+  "fps": 30,
+  "t": 26.7,
+  "type": "scene_move",
+  "note": "falling irises into the dot, why opens",
+  "gain_db": -1
+ }
+]

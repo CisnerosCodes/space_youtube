@@ -1,0 +1,35 @@
+take1: voicing 73 words ...
+Traceback (most recent call last):
+  File "/home/user/space_youtube/pipeline/voice.py", line 495, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/space_youtube/pipeline/voice.py", line 491, in main
+    voice_mode(d, a, key)
+    ~~~~~~~~~~^^^^^^^^^^^
+  File "/home/user/space_youtube/pipeline/voice.py", line 257, in voice_mode
+    pcm, gen = tts(text, direction, key)
+               ~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/space_youtube/pipeline/voice.py", line 81, in tts
+    pcm, headers = http(f"{OPENROUTER}/audio/speech", data=body, timeout=300,
+                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        headers={"Authorization": f"Bearer {key}", "X-Title": "Downlink Cat voice"})
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/space_youtube/pipeline/common.py", line 50, in http
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 495, in open
+    response = meth(req, response)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 402: Payment Required

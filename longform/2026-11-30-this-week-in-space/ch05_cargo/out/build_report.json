@@ -1,0 +1,507 @@
+{
+ "built": "2026-11-30T18:19:30.306Z",
+ "shortDir": "longform/2026-11-30-this-week-in-space/ch05_cargo",
+ "style": "classic",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "ending": "cut",
+ "series": "LAUNCH DAY",
+ "seriesColor": "#FF7A45",
+ "bed": "bedF_house",
+ "frames": 2039,
+ "seconds": 67.967,
+ "buildSeconds": 123.1,
+ "hook": {
+  "type": "reveal",
+  "text": "Two cargo ships. One has to be caught.",
+  "lines": [
+   "TWO CARGO SHIPS.",
+   "ONE HAS TO BE *CAUGHT.*"
+  ]
+ },
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 2039,
+  "photoMisses": 0,
+  "sourceFrames": 0,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
+ "loop": null,
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.487,
+  "pictureHoldMaxS": 0.37,
+  "pictureHoldAtFrame": 891,
+  "pictureHoldLimitS": 6,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 3.631,
+  "reveals": [
+   {
+    "beat": "caught",
+    "frame": 936,
+    "word": "caught."
+   },
+   {
+    "beat": "speed",
+    "frame": 1645,
+    "word": "17,500"
+   },
+   {
+    "beat": "falling",
+    "frame": 1821,
+    "word": "falling."
+   }
+  ],
+  "lastWordEndS": 67.667,
+  "tailS": 0.3,
+  "beats120": 135.93333333333334,
+  "onBeatGrid": false
+ },
+ "next": [
+  {
+   "beat": "crew",
+   "text": "CYGNUS XL CAPTURE",
+   "date": "TUE 01 DEC"
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "id": "approach",
+   "type": "hook",
+   "word": 0,
+   "T0": 0,
+   "T1": 130,
+   "end": 142,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "docking",
+   "type": "photo",
+   "word": 137,
+   "T0": 130,
+   "T1": 311,
+   "end": 323,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 2,
+   "id": "tons",
+   "type": "photo",
+   "word": 317,
+   "T0": 311,
+   "T1": 439,
+   "end": 451,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 3,
+   "id": "stay",
+   "type": "photo",
+   "word": 446,
+   "T0": 439,
+   "T1": 616,
+   "end": 628,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 4,
+   "id": "florida",
+   "type": "photo",
+   "word": 622,
+   "T0": 616,
+   "T1": 903,
+   "end": 903,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 5,
+   "id": "caught",
+   "type": "photo",
+   "word": 903,
+   "T0": 903,
+   "T1": 987,
+   "end": 999,
+   "transition": {
+    "type": "cut",
+    "N": 0
+   },
+   "reveal": 936
+  },
+  {
+   "i": 6,
+   "id": "crew",
+   "type": "photo",
+   "word": 993,
+   "T0": 987,
+   "T1": 1193,
+   "end": 1205,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 7,
+   "id": "training",
+   "type": "photo",
+   "word": 1200,
+   "T0": 1193,
+   "T1": 1306,
+   "end": 1318,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 8,
+   "id": "research",
+   "type": "photo",
+   "word": 1312,
+   "T0": 1306,
+   "T1": 1501,
+   "end": 1501,
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 9,
+   "id": "speed",
+   "type": "photo",
+   "word": 1501,
+   "T0": 1501,
+   "T1": 1729,
+   "end": 1743,
+   "transition": {
+    "type": "cut",
+    "N": 0
+   },
+   "reveal": 1645
+  },
+  {
+   "i": 10,
+   "id": "falling",
+   "type": "photo",
+   "word": 1737,
+   "T0": 1729,
+   "T1": 2039,
+   "end": 2039,
+   "transition": {
+    "type": "iris",
+    "frames": 14,
+    "N": 14
+   },
+   "reveal": 1821
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 0,
+   "f1": 121,
+   "aside": false,
+   "text": "The International Space Station had two / deliveries on the way in a single week."
+  },
+  {
+   "f0": 121,
+   "f1": 197,
+   "aside": false,
+   "text": "The first arrived on Thanksgiving Day."
+  },
+  {
+   "f0": 197,
+   "f1": 317,
+   "aside": false,
+   "text": "A Russian Progress cargo ship docked just / after seven in the morning, Eastern time,"
+  },
+  {
+   "f0": 317,
+   "f1": 425,
+   "aside": false,
+   "text": "carrying about three tons of food, / fuel and supplies."
+  },
+  {
+   "f0": 425,
+   "f1": 483,
+   "aside": false,
+   "text": "It will stay for about eight months,"
+  },
+  {
+   "f0": 483,
+   "f1": 605,
+   "aside": false,
+   "text": "and then leave for a planned destructive / re-entry that disposes of the trash."
+  },
+  {
+   "f0": 605,
+   "f1": 687,
+   "aside": false,
+   "text": "The second left Florida on Sunday."
+  },
+  {
+   "f0": 687,
+   "f1": 760,
+   "aside": false,
+   "text": "Northrop Grumman's Cygnus XL lifted off"
+  },
+  {
+   "f0": 760,
+   "f1": 903,
+   "aside": false,
+   "text": "on a Falcon 9 rocket with approximately / 11,000 pounds of science and cargo."
+  },
+  {
+   "f0": 903,
+   "f1": 959,
+   "aside": false,
+   "text": "This one gets caught."
+  },
+  {
+   "f0": 959,
+   "f1": 993,
+   "aside": false,
+   "text": "Two NASA astronauts,"
+  },
+  {
+   "f0": 993,
+   "f1": 1104,
+   "aside": false,
+   "text": "Jessica Watkins and Luke Delaney, / capture it with the station's robotic arm."
+  },
+  {
+   "f0": 1104,
+   "f1": 1200,
+   "aside": false,
+   "text": "That is planned for the early hours / of Tuesday, December 1."
+  },
+  {
+   "f0": 1200,
+   "f1": 1304,
+   "aside": false,
+   "text": "They spent Monday in a robotics training / session, getting ready."
+  },
+  {
+   "f0": 1304,
+   "f1": 1366,
+   "aside": false,
+   "text": "On board is new research on cancer cell"
+  },
+  {
+   "f0": 1366,
+   "f1": 1501,
+   "aside": false,
+   "text": "movement, engineered muscle tissues, / and DNA-inspired particles."
+  },
+  {
+   "f0": 1501,
+   "f1": 1554,
+   "aside": false,
+   "text": "Now, the part worth stopping on."
+  },
+  {
+   "f0": 1554,
+   "f1": 1737,
+   "aside": false,
+   "text": "The thing those two ships were sent to / meet is moving at 17,500 miles per hour."
+  },
+  {
+   "f0": 1737,
+   "f1": 1802,
+   "aside": false,
+   "text": "And it is not floating up there."
+  },
+  {
+   "f0": 1802,
+   "f1": 1854,
+   "aside": false,
+   "text": "It is falling."
+  },
+  {
+   "f0": 1854,
+   "f1": 1877,
+   "aside": false,
+   "text": "So is the crew."
+  },
+  {
+   "f0": 1877,
+   "f1": 1915,
+   "aside": false,
+   "text": "So is the cargo."
+  },
+  {
+   "f0": 1915,
+   "f1": 1967,
+   "aside": false,
+   "text": "That sounds like a problem."
+  },
+  {
+   "f0": 1967,
+   "f1": 2039,
+   "aside": false,
+   "text": "It is actually the whole trick."
+  }
+ ],
+ "cues": 18,
+ "cat": {
+  "opening": "tether",
+  "share": 0.535,
+  "framesOn": 1091,
+  "windows": [
+   [
+    0,
+    318
+   ],
+   [
+    690,
+    762
+   ],
+   [
+    906,
+    1194
+   ],
+   [
+    1605,
+    2014
+   ]
+  ],
+  "moves": [
+   "open tether",
+   "hold telescope",
+   "use",
+   "bounce",
+   "point",
+   "thumbs",
+   "exit zip",
+   "enter skid",
+   "exit jet",
+   "enter drop",
+   "gasp",
+   "listen",
+   "hold clipboard",
+   "nod",
+   "enter pop",
+   "what",
+   "shrug"
+  ],
+  "tools": [
+   "telescope",
+   "clipboard"
+  ],
+  "customTools": [],
+  "savedToLibrary": [],
+  "loopFrom": null,
+  "hits": 70,
+  "hardHits": 0,
+  "exemptHits": 70
+ },
+ "problems": [],
+ "notes": [
+  "18 cues; 23 to 35 expected for 68.0 s"
+ ],
+ "warnings": [
+  "beats[4] (id 'florida').shot.image: asset \"launch_site\" is a graphic, not a photo",
+  "beats[6] (id 'crew').shot.image: asset \"crew_graphic\" is a graphic, not a photo",
+  "beats[4] (id 'florida'): runs 9.4 s; give it inner moves (camera keys, marks, a count) so the picture changes at least every 1.5 s"
+ ],
+ "qaFrames": [
+  0,
+  65,
+  129,
+  130,
+  137,
+  142,
+  224,
+  310,
+  311,
+  317,
+  323,
+  378,
+  438,
+  439,
+  446,
+  451,
+  531,
+  615,
+  616,
+  622,
+  628,
+  763,
+  902,
+  903,
+  936,
+  939,
+  945,
+  986,
+  987,
+  993,
+  999,
+  1093,
+  1192,
+  1193,
+  1200,
+  1205,
+  1253,
+  1305,
+  1306,
+  1312,
+  1318,
+  1407,
+  1500,
+  1501,
+  1615,
+  1645,
+  1648,
+  1728,
+  1729,
+  1737,
+  1743,
+  1821,
+  1824,
+  1888,
+  2038
+ ]
+}

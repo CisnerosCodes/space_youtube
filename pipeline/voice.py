@@ -7,6 +7,8 @@ usage:
   python3 pipeline/voice.py <short_dir> --splice-last-line
 
 <short_dir>/script.md holds the narration as lines starting with "> " and an "Emphasis words: ..." line.
+An optional "Voice notes: ..." line is added to the direction for this video only (how to say the fourth-wall
+aside, how the loop line ends). It is never read aloud.
 
 Voice (same as lab/pilots/voice.py): google/gemini-3.8-flash-tts, voice Puck, PCM 24 kHz mono 16-bit, MP3 160k
 with ffmpeg, the VOICE.md direction with the script's emphasis words named in it.
@@ -40,6 +42,7 @@ TTS_MODEL, VOICE, STT_MODEL = "google/gemini-3.8-flash-tts", "Puck", "openai/whi
 SR = 24000
 USD_PER_TTS_SECOND = 0.000227  # measured on the pilots: 0.006854 USD / 30.24 s and 0.008143 USD / 35.92 s
 MAX_TAKES = 3
+VOICE_NOTES = None  # set by read_script from an optional "Voice notes: ..." line in script.md
 
 
 # ---------- script and direction ----------
@@ -51,6 +54,9 @@ def read_script(d):
         sys.exit(f"{d / 'script.md'}: no narration lines (lines must start with '> ')")
     m = re.search(r"Emphasis words: (.+)", md)
     emph = m.group(1).strip().rstrip(".") if m else None
+    n = re.search(r"^Voice notes: (.+)$", md, re.M)
+    global VOICE_NOTES
+    VOICE_NOTES = n.group(1).strip() if n else None
     return text, emph
 
 
@@ -59,6 +65,8 @@ def direction_for(emph):
     direction = re.search(r"## Direction.*?\n(.+?)\n\n", v, re.S).group(1).strip()
     if emph:
         direction = direction.replace("punch the key words,", f"punch the key words ({emph}),")
+    if VOICE_NOTES:  # per-video delivery notes from script.md ("Voice notes: ..."): the aside, the loop line
+        direction += " " + VOICE_NOTES
     return direction
 
 

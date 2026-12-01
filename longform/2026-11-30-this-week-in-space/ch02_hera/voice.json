@@ -1,0 +1,187 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "stt_model": "openai/whisper-large-v3",
+ "created": "2026-11-30T17:41:30Z",
+ "seconds": 100.95,
+ "text": "In September 2022, NASA's DART spacecraft flew straight into a small asteroid called Dimorphos. On purpose. It was a test: can we push an asteroid off its path? It worked. Dimorphos circles a bigger asteroid, Didymos, and the hit shortened that orbit by 33 minutes. Much more than predicted. But telescopes on Earth could only measure the orbit. Nobody could see what the hit had done to the asteroid itself. Did it leave a crater? Did it change shape? Or did it stay the same? So the European Space Agency sent a second spacecraft to go and look. It is called Hera, it is about the size of a small car, and it has just arrived. The answer, says Hera's principal investigator, turns out to be all three at once. The face that DART struck has been flattened into an impact crater the size of a sports stadium. It extends across the asteroid's entire width. Dimorphos is only 151 meters across. The rest of it does not show major changes. Its boulder fields look just like they did in DART's 2022 images. There is more. The impact left Dimorphos tumbling wildly in its orbit. And Hera found hundreds of boulders, each just a few meters in size, orbiting the pair of asteroids. The team has to take those into account as it moves in closer. Right now Hera is flying about 25 to 30 kilometers away. In December it is scheduled to approach to around 13. And in January, it plans to release two shoebox-sized CubeSats to venture closer still. One of them carries radar, to probe an asteroid's interior for the first time. DART showed that we can change an asteroid's orbit. Hera is now showing what happened to the asteroid itself. And an asteroid is a pebble next to what Webb looked at this week: the wreck of an exploded star.",
+ "direction": "You are a young, nerdy science creator in your early twenties, a little scrawny, filming a vertical video for your followers. Talk like a popular creator on TikTok or YouTube Shorts, not a narrator: conversational, a grin in your voice, genuinely hyped. Hit the hook hard, take a tiny beat before each reveal, punch the key words (On purpose, 33, all three, stadium, 151, tumbling, hundreds, 13, radar), speed up through setup lines and slow down on the payoff. Energy: high. A little more cat: a playful purr on a few r sounds and a small 'mrr'-like rise on the question line. Still natural, never a meow. A story told to a friend. Speed through the setup, slow down and punch 'all three at once' and 'the size of a sports stadium'. The last line is a handover to the next story: lift it.",
+ "usd": 0.048897,
+ "cost": {
+  "tts_usd": 0.047333,
+  "stt_usd": 0.001564,
+  "total_usd": 0.048897,
+  "estimated": false,
+  "note": "tts cost from /generation (retried while 404); estimated at 0.000227 USD per audio second when it never answered"
+ },
+ "takes_tried": 2,
+ "chosen_take": 2,
+ "verified": true,
+ "diff": {
+  "ok": true,
+  "counts": {
+   "content": 0,
+   "spelling": 1,
+   "minor": 0,
+   "joined": 1
+  },
+  "script_tokens": 314,
+  "heard_tokens": 314,
+  "differences": [
+   {
+    "script": "Hera's",
+    "heard": "Harris'",
+    "script_index": [
+     119
+    ],
+    "heard_index": [
+     119
+    ],
+    "kind": "spelling"
+   }
+  ],
+  "joined": [
+   {
+    "script": "Didymos,",
+    "heard": "Didymus,",
+    "script_index": [
+     35
+    ],
+    "heard_index": [
+     35
+    ],
+    "kind": "joined"
+   }
+  ]
+ },
+ "gaps": [],
+ "takes": [
+  {
+   "take": 1,
+   "file": "work/voice/take1.mp3",
+   "seconds": 106.08,
+   "generation_id": "gen-tts-1796060426-meLeSyUWBh6fshp32ju8",
+   "stt_usd": 0.000796,
+   "gaps": [],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 2,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 0
+    },
+    "script_tokens": 314,
+    "heard_tokens": 314,
+    "differences": [
+     {
+      "script": "boulder",
+      "heard": "bolder",
+      "script_index": [
+       171
+      ],
+      "heard_index": [
+       171
+      ],
+      "kind": "content"
+     },
+     {
+      "script": "they did in",
+      "heard": "the date and",
+      "script_index": [
+       176
+      ],
+      "heard_index": [
+       176
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": []
+   },
+   "tts_usd": 0.0240715,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 2,
+   "file": "work/voice/take2.mp3",
+   "seconds": 102.46,
+   "generation_id": "gen-tts-1796060457-HpwnUztkWPipWRGjdSpa",
+   "stt_usd": 0.000768,
+   "gaps": [],
+   "diff": {
+    "ok": true,
+    "counts": {
+     "content": 0,
+     "spelling": 1,
+     "minor": 0,
+     "joined": 1
+    },
+    "script_tokens": 314,
+    "heard_tokens": 314,
+    "differences": [
+     {
+      "script": "Hera's",
+      "heard": "Harris'",
+      "script_index": [
+       119
+      ],
+      "heard_index": [
+       119
+      ],
+      "kind": "spelling"
+     }
+    ],
+    "joined": [
+     {
+      "script": "Didymos,",
+      "heard": "Didymus,",
+      "script_index": [
+       35
+      ],
+      "heard_index": [
+       35
+      ],
+      "kind": "joined"
+     }
+    ]
+   },
+   "tts_usd": 0.0232615,
+   "tts_usd_estimated": false
+  }
+ ],
+ "elapsed_s": 64.4,
+ "tightened": {
+  "seconds_before": 102.46,
+  "seconds_after": 100.95,
+  "removed_s": 1.46,
+  "max_pause": 0.5,
+  "keep": 0.35,
+  "cuts": [
+   [
+    29.361,
+    29.789
+   ],
+   [
+    54.418,
+    54.603
+   ],
+   [
+    60.347,
+    60.683
+   ],
+   [
+    73.3,
+    73.454
+   ],
+   [
+    86.139,
+    86.314
+   ],
+   [
+    102.272,
+    102.46
+   ]
+  ]
+ }
+}

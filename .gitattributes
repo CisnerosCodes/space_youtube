@@ -1,0 +1,2 @@
+# Append-only logs: keep the lines of both sides when two branches each add some (main and daily-runs).
+pipeline/log/*.jsonl merge=union

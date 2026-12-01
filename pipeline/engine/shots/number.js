@@ -19,9 +19,9 @@ const NumberBlock = (spec, b, opt = {}) => {
   const st = { top: opt.top ?? L.giantTop, px: 300, w: 0, h: 0, bottom: 0, x: opt.x ?? L.giantX + (box ? 16 : 0) };
   function layout(top = st.top) {
     st.top = top;
-    const maxW = (L.textX1 - st.x) - (box ? 16 : 0);
+    const maxW = Math.min(L.numMaxW ?? 1e9, (L.textX1 - st.x) - (box ? 16 : 0));    // long format: a number keeps to the left column
     const w100 = giantWidth(finalText, 100);
-    st.px = Math.floor(Math.min(spec.size ?? opt.maxSize ?? 340, (100 * maxW) / w100));
+    st.px = Math.floor(Math.min(spec.size ?? Math.min(opt.maxSize ?? 340, L.numMax), (100 * maxW) / w100));
     st.w = giantWidth(finalText, st.px); st.h = CAP.giant * st.px;
     st.dataY = st.top + st.h + (box ? 34 : 26);
     st.bottom = data.length ? st.dataY + 40 : st.top + st.h + (box ? 16 : 0);

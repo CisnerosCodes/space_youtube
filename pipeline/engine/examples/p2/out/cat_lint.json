@@ -6,6 +6,10 @@
   ],
   [
    353,
+   353
+  ],
+  [
+   355,
    498
   ],
   [
@@ -17,8 +21,8 @@
    950
   ]
  ],
- "framesOn": 566,
- "share": 0.595,
+ "framesOn": 565,
+ "share": 0.594,
  "hits": [
   {
    "frame": 7,
@@ -1034,5 +1038,10 @@
   "nod",
   "thumbs",
   "wave"
- ]
+ ],
+ "opening": null,
+ "loopFrom": null,
+ "firstOn": null,
+ "problems": [],
+ "aside": null
 }

@@ -15,7 +15,7 @@ E.SHOTS.bars = (spec, b) => {
   const EA = 0.15, ease = (x) => (x < EA ? (x * x) / (2 * EA * (1 - EA)) : x > 1 - EA ? 1 - ((1 - x) * (1 - x)) / (2 * EA * (1 - EA)) : (x - EA / 2) / (1 - EA));
   rows.forEach((r) => { r.dur = r.value / speed; r.f1 = r.f0 + r.dur; });
   const valAt = (r, f) => r.value * ease(clamp01((f - r.f0) / r.dur));
-  const st = { top: L.contentTop, bottom: L.contentBottom, rowH: 0, iconH: 80, x0: 80, scale: 1, px: 200 };
+  const st = { top: L.contentTop, bottom: L.contentBottom, rowH: 0, iconH: 80, x0: L.textX0, scale: 1, px: 200 };
   const icon = (r) => (r.icon ? IMG[r.icon] : null);
   const iconW = (r) => { const P = icon(r); if (!P) return 0; const cr = P.crop ?? [0, 0, P.w, P.h]; return (cr[2] / cr[3]) * st.iconH; };
   const fmt = (r, v) => { const d = r.decimals ?? (String(r.value).includes('.') ? String(r.value).split('.')[1].length : 0), step = Math.pow(10, -d); return Math.max(step, Math.floor(v / step + 1e-6) * step).toFixed(d); };
@@ -29,7 +29,7 @@ E.SHOTS.bars = (spec, b) => {
       st.iconH = Math.min(150, st.rowH * 0.34);
     }
     const wMax = Math.max(...rows.map(iconW));
-    st.scale = (1040 - st.x0 - wMax) / max;
+    st.scale = (E.WID - 40 - st.x0 - wMax) / max;
   }
   // y of row i's bar line
   const barY = (i) => (race ? st.top + st.rowH * (i + 0.78) : st.top + st.rowH * i + CAP.giant * st.px + 128);
@@ -37,6 +37,7 @@ E.SHOTS.bars = (spec, b) => {
   function drawSprite(g, P, x, yBottom, h, alpha = 1) {
     const cr = P.crop ?? [0, 0, P.w, P.h], w = (cr[2] / cr[3]) * h;
     if (E.track(g, x, yBottom - h / 2)) return [w, h];
+    E.regPhoto(g, P);
     g.save(); g.globalAlpha *= alpha; g.drawImage(P.img, cr[0], cr[1], cr[2], cr[3], x, yBottom - h, w, h); g.restore();
     return [w, h];
   }
@@ -83,7 +84,7 @@ E.SHOTS.bars = (spec, b) => {
       return [race ? st.x0 : 40, top, Math.max(front(r, f) + iconW(r), race ? 0 : 40 + giantWidth(fmt(r, r.value), st.px) + 32) - (race ? st.x0 : 40), barY(r.i) + (r.label ? 64 : 24) - top];
     }),
     anchors: (f) => {
-      const a = { bars: [40, st.top, 1000, st.bottom - st.top] };
+      const a = { bars: [40, st.top, E.WID - 80, st.bottom - st.top] };
       rows.forEach((r) => { const [x, y] = iconCenter(r, f); a['row' + r.i] = [x - iconW(r) / 2, y - st.iconH / 2, iconW(r), st.iconH]; });
       return a;
     },

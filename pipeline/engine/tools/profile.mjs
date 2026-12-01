@@ -2,12 +2,12 @@
 // sample count per frame and the slowest beats (render time per Short comes mostly from these).
 import { pathToFileURL } from 'node:url';
 import path from 'node:path';
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../..');
-const { chromium } = await import(pathToFileURL(path.join(ROOT, 'lab/motion-ab-test/node_modules/playwright/index.mjs')).href);
+import { launch, fitViewport } from '../lib/browser.mjs';
 const [dir, step = '10'] = process.argv.slice(2);
-const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+const b = await launch();
 const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
-await p.goto(pathToFileURL(path.resolve(dir, 'anim.html')).href + '?t=0', { waitUntil: 'networkidle' });
+await p.goto(pathToFileURL(path.resolve(dir, 'anim.html')).href + '?t=0', { waitUntil: 'load' });
+await p.evaluate(async () => { await window.__ready; }); await fitViewport(p);
 const rows = await p.evaluate(async (step) => {
   await window.__ready;
   const out = [];

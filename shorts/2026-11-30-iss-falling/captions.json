@@ -1,0 +1,864 @@
+{
+ "generated": "2026-11-30",
+ "aligner": "pipeline/engine/align_captions.mjs",
+ "script": "script.md",
+ "timing": "voice.words.json",
+ "audio": "voice.mp3",
+ "audioPath": "voice.mp3",
+ "duration": 39.936,
+ "transcriptDuration": 39.89,
+ "words": [
+  {
+   "i": 0,
+   "text": "The",
+   "start": 0,
+   "end": 0,
+   "matched": true,
+   "src": 0
+  },
+  {
+   "i": 1,
+   "text": "space",
+   "start": 0,
+   "end": 0.24,
+   "matched": true,
+   "src": 1
+  },
+  {
+   "i": 2,
+   "text": "station",
+   "start": 0.24,
+   "end": 0.8,
+   "matched": true,
+   "src": 2
+  },
+  {
+   "i": 3,
+   "text": "is",
+   "start": 1.08,
+   "end": 1.24,
+   "matched": true,
+   "src": 3
+  },
+  {
+   "i": 4,
+   "text": "falling.",
+   "start": 1.24,
+   "end": 2.02,
+   "matched": true,
+   "src": 4
+  },
+  {
+   "i": 5,
+   "text": "Right",
+   "start": 2.156,
+   "end": 2.376,
+   "matched": true,
+   "src": 5
+  },
+  {
+   "i": 6,
+   "text": "now.",
+   "start": 2.376,
+   "end": 2.656,
+   "matched": true,
+   "src": 6
+  },
+  {
+   "i": 7,
+   "text": "Up",
+   "start": 2.91,
+   "end": 3.11,
+   "matched": true,
+   "src": 7
+  },
+  {
+   "i": 8,
+   "text": "there,",
+   "start": 3.11,
+   "end": 3.39,
+   "matched": true,
+   "src": 8
+  },
+  {
+   "i": 9,
+   "text": "gravity",
+   "start": 3.39,
+   "end": 3.81,
+   "matched": true,
+   "src": 9
+  },
+  {
+   "i": 10,
+   "text": "is",
+   "start": 3.81,
+   "end": 3.93,
+   "matched": true,
+   "src": 10
+  },
+  {
+   "i": 11,
+   "text": "still",
+   "start": 3.93,
+   "end": 4.15,
+   "matched": true,
+   "src": 11
+  },
+  {
+   "i": 12,
+   "text": "about",
+   "start": 4.15,
+   "end": 4.43,
+   "matched": true,
+   "src": 12
+  },
+  {
+   "i": 13,
+   "text": "90",
+   "start": 4.43,
+   "end": 4.95,
+   "matched": true,
+   "src": 13
+  },
+  {
+   "i": 14,
+   "text": "percent",
+   "start": 4.95,
+   "end": 5.31,
+   "matched": true,
+   "src": 14
+  },
+  {
+   "i": 15,
+   "text": "as",
+   "start": 5.31,
+   "end": 5.47,
+   "matched": true,
+   "src": 15
+  },
+  {
+   "i": 16,
+   "text": "strong.",
+   "start": 5.47,
+   "end": 5.91,
+   "matched": true,
+   "src": 16
+  },
+  {
+   "i": 17,
+   "text": "So",
+   "start": 5.91,
+   "end": 6.23,
+   "matched": true,
+   "src": 17
+  },
+  {
+   "i": 18,
+   "text": "why",
+   "start": 6.23,
+   "end": 6.69,
+   "matched": true,
+   "src": 18
+  },
+  {
+   "i": 19,
+   "text": "do",
+   "start": 6.69,
+   "end": 7.03,
+   "matched": true,
+   "src": 19
+  },
+  {
+   "i": 20,
+   "text": "astronauts",
+   "start": 7.03,
+   "end": 7.63,
+   "matched": true,
+   "src": 20
+  },
+  {
+   "i": 21,
+   "text": "float?",
+   "start": 7.63,
+   "end": 8.39,
+   "matched": true,
+   "src": 21
+  },
+  {
+   "i": 22,
+   "text": "Do",
+   "start": 8.839,
+   "end": 8.979,
+   "matched": true,
+   "src": 22
+  },
+  {
+   "i": 23,
+   "text": "not",
+   "start": 8.979,
+   "end": 9.199,
+   "matched": true,
+   "src": 23
+  },
+  {
+   "i": 24,
+   "text": "say",
+   "start": 9.199,
+   "end": 9.419,
+   "matched": true,
+   "src": 24
+  },
+  {
+   "i": 25,
+   "text": "zero",
+   "start": 9.419,
+   "end": 9.719,
+   "matched": true,
+   "src": 25
+  },
+  {
+   "i": 26,
+   "text": "gravity.",
+   "start": 9.719,
+   "end": 10.139,
+   "matched": true,
+   "src": 26
+  },
+  {
+   "i": 27,
+   "text": "I",
+   "start": 10.139,
+   "end": 10.419,
+   "matched": true,
+   "src": 27
+  },
+  {
+   "i": 28,
+   "text": "can",
+   "start": 10.419,
+   "end": 10.579,
+   "matched": true,
+   "src": 28
+  },
+  {
+   "i": 29,
+   "text": "hear",
+   "start": 10.579,
+   "end": 10.879,
+   "matched": true,
+   "src": 29
+  },
+  {
+   "i": 30,
+   "text": "you",
+   "start": 10.879,
+   "end": 11.119,
+   "matched": true,
+   "src": 30
+  },
+  {
+   "i": 31,
+   "text": "thinking",
+   "start": 11.119,
+   "end": 11.359,
+   "matched": true,
+   "src": 31
+  },
+  {
+   "i": 32,
+   "text": "it.",
+   "start": 11.359,
+   "end": 11.659,
+   "matched": true,
+   "src": 32
+  },
+  {
+   "i": 33,
+   "text": "Newton's",
+   "start": 11.734,
+   "end": 12.191,
+   "matched": true,
+   "src": 33
+  },
+  {
+   "i": 34,
+   "text": "answer:",
+   "start": 12.191,
+   "end": 12.471,
+   "matched": true,
+   "src": 34
+  },
+  {
+   "i": 35,
+   "text": "a",
+   "start": 12.841,
+   "end": 13.001,
+   "matched": true,
+   "src": 35
+  },
+  {
+   "i": 36,
+   "text": "cannon",
+   "start": 13.001,
+   "end": 13.341,
+   "matched": true,
+   "src": 36
+  },
+  {
+   "i": 37,
+   "text": "on",
+   "start": 13.341,
+   "end": 13.661,
+   "matched": true,
+   "src": 37
+  },
+  {
+   "i": 38,
+   "text": "a",
+   "start": 13.661,
+   "end": 13.781,
+   "matched": true,
+   "src": 38
+  },
+  {
+   "i": 39,
+   "text": "very",
+   "start": 13.781,
+   "end": 14.081,
+   "matched": true,
+   "src": 39
+  },
+  {
+   "i": 40,
+   "text": "tall",
+   "start": 14.081,
+   "end": 14.381,
+   "matched": true,
+   "src": 40
+  },
+  {
+   "i": 41,
+   "text": "mountain.",
+   "start": 14.381,
+   "end": 14.861,
+   "matched": true,
+   "src": 41
+  },
+  {
+   "i": 42,
+   "text": "Fire",
+   "start": 14.861,
+   "end": 15.461,
+   "matched": true,
+   "src": 42
+  },
+  {
+   "i": 43,
+   "text": "it,",
+   "start": 15.461,
+   "end": 15.701,
+   "matched": true,
+   "src": 43
+  },
+  {
+   "i": 44,
+   "text": "and",
+   "start": 15.701,
+   "end": 15.921,
+   "matched": true,
+   "src": 44
+  },
+  {
+   "i": 45,
+   "text": "the",
+   "start": 15.921,
+   "end": 16.041,
+   "matched": true,
+   "src": 45
+  },
+  {
+   "i": 46,
+   "text": "ball",
+   "start": 16.041,
+   "end": 16.241,
+   "matched": true,
+   "src": 46
+  },
+  {
+   "i": 47,
+   "text": "falls",
+   "start": 16.241,
+   "end": 16.581,
+   "matched": true,
+   "src": 47
+  },
+  {
+   "i": 48,
+   "text": "to",
+   "start": 16.581,
+   "end": 16.741,
+   "matched": true,
+   "src": 48
+  },
+  {
+   "i": 49,
+   "text": "Earth.",
+   "start": 16.741,
+   "end": 17.061,
+   "matched": true,
+   "src": 49
+  },
+  {
+   "i": 50,
+   "text": "Fire",
+   "start": 17.061,
+   "end": 17.581,
+   "matched": true,
+   "src": 50
+  },
+  {
+   "i": 51,
+   "text": "it",
+   "start": 17.581,
+   "end": 17.741,
+   "matched": true,
+   "src": 51
+  },
+  {
+   "i": 52,
+   "text": "faster,",
+   "start": 17.741,
+   "end": 18.461,
+   "matched": true,
+   "src": 52
+  },
+  {
+   "i": 53,
+   "text": "and",
+   "start": 18.461,
+   "end": 18.901,
+   "matched": true,
+   "src": 53
+  },
+  {
+   "i": 54,
+   "text": "it",
+   "start": 18.901,
+   "end": 19.021,
+   "matched": true,
+   "src": 54
+  },
+  {
+   "i": 55,
+   "text": "lands",
+   "start": 19.021,
+   "end": 19.281,
+   "matched": true,
+   "src": 55
+  },
+  {
+   "i": 56,
+   "text": "farther",
+   "start": 19.281,
+   "end": 19.521,
+   "matched": true,
+   "src": 56
+  },
+  {
+   "i": 57,
+   "text": "away.",
+   "start": 19.521,
+   "end": 20.061,
+   "matched": true,
+   "src": 57
+  },
+  {
+   "i": 58,
+   "text": "At",
+   "start": 20.061,
+   "end": 20.501,
+   "matched": true,
+   "src": 58
+  },
+  {
+   "i": 59,
+   "text": "the",
+   "start": 20.501,
+   "end": 20.641,
+   "matched": true,
+   "src": 59
+  },
+  {
+   "i": 60,
+   "text": "proper",
+   "start": 20.641,
+   "end": 21.141,
+   "matched": true,
+   "src": 60
+  },
+  {
+   "i": 61,
+   "text": "speed,",
+   "start": 21.141,
+   "end": 21.861,
+   "matched": true,
+   "src": 61
+  },
+  {
+   "i": 62,
+   "text": "the",
+   "start": 21.861,
+   "end": 22.061,
+   "matched": true,
+   "src": 62
+  },
+  {
+   "i": 63,
+   "text": "curve",
+   "start": 22.061,
+   "end": 22.501,
+   "matched": true,
+   "src": 63
+  },
+  {
+   "i": 64,
+   "text": "of",
+   "start": 22.501,
+   "end": 22.761,
+   "matched": true,
+   "src": 64
+  },
+  {
+   "i": 65,
+   "text": "its",
+   "start": 22.761,
+   "end": 22.881,
+   "matched": true,
+   "src": 65
+  },
+  {
+   "i": 66,
+   "text": "fall",
+   "start": 22.881,
+   "end": 23.121,
+   "matched": true,
+   "src": 66
+  },
+  {
+   "i": 67,
+   "text": "matches",
+   "start": 23.121,
+   "end": 23.741,
+   "matched": true,
+   "src": 67
+  },
+  {
+   "i": 68,
+   "text": "the",
+   "start": 23.741,
+   "end": 24.181,
+   "matched": true,
+   "src": 68
+  },
+  {
+   "i": 69,
+   "text": "curve",
+   "start": 24.181,
+   "end": 24.461,
+   "matched": true,
+   "src": 69
+  },
+  {
+   "i": 70,
+   "text": "of",
+   "start": 24.461,
+   "end": 24.721,
+   "matched": true,
+   "src": 70
+  },
+  {
+   "i": 71,
+   "text": "Earth.",
+   "start": 24.721,
+   "end": 25.301,
+   "matched": true,
+   "src": 71
+  },
+  {
+   "i": 72,
+   "text": "It",
+   "start": 25.301,
+   "end": 25.861,
+   "matched": true,
+   "src": 72
+  },
+  {
+   "i": 73,
+   "text": "keeps",
+   "start": 25.861,
+   "end": 26.101,
+   "matched": true,
+   "src": 73
+  },
+  {
+   "i": 74,
+   "text": "falling.",
+   "start": 26.101,
+   "end": 26.581,
+   "matched": true,
+   "src": 74
+  },
+  {
+   "i": 75,
+   "text": "It",
+   "start": 26.581,
+   "end": 26.841,
+   "matched": true,
+   "src": 75
+  },
+  {
+   "i": 76,
+   "text": "never",
+   "start": 26.841,
+   "end": 27.201,
+   "matched": true,
+   "src": 76
+  },
+  {
+   "i": 77,
+   "text": "lands.",
+   "start": 27.201,
+   "end": 27.801,
+   "matched": true,
+   "src": 77
+  },
+  {
+   "i": 78,
+   "text": "For",
+   "start": 27.801,
+   "end": 28.181,
+   "matched": true,
+   "src": 78
+  },
+  {
+   "i": 79,
+   "text": "the",
+   "start": 28.181,
+   "end": 28.241,
+   "matched": true,
+   "src": 79
+  },
+  {
+   "i": 80,
+   "text": "station,",
+   "start": 28.241,
+   "end": 28.661,
+   "matched": true,
+   "src": 80
+  },
+  {
+   "i": 81,
+   "text": "that",
+   "start": 28.661,
+   "end": 29.001,
+   "matched": true,
+   "src": 81
+  },
+  {
+   "i": 82,
+   "text": "speed",
+   "start": 29.001,
+   "end": 29.221,
+   "matched": true,
+   "src": 82
+  },
+  {
+   "i": 83,
+   "text": "is",
+   "start": 29.221,
+   "end": 29.561,
+   "matched": true,
+   "src": 83
+  },
+  {
+   "i": 84,
+   "text": "17,500",
+   "start": 29.561,
+   "end": 30.961,
+   "matched": true,
+   "src": 84
+  },
+  {
+   "i": 85,
+   "text": "miles",
+   "start": 30.961,
+   "end": 31.521,
+   "matched": true,
+   "src": 85
+  },
+  {
+   "i": 86,
+   "text": "per",
+   "start": 31.521,
+   "end": 31.821,
+   "matched": true,
+   "src": 86
+  },
+  {
+   "i": 87,
+   "text": "hour.",
+   "start": 31.821,
+   "end": 32.321,
+   "matched": true,
+   "src": 87
+  },
+  {
+   "i": 88,
+   "text": "The",
+   "start": 32.321,
+   "end": 32.761,
+   "matched": true,
+   "src": 88
+  },
+  {
+   "i": 89,
+   "text": "crew",
+   "start": 32.761,
+   "end": 32.941,
+   "matched": true,
+   "src": 89
+  },
+  {
+   "i": 90,
+   "text": "floats",
+   "start": 32.941,
+   "end": 33.281,
+   "matched": true,
+   "src": 90
+  },
+  {
+   "i": 91,
+   "text": "because",
+   "start": 33.281,
+   "end": 33.581,
+   "matched": true,
+   "src": 91
+  },
+  {
+   "i": 92,
+   "text": "everything",
+   "start": 33.581,
+   "end": 34.121,
+   "matched": true,
+   "src": 92
+  },
+  {
+   "i": 93,
+   "text": "is",
+   "start": 34.121,
+   "end": 34.541,
+   "matched": true,
+   "src": 93
+  },
+  {
+   "i": 94,
+   "text": "falling",
+   "start": 34.541,
+   "end": 34.821,
+   "matched": true,
+   "src": 94
+  },
+  {
+   "i": 95,
+   "text": "together,",
+   "start": 34.821,
+   "end": 35.361,
+   "matched": true,
+   "src": 95
+  },
+  {
+   "i": 96,
+   "text": "around",
+   "start": 35.361,
+   "end": 36.061,
+   "matched": true,
+   "src": 96
+  },
+  {
+   "i": 97,
+   "text": "the",
+   "start": 36.061,
+   "end": 36.541,
+   "matched": true,
+   "src": 97
+  },
+  {
+   "i": 98,
+   "text": "Earth,",
+   "start": 36.541,
+   "end": 36.901,
+   "matched": true,
+   "src": 98
+  },
+  {
+   "i": 99,
+   "text": "which",
+   "start": 37.146,
+   "end": 37.366,
+   "matched": true,
+   "src": 99
+  },
+  {
+   "i": 100,
+   "text": "is",
+   "start": 37.366,
+   "end": 37.446,
+   "matched": true,
+   "src": 100
+  },
+  {
+   "i": 101,
+   "text": "why,",
+   "start": 37.446,
+   "end": 37.846,
+   "matched": true,
+   "src": 101
+  },
+  {
+   "i": 102,
+   "text": "at",
+   "start": 37.846,
+   "end": 38.426,
+   "matched": true,
+   "src": 102
+  },
+  {
+   "i": 103,
+   "text": "this",
+   "start": 38.426,
+   "end": 38.626,
+   "matched": true,
+   "src": 103
+  },
+  {
+   "i": 104,
+   "text": "exact",
+   "start": 38.626,
+   "end": 39.086,
+   "matched": true,
+   "src": 104
+  },
+  {
+   "i": 105,
+   "text": "moment,",
+   "start": 39.086,
+   "end": 39.686,
+   "matched": true,
+   "src": 105
+  }
+ ],
+ "names": [],
+ "interpolated": [],
+ "substituted": [],
+ "warnings": []
+}

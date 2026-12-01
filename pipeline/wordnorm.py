@@ -196,6 +196,18 @@ def _proper(raw_words):
     return any(re.search(r"[A-Z]", w[1:]) or (w[:1].isupper() and w.strip(".,!?").lower() not in STOPWORDS) for w in raw_words)
 
 
+# The script never uses contractions (house style), but a voice may speak one and Whisper may write one:
+# "you are" heard as "you're" is the same words, said the way people say them. Heard form -> script form,
+# both without spaces or apostrophes. Only this direction: a script contraction is a script error.
+CONTRACTIONS = {"youre": "youare", "were": "weare", "theyre": "theyare", "im": "iam", "heres": "hereis", "theres": "thereis",
+                "its": "itis", "thats": "thatis", "whats": "whatis", "whos": "whois", "hes": "heis", "shes": "sheis",
+                "lets": "letus", "dont": "donot", "doesnt": "doesnot", "didnt": "didnot", "isnt": "isnot", "arent": "arenot",
+                "wasnt": "wasnot", "werent": "werenot", "cant": "cannot", "wont": "willnot", "hasnt": "hasnot",
+                "havent": "havenot", "couldnt": "couldnot", "wouldnt": "wouldnot", "shouldnt": "shouldnot",
+                "youll": "youwill", "itll": "itwill", "well": "wewill", "theyll": "theywill", "ive": "ihave",
+                "weve": "wehave", "youve": "youhave", "theyve": "theyhave"}
+
+
 def diff(script_text, heard_words, aliases=None):
     """script_text: the narration text. heard_words: list of strings (the transcript words, in order).
     Returns a dict with ok, counts and a list of differences."""
@@ -218,6 +230,8 @@ def diff(script_text, heard_words, aliases=None):
                "heard_index": [i for t in h_chunk for i in t.src][:1] or None}
         if sj == hj or aliases.get(sj) == hj:
             kind = "joined"
+        elif CONTRACTIONS.get(hj) == sj:
+            kind = "contraction"   # the same words, spoken contracted; captions keep the script's full words
         elif sj and hj and phonetic(sj) == phonetic(hj) and len(phonetic(sj)) >= 2 and _proper(s_raw):
             kind = "spelling"
         elif all(t.n in STOPWORDS for t in s_chunk + h_chunk):
@@ -230,7 +244,7 @@ def diff(script_text, heard_words, aliases=None):
                 mapping[a1 + k] = b1 + k
             mapping[a2 - 1] = b2 - 1
         diffs.append(rec)
-    counts = {k: sum(1 for d in diffs if d["kind"] == k) for k in ("content", "spelling", "minor", "joined")}
+    counts = {k: sum(1 for d in diffs if d["kind"] == k) for k in ("content", "spelling", "minor", "joined", "contraction")}
     return {"ok": counts["content"] == 0, "counts": counts, "script_tokens": len(S), "heard_tokens": len(H),
             "differences": [d for d in diffs if d["kind"] != "joined"], "joined": [d for d in diffs if d["kind"] == "joined"],
             "_map": mapping, "_S": S, "_H": H}

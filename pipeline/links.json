@@ -1,0 +1,15 @@
+{
+ "_note": "Links the long-form description may carry (pipeline/longform.py). Everything is empty until the owner sets it up; an empty value adds nothing to a description. Shorts descriptions are not clickable, so Shorts never carry these. See research/monetization.md and PLAYBOOK.md, Monetization.",
+ "newsletter_url": null,
+ "newsletter_line": "The monthly sky sheet, free:",
+ "affiliate_disclosure": "Paid link: Downlink Cat earns a commission if you buy through it, at no cost to you.",
+ "profile_links": [],
+ "topic_products": {
+  "_note": "Topic keyword -> the kind of product that fits, for choosing one specific pick per episode (episode.json: links.affiliate = {label, url}). One pick per video, named in the video only if it is truly useful there. Never: meteorite sellers, eclipse glasses outside the AAS supplier list, anything with a NASA insignia.",
+  "telescope|observing|night sky|planet tonight": "one beginner telescope or binoculars, named exactly",
+  "voyager|apollo|hubble|history": "one book on that mission",
+  "gravity assist|orbit|rocket|how does that work": "one accessible orbital mechanics or spaceflight book",
+  "black hole|neutron star|universe": "one popular astrophysics book",
+  "mars|rover|perseverance": "one book or one model kit of that mission"
+ }
+}

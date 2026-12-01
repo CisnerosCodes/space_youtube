@@ -1,0 +1,44 @@
+[
+ {
+  "start": 0.0,
+  "seconds": 31.47,
+  "title": "This week in space",
+  "dir": "ch01_open"
+ },
+ {
+  "start": 31.47,
+  "seconds": 101.17,
+  "title": "The crater DART left on an asteroid",
+  "dir": "ch02_hera"
+ },
+ {
+  "start": 132.63,
+  "seconds": 78.4,
+  "title": "Webb reads the dust of a dead star",
+  "dir": "ch03_webb"
+ },
+ {
+  "start": 211.03,
+  "seconds": 89.9,
+  "title": "Europa Clipper flies past Earth on Thursday",
+  "dir": "ch04_clipper"
+ },
+ {
+  "start": 300.93,
+  "seconds": 67.97,
+  "title": "Two cargo ships for the space station",
+  "dir": "ch05_cargo"
+ },
+ {
+  "start": 368.9,
+  "seconds": 127.63,
+  "title": "Why the space station never lands",
+  "dir": "ch06_falling"
+ },
+ {
+  "start": 496.53,
+  "seconds": 26.9,
+  "title": "What is next",
+  "dir": "ch07_close"
+ }
+]
