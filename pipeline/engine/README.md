@@ -145,7 +145,7 @@ One worked snippet per shot is in `DIRECTOR.md` (A4); `examples/hero_shots/shotl
 | Type | What it does | From |
 |---|---|---|
 | `hook` | Beat 0. A photo (or line art) with the series kicker and a giant headline or number; anything anchored in the first 6 frames is drawn finished on frame 0. | all pilots |
-| `photo` | Full-bleed photo cut into 3 parallax layers (soft masks around the subject), pushing 3 to 7%, optional drift, punch-ins on hit words, camera keys to a new framing, ring marks with labels, an optional number on an ink box. | p1, p2, p3 |
+| `photo` | Full-bleed photo pushing 3 to 7% as one plane (parallax layers only with `"layers"`, off by default since Dec 1, 2026: the owner found the swelling middle hard on the eyes), optional drift, punch-ins on hit words, camera keys to a new framing, ring marks with labels, an optional number on an ink box. | p1, p2, p3 |
 | `lens` | A photo inside an amber-ringed circle on ink; it grows out of the dot and shrinks back into it. | p1, p2, p3 |
 | `count` | A giant number (spring count-up that never shows zero, slam, or odometer roll) with a lens photo or line art under it, so the frame stays full. | all pilots |
 | `bars` | Comparison bars on one scale growing at one speed (the shorter stops first), icons riding the fronts, giant count-ups per row; or a `race` of many rows. | p3 |

@@ -1,4 +1,5 @@
-// photo.js: a full-bleed photo in 2 to 3 parallax layers that pushes 3 to 7% over the beat.
+// photo.js: a full-bleed photo that pushes 3 to 7% over the beat as one plane (parallax layers only when the
+// shot list asks for them with "layers"; off by default since Dec 1, 2026, see buildLayers in runtime/core.js).
 // Types 'photo' and 'hook' (the hook is beat 0: kicker plus a giant number or headline on the photo,
 // and frame 0 is a finished composition: nothing on it is still arriving).
 // spec: { image, frame: 'left'|'center'|'right', y: 'top'|'center'|'bottom', fill (subject width / frame

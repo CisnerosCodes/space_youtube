@@ -136,9 +136,25 @@ def test_record_tags():
     assert all(len(t) <= 60 and " " not in t for t in tags if t.startswith("dc-"))
 
 
+
+def test_long_form_takes_no_short_slot():
+    """The weekly long-form video must not block the daily Short's slot, series, hook or bed."""
+    when = rules.parse_utc("2026-12-01T17:00:00Z")
+    longf = {"publish_at": "2026-12-01T22:00:00Z", "date": "2026-12-01", "series": "This Week in Space", "format": "long",
+             "title": "The crater humans left on an asteroid", "video_id": "L1", "hook_type": "reveal", "bed": "bedA_pluck"}
+    synced = {"publish_at": "2026-11-30T17:00:00Z", "date": "2026-11-30", "series": None, "seconds": 523,
+              "title": "Some long video", "video_id": "L2"}
+    prev = {"publish_at": "2026-11-28T17:00:00Z", "date": "2026-11-28", "series": "How Does That Work", "title": "t", "video_id": "S1"}
+    p, n = rules.neighbours([prev, longf, synced], when)
+    assert p is prev and n is None, (p, n)
+    meta = {"title": "n", "series": "What If", "hook_type": "reveal"}
+    assert rules.rotation_rules(meta, {"bed": "bedA_pluck"}, [prev, longf, synced], when) == []
+    assert sum(rules.show_mix([prev, longf, synced], when, days=7).values()) == 1   # only the Short counts
+    assert not rules.is_short(longf) and not rules.is_short(synced) and rules.is_short(prev)
+
 if __name__ == "__main__":
     accepted, blocked = test_replay()
-    test_titles(); test_follow_up(); test_rotation_and_fourth_wall(); test_record_tags()
+    test_titles(); test_follow_up(); test_rotation_and_fourth_wall(); test_record_tags(); test_long_form_takes_no_short_slot()
     print(f"replay: {len(accepted)} of {len(HISTORY)} Shorts would have gone out; {len(blocked)} blocked:")
     for i, fails in blocked.items():
         print(f"  {HISTORY[i][0][:10]}  {HISTORY[i][2]}\n      {fails[0][:170]}")

@@ -1,6 +1,6 @@
 {
-  "checked": "2026-11-30T10:30:30Z",
-  "publish_at": "2026-11-30T17:00:00Z",
+  "checked": "2026-12-01T07:31:22Z",
+  "publish_at": "2026-12-02T17:00:00Z",
   "passed": false,
   "fails": [
     "rotation: the Short just before this slot is also How Does That Work (\"Why Europa Clipper Is Coming Back to Earth (Dec. 3, 2026)\", 2026-11-28); never two of the same series in a row"
@@ -8,16 +8,16 @@
   "info": {
     "channel_videos": 18,
     "log_lines_repaired": 0,
-    "channel_read": "2026-11-30T10:30:31Z",
+    "channel_read": "2026-12-01T07:31:23Z",
     "style": "classic",
     "ending": "loop",
     "show_mix_7d": {
-      "Space Explained": 3,
+      "Space Explained": 2,
       "Space News": 0
     },
     "loop": {
-      "first_last_similarity": 0.9978,
-      "first_last_histogram": 0.995,
+      "first_last_similarity": 0.9981,
+      "first_last_histogram": 0.9945,
       "head_silence_s": 0.0,
       "tail_silence_s": 0.0
     },

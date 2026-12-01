@@ -44,6 +44,17 @@ def parse_utc(s):
     return datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(timezone.utc)
 
 
+LONG_FORM_SECONDS = 180   # YouTube Shorts run up to 3 minutes; anything longer on the channel is long-form
+
+
+def is_short(r):
+    """True for a Short. The weekly long-form video takes no Short slot: it does not block a series, a hook type,
+    a pose, a bed or the one-Short-a-day rule, and it does not count in the show mix."""
+    if r.get("format") == "long":
+        return False
+    return (r.get("seconds") or 0) <= LONG_FORM_SECONDS
+
+
 def row_time(r):
     at = r.get("publish_at") or r.get("date")
     if not at:
@@ -222,7 +233,7 @@ def story_rules(meta, history, when, fact_claims=None):
 # ---------------------------------------------------------------- rotation
 
 def neighbours(history, when):
-    rows = sorted([r for r in history if row_time(r) is not None], key=row_time)
+    rows = sorted([r for r in history if row_time(r) is not None and is_short(r)], key=row_time)
     before = [r for r in rows if row_time(r) < when]
     after = [r for r in rows if row_time(r) > when]
     return (before[-1] if before else None), (after[0] if after else None)
@@ -276,7 +287,7 @@ def show_mix(history, when, days=7):
     counts = {"Space Explained": 0, "Space News": 0, None: 0}
     for r in history:
         t = row_time(r)
-        if t is not None and timedelta(0) < when - t <= timedelta(days=days):
+        if t is not None and is_short(r) and timedelta(0) < when - t <= timedelta(days=days):
             counts[r.get("show")] = counts.get(r.get("show"), 0) + 1
     return counts
 

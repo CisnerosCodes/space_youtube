@@ -121,7 +121,8 @@ def append_missing(state):
         rec = {"logged": runlog.now_iso(), "date": v["publish_at"][:10], "publish_at": v["publish_at"],
                "short_id": None, "series": v["series"], "show": runlog.show_of(v["series"]), "title": v["title"],
                "video_id": v["video_id"], "url": f"https://youtube.com/shorts/{v['video_id']}",
-               "privacy_at_upload": None, "uploaded_at": None, "short_dir": None,
+               "privacy_at_upload": None, "uploaded_at": None, "short_dir": None, "seconds": v.get("seconds"),
+               "format": "long" if (v.get("seconds") or 0) > 180 else "short",
                **record_from_tags(v.get("tags")), "source": "channel_sync"}
         runlog._append(runlog.PUBLISHED, rec)
         added.append(rec)

@@ -15,7 +15,7 @@ It reads the channel (pipeline/channel_sync.py, which also repairs the publish l
               before a new explainer is made
   explainer   the next topic from research/explainer_backlog.json: a topic paired with a news Short from 2 to 4 days
               ago comes first, then topics an engine hero diagram can draw (hero_fit strong, then partial), then
-              the allowed series that ran longest ago; topics already made are skipped, and so are topics whose
+              What If (the owner's preference: hypotheticals do well), then the allowed series that ran longest ago; topics already made are skipped, and so are topics whose
               title the repeat gate would refuse
   fourth wall whether today's Short carries the cat's aside. It is drawn from the date, so it cannot be predicted
               from outside but every rerun of the same day agrees: never within 10 days of the last one, more likely
@@ -37,6 +37,9 @@ ROOT = Path(__file__).resolve().parent.parent
 BACKLOG = ROOT / "research" / "explainer_backlog.json"
 FW_ODDS = {10: 15, 11: 20, 12: 30, 13: 40, 14: 50, 15: 60, 16: 75, 17: 90}   # days since the last aside -> percent
 MAX_NEWS_PER_7_DAYS = 4
+# Owner preference (Dec 1, 2026): "a lot of people like the hypotheticals... visuals and easy explanations are very
+# important in those". Among topics that fit equally well, a What If goes first whenever its series is allowed.
+PREFERRED = ("What If",)
 
 
 def slot(date):
@@ -102,7 +105,8 @@ def pick_explainer(history, when, allowed_series, waiting=()):
         fit = t.get("hero_fit", "none")
         out.append({"id": t["id"], "series": t["series"], "title": t["title"], "story_key": key, "tone": t.get("tone", "normal"),
                     "hero": t.get("hero"), "hero_fit": fit, "paired_with_recent_news": paired,
-                    "_rank": (0 if paired else 1, {"strong": 0, "partial": 1}.get(fit, 2), age.timestamp() if age else 0)})
+                    "_rank": (0 if paired else 1, {"strong": 0, "partial": 1}.get(fit, 2),
+                              0 if t["series"] in PREFERRED else 1, age.timestamp() if age else 0)})
     out.sort(key=lambda x: x.pop("_rank"))
     return out, len(topics), sum(1 for t in topics if (t.get("story_key") or f"explainer:{t['id']}") in used)
 
@@ -118,7 +122,7 @@ def plan(history, date):
     allowed.sort(key=lambda s: (last_run[s] is not None, last_run[s] or when))
     mix = rules.show_mix(history, when, days=6)
     news_allowed = mix.get("Space News", 0) < MAX_NEWS_PER_7_DAYS
-    same_day = [r for r in history if rules.row_time(r) and abs((rules.row_time(r) - when).total_seconds()) < 20 * 3600]
+    same_day = [r for r in history if rules.row_time(r) and rules.is_short(r) and abs((rules.row_time(r) - when).total_seconds()) < 20 * 3600]
     fw = fourth_wall_today(history, when, date)
     waiting = waiting_shorts(history)
     for w in waiting:

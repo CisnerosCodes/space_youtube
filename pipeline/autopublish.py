@@ -103,6 +103,7 @@ def channel_history(offline=False):
     for v in state["videos"]:              # --offline or a failed append: still count what the snapshot shows
         if v["video_id"] not in have and v.get("publish_at"):
             rows.append({"video_id": v["video_id"], "title": v["title"], "series": v.get("series"),
+                         "seconds": v.get("seconds"), "format": "long" if (v.get("seconds") or 0) > rules.LONG_FORM_SECONDS else "short",
                          "show": runlog.show_of(v.get("series")), "publish_at": v["publish_at"], "date": v["publish_at"][:10],
                          **channel_sync.record_from_tags(v.get("tags"))})
     return rows, None, info
@@ -237,7 +238,7 @@ def gates(d, when, skip_quotes=False, offline=False):
         if rec.get("short_id") == d.name:
             fails.append(f"once: {d.name} is already in published.jsonl ({rec.get('video_id')})")
         at = rec.get("publish_at")
-        if at and abs((parse_utc(at) - when).total_seconds()) < 20 * 3600:
+        if at and rules.is_short(rec) and abs((parse_utc(at) - when).total_seconds()) < 20 * 3600:
             fails.append(f"once: {rec.get('short_id')} is already scheduled at {at}, within 20 hours")
     return fails, info
 

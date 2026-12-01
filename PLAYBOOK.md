@@ -15,7 +15,7 @@ The rules every script, video, title and upload must follow. The pipeline reads 
 | Show | What | When |
 |---|---|---|
 | **Space News** | Today's real event: a launch, a discovery, a mission milestone, a close approach, a solar storm. | Only when a story clears the news bar (`pipeline/RUNBOOK.md`, step 1). At most 4 in any 7 days. |
-| **Space Explained** | Evergreen: how something works, how big something is, what would happen if, the history behind a mission. | Every day the news bar is not met, and at least 3 days in any 7 regardless. |
+| **Space Explained** | Evergreen: how something works, how big something is, what would happen if, the history behind a mission. | Every day the news bar is not met, and at least 3 days in any 7 regardless. A day without news is never a day without a Short. |
 
 | Series | Show | What it is | Series color |
 |---|---|---|---|
@@ -27,6 +27,7 @@ The rules every script, video, title and upload must follow. The pipeline reads 
 | Space History | Explained | The story behind a mission or a moment. Topics marked solemn (loss of life) carry no jokes, ever. | sand |
 
 - **(gate)** Never two of the same series in a row.
+- **Hypotheticals first (owner, Dec 1, 2026):** "a lot of people like the hypotheticals, like what happens if you were to live on Jupiter... but visuals and easy explanations are very important in those." Whenever What If is allowed, the planner offers a What If topic first. Every step of the answer is still sourced; the picture must make the answer obvious to a 10-year-old.
 - Explainers follow the same truth rules as news: every fact from a primary source page (NASA science pages, JPL, ESA, the mission's own site), the fact-check table, credits.
 - The explainer backlog is `research/explainer_backlog.json` (at least 30 sourced topics; `python3 pipeline/plan.py --backlog` lists it; refill when fewer than 12 are left). An explainer that fits the moment goes first: when a news Short goes out, its matching explainer is queued 2 to 4 days later. A slow news day produces an explainer or nothing, never a re-cut of the last story.
 
@@ -38,6 +39,8 @@ The rules every script, video, title and upload must follow. The pipeline reads 
 - Cat tools: he may hold and use a tool (pointer, magnifier, wrench, clipboard, telescope, flashlight, ruler, thermometer, marker). When no existing tool fits the video, the director may draw a new one in the shot list; a tool that builds cleanly is saved to the library for later Shorts (`pipeline/engine/DIRECTOR.md`, cat tools).
 - **(gate)** Consecutive Shorts never share a hook type, the cat's opening pose or a music bed, and each series has its own color, so first frames differ.
 - The truth rules do not change: facts only from the fact-check table, exact credits on real images, captions verbatim and on time.
+- Photo motion (owner, Dec 1, 2026): a photo pushes as one plane, slowly. The old parallax push (copies of the middle of a photo zooming faster than its edges) looked like the picture was swelling and was hard on the eyes; it is off by default. Reveal punch-ins are gentle (4.5% over 6 frames).
+- The cat needs more personality (owner, Dec 1, 2026): close-ups where his face fills the screen, in the flat line style, not the anime look. Mockups: `lab/mascot/closeups/`.
 
 ## Rhythm and loop (used verbatim in the script prompt and the director guide)
 ```

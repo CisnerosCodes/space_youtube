@@ -266,13 +266,16 @@ const E = (() => {
     imgPromises.push(im.decode().then(() => { IMG[name].w = im.naturalWidth; IMG[name].h = im.naturalHeight; }));
   }
   // parallax layers: soft-masked copies of the regions nearer the camera, built once per photo.
-  // layers: [[cx, cy, radius (fraction of width), depth]]; default from the focus box
+  // layers: [[cx, cy, radius (fraction of width), depth]]; default from the focus box.
+  // Off by default since Dec 1, 2026: the near copies grow faster than the photo under them, so the middle of
+  // the picture swells and ghosts against its edges; the owner found it hard on the eyes. A photo now pushes as
+  // one plane (a plain slow zoom). A shot list can still ask for layers (spec.layers: 1, 2 or a list).
   function buildLayers(P, spec) {
     if (P.lay) return;
     const fc = P.focus ?? [0.25, 0.25, 0.5, 0.5];
     const def = [[fc[0] + fc[2] / 2, fc[1] + fc[3] * 0.55, Math.max(fc[2], fc[3] * P.h / P.w) * 0.6, 1.0],
       [fc[0] + fc[2] / 2, fc[1] + fc[3] * 0.85, Math.max(fc[2], fc[3] * P.h / P.w) * 0.3, 1.7]];
-    const n = spec?.layers ?? 2;
+    const n = spec?.layers ?? 0;
     const list = Array.isArray(n) ? n : def.slice(0, n);
     // layer canvases at most 2400 px wide (memory), drawn scaled
     const sc = Math.min(1, 2400 / P.w);
@@ -430,9 +433,9 @@ const E = (() => {
       g.translate(o.tx, o.ty);
       if (o.s !== 1) { g.translate(o.about[0], o.about[1]); g.scale(o.s, o.s); g.translate(-o.about[0], -o.about[1]); }
       g.globalAlpha = o.alpha; g.__moving = o.moving;
-      // reveal: a punch-in zoom on the reveal word (7% in 3 frames, settling back over about 0.8 s)
+      // reveal: a punch-in zoom on the reveal word (4.5% over 6 frames, settling back over about a second)
       if (b.reveal != null && f >= b.reveal) {
-        const z = 1 + 0.07 * punchIn(f - b.reveal);
+        const z = 1 + 0.045 * punchIn(f - b.reveal);
         if (z > 1.0005) { const c = b.shot.focus?.(f) ?? center; g.translate(c[0], c[1]); g.scale(z, z); g.translate(-c[0], -c[1]); g.__moving = true; }
       }
       track(g, 0, 0, WID, HEI, WID / 2, HEI / 2);
@@ -448,7 +451,8 @@ const E = (() => {
     const ad = asideAmt(f);
     if (ad > 0 && !g.__probe) { g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 0.3 * ad; g.fillStyle = C.ink; g.fillRect(0, 0, WID, HEI); g.restore(); }
   }
-  const punchIn = (d) => (d < 0 ? 0 : d < 3 ? enter(d / 3) : Math.exp(-(d - 3) / 7));
+  // softened Dec 1, 2026 (was 7% in 3 frames): 4.5% over 6 frames, settling back over about a second
+  const punchIn = (d) => (d < 0 ? 0 : d < 6 ? enter(d / 6) : Math.exp(-(d - 6) / 10));
   // the aside window { f0, f1 } (frames), from the cat timeline
   const ASIDE = (() => {
     const m = (PLAN.cat?.moves ?? []).find((q) => q.do === 'aside'); if (!m) return null;

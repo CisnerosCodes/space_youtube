@@ -17,6 +17,15 @@ const V = [
   // B: Hera's view of the flattened face, the picture the words describe (ESA image: informational use, credit ESA)
   { out: 'thumb_b_stadium.png', img: 'longform/2026-11-30-this-week-in-space/ch02_hera/img/dimorphos_hera.jpg', pos: '80% 110%', size: '100%', bg: '#000', fs: 112,
     lines: ['<b>STADIUM-SIZED</b>', 'CRATER'], credit: 'ESA' },
+  // Owner, Dec 1, 2026: "I like thumbnail one but it still needs more. Try giving the asteroid an obvious blur."
+  // Blurred takes on A, composed on black (work/bg_*.jpg, made by work/compose.py). The blur is an obvious
+  // editorial blur of a real NASA photo, never an invented detail.
+  { out: 'thumb_a1_blur_full.png', img: 'longform/2026-11-30-this-week-in-space/thumbs/work/bg_blur_full.jpg', pos: '50% 50%', size: 'cover', bg: '#000', fs: 100,
+    lines: ['WE HIT', '<b>THIS ASTEROID</b>'], credit: 'NASA/Johns Hopkins APL', ring: [1010, 470, 236] },
+  { out: 'thumb_a2_blur_patch.png', img: 'longform/2026-11-30-this-week-in-space/thumbs/work/bg_blur_patch.jpg', pos: '50% 50%', size: 'cover', bg: '#000', fs: 100,
+    lines: ['WE HIT', '<b>THIS ASTEROID</b>'], credit: 'NASA/Johns Hopkins APL', ring: [1010, 470, 128] },
+  { out: 'thumb_a4_sharp_ring.png', img: 'longform/2026-11-30-this-week-in-space/thumbs/work/bg_sharp.jpg', pos: '50% 50%', size: 'cover', bg: '#000', fs: 100,
+    lines: ['WE HIT', '<b>THIS ASTEROID</b>'], credit: 'NASA/Johns Hopkins APL', ring: [1010, 470, 236] },
   { out: 'thumb_c_falling.png', img: 'shorts/2026-11-30-iss-falling/img/station_wide.jpg', pos: '70% 50%', size: 'cover',
     lines: ['IT IS', '<b>FALLING</b>'], credit: 'NASA', scrim: 0.3 },
 ];
@@ -32,8 +41,9 @@ html,body{margin:0;background:#0b0b0c}
 .k i{display:inline-block;width:18px;height:18px;border-radius:50%;background:#f5b83d;margin-right:6px}
 .k u{display:inline-block;width:12px;height:12px;border-radius:50%;border:4px solid #f5b83d;margin-right:12px}
 .k span{color:#f5b83d}
+.r{position:absolute;border:12px solid #f5b83d;border-radius:50%;box-sizing:border-box;box-shadow:0 0 0 6px rgba(11,11,12,.6)}
 </style><div class="f"><div class="s"></div><div class="t">${v.lines.map((l) => `<div>${l}</div>`).join('')}</div>
-<div class="k"><i></i><u></u>THIS WEEK IN <span>SPACE</span></div></div>`;
+<div class="k"><i></i><u></u>THIS WEEK IN <span>SPACE</span></div>${v.ring ? `<div class="r" style="left:${v.ring[0]-v.ring[2]}px;top:${v.ring[1]-v.ring[2]}px;width:${2*v.ring[2]}px;height:${2*v.ring[2]}px"></div>` : ''}</div>`;
 const browser = await chromium.launch();
 const p = await browser.newPage({ viewport: { width: 1280, height: 720 } });
 for (const v of V) {
