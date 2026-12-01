@@ -23,25 +23,22 @@ function mixS(a, b, u) {
   }
   return out;
 }
-// keyframes: [[t, state, ease(lt) -> u]], the ease of a key shapes the move INTO it, lt in seconds since the previous key
+// keyframes: [[tStart, state, ease(lt) -> u]]. The move INTO key i starts at its tStart and is shaped by its
+// ease (lt = seconds since tStart; a spring may overshoot past 1 and settles on its own); it runs until the next
+// key starts, which then blends from this key's state. The first key's ease is ignored.
 function track(t, keys) {
-  if (t <= keys[0][0]) return keys[0][1];
-  for (let i = 1; i < keys.length; i++) {
-    const [t1, s1, e] = keys[i], [t0, s0] = keys[i - 1];
-    const nxt = keys[i + 1];
-    if (t < t1 || !nxt || t < nxt[0]) {
-      const u = e ? e(t - t0, t1 - t0) : EASE.io((t - t0) / (t1 - t0));
-      if (t < t1 || !nxt) return mixS(s0, s1, t >= t1 && !e ? 1 : u);
-      return mixS(s0, s1, u);
-    }
-  }
-  return keys[keys.length - 1][1];
+  if (t < keys[0][0]) return keys[0][1];
+  let i = 0;
+  while (i + 1 < keys.length && t >= keys[i + 1][0]) i++;
+  if (i === 0) return keys[0][1];
+  const [t1, s1, e] = keys[i];
+  return mixS(keys[i - 1][1], s1, e ? e(t - t1) : EASE.io((t - t1) / 0.3));
 }
 // ease helpers for track: a spring that lands on the key (overshoot), a snap, a smooth io
 const SPR = (z = 0.5, f = 3.2) => (lt) => spring(lt, z, f);
 const SNAP = (fr = 2) => (lt) => clamp(lt / (fr / 30));
-const IO = () => (lt, d) => EASE.io(lt / d);
-const OUT = () => (lt, d) => EASE.out(lt / d);
+const IO = (d) => (lt) => EASE.io(lt / d);
+const OUT = (d) => (lt) => EASE.out(lt / d);
 // a blink: close 2 frames, hold 1, open 3 (the rig's schedule)
 function blinkAt(t, times) {
   let b = 0;
@@ -112,21 +109,24 @@ const capAt = (t, lines, times, aside) => ({ lines, n: times.filter((x) => t >= 
 const RE = {
   calm: X({ ...M_core.faceOf('keen'), look: [-0.2, -0.3] }),
   ant: X({ lidL: 0.3, lidR: 0.3, browL: { dy: 8, a: 6 }, browR: { dy: 8, a: 6 }, mouth: { w: 20, sm: 0, op: 0, sk: 0, H: 64 }, hsq: 0.35, headDy: 14, earL: 16, earR: 16, look: [0, 0] }),
-  pop: X({ eyeScale: 1.42, eyeSL: 1.04, eyeSR: 0.98, pupil: 'pin', pw: 1, glint: 0, browL: { dy: -92, a: -4 }, browR: { dy: -86, a: 4 },
+  pop: X({ eyeScale: 1.42, eyeSL: 1.04, eyeSR: 0.98, pupil: 'pin', pw: 1, glint: 0, browL: { dy: -80, a: -4 }, browR: { dy: -74, a: 4 },
     mouth: { w: 50, sm: 0, op: 1, rnd: 1, sk: 0, H: 128 }, jaw: 0.85, hsq: -0.34, headDy: -16, earL: -34, earR: -30, earSqL: 1.12, earSqR: 1.12, fx: 'shock', look: [0, 0] }),
 };
 function reactionFace(t) {
   // t = seconds since the cut
-  let s = track(t, [[0, RE.ant], [0.1, RE.ant], [0.1 + 0.4, RE.pop, (lt) => spring(lt, 0.42, 3.6)]]);
+  let s = track(t, [[0, RE.ant], [0.1, RE.pop, (lt) => spring(lt, 0.42, 3.6)]]);
   const hold = clamp((t - 0.25) * 4);
   // tremble on the hold (high frequency, small), and a slow settle of the jaw
   const tr = hold * (1 - clamp((t - 1.1) * 2));
-  s = merge(s, { look: [Math.sin(t * 71) * 0.06 * tr, Math.cos(t * 59) * 0.05 * tr], tilt: Math.sin(t * 47) * 0.9 * tr, fxAmt: clamp((t - 0.1) * 8) });
+  // a second, smaller pop at 0.6 s: the double take ("per HOUR?")
+  const dt = spring(t - 0.6, 0.4, 4) - spring(t - 0.6 - 0.12, 0.4, 4) * 0.4;
+  s = merge(s, { look: [Math.sin(t * 71) * 0.06 * tr, Math.cos(t * 59) * 0.05 * tr], tilt: Math.sin(t * 47) * 0.9 * tr, fxAmt: clamp((t - 0.1) * 8),
+    eyeScale: s.eyeScale + 0.1 * dt, hsq: s.hsq - 0.08 * dt, browL: { ...s.browL, dy: s.browL.dy - 6 * dt }, browR: { ...s.browR, dy: s.browR.dy - 6 * dt }, earL: s.earL - 6 * dt, earR: s.earR - 6 * dt });
   return s;
 }
 function orbitShot(t, F) {
   const L = F.long;
-  const cx = L ? 1320 : 540, cy = L ? 470 : 820, r = L ? 230 : 250, ro = L ? 300 : 330;
+  const cx = L ? 1320 : 500, cy = L ? 470 : 880, r = L ? 230 : 225, ro = L ? 300 : 295;
   const a = -90 + t * 260, R2 = Math.PI / 180;
   const px = cx + ro * Math.cos(a * R2), py = cy + ro * Math.sin(a * R2);
   let g = earth(cx, cy, r) + circle(cx, cy, ro, { fill: 'none', stroke: PAPER, 'stroke-width': 5 });
@@ -134,21 +134,21 @@ function orbitShot(t, F) {
   const a0 = a - 50, P0 = [cx + ro * Math.cos(a0 * R2), cy + ro * Math.sin(a0 * R2)];
   g += el('path', { d: `M${n(P0[0])},${n(P0[1])} A${ro},${ro} 0 0 1 ${n(px)},${n(py)}`, stroke: AMBER, 'stroke-width': 10, ...SPEC });
   g += station(px, py, a + 90, L ? 1.1 : 1.2);
-  const gx = L ? 96 : 40, gy = L ? 330 : 560;
+  const gx = L ? 96 : 40, gy = L ? 330 : 500;
   const pop = clamp(spring(t - 0.35, 0.5, 3.5));
   if (t > 0.35) g += `<g transform="translate(${gx} ${gy}) scale(${n(0.6 + 0.4 * pop)})">` + big(0, 0, '17,500', { size: L ? 220 : 230 }) + mono(6, L ? 52 : 56, 'MILES PER HOUR · 28,000 KM PER HOUR', { size: L ? 22 : 24 }) + '</g>';
   return g;
 }
 SC.reaction = {
   render(t, F) {
-    const L = F.long, CUT0 = 1.2, CUT1 = 2.45;
+    const L = F.long, CUT0 = 1.2, CUT1 = 2.2;
     const caps = capAt(t, [['is', '17,500', 'miles'], ['per', 'hour.']], [0.1, 0.35, 0.7, 0.9, 1.05]);
     if (t < CUT0 || t >= CUT1) {
       // the diagram shot, with the small cat on the caption floor (as in the Short today)
       const ty = t >= CUT1 ? t - CUT1 + 1.3 : t;
       let g = orbitShot(ty, F);
-      const small = M_cat.draw({ expression: 'wow', pose: 'point', pointAngle: L ? -10 : -64, blink: blinkAt(t, [0.6]) });
-      g += `<g transform="translate(${L ? 250 : 880} ${L ? 820 - 540 * 0.3 : 1196 - 540 * 0.34}) scale(${L ? 0.3 : 0.34})">${small}</g>`;
+      const small = M_cat.draw({ expression: 'wow', pose: 'point', pointAngle: L ? -10 : -118, blink: blinkAt(t, [0.6]) });
+      g += `<g transform="translate(${L ? 250 : 940} ${L ? 820 - 540 * 0.3 : 1196 - 540 * 0.34}) scale(${L ? 0.3 : 0.34})">${small}</g>`;
       return { art: g, kicker: 'How does that work', caps: t >= CUT1 ? capAt(t - CUT1, [['The', 'crew'], ['floats']], [0.05, 0.25, 0.45]) : caps, credit: 'Source: NASA' };
     }
     const lt = t - CUT0;
@@ -198,7 +198,8 @@ SC.tooclose = {
   render(t, F) {
     const L = F.long;
     // lean in: anticipation back, then in fast with overshoot; taps at 1.0 and 1.3
-    const lean = spring(t - 0.25, 0.5, 2.6) - 0.15 * bump(win(t, 0, 0.25));
+    // anticipation (a small lean back), in fast with overshoot, then snap back out at 2.3 s
+    const lean = (spring(t - 0.25, 0.5, 2.6) - 0.15 * bump(win(t, 0, 0.25))) * (1 - EASE.exit(win(t, 2.3, 2.6)));
     const kk = (L ? 1.2 : 1.3) + ((L ? 4.0 : 4.4) - (L ? 1.2 : 1.3)) * lean;
     const taps = [0.95, 1.3], tp = taps.map((a) => win(t, a, a + 0.3));
     const hit = Math.max(...tp.map((q) => bump(clamp(q * 2))));
@@ -245,7 +246,7 @@ SC.split = {
     const dbox = L ? [680, 0, F.W - 680, 800] : [440, 900, 640, 520];
     const d = splitDiagram(t, F, dbox);
     const dl = splitDiagram(t - 0.12, F, dbox).target;   // the head follows the eyes 4 frames late
-    const fc = L ? [330, 400] : [540, 500], k = L ? 1.5 : 2.0;
+    const fc = L ? [330, 450] : [540, 500], k = L ? 1.5 : 2.0;
     const look = [clamp((d.target[0] - fc[0]) / 500, -1, 1), clamp((d.target[1] - fc[1]) / 500, -1, 1)];
     const lookH = [clamp((dl[0] - fc[0]) / 500, -1, 1), clamp((dl[1] - fc[1]) / 500, -1, 1)];
     const s = FACE('curious', { tilt: -4 + lookH[0] * 6 + (L ? 0 : -lookH[1] * 3), headDx: lookH[0] * 8, headDy: lookH[1] * 10 - 6, look, pupil: 'round', pw: 1.1,
@@ -266,13 +267,13 @@ const EY = {
 SC.eyes = {
   render(t, F) {
     const L = F.long;
-    const s0 = track(t, [[0, EY.open], [0.35, EY.open], [1.0, EY.narrow, (lt) => EASE.io(lt / 0.65)], [1.9, EY.narrow], [2.1, EY.open, SPR(0.5, 4)]]);
+    const s0 = track(t, [[0, EY.open], [0.35, EY.narrow, IO(0.65)], [2.0, EY.open, SPR(0.5, 4)]]);
     // the look slides from one side to the other while narrowed (suspicion), eyes lead
     const lk = 0.25 * Math.sin(clamp((t - 1.0) / 0.9) * Math.PI * 1.0);
     const s = merge(s0, { look: [s0.look[0] * (t < 1.0 ? 1 : 0) + (t >= 1.0 && t < 1.9 ? 0.35 - 0.7 * EASE.io(win(t, 1.1, 1.7)) : 0), 0], blink: blinkAt(t, [2.35, 2.52]) });
     void lk;
-    const art = cat(s, F.W / 2, L ? 410 : 720, L ? 4.4 : 5.0, { lk: 0.5 });
-    return { art, kicker: 'How does that work', caps: capAt(t, [['It', 'never'], ['lands.']], [0.1, 0.3, 0.6]) };
+    const art = cat(L ? merge(s, { tilt: 6 }) : s, L ? 1000 : F.W / 2, L ? 380 : 740, L ? 4.4 : 4.3, { lk: 0.5 });
+    return { art, kicker: 'How does that work', caps: capAt(t, L ? [['It', 'never', 'lands.']] : [['It', 'never'], ['lands.']], [0.1, 0.3, 0.6]) };
   },
 };
 
@@ -284,12 +285,19 @@ SC.sideeye = {
   photos: { float: IMG + 'float.jpg' },
   render(t, F) {
     const L = F.long;
-    const sl = spring(t - 0.3, 0.6, 3), s0 = X({ look: [0, 0] });
-    const s = merge(mixS(s0, SE, sl), { blink: blinkAt(t, [1.9]) });
+    // the eyes snap to the claim first (2 frames), the lids drop, the head follows 4 frames later on a spring;
+    // a brow twitch on the hold; then the eyes come back to the lens for a beat ("are you seeing this?")
+    const tgt = L ? [-1.05, -0.2] : [-1.05, -0.5];
+    const eyeTo = clamp((t - 0.3) / (2 / 30)) * (1 - clamp((t - 2.15) / (2 / 30)));
+    const lidW = EASE.out(win(t, 0.3, 0.5));
+    const headW = spring(t - 0.43, 0.55, 2.8) * (1 - 0.6 * EASE.io(win(t, 2.2, 2.45)));
+    const s0 = X({ look: [0, 0] });
+    let s = mixS(s0, SE, lidW);
+    s = merge(s, { look: [tgt[0] * eyeTo, tgt[1] * eyeTo], tilt: SE.tilt * headW, headDx: SE.headDx * headW,
+      browR: { dy: SE.browR.dy * lidW - 14 * bump(win(t, 1.25, 1.5)), a: SE.browR.a }, blink: blinkAt(t, [1.85]) });
     // the photo: the astronaut up and left, the rest of it behind his face
-    const ph = L ? { name: 'float', x: -260, y: -200, w: 2200, h: 1503 } : { name: 'float', x: -776, y: -174, w: 3074, h: 2100, clip: [0, 0, 1080, 1786] };
-    const s2 = L ? s : merge(s, { look: [-1.05, -0.5] });
-    const art = cat(s2, L ? 1380 : 740, L ? 520 : 900, L ? 1.75 : 1.6, { lk: 0.7 });
+    const ph = L ? { name: 'float', x: -260, y: -200, w: 2200, h: 1503 } : { name: 'float', x: -977, y: 0, w: 3220, h: 2200 };
+    const art = cat(s, L ? 1380 : 720, L ? 520 : 1000, L ? 1.75 : 1.75, { lk: 0.7 });
     const caps = L ? capAt(t, [['Many', 'people', 'think', 'gravity', 'does', 'not'], ['exist', 'up', 'there,']], [0, 0.12, 0.25, 0.4, 0.55, 0.65, 0.8, 0.95, 1.05])
       : capAt(t, [['So', 'why', 'do'], ['astronauts', 'float?']], [0, 0.15, 0.3, 0.45, 0.8]);
     return { photos: [ph], art, kicker: 'How does that work', caps, credit: 'NASA' };
@@ -300,8 +308,8 @@ SC.sideeye = {
 // Paw to chin, eyes up and to the side, mouth pushed to one corner, a thought drawn in the house line style:
 // three rising dots and a ring that holds a tiny version of the next diagram (Newton's cannon).
 const TH = X({ tilt: -8, headDy: 6, look: [0.75, -0.85], pupil: 'round', pw: 1.0, lidL: 0.12, lidR: 0.22, lidAR: -6,
-  browL: { dy: -10, a: 8 }, browR: { dy: -46, a: -6 }, mouth: { w: 18, sm: -0.3, sk: 1, op: 0 }, earL: 6, earR: -14,
-  armR: { a: -40, r: 0.7, b: 0.9, paw: 'point', pa: 0, fr: 1, tx: 60, ty: -150, tw: 1, th: 1 }, armL: { a: 86, r: 0.95, b: -0.2 } });
+  browL: { dy: -10, a: 8 }, browR: { dy: -46, a: -6 }, mouth: { w: 17, sm: 0, sk: 1, op: 0, flat: 1 }, earL: 6, earR: -14,
+  armR: { a: -40, r: 0.7, paw: 'mitt', pa: 0, fr: 1, tx: 20, ty: -70, b: -0.7, tw: 1, th: 1 }, armL: { a: 86, r: 0.95, b: -0.2 } });
 function newtonMini(cx, cy, R, p) {
   // Earth arc, the mountain on top, the cannon, the ball's path landing farther away (p 0..1 draws it)
   let g = `<g transform="translate(${n(cx)} ${n(cy)})">`;
@@ -324,11 +332,11 @@ SC.think = {
   render(t, F) {
     const L = F.long;
     const s = merge(mixS(X({ look: [0, 0] }), TH, spring(t - 0.1, 0.6, 2.6)), { blink: blinkAt(t, [2.4]), look: [0.75 + 0.05 * Math.sin(t * 2), -0.85] });
-    const fc = L ? [620, 520] : [380, 1000], k = L ? 1.7 : 1.6;
+    const fc = L ? [620, 450] : [400, 850], k = L ? 1.7 : 1.6;
     let art = cat(s, fc[0], fc[1], k, { lk: 0.7 });
     // the thought: three rising dots, then the ring
-    const bub = L ? [1330, 330, 220] : [850, 420, 170];
-    const dots = L ? [[1010, 470, 14], [1060, 430, 19], [1110, 390, 25]] : [[770, 760, 13], [800, 690, 18], [815, 618, 23]];
+    const bub = L ? [1330, 300, 210] : [870, 370, 160];
+    const dots = L ? [[1000, 400, 14], [1050, 365, 19], [1100, 330, 25]] : [[790, 640, 13], [815, 585, 18], [835, 530, 22]];
     const appear = (i) => clamp(spring(t - 0.4 - i * 0.12, 0.5, 4));
     dots.forEach(([x, y, r], i) => { const a = appear(i); if (a > 0.01) art += circle(x, y, r * a, { fill: INK, stroke: PAPER, 'stroke-width': 6 }); });
     const ab = appear(3);
@@ -349,7 +357,7 @@ SC.downlink = {
   photos: { station: IMG + 'station.jpg' },
   render(t, F) {
     const L = F.long;
-    const s0 = track(t, [[0, X({ look: [0, 0], armL: DL.listen.armL, earL: 10 })], [0.35, DL.listen, OUT()], [1.0, DL.listen], [1.0 + 0.5, DL.news, SPR(0.45, 3.4)]]);
+    const s0 = track(t, [[0, X({ look: [0, 0], armL: DL.listen.armL, earL: 10 })], [0, DL.listen, OUT(0.35)], [1.0, DL.news, SPR(0.45, 3.4)]]);
     const s = merge(s0, { blink: blinkAt(t, [0.7]), twitchR: bump(win(t, 1.0, 1.15)) });
     const fc = L ? [1080, 480] : [650, 840], k = L ? 1.85 : 1.65;
     const ph = L ? { name: 'station', x: -40, y: -120, w: 2000, h: 1333 } : { name: 'station', x: -980, y: -60, w: 3000, h: 2000 };
