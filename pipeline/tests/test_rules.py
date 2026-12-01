@@ -151,6 +151,10 @@ def test_long_form_takes_no_short_slot():
     assert rules.rotation_rules(meta, {"bed": "bedA_pluck"}, [prev, longf, synced], when) == []
     assert sum(rules.show_mix([prev, longf, synced], when, days=7).values()) == 1   # only the Short counts
     assert not rules.is_short(longf) and not rules.is_short(synced) and rules.is_short(prev)
+    # the first-word rule compares with the previous Short, not the long-form episode published after it
+    meta2 = {"title": "The space station is falling right now", "series": "What If", "hook_type": "reveal"}
+    later = rules.parse_utc("2026-12-02T17:00:00Z")
+    assert not any("same word" in f for f in rules.title_similarity(meta2, [prev, longf], later))
 
 if __name__ == "__main__":
     accepted, blocked = test_replay()

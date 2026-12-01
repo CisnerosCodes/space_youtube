@@ -174,7 +174,7 @@ def title_similarity(meta, history, when):
         pb = pattern_of(rt, r.get("subjects"))
         if len(pa) >= 4 and len(pb) >= 4 and difflib.SequenceMatcher(None, pa, pb).ratio() >= 0.75:
             fails.append(f'title: same pattern as "{rt}" ({r.get("date")}); no title pattern repeats within {WINDOW_DAYS} days')
-    before = [r for r in rows if row_time(r) < when]
+    before = [r for r in rows if row_time(r) < when and is_short(r)]   # the previous Short (a long-form episode takes no Short slot)
     if before:
         first = lambda t: (re.findall(r"[a-z0-9]+", strip_dates(t).lower()) or [""])[0]
         prev = before[-1]

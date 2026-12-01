@@ -1,5 +1,5 @@
 URL: https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/
-FETCHED: 2026-12-01T08:10:34Z
+FETCHED: 2026-12-01T08:36:18Z
 STATUS: 200
 
 4 min read
