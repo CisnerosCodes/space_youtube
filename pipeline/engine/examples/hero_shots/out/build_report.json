@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T10:15:58.718Z",
+ "built": "2026-12-01T07:59:36.400Z",
  "shortDir": "pipeline/engine/examples/hero_shots",
  "style": "classic",
  "format": "short",
@@ -13,7 +13,7 @@
  "bed": "bedC_chip",
  "frames": 915,
  "seconds": 30.5,
- "buildSeconds": 15.9,
+ "buildSeconds": 14.1,
  "hook": {
   "type": "question",
   "text": "What does a hero diagram look like",
@@ -35,10 +35,10 @@
   "firstFrame": 0,
   "lastFrame": 914,
   "threshold": 0.97,
-  "meanAbsDiff": 1.088,
-  "stepBefore": 1.289,
-  "stepAcross": 1.088,
-  "stepAfter": 1.194,
+  "meanAbsDiff": 1.087,
+  "stepBefore": 1.288,
+  "stepAcross": 1.087,
+  "stepAfter": 1.192,
   "firstPng": "out/loop_first.png",
   "lastPng": "out/loop_last.png",
   "captions": "hidden for the comparison",
@@ -48,12 +48,12 @@
  },
  "rhythm": {
   "firstFrameMoving": true,
-  "firstFrameMotion": 0.254,
+  "firstFrameMotion": 0.25,
   "pictureHoldMaxS": 1.43,
   "pictureHoldAtFrame": 721,
   "pictureHoldLimitS": 3,
   "stillThreshold": 0.03,
-  "meanPictureMotion": 1.297,
+  "meanPictureMotion": 1.29,
   "reveals": [
    {
     "beat": "cutaway",
