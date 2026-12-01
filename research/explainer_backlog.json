@@ -2514,6 +2514,1242 @@
    "hero_fit": "none"
   },
   {
+   "id": "stand-on-sun",
+   "series": "What If",
+   "story_key": "explainer:stand-on-sun",
+   "title": "What if you tried to stand on the Sun?",
+   "alt_titles": [
+    "The Sun has no ground: you would fall 205,000 miles",
+    "At the Sun you would weigh an extra 4,590 pounds"
+   ],
+   "hook": "Try to stand on the Sun and you fall straight through, about 205,000 miles.",
+   "payoff": "There is no ground: you sink about 205,000 miles to plasma as thick as water, where the pressure is 4.5 million times the deepest ocean's, gravity 28 times Earth's adds 4,590 pounds to a 170-pound adult, and the 10,000-degree surface is not even the hottest part.",
+   "facts": [
+    {
+     "claim": "The Sun has no solid ground: it is a ball of plasma.",
+     "quote": "The Sun is a giant ball of plasma, or super-heated gas.",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "Step onto the visible surface and you fall about 205,000 miles, to plasma as thick as water.",
+     "quote": "If you tried to stand on the Sun’s visible surface, called the photosphere, you’d fall right through, about 205,000 miles (330,000 kilometers) until you reached a layer of plasma so compressed, it’s as thick as water.",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "You would not float there: the pressure is 4.5 million times the deepest ocean's.",
+     "quote": "But you wouldn’t float, because you’d be crushed by the pressure there: 4.5 million times stronger than the deepest point in the ocean.",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "The Sun's gravity is 28 times Earth's.",
+     "quote": "The Sun’s gravity is 28 times stronger than Earth’s.",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "A 170-pound adult would weigh an extra 4,590 pounds, like wearing an SUV.",
+     "quote": "Thus, a 170-pound (77-kilogram) adult on Earth would weigh an extra 4,590 pounds (2,245 kilograms) at the Sun. That would feel like wearing an SUV on your back!",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "The photosphere is about 10,000 F, five to 10 times hotter than lava, and not the Sun's hottest part.",
+     "quote": "The temperature there is around 10,000 degrees Fahrenheit (5,500 Celsius), about five to 10 times hotter than lava — yet, not nearly the hottest temperature on the Sun.",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "A sunspot would be about 3,000 F cooler.",
+     "quote": "there would be a break of 3,000 degrees Fahrenheit (1,600 degrees Celsius) if you stumbled on a sunspot, which is a “cool” region formed by intense magnetic fields",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    }
+   ],
+   "visual": "A cutaway of the Sun: a small figure steps onto the glowing photosphere (10,000 F) and sinks through the layers while a depth counter runs to 205,000 miles and a weight counter climbs by 4,590 pounds. On the payoff the figure reaches the layer labeled 'as thick as water' and a pressure gauge slams to 4.5 million times the deepest ocean; a darker sunspot patch on the surface shows the 3,000-degree break.",
+   "images": [
+    {
+     "nasa_id": "PIA21569",
+     "title": "Spotless Sun",
+     "credit": "NASA/GSFC/Solar Dynamics Observatory",
+     "shows": "The Sun's visible surface, the photosphere, seen by the Solar Dynamics Observatory",
+     "page": "https://images.nasa.gov/details/PIA21569"
+    },
+    {
+     "nasa_id": "GSFC_20171208_Archive_e000923",
+     "title": "NASA's SDO Observes Largest Sunspot of the Solar Cycle",
+     "credit": "NASA",
+     "shows": "A large sunspot (dark region) on the Sun's surface, seen by the Solar Dynamics Observatory",
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000923",
+     "credit_in_record": "GSFC"
+    }
+   ],
+   "pairs_with": [
+    "sun",
+    "solar flare",
+    "sunspot",
+    "solar maximum",
+    "parker solar probe",
+    "photosphere",
+    "solar orbiter"
+   ],
+   "tone": "normal",
+   "long_form": false,
+   "hero": "cutaway",
+   "hero_fit": "strong"
+  },
+  {
+   "id": "live-on-mars",
+   "series": "What If",
+   "story_key": "explainer:live-on-mars",
+   "title": "What if you lived on Mars?",
+   "alt_titles": [
+    "On Mars, your feet feel spring and your head feels winter",
+    "Mars air is 100 times thinner than Earth's"
+   ],
+   "hook": "Stand on Mars at noon and your feet feel spring while your head feels winter.",
+   "payoff": "Mars gives you a familiar 24.6-hour day, but air 100 times thinner that you could not breathe, temperatures as low as about minus 225 F, little shield from radiation, and gravity 38 percent of Earth's that would weaken your bones.",
+   "facts": [
+    {
+     "claim": "At the equator at noon it feels like spring at your feet (75 F) and winter at your head (32 F).",
+     "quote": "If you were to stand on the surface of Mars on the equator at noon, it would feel like spring at your feet (75 degrees Fahrenheit or 24 degrees Celsius) and winter at your head (32 degrees Fahrenheit or 0 degrees Celsius).",
+     "url": "https://science.nasa.gov/mars/facts/"
+    },
+    {
+     "claim": "At its coldest, Mars gets down to about minus 225 F.",
+     "quote": "or as low as about -225 degrees Fahrenheit (-153 degrees Celsius)",
+     "url": "https://science.nasa.gov/mars/facts/"
+    },
+    {
+     "claim": "A Mars day is 24.6 hours, close to Earth's.",
+     "quote": "As Mars orbits the Sun, it completes one rotation every 24.6 hours, which is very similar to one day on Earth (23.9 hours).",
+     "url": "https://science.nasa.gov/mars/facts/"
+    },
+    {
+     "claim": "Without a spacesuit you would be breathing carbon dioxide.",
+     "quote": "Without a spacesuit providing essential life support, humans would have to inhale carbon dioxide, a toxic gas we typically exhale as a waste product.",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "Air 100 times thinner and no global magnetic field leave you open to radiation; 38 percent gravity would weaken your bones.",
+     "quote": "the thin Martian atmosphere (100 times thinner than Earth’s) and lack of a global magnetic field would leave us vulnerable to harmful radiation that damages cells and DNA; the low gravity (38% of Earth’s) would weaken our bones",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "The sky would look hazy and red, not blue.",
+     "quote": "To our eyes, the sky would be hazy and red because of suspended dust instead of the familiar blue tint we see on Earth.",
+     "url": "https://science.nasa.gov/mars/facts/"
+    }
+   ],
+   "visual": "A figure in a suit stands on a red plain beside a tall temperature gauge: a warm marker at the feet (75 F), a freezing one at the head (32 F), then the column drops to the night low near -225 F. A day clock reads 24.6 hours, almost Earth's. On the payoff the sky tints from blue to hazy red and radiation streaks pass straight through the thin air to the figure.",
+   "images": [
+    {
+     "nasa_id": "PIA22210",
+     "title": "Wide-Angle Panorama from Ridge in Mars' Gale Crater",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "shows": "Wide-angle panorama inside Mars' Gale Crater from Curiosity on Vera Rubin Ridge",
+     "page": "https://images.nasa.gov/details/PIA22210"
+    },
+    {
+     "nasa_id": "PIA22313",
+     "title": "Curiosity is Ready for Clay",
+     "credit": "NASA/JPL-Caltech/MSSS",
+     "shows": "Curiosity's mosaic looking uphill at Mount Sharp on Mars",
+     "page": "https://images.nasa.gov/details/PIA22313"
+    }
+   ],
+   "pairs_with": [
+    "mars",
+    "perseverance",
+    "curiosity",
+    "mars mission",
+    "escapade",
+    "maven",
+    "mars sample return"
+   ],
+   "tone": "normal",
+   "long_form": true,
+   "hero": "gauge",
+   "hero_fit": "strong"
+  },
+  {
+   "id": "noon-on-pluto",
+   "series": "What If",
+   "story_key": "explainer:noon-on-pluto",
+   "title": "What noon looks like on Pluto",
+   "alt_titles": [
+    "On Pluto, noon is as dim as our sunset",
+    "Pluto has a moon that never rises or sets"
+   ],
+   "hook": "There is a moment near sunset on Earth when the light matches noon on Pluto.",
+   "payoff": "Pluto's noon Sun is 1/900 as bright as ours, still about 300 times brighter than a full moon, so midday there looks like our dusk, at about -387 F on average, while its moon Charon hangs over the same spot and never rises or sets.",
+   "facts": [
+    {
+     "claim": "At noon on Pluto the Sun is 1/900 as bright as on Earth, about 300 times a full moon.",
+     "quote": "If you were to stand on the surface of Pluto at noon, the Sun would be 1/900 the brightness it is here on Earth, or about 300 times as bright as our full moon.",
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+    },
+    {
+     "claim": "Near sunset on Earth, the light briefly matches midday on Pluto.",
+     "quote": "There is a moment each day near sunset here on Earth when the light is the same brightness as midday on Pluto.",
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+    },
+    {
+     "claim": "Sunlight takes 5.5 hours to reach Pluto.",
+     "quote": "From this distance, it takes sunlight 5.5 hours to travel from the Sun to Pluto.",
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+    },
+    {
+     "claim": "Pluto averages -387 F.",
+     "quote": "On average, Pluto’s temperature is -387°F (-232°C), making it too cold to sustain life.",
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+    },
+    {
+     "claim": "A day on Pluto lasts about 153 hours.",
+     "quote": "One day on Pluto takes about 153 hours.",
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+    },
+    {
+     "claim": "Charon never rises or sets; it hovers over one spot.",
+     "quote": "This means Charon neither rises nor sets, but hovers over the same spot on Pluto's surface.",
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+    }
+   ],
+   "visual": "A log-scale brightness gauge: Earth's noon Sun at the top, then a marker drops all the way to 1/900 for noon on Pluto, with the full Moon far below it. On the payoff a split screen dims an Earth sunset until it matches Pluto's noon exactly, while Charon sits frozen in Pluto's sky as a clock runs through a 153-hour day.",
+   "images": [
+    {
+     "nasa_id": "PIA19952",
+     "title": "The Rich Color Variations of Pluto",
+     "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+     "shows": "Enhanced color view of Pluto from New Horizons, July 14, 2015",
+     "page": "https://images.nasa.gov/details/PIA19952"
+    },
+    {
+     "nasa_id": "PIA19968",
+     "title": "Charon in Enhanced Color",
+     "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+     "shows": "Enhanced color view of Pluto's moon Charon from New Horizons",
+     "page": "https://images.nasa.gov/details/PIA19968"
+    }
+   ],
+   "pairs_with": [
+    "pluto",
+    "new horizons",
+    "charon",
+    "kuiper belt",
+    "dwarf planet"
+   ],
+   "tone": "normal",
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "strong"
+  },
+  {
+   "id": "swim-on-titan",
+   "series": "What If",
+   "story_key": "explainer:swim-on-titan",
+   "title": "What if you swam in Titan's lakes?",
+   "alt_titles": [
+    "On Titan, you would sink like a boulder",
+    "Titan's air is four times denser than Earth's"
+   ],
+   "hook": "Jump into a lake on Titan and you sink like a boulder.",
+   "payoff": "Titan's lakes are liquid methane, less dense than your body, so you sink; the air above has no oxygen and is four times denser than Earth's, the pressure feels like swimming 50 feet down, it is -290 F, and daylight looks like our twilight.",
+   "facts": [
+    {
+     "claim": "Titan's rivers and lakes are liquid methane.",
+     "quote": "And those lovely rivers and lakes? They’re made of liquid methane.",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "Your body is denser than methane, so you would sink like a boulder.",
+     "quote": "our bodies are denser than the methane, so they’d sink like boulders",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "There is no oxygen in Titan's air.",
+     "quote": "Chief among them is oxygen — there isn’t any in the atmosphere.",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "Titan's atmosphere is four times denser than Earth's.",
+     "quote": "So thick and opaque is the moon’s atmosphere — four times denser than Earth’s — it obscured Titan’s true size for centuries.",
+     "url": "https://science.nasa.gov/solar-system/why-is-nasa-sending-dragonfly-to-titan-here-are-five-reasons/"
+    },
+    {
+     "claim": "Surface pressure is about 60 percent above Earth's, like swimming 50 feet down.",
+     "quote": "At the surface of Titan, the atmospheric pressure is about 60 percent greater than on Earth—roughly the same pressure a person would feel swimming about 50 feet (15 meters) below the surface in the ocean on Earth.",
+     "url": "https://science.nasa.gov/saturn/moons/titan/facts/"
+    },
+    {
+     "claim": "It is -290 F, cold enough that water ice acts as rock.",
+     "quote": "Here it is so cold (-290 degrees Fahrenheit or -179 degrees Celsius) that water ice plays the role of rock.",
+     "url": "https://science.nasa.gov/saturn/moons/titan/facts/"
+    },
+    {
+     "claim": "The haze dims daytime to something like twilight on Earth.",
+     "quote": "its hazy atmosphere dims the sunlight, making daytime appear like twilight on Earth",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    }
+   ],
+   "visual": "A figure stands at the shore of a dark lake under an orange sky; a pressure gauge beside it fills to the same mark as a diver 50 feet under an Earth ocean. On the payoff the figure steps in and drops straight to the bottom while a label reads 'liquid methane: you are denser', and the sky dims to twilight.",
+   "images": [
+    {
+     "nasa_id": "PIA07232",
+     "title": "First Color View of Titan Surface",
+     "credit": "NASA/JPL/ESA/University of Arizona",
+     "shows": "First color view of Titan's surface, returned by the Huygens probe during its descent",
+     "page": "https://images.nasa.gov/details/PIA07232"
+    },
+    {
+     "nasa_id": "PIA08630",
+     "title": "Lakes on Titan",
+     "credit": "NASA/JPL-Caltech/ASI",
+     "shows": "Cassini radar image of dark lakes on Titan",
+     "page": "https://images.nasa.gov/details/PIA08630"
+    }
+   ],
+   "pairs_with": [
+    "titan",
+    "dragonfly",
+    "saturn",
+    "cassini",
+    "huygens"
+   ],
+   "tone": "normal",
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "partial"
+  },
+  {
+   "id": "europa-ocean",
+   "series": "What If",
+   "story_key": "explainer:europa-ocean",
+   "title": "Europa has an ocean with no beach anywhere",
+   "alt_titles": [
+    "Europa hides more than twice Earth's ocean water",
+    "On Europa, Jupiter hangs overhead and never sets"
+   ],
+   "hook": "Picture an ocean with no beach and no shore, all the way around. That is Europa.",
+   "payoff": "Evidence suggests Europa's ocean holds over twice the water of all Earth's oceans, but it lies under 10 to 15 miles of ice, so you would stand on ice at minus 210 to minus 370 F with Jupiter fixed overhead, in radiation strong enough to cause radiation sickness.",
+   "facts": [
+    {
+     "claim": "Europa's ocean is global: no beach, no shore.",
+     "quote": "Europa’s ocean is global. It has no beach. No shore. Only ocean, all the way around.",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "Evidence suggests the ocean holds over twice the water of Earth's oceans combined.",
+     "quote": "Below Europa’s icy surface, evidence suggests there is a global ocean over twice the volume of Earth’s oceans combined.",
+     "url": "https://science.nasa.gov/mission/europa-clipper/mission-faq/"
+    },
+    {
+     "claim": "The ice shell is about 10 to 15 miles thick, over an ocean 40 to 100 miles deep.",
+     "quote": "Theory and observation indicate that Europa's icy shell is around 15 to 25 kilometers (10 to 15 miles) thick, overlying an ocean approximately 60-150 kilometers (40 to 100 miles) deep.",
+     "url": "https://science.nasa.gov/mission/europa-clipper/mission-faq/"
+    },
+    {
+     "claim": "On the side facing Jupiter, the planet looms overhead and never sets.",
+     "quote": "if a person stood on its Jupiter-facing side (like our Moon, one hemisphere always faces its parent planet), the solar system’s largest planet would loom overhead and never set",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "The surface ranges from about minus 210 to minus 370 F.",
+     "quote": "brutally cold temperatures ranging from about minus 210 to minus 370 degrees Fahrenheit (minus 134 to minus 223 degrees Celsius)",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "Its radiation would cause radiation sickness.",
+     "quote": "Europa’s ionizing radiation would damage or destroy cells in the human body, leading to radiation sickness.",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "Even a spacecraft orbiting Europa might last only months.",
+     "quote": "a spacecraft orbiting Europa might only be able to survive for months, while a Jupiter-orbiting mission should have a multi-year lifetime",
+     "url": "https://science.nasa.gov/mission/europa-clipper/mission-faq/"
+    }
+   ],
+   "visual": "Europa opens into a cutaway: a thin bright ice shell labeled 10 to 15 miles, a deep blue ocean band labeled 40 to 100 miles, then rock. A figure stands on top with Jupiter fixed overhead. On the payoff a beach and shoreline are drawn in and then erased, and the ocean band fills to more than twice an Earth-ocean marker.",
+   "images": [
+    {
+     "nasa_id": "PIA19048",
+     "title": "Europa Stunning Surface",
+     "credit": "NASA/JPL-Caltech/SETI Institute",
+     "shows": "Reprocessed color view of Europa's surface from images taken by NASA's Galileo spacecraft",
+     "page": "https://images.nasa.gov/details/PIA19048"
+    },
+    {
+     "nasa_id": "PIA24477",
+     "title": "Europa: Potential Volcanoes on the Seafloor",
+     "credit": "NASA/JPL-Caltech/Michael Carroll",
+     "shows": "Illustration of Europa's possible interior: iron core, rocky mantle, ocean and ice shell (illustration)",
+     "page": "https://images.nasa.gov/details/PIA24477"
+    }
+   ],
+   "pairs_with": [
+    "europa",
+    "europa clipper",
+    "jupiter",
+    "juno",
+    "ocean world",
+    "juice"
+   ],
+   "tone": "normal",
+   "long_form": true,
+   "hero": "cutaway",
+   "hero_fit": "strong"
+  },
+  {
+   "id": "io-rock-tides",
+   "series": "What If",
+   "story_key": "explainer:io-rock-tides",
+   "title": "On Io, the rock has tides of up to 330 feet",
+   "alt_titles": [
+    "Jupiter squeezes Io until its volcanoes erupt",
+    "The moon with hundreds of volcanoes"
+   ],
+   "hook": "Earth's biggest ocean tides are about 50 feet. On Io, the ground itself moves 330.",
+   "payoff": "Jupiter and two neighboring moons pull Io so hard that its rocky surface bulges up and down by as much as 330 feet; all that motion keeps its interior very hot and makes it the most volcanic world in the solar system: hundreds of volcanoes, lava fountains dozens of miles high and lakes of molten lava.",
+   "facts": [
+    {
+     "claim": "Earth's highest ocean tides rise and fall about 50 feet.",
+     "quote": "In places where ocean tides are highest on Earth, the difference between low and high tide is about 50 feet (15 meters).",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "Io's surface bulges up and down by as much as 330 feet, in solid rock.",
+     "quote": "These forces cause Io’s surface to regularly bulge up and down by as much as 330 feet (100 meters) — and we’re talking about rock, not water.",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "Jupiter's gravity and the pulls of Europa and Ganymede cause the squeeze.",
+     "quote": "Io is caught in a tug-of-war between Jupiter's massive gravity and the smaller but precisely timed pulls from two neighboring moons that orbit farther from Jupiter—Europa and Ganymede.",
+     "url": "https://science.nasa.gov/jupiter/moons/io/"
+    },
+    {
+     "claim": "Io is the most volcanic world in the solar system, with lava fountains dozens of miles high.",
+     "quote": "Jupiter's moon Io is the most volcanically active world in the solar system, with hundreds of volcanoes, some erupting lava fountains dozens of miles (or kilometers) high.",
+     "url": "https://science.nasa.gov/jupiter/moons/io/"
+    },
+    {
+     "claim": "Io has lakes of molten lava.",
+     "quote": "Io even has lakes of molten silicate lava on its surface",
+     "url": "https://science.nasa.gov/jupiter/moons/io/"
+    },
+    {
+     "claim": "All that flexing keeps Io's interior very hot.",
+     "quote": "All this motion has consequences: Io’s interior is very hot, making this moon the most volcanically active world in the solar system.",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    },
+    {
+     "claim": "Lava, thin sulfur dioxide air and intense radiation make it no place for people.",
+     "quote": "Between all the lava, a thin sulfur dioxide atmosphere and intense radiation from nearby Jupiter, Io doesn’t offer much of a beach vacation for humans.",
+     "url": "https://www.nasa.gov/solar-system/nine-reasons-were-grateful-to-live-on-earth/"
+    }
+   ],
+   "visual": "A height gauge: an Earth tide marker rises to 50 feet, then Io's ground marker shoots up to 330 feet. Above it, Io sits between Jupiter and the pulling arrows of Europa and Ganymede, its outline swelling and relaxing. On the payoff the squeeze lights the surface: volcano dots pop open and lava fountains rise.",
+   "images": [
+    {
+     "nasa_id": "PIA02308",
+     "title": "Global image of Io true color",
+     "credit": "NASA/JPL/University of Arizona",
+     "shows": "Global true-color image of Jupiter's moon Io from NASA's Galileo spacecraft",
+     "page": "https://images.nasa.gov/details/PIA02308"
+    },
+    {
+     "nasa_id": "PIA01081",
+     "title": "Color Mosaic and Active Volcanic Plumes on Io",
+     "credit": "NASA/JPL/University of Arizona",
+     "shows": "Color mosaic of Io showing active volcanic plumes, from Galileo",
+     "page": "https://images.nasa.gov/details/PIA01081"
+    }
+   ],
+   "pairs_with": [
+    "io",
+    "juno",
+    "jupiter",
+    "volcano",
+    "europa clipper"
+   ],
+   "tone": "normal",
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "strong"
+  },
+  {
+   "id": "weigh-least",
+   "series": "What If",
+   "story_key": "explainer:weigh-least",
+   "title": "The world where you would weigh almost nothing",
+   "alt_titles": [
+    "On Mars, a 2.6-pound plane weighs just 1 pound",
+    "Moon, Mars, Titan, Pluto: where you weigh least"
+   ],
+   "hook": "On Mars, a 2.6-pound airplane weighs only 1 pound.",
+   "payoff": "Your weight follows the gravity: 38 percent of Earth's on Mars, one-sixth on the Moon, one-seventh on Titan, about 6 percent on Pluto, and on a comet a pull several hundred thousand times weaker, so weak that a lander needs a harpoon to keep from bouncing off into space.",
+   "facts": [
+    {
+     "claim": "Mars gravity is 38 percent of Earth's: a 2.6-pound plane weighs 1 pound there.",
+     "quote": "With Mars gravity 38 percent of what it is on Earth, that actually allows us up to 2.6 pounds and the vehicle will still weigh only 1 pound on Mars.",
+     "url": "https://www.nasa.gov/aeronautics/could-this-become-the-first-mars-airplane/"
+    },
+    {
+     "claim": "Moon gravity is one-sixth of Earth's, which is why astronauts seem to bounce.",
+     "quote": "you'd notice that the gravity on the surface of the Moon is one-sixth of Earth's, which is why in footage of moonwalks, astronauts appear to almost bounce across the surface",
+     "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+     "claim": "Titan's gravity is one-seventh of Earth's.",
+     "quote": "especially combined with its low gravity (1/7th of Earth’s)",
+     "url": "https://science.nasa.gov/solar-system/why-is-nasa-sending-dragonfly-to-titan-here-are-five-reasons/"
+    },
+    {
+     "claim": "Pluto's gravity is about 6 percent of Earth's.",
+     "quote": "Pluto's low gravity (about 6% of Earth's)",
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+    },
+    {
+     "claim": "On comet 67P the pull is several hundred thousand times weaker than on Earth.",
+     "quote": "Comet 67P/Churyumov-Gerasimenko is so small that its gravitational pull is several hundred thousand times weaker than on Earth.",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Frequently_asked_questions"
+    },
+    {
+     "claim": "A lander there needs a harpoon so it does not bounce back into space.",
+     "quote": "It will need a harpoon to safely anchor it to the comet’s surface and prevent it from bouncing back into space.",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Frequently_asked_questions"
+    }
+   ],
+   "visual": "A log-scale gravity gauge with Earth at the top: markers drop in for Mars (38 percent), the Moon (one-sixth), Titan (one-seventh) and Pluto (about 6 percent), and a small figure on a bathroom scale beside it gets lighter at each stop. On the payoff the column falls off the bottom for the comet, and the figure drifts up off the scale.",
+   "images": [
+    {
+     "nasa_id": "as16-113-18339",
+     "title": "Astronaut John Young leaps from lunar surface to salute flag",
+     "credit": "NASA",
+     "shows": "Apollo 16 commander John Young leaping off the lunar surface while saluting the flag",
+     "page": "https://images.nasa.gov/details/as16-113-18339",
+     "credit_in_record": "JSC"
+    },
+    {
+     "nasa_id": "PIA18897",
+     "title": "Rosetta Lander Captured Before/After Bounce",
+     "credit": "ESA/Rosetta/MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA",
+     "shows": "Rosetta images of the Philae lander approaching and then rebounding off comet 67P",
+     "page": "https://images.nasa.gov/details/PIA18897"
+    }
+   ],
+   "pairs_with": [
+    "moon",
+    "mars",
+    "titan",
+    "dragonfly",
+    "pluto",
+    "comet",
+    "artemis",
+    "gravity"
+   ],
+   "tone": "normal",
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "partial"
+  },
+  {
+   "id": "mercury-sunrise",
+   "series": "What If",
+   "story_key": "explainer:mercury-sunrise",
+   "title": "On Mercury, the Sun can rise twice in one morning",
+   "alt_titles": [
+    "From Mercury, the Sun looks three times bigger",
+    "One day on Mercury lasts two of its years"
+   ],
+   "hook": "On Mercury, the Sun comes up, goes back down, and comes up again.",
+   "payoff": "From Mercury the Sun looks more than three times as large and up to seven times brighter; days hit 800 F and nights -290 F, and one sunrise-to-sunrise day lasts 176 Earth days, just over two Mercury years.",
+   "facts": [
+    {
+     "claim": "From Mercury the Sun looks more than three times as large and up to seven times brighter.",
+     "quote": "From the surface of Mercury, the Sun would appear more than three times as large as it does when viewed from Earth, and the sunlight would be as much as seven times brighter.",
+     "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+     "claim": "In some places the morning Sun rises, sets, and rises again.",
+     "quote": "The morning Sun appears to rise briefly, set, and rise again from some parts of the planet's surface.",
+     "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+     "claim": "One full day-night cycle lasts 176 Earth days, just over two Mercury years.",
+     "quote": "One Mercury solar day (one full day-night cycle) equals 176 Earth days – just over two years on Mercury.",
+     "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+     "claim": "Days reach 800 F; nights drop to -290 F.",
+     "quote": "Because the planet is so close to the Sun, day temperatures can reach highs of 800°F (430°C). Without an atmosphere to retain that heat at night, temperatures can dip as low as -290°F (-180°C).",
+     "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+     "claim": "Mercury circles the Sun every 88 days at nearly 29 miles per second.",
+     "quote": "It speeds around the Sun every 88 days, traveling through space at nearly 29 miles (47 kilometers) per second, faster than any other planet.",
+     "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+     "claim": "It spins once every 59 Earth days.",
+     "quote": "Mercury spins slowly on its axis and completes one rotation every 59 Earth days.",
+     "url": "https://science.nasa.gov/mercury/facts/"
+    }
+   ],
+   "visual": "Two suns on one baseline at true relative size: the Sun as seen from Earth, then the Sun as seen from Mercury, more than three times wider. On the payoff a horizon line shows the morning Sun peeking up, slipping back down and rising again, while a calendar counts 176 Earth days for one full day.",
+   "images": [
+    {
+     "nasa_id": "GSFC_20171208_Archive_e001922",
+     "title": "NASA Captures First Color Image of Mercury from Orbit",
+     "credit": "NASA",
+     "shows": "The first color image of Mercury taken from orbit, by NASA's MESSENGER spacecraft",
+     "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001922",
+     "credit_in_record": "GSFC"
+    },
+    {
+     "nasa_id": "PIA19412",
+     "title": "Dramatic Darks of Derain",
+     "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+     "shows": "Enhanced color MESSENGER view of the peak-ring basin Derain on Mercury",
+     "page": "https://images.nasa.gov/details/PIA19412"
+    }
+   ],
+   "pairs_with": [
+    "mercury",
+    "bepicolombo",
+    "messenger",
+    "sun"
+   ],
+   "tone": "normal",
+   "long_form": false,
+   "hero": "scale",
+   "hero_fit": "strong"
+  },
+  {
+   "id": "uranus-winter",
+   "series": "What If",
+   "story_key": "explainer:uranus-winter",
+   "title": "On Uranus, winter lasts 21 years in the dark",
+   "alt_titles": [
+    "Uranus rolls around the Sun on its side",
+    "One year on Uranus is 84 Earth years"
+   ],
+   "hook": "Winter on Uranus lasts 21 years, in the dark.",
+   "payoff": "Uranus is tipped 97.77 degrees, so it rolls around the Sun on its side once every 84 years; for nearly a quarter of that year the Sun shines over one pole while the other half of the planet sits in a 21-year dark winter.",
+   "facts": [
+    {
+     "claim": "Uranus spins on its side, orbiting the Sun like a rolling ball.",
+     "quote": "Uranus rotates at a nearly 90-degree angle from the plane of its orbit. This unique tilt makes Uranus appear to spin sideways, orbiting the Sun like a rolling ball.",
+     "url": "https://science.nasa.gov/uranus/facts/"
+    },
+    {
+     "claim": "Its tilt is 97.77 degrees.",
+     "quote": "Uranus is the only planet whose equator is nearly at a right angle to its orbit, with a tilt of 97.77 degrees.",
+     "url": "https://science.nasa.gov/uranus/facts/"
+    },
+    {
+     "claim": "That may come from a collision with an Earth-sized object long ago.",
+     "quote": "This may be the result of a collision with an Earth-sized object long ago.",
+     "url": "https://science.nasa.gov/uranus/facts/"
+    },
+    {
+     "claim": "For nearly a quarter of each year the Sun shines over one pole; the other half gets a 21-year dark winter.",
+     "quote": "This unique tilt causes Uranus to have the most extreme seasons in the solar system. For nearly a quarter of each Uranian year, the Sun shines directly over each pole, plunging the other half of the planet into a 21-year-long, dark winter.",
+     "url": "https://science.nasa.gov/uranus/facts/"
+    },
+    {
+     "claim": "A year on Uranus is about 84 Earth years.",
+     "quote": "Uranus makes a complete orbit around the Sun (a year in Uranian time) in about 84 Earth years (30,687 Earth days).",
+     "url": "https://science.nasa.gov/uranus/facts/"
+    },
+    {
+     "claim": "A day on Uranus is about 17 hours.",
+     "quote": "One day on Uranus takes about 17 hours.",
+     "url": "https://science.nasa.gov/uranus/facts/"
+    },
+    {
+     "claim": "Its atmosphere can drop to -224.2 C, colder than Neptune in places.",
+     "quote": "Uranus' planetary atmosphere, with a minimum temperature of 49K (-224.2 degrees Celsius) makes it even colder than Neptune in some places.",
+     "url": "https://science.nasa.gov/uranus/facts/"
+    }
+   ],
+   "visual": "Uranus on its 84-year orbit around the Sun with its spin axis lying almost flat. As it moves, first one pole points at the Sun and is lit while the other half goes dark, then they swap. On the payoff a year counter runs 21 years while one hemisphere stays black, and the label 'winter' holds the whole time.",
+   "images": [
+    {
+     "nasa_id": "PIA18182",
+     "title": "Uranus as seen by NASA Voyager 2",
+     "credit": "NASA/JPL-Caltech",
+     "shows": "Uranus as seen by Voyager 2 in 1986",
+     "page": "https://images.nasa.gov/details/PIA18182"
+    },
+    {
+     "nasa_id": "PIA00346",
+     "title": "Color Voyager 2 Image Showing Crescent Uranus",
+     "credit": "NASA/JPL/USGS",
+     "shows": "Crescent Uranus seen by Voyager 2 after its flyby",
+     "page": "https://images.nasa.gov/details/PIA00346"
+    }
+   ],
+   "pairs_with": [
+    "uranus",
+    "voyager 2",
+    "ice giant",
+    "uranus orbiter",
+    "webb uranus"
+   ],
+   "tone": "normal",
+   "long_form": false,
+   "hero": "orbit",
+   "hero_fit": "partial"
+  },
+  {
+   "id": "live-on-moon",
+   "series": "What If",
+   "story_key": "explainer:live-on-moon",
+   "title": "What living on the Moon would feel like",
+   "alt_titles": [
+    "The Moon swings from 260 F in sun to -280 F",
+    "Moon gravity is one-sixth of Earth's"
+   ],
+   "hook": "In sunlight the Moon reaches 260 degrees Fahrenheit. In darkness, minus 280.",
+   "payoff": "You would bounce in one-sixth gravity, swing between about 260 F in sunlight and -280 F in darkness, carry all your own air because the thin exosphere is not breathable, and get no shield from radiation or meteoroids, though ice in dark polar craters makes it a little more hospitable.",
+   "facts": [
+    {
+     "claim": "Gravity is one-sixth of Earth's, which is why astronauts seem to bounce.",
+     "quote": "you'd notice that the gravity on the surface of the Moon is one-sixth of Earth's, which is why in footage of moonwalks, astronauts appear to almost bounce across the surface",
+     "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+     "claim": "About 260 F in full Sun, about -280 F in darkness.",
+     "quote": "The temperature on the Moon reaches about 260 degrees Fahrenheit (127 degrees Celsius) when in full Sun, but in darkness, the temperatures plummet to about -280 degrees Fahrenheit (-173 degrees Celsius).",
+     "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+     "claim": "The Moon's thin exosphere is not breathable.",
+     "quote": "The Moon has a very thin and tenuous atmosphere called an exosphere. It is not breathable.",
+     "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+     "claim": "It gives no protection from radiation or meteoroids.",
+     "quote": "The Moon has a very thin and weak atmosphere. It does not provide any protection from the Sun's radiation or impacts from meteoroids.",
+     "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+     "claim": "Ice in dark polar craters makes it a little more hospitable.",
+     "quote": "The discovery that the Moon harbors water ice, and that the highest concentrations occur within darkened craters at the poles, makes the Moon a little more hospitable for future human colonists.",
+     "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+     "claim": "The Moon spins once per 27-day orbit.",
+     "quote": "The Moon makes a complete orbit around Earth in 27 Earth days and rotates or spins at that same rate, or in that same amount of time.",
+     "url": "https://science.nasa.gov/moon/facts/"
+    }
+   ],
+   "visual": "A temperature gauge beside a figure on gray ground: the column rises to 260 F as sunlight sweeps in, then plunges to -280 F as the shadow passes. On the payoff the figure takes a step and floats in a long one-sixth-gravity bounce while meteoroid streaks hit the ground nearby, and a blue ice marker lights up inside a dark polar crater.",
+   "images": [
+    {
+     "nasa_id": "as11-40-5903",
+     "title": "Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module",
+     "credit": "NASA",
+     "shows": "Buzz Aldrin walking on the lunar surface near the Apollo 11 lunar module",
+     "page": "https://images.nasa.gov/details/as11-40-5903",
+     "credit_in_record": "JSC"
+    },
+    {
+     "nasa_id": "as17-145-22157",
+     "title": "Astronaut Harrison Schmitt uses scoop to retrieve lunar samples during EVA",
+     "credit": "NASA",
+     "shows": "Apollo 17 astronaut Harrison Schmitt collecting lunar samples with a scoop",
+     "page": "https://images.nasa.gov/details/as17-145-22157",
+     "credit_in_record": "JSC"
+    }
+   ],
+   "pairs_with": [
+    "moon",
+    "artemis",
+    "lunar",
+    "south pole",
+    "lro",
+    "clps"
+   ],
+   "tone": "normal",
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "strong"
+  },
+  {
+   "id": "asteroid-headed-for-earth",
+   "series": "What If",
+   "story_key": "explainer:asteroid-headed-for-earth",
+   "title": "What if an asteroid were headed for Earth?",
+   "alt_titles": [
+    "An asteroid probably hit Earth today",
+    "Big asteroid strikes are millions of years rare"
+   ],
+   "hook": "When was the last time an asteroid hit Earth? Probably today.",
+   "payoff": "Small rocks hit every day and burn up; big, crater-making impacts are millions of years rare; NASA tracks close passers like Apophis, now ruled out for at least 100 years; and DART showed a spacecraft can change an asteroid's orbit, a step toward defending Earth if one is ever found headed our way.",
+   "facts": [
+    {
+     "claim": "An asteroid probably hit Earth today, but it was very small and burned up.",
+     "quote": "So, when was the last time an asteroid hit Earth? Probably today, but the odds are it was very small and just burned in the atmosphere.",
+     "url": "https://www.nasa.gov/solar-system/when-was-the-last-time-an-asteroid-hit-earth-we-asked-a-nasa-scientist-episode-13/"
+    },
+    {
+     "claim": "About 15,000 tons of space dust hit Earth every year.",
+     "quote": "about 15,000 tons of space dust hit Earth every year",
+     "url": "https://www.nasa.gov/solar-system/when-was-the-last-time-an-asteroid-hit-earth-we-asked-a-nasa-scientist-episode-13/"
+    },
+    {
+     "claim": "Large impacts are rare: millions of years rare.",
+     "quote": "And large impacts are rare, and we’re talking millions of years rare.",
+     "url": "https://www.nasa.gov/solar-system/when-was-the-last-time-an-asteroid-hit-earth-we-asked-a-nasa-scientist-episode-13/"
+    },
+    {
+     "claim": "In 2013 a building-sized asteroid broke up about 20 km above Chelyabinsk, the biggest fireball in over 100 years.",
+     "quote": "The most significant fireball event in over 100 years occurred over Russia in 2013. We actually got hit by an asteroid that was the size of a small building and that one disintegrated about 20 kilometers above the city of Chelyabinsk.",
+     "url": "https://www.nasa.gov/solar-system/when-was-the-last-time-an-asteroid-hit-earth-we-asked-a-nasa-scientist-episode-13/"
+    },
+    {
+     "claim": "NASA has ruled out an Apophis impact for at least 100 years.",
+     "quote": "Based on this data, NASA is now confident that there is no risk of Apophis impacting Earth for at least 100 years.",
+     "url": "https://science.nasa.gov/solar-system/asteroids/apophis-facts/"
+    },
+    {
+     "claim": "DART changed an asteroid's orbit, the first full-scale test of deflection.",
+     "quote": "the spacecraft’s kinetic impact with its target asteroid, Dimorphos, successfully altered the asteroid’s orbit. This marks humanity’s first time purposely changing the motion of a celestial object and the first full-scale demonstration of asteroid deflection technology.",
+     "url": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/"
+    },
+    {
+     "claim": "NASA says the data will show whether, and how, a DART-like mission could protect Earth.",
+     "quote": "astronomers will be able to better assess whether, and how, a mission like DART could be used in the future to help protect Earth from a collision with an asteroid if we ever discover one headed our way.",
+     "url": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/"
+    }
+   ],
+   "visual": "Earth with dust streaks burning up in its air every second, then a timeline that stretches to millions of years before one big impact flash. On the payoff an asteroid's path bends after a small spacecraft hits it, and the path that crossed Earth's orbit slides aside.",
+   "images": [
+    {
+     "nasa_id": "PIA24168",
+     "title": "Radar Observations of Asteroid 99942 Apophis",
+     "credit": "NASA/JPL-Caltech and NSF/AUI/GBO",
+     "shows": "Radar images of asteroid 99942 Apophis from its 2021 close approach",
+     "page": "https://images.nasa.gov/details/PIA24168"
+    },
+    {
+     "nasa_id": "PIA25329",
+     "title": "NASA's DART at the Didymos System",
+     "credit": "NASA/Johns Hopkins APL/Steve Gribben",
+     "shows": "Illustration of NASA's DART spacecraft approaching the Didymos binary asteroid system (illustration)",
+     "page": "https://images.nasa.gov/details/PIA25329"
+    }
+   ],
+   "pairs_with": [
+    "asteroid",
+    "planetary defense",
+    "apophis",
+    "dart",
+    "hera",
+    "neo surveyor",
+    "close approach",
+    "2024 yr4"
+   ],
+   "tone": "normal",
+   "long_form": true,
+   "hero": "orbit",
+   "hero_fit": "partial"
+  },
+  {
+   "id": "mars-solar-storm",
+   "series": "What If",
+   "story_key": "explainer:mars-solar-storm",
+   "title": "What a solar storm would do to you on Mars",
+   "alt_titles": [
+    "A Mars solar storm hit like 30 chest X-rays",
+    "The storm that lit up all of Mars at once"
+   ],
+   "hook": "Thirty chest X-rays at once. That is what one solar storm would have given you on Mars.",
+   "payoff": "Mars has no global magnetic field and thin air, so a big storm's particles reach the ground: standing by Curiosity you would have taken 8,100 micrograys, like 30 chest X-rays, while auroras covered the whole planet; a cliffside or a lava tube would be your shelter.",
+   "facts": [
+    {
+     "claim": "Next to Curiosity, astronauts would have received 8,100 micrograys, like 30 chest X-rays.",
+     "quote": "If astronauts had been standing next to NASA’s Curiosity Mars rover at the time, they would have received a radiation dose of 8,100 micrograys — equivalent to 30 chest X-rays.",
+     "url": "https://www.nasa.gov/solar-system/planets/mars/nasa-watches-mars-light-up-during-epic-solar-storm/"
+    },
+    {
+     "claim": "Not deadly, but the biggest surge Curiosity's RAD had measured.",
+     "quote": "While not deadly, it was the biggest surge measured by Curiosity’s Radiation Assessment Detector, or RAD, since the rover landed 12 years ago.",
+     "url": "https://www.nasa.gov/solar-system/planets/mars/nasa-watches-mars-light-up-during-epic-solar-storm/"
+    },
+    {
+     "claim": "No global magnetic field and thin air give only minimal protection on the surface.",
+     "quote": "Mars has no global magnetic field to deflect energetic particles, and its atmosphere is much thinner than Earth’s, so they’ll get only minimal protection even on the surface of Mars.",
+     "url": "https://www.nasa.gov/science-research/heliophysics/real-martians-how-to-protect-astronauts-from-space-radiation-on-mars/"
+    },
+    {
+     "claim": "The flare's X-rays arrived first; the particles reached Mars within tens of minutes.",
+     "quote": "Moving at the speed of light, the X-rays and gamma rays from the flare arrived first, while the charged particles trailed slightly behind, reaching Mars in just tens of minutes.",
+     "url": "https://www.nasa.gov/solar-system/planets/mars/nasa-watches-mars-light-up-during-epic-solar-storm/"
+    },
+    {
+     "claim": "On Mars, auroras can cover the entire planet.",
+     "quote": "When charged particles hit the Martian atmosphere, it results in auroras that engulf the entire planet.",
+     "url": "https://www.nasa.gov/solar-system/planets/mars/nasa-watches-mars-light-up-during-epic-solar-storm/"
+    },
+    {
+     "claim": "Curiosity's cameras filled with 'snow' from the particles.",
+     "quote": "During the May 20 event, so much energy from the storm struck the surface that black-and-white images from Curiosity’s navigation cameras danced with “snow” — white streaks and specks caused by charged particles hitting the cameras.",
+     "url": "https://www.nasa.gov/solar-system/planets/mars/nasa-watches-mars-light-up-during-epic-solar-storm/"
+    },
+    {
+     "claim": "Cliffsides or lava tubes would shield you; in orbit it would be worse.",
+     "quote": "Cliffsides or lava tubes would provide additional shielding for an astronaut from such an event. In Mars orbit or deep space, the dose rate would be significantly more",
+     "url": "https://www.nasa.gov/solar-system/planets/mars/nasa-watches-mars-light-up-during-epic-solar-storm/"
+    }
+   ],
+   "visual": "The Sun flashes; light reaches Mars first, then a cloud of particles follows minutes later. A figure beside a rover gets a dose counter that climbs to 30 chest X-ray icons. On the payoff the whole night side of Mars glows purple with aurora and the figure ducks under a cliff where the counter stops.",
+   "images": [
+    {
+     "nasa_id": "PIA26302",
+     "title": "Curiosity Sees Streaks and Specks During 2024 Solar Storm",
+     "credit": "NASA/JPL-Caltech",
+     "shows": "Streaks and specks in a Curiosity navigation camera frame caused by solar storm particles, May 20, 2024",
+     "page": "https://images.nasa.gov/details/PIA26302"
+    },
+    {
+     "nasa_id": "PIA26304",
+     "title": "MAVEN Detects Auroras During Solar Storm in 2024",
+     "credit": "NASA/University of Colorado/LASP",
+     "shows": "MAVEN ultraviolet view of auroras across Mars' night side during the 2024 solar storm",
+     "page": "https://images.nasa.gov/details/PIA26304"
+    }
+   ],
+   "pairs_with": [
+    "solar storm",
+    "solar flare",
+    "space weather",
+    "mars",
+    "curiosity",
+    "maven",
+    "escapade",
+    "aurora"
+   ],
+   "tone": "normal",
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "partial"
+  },
+  {
+   "id": "land-on-comet",
+   "series": "What If",
+   "story_key": "explainer:land-on-comet",
+   "title": "The lander that touched a comet three times",
+   "alt_titles": [
+    "A comet's gravity is hundreds of thousands of times weaker",
+    "Philae bounced for nearly two hours on a comet"
+   ],
+   "hook": "The first spacecraft to land on a comet touched down three times.",
+   "payoff": "A comet's pull is several hundred thousand times weaker than Earth's; when Philae's harpoons did not fire, it lifted off for 1 hour 50 minutes, drifted about 1 km, hopped again, and came to rest where it got only 1.5 hours of sunlight a day.",
+   "facts": [
+    {
+     "claim": "Comet 67P's pull is several hundred thousand times weaker than Earth's.",
+     "quote": "Comet 67P/Churyumov-Gerasimenko is so small that its gravitational pull is several hundred thousand times weaker than on Earth.",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Frequently_asked_questions"
+    },
+    {
+     "claim": "The lander was meant to touch down at no more than walking pace.",
+     "quote": "For this reason, the Rosetta lander will touch down at no more than a walking pace.",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Frequently_asked_questions"
+    },
+    {
+     "claim": "Philae touched down not once but three times.",
+     "quote": "These revealed the astonishing conclusion that the lander did not just touch down on Comet 67P/Churyumov–Gerasimenko once, but three times.",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Three_touchdowns_for_Rosetta_s_lander"
+    },
+    {
+     "claim": "The harpoons did not fire, and it lifted off again.",
+     "quote": "The harpoons did not fire and Philae appeared to be rotating after the first touchdown, which indicated that it had lifted from the surface again.",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Three_touchdowns_for_Rosetta_s_lander"
+    },
+    {
+     "claim": "It flew for 1 hour 50 minutes and about 1 km at 38 cm/s.",
+     "quote": "But then the lander lifted from the surface again – for 1 hour 50 minutes. During that time, it travelled about 1 km at a speed of 38 cm/s.",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Three_touchdowns_for_Rosetta_s_lander"
+    },
+    {
+     "claim": "Where it stopped it got 1.5 hours of sunlight a day, instead of nearly seven.",
+     "quote": "with only 1.5 hours of sunlight available to the lander each day, there is an impact on the energy budget to conduct science for a longer period of time. The original landing site offered nearly seven hours of illumination per 12.4 hour comet day.",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Three_touchdowns_for_Rosetta_s_lander"
+    },
+    {
+     "claim": "Its signal took over 28 minutes to reach Earth.",
+     "quote": "it takes over 28 minutes for the signal to reach Earth, via Rosetta",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Three_touchdowns_for_Rosetta_s_lander"
+    }
+   ],
+   "visual": "A small lander drifts down at walking pace onto a dark, lumpy comet. It touches, then floats back up in a long slow arc while a timer runs 1 hour 50 minutes and a distance label reaches about 1 km; a second, smaller hop follows. On the payoff it settles in a shadow by a cliff and a sunlight bar shrinks from nearly 7 hours to 1.5.",
+   "images": [
+    {
+     "nasa_id": "PIA18897",
+     "title": "Rosetta Lander Captured Before/After Bounce",
+     "credit": "ESA/Rosetta/MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA",
+     "shows": "Rosetta images of the Philae lander approaching and then rebounding off comet 67P",
+     "page": "https://images.nasa.gov/details/PIA18897"
+    },
+    {
+     "nasa_id": "PIA21068",
+     "title": "Farewell Rosetta: ESA Mission to End on Comet Surface",
+     "credit": "ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA",
+     "shows": "Comet 67P/Churyumov-Gerasimenko seen by Rosetta's OSIRIS wide-angle camera",
+     "page": "https://images.nasa.gov/details/PIA21068"
+    },
+    {
+     "nasa_id": "PIA19095",
+     "title": "Philae Lander View of Perihelion Cliff on Comet Surface",
+     "credit": "Copyright: ESA/Rosetta/Philae/CIVA",
+     "shows": "A cliff on comet 67P photographed by Philae from where it came to rest after its bounces",
+     "page": "https://images.nasa.gov/details/PIA19095"
+    }
+   ],
+   "pairs_with": [
+    "comet",
+    "rosetta",
+    "philae",
+    "esa",
+    "comet interceptor"
+   ],
+   "tone": "normal",
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
+  },
+  {
+   "id": "triton-geysers",
+   "series": "What If",
+   "story_key": "explainer:triton-geysers",
+   "title": "Triton is -391 F and still has geysers",
+   "alt_titles": [
+    "Neptune's biggest moon orbits backward",
+    "The frozen moon that shoots ice 5 miles high"
+   ],
+   "hook": "Minus 391 degrees Fahrenheit, and it is still erupting.",
+   "payoff": "Stand on Triton and it is about -391 F, the ground a sheet of nitrogen frost reflecting 70 percent of the sunlight, yet geysers throw icy material more than 5 miles up; it circles Neptune backward, likely because Neptune captured it.",
+   "facts": [
+    {
+     "claim": "Triton's surface is around -391 F.",
+     "quote": "Triton is extremely cold, with surface temperatures around minus 391 degrees Fahrenheit (minus 235 degrees Celsius).",
+     "url": "https://science.nasa.gov/neptune/neptune-facts/"
+    },
+    {
+     "claim": "Most of its nitrogen is frozen as frost that reflects 70 percent of sunlight.",
+     "quote": "It is so cold that most of Triton's nitrogen is condensed as frost, giving its surface an icy sheen that reflects 70 percent of the sunlight that hits it.",
+     "url": "https://science.nasa.gov/neptune/moons/triton/"
+    },
+    {
+     "claim": "Voyager 2 saw geysers shooting icy material more than 5 miles up.",
+     "quote": "And yet, despite this deep freeze at Triton, Voyager 2 discovered geysers spewing icy material upward more than 5 miles (8 kilometers).",
+     "url": "https://science.nasa.gov/neptune/neptune-facts/"
+    },
+    {
+     "claim": "Triton is one of only a few bodies known to be volcanically active now.",
+     "quote": "Triton, Io and Venus are the only bodies in the solar system besides Earth that are known to be volcanically active at the present time.",
+     "url": "https://science.nasa.gov/neptune/moons/triton/"
+    },
+    {
+     "claim": "It orbits Neptune backward, which suggests it was captured.",
+     "quote": "Triton is the only large moon in the solar system that circles its planet in a direction opposite to the planet's rotation (a retrograde orbit), which suggests that it may once have been an independent object that Neptune captured.",
+     "url": "https://science.nasa.gov/neptune/neptune-facts/"
+    },
+    {
+     "claim": "Scientists think it is a captured Kuiper Belt object, like Pluto.",
+     "quote": "Scientists think Triton is a Kuiper Belt Object captured by Neptune's gravity millions of years ago. It shares many similarities with Pluto, the best known world of the Kuiper Belt.",
+     "url": "https://science.nasa.gov/neptune/moons/triton/"
+    },
+    {
+     "claim": "Its thin atmosphere is warming, and no one knows why yet.",
+     "quote": "Triton's thin atmosphere, also discovered by Voyager, has been detected from Earth several times since, and is growing warmer, but scientists do not yet know why.",
+     "url": "https://science.nasa.gov/neptune/neptune-facts/"
+    }
+   ],
+   "visual": "A temperature gauge drops to -391 F beside a shining white ground of nitrogen frost. On the payoff a dark plume shoots up from the frost while a height marker climbs past 5 miles, then the camera pulls back to show Triton circling Neptune the wrong way against the planet's spin arrow.",
+   "images": [
+    {
+     "nasa_id": "PIA00317",
+     "title": "Global Color Mosaic of Triton",
+     "credit": "NASA/JPL/USGS",
+     "shows": "Global color mosaic of Triton from Voyager 2, 1989",
+     "page": "https://images.nasa.gov/details/PIA00317"
+    },
+    {
+     "nasa_id": "PIA02235",
+     "title": "Triton Mosaic",
+     "credit": "NASA/JPL",
+     "shows": "Mosaic of the highest-resolution Voyager 2 images of Triton",
+     "page": "https://images.nasa.gov/details/PIA02235"
+    }
+   ],
+   "pairs_with": [
+    "neptune",
+    "triton",
+    "voyager 2",
+    "kuiper belt",
+    "ice giant"
+   ],
+   "tone": "normal",
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "partial"
+  },
+  {
+   "id": "saturn-bathtub",
+   "series": "What If",
+   "story_key": "explainer:saturn-bathtub",
+   "title": "Saturn would float in a big enough bathtub",
+   "alt_titles": [
+    "Saturn is less dense than water",
+    "You could never land on Saturn"
+   ],
+   "hook": "Saturn is nine times wider than Earth, and on average it is less dense than water.",
+   "payoff": "Saturn's average density is lower than water's, so it would float in a tub big enough to hold it; but there is nowhere to stand, the winds reach 1,600 feet per second, and the pressure inside would crush, melt and vaporize any spacecraft.",
+   "facts": [
+    {
+     "claim": "Saturn's average density is less than water's: it could float in a bathtub if one were big enough.",
+     "quote": "It's hard to imagine, but Saturn is the only planet in our solar system with an average density that is less than water. The giant gas planet could float in a bathtub if such a colossal thing existed.",
+     "url": "https://science.nasa.gov/saturn/facts/"
+    },
+    {
+     "claim": "Saturn is 9 times wider than Earth: a volleyball next to a nickel.",
+     "quote": "With an equatorial diameter of about 74,897 miles (120,500 kilometers), Saturn is 9 times wider than Earth. If Earth were the size of a nickel, Saturn would be about as big as a volleyball.",
+     "url": "https://science.nasa.gov/saturn/facts/"
+    },
+    {
+     "claim": "It is made mostly of hydrogen and helium.",
+     "quote": "Like fellow gas giant Jupiter, Saturn is a massive ball made mostly of hydrogen and helium.",
+     "url": "https://science.nasa.gov/saturn/facts/"
+    },
+    {
+     "claim": "There is no true surface.",
+     "quote": "As a gas giant, Saturn doesn’t have a true surface.",
+     "url": "https://science.nasa.gov/saturn/facts/"
+    },
+    {
+     "claim": "Pressure and heat inside would crush, melt and vaporize a spacecraft.",
+     "quote": "The extreme pressures and temperatures deep inside the planet would crush, melt, and vaporize any spacecraft trying to fly into the planet.",
+     "url": "https://science.nasa.gov/saturn/facts/"
+    },
+    {
+     "claim": "Winds reach 1,600 feet per second; Earth's strongest hurricanes top out near 360.",
+     "quote": "Winds in the upper atmosphere reach 1,600 feet per second (500 meters per second) in the equatorial region. In contrast, the strongest hurricane-force winds on Earth top out at about 360 feet per second (110 meters per second).",
+     "url": "https://science.nasa.gov/saturn/facts/"
+    }
+   ],
+   "visual": "A nickel-sized Earth beside a volleyball-sized Saturn, then Saturn is lowered into an enormous tub and bobs at the waterline. On the payoff a probe tries to fly in: a wind gauge jumps from Earth's 360 to Saturn's 1,600 feet per second and the probe crumples in the deep haze, with no ground anywhere below.",
+   "images": [
+    {
+     "nasa_id": "PIA12513",
+     "title": "Stately Saturn",
+     "credit": "NASA/JPL/Space Science Institute",
+     "shows": "Natural color view of Saturn and its moon Rhea from Cassini",
+     "page": "https://images.nasa.gov/details/PIA12513"
+    },
+    {
+     "nasa_id": "PIA17175",
+     "title": "Painted Lines on an Ornament",
+     "credit": "NASA/JPL-Caltech/Space Science Institute",
+     "shows": "Saturn in natural color from Cassini, showing its northern hexagon",
+     "page": "https://images.nasa.gov/details/PIA17175"
+    }
+   ],
+   "pairs_with": [
+    "saturn",
+    "cassini",
+    "saturn rings",
+    "saturn moons",
+    "hexagon"
+   ],
+   "tone": "normal",
+   "long_form": false,
+   "hero": "gauge",
+   "hero_fit": "partial"
+  },
+  {
+   "id": "twin-in-space",
+   "series": "What If",
+   "story_key": "explainer:twin-in-space",
+   "title": "What nearly a year in space did to a twin",
+   "alt_titles": [
+    "One twin in orbit, one on Earth: what changed",
+    "NASA's Twins Study: 340 days apart"
+   ],
+   "hook": "Scott Kelly spent 340 days in space. His identical twin brother stayed on Earth.",
+   "payoff": "Compared with his twin on the ground, Scott's gene expression changed, likely because of the long flight, and the telomeres that cap his DNA changed during the mission; yet NASA says his body stayed robust and resilient after a year in space.",
+   "facts": [
+    {
+     "claim": "Scott Kelly spent 340 days in space while his twin Mark stayed on Earth.",
+     "quote": "While Scott Kelly spent 340 days in space his brother Mark Kelly was on Earth.",
+     "url": "https://www.nasa.gov/humans-in-space/twins-study/faqs-nasa-twins-study/"
+    },
+    {
+     "claim": "In that time Scott met only 12 people.",
+     "quote": "for nearly one year, retired astronaut Scott Kelly came into contact with only 12 humans while living aboard the International Space Station",
+     "url": "https://www.nasa.gov/humans-in-space/twins-study/"
+    },
+    {
+     "claim": "Samples showed changes in gene expression.",
+     "quote": "Samples taken before, during, and after Scott Kelly’s 340 days in space revealed some changes in gene expression",
+     "url": "https://www.nasa.gov/humans-in-space/twins-study/faqs-nasa-twins-study/"
+    },
+    {
+     "claim": "Scientists say those changes were likely caused by the long stay in space.",
+     "quote": "According to the team of scientists leading the study, these changes were likely attributable to Scott’s lengthy stay in space.",
+     "url": "https://www.nasa.gov/humans-in-space/twins-study/faqs-nasa-twins-study/"
+    },
+    {
+     "claim": "Telomeres are the protective end caps of DNA.",
+     "quote": "The ends of each strand of DNA are called telomeres. These endcaps protect chromosomes, like plastic handles protect jump ropes.",
+     "url": "https://www.nasa.gov/humans-in-space/twins-study/faqs-nasa-twins-study/"
+    },
+    {
+     "claim": "Scott's telomere length changed during the flight.",
+     "quote": "One of the most striking discoveries from the NASA Twins Study was that Scott experienced a change in telomere length dynamics during his flight.",
+     "url": "https://www.nasa.gov/humans-in-space/twins-study/faqs-nasa-twins-study/"
+    },
+    {
+     "claim": "The body stayed robust and resilient after a year in space.",
+     "quote": "the study demonstrated how a human body remains robust and resilient even after spending a year in space",
+     "url": "https://www.nasa.gov/humans-in-space/twins-study/faqs-nasa-twins-study/"
+    }
+   ],
+   "visual": "Two identical outlines side by side, one in the station and one on the ground, with a day counter running to 340. A DNA strand appears with plastic-handle caps on its ends like a jump rope, and the caps on the space twin's strand change length while gene markers flicker. On the payoff the two outlines stand together again, both upright.",
+   "images": [
+    {
+     "nasa_id": "201503260005HQ",
+     "title": "Expedition 43 Kelly Brothers",
+     "credit": "NASA/Bill Ingalls",
+     "shows": "Astronaut Scott Kelly and his identical twin brother Mark Kelly in Baikonur, March 26, 2015",
+     "page": "https://images.nasa.gov/details/201503260005HQ"
+    },
+    {
+     "nasa_id": "201503260020HQ",
+     "title": "Expedition 43 Press Conference",
+     "credit": "NASA/Bill Ingalls",
+     "shows": "Mark Kelly photographing his twin Scott Kelly through glass before the one-year mission",
+     "page": "https://images.nasa.gov/details/201503260020HQ"
+    },
+    {
+     "nasa_id": "iss045e028258",
+     "title": "Kelly during Twins Study Experiment Operations",
+     "credit": "Scott Kelly",
+     "shows": "Scott Kelly giving himself a flu shot aboard the space station for the Twins Study",
+     "page": "https://images.nasa.gov/details/iss045e028258"
+    }
+   ],
+   "pairs_with": [
+    "astronaut",
+    "iss",
+    "long-duration",
+    "one-year mission",
+    "crew",
+    "mars mission"
+   ],
+   "tone": "normal",
+   "long_form": false,
+   "hero": null,
+   "hero_fit": "none"
+  },
+  {
    "id": "golden-record",
    "series": "Space History",
    "story_key": "explainer:golden-record",
