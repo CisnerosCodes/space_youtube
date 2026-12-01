@@ -70,6 +70,7 @@
    "transition": { "type": "cut" },
    "source": "NASA",
    "reveal": "never",
+   "cutin": { "at": "miles", "face": "jawdrop", "for": 1.0, "ground": "amber" },
    "shot": {
     "type": "orbit", "mode": "cannon", "period": 170,
     "planet": { "label": "Earth", "r": 250 },

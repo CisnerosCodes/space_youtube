@@ -17,8 +17,8 @@
    1199
   ]
  ],
- "framesOn": 679,
- "share": 0.566,
+ "framesOn": 709,
+ "share": 0.591,
  "hits": [
   {
    "frame": 0,
@@ -4270,6 +4270,19 @@
  "loopFrom": 1191,
  "firstOn": -9,
  "problems": [],
+ "cutins": [
+  {
+   "frame": 929,
+   "face": "jawdrop",
+   "seconds": 1,
+   "end": 959,
+   "take": 946,
+   "ground": "amber",
+   "beat": "cannon",
+   "k": 1.9,
+   "mouthReach": 198.7
+  }
+ ],
  "aside": {
   "f0": 265,
   "f1": 350,

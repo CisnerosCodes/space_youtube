@@ -1,14 +1,15 @@
 {
-  "checked": "2026-12-01T07:31:22Z",
+  "checked": "2026-12-01T08:10:31Z",
   "publish_at": "2026-12-02T17:00:00Z",
   "passed": false,
   "fails": [
+    "title: starts with the same word as the previous Short (\"The crater humans left on an asteroid\"); open it differently",
     "rotation: the Short just before this slot is also How Does That Work (\"Why Europa Clipper Is Coming Back to Earth (Dec. 3, 2026)\", 2026-11-28); never two of the same series in a row"
   ],
   "info": {
-    "channel_videos": 18,
+    "channel_videos": 19,
     "log_lines_repaired": 0,
-    "channel_read": "2026-12-01T07:31:23Z",
+    "channel_read": "2026-12-01T08:10:32Z",
     "style": "classic",
     "ending": "loop",
     "show_mix_7d": {
@@ -17,13 +18,13 @@
     },
     "loop": {
       "first_last_similarity": 0.9981,
-      "first_last_histogram": 0.9945,
+      "first_last_histogram": 0.9953,
       "head_silence_s": 0.0,
       "tail_silence_s": 0.0
     },
     "longest_static_hold_s": 1.5,
     "lufs": -13.9,
-    "true_peak": -2.2,
+    "true_peak": -2.1,
     "video": "1080x1920, 40.0 s",
     "quotes": "quotecheck exit 0"
   },

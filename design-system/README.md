@@ -54,6 +54,7 @@ Starfields or particles, purple or blue nebula gradients, glow, bloom, added len
 - The Night Shift cat: a young, nerdy black cat whose eyes are the echo mark, in a headset and an oversized jacket. Drawn by code from one rig, never generated, never mirrored (the solid disc stays viewer-left).
 - He is small and he is the presenter: a guide and a reaction, not the source of facts. He enters, travels, points, reacts, uses a tool on the diagram and exits; facts come from the narration and the on-screen sources. About once every two weeks he breaks the fourth wall for one line (`PLAYBOOK.md`).
 - He never covers caption words or the subject of a photo.
+- The reaction cut-in (his face filling the frame for about 1 s, once per Short) may sit on a flat amber ground: the one exception to the black ground, for this element only.
 
 ## Iconography
 - Four series marks, amber, 28 x 28 (assets in Series): an upward triangle (`LAUNCH DAY`), a four-point diamond (`JUST DISCOVERED`), a circle with a crosshair (`HOW DOES THAT WORK`), three ascending bars (`BY THE NUMBERS`).

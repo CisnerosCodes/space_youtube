@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01T07:34:17Z",
+ "fetched": "2026-12-01T08:10:32Z",
  "channel_id": "UC30o4V9vQ6ReBOpbCY2_7lg",
  "title": "Downlink Cat",
  "subscribers": 17,
@@ -460,6 +460,33 @@
    "likes": 10,
    "comments": 0,
    "series": "How Does That Work"
+  },
+  {
+   "video_id": "BcJrnjjtjzk",
+   "title": "The crater humans left on an asteroid",
+   "tags": [
+    "Cassiopeia A",
+    "Cygnus XL",
+    "DART",
+    "Dimorphos",
+    "Downlink Cat",
+    "Europa Clipper",
+    "Hera",
+    "International Space Station",
+    "James Webb Space Telescope",
+    "This Week in Space",
+    "dc-key-weekly--2026-w48",
+    "orbit",
+    "space news"
+   ],
+   "publish_at": "2026-12-01T22:00:00Z",
+   "privacy": "private",
+   "scheduled": true,
+   "seconds": 524,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "series": null
   }
  ]
 }

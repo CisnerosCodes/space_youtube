@@ -418,12 +418,56 @@ const E = (() => {
     const b = visible(f).pop(); return b ? dotIn(b, f) : center;
   }
 
+  // ================================================================ the reaction cut-in (beat-level "cutin")
+  // { "at": "<word>", "face": "jawdrop" | "stunned" | "delighted" | "deadpan", "for": 1.0, "ground": "amber" | "ink" | "series" }
+  // For its frames the picture is a flat ground and the cat layer shows his face filling the frame (the rig's
+  // cutin(): a 2-frame squash, the face springs in with an overshoot, one double take); the overlay cat is
+  // hidden (never two cats); captions, kicker and chips stay on top; the credit slot is empty (no photo is drawn).
+  const CUTINS = [];
+  const CUTIN_GROUND = { amber: C.amber, ink: C.ink, series: C.series };
+  const CUTIN_EYE = LONG ? 480 : 790, CUTIN_KMAX = 1.9;
+  const cutinAt = (f) => { for (const c of CUTINS) if (f >= c.f0 && f < c.f1) return c; return null; };
+  function setupCutins() {
+    for (const b of BEATS) {
+      const c = b.spec.cutin; if (!c) continue;
+      const f0 = A(c.at), n = Math.round((c.for ?? 1) * FPS), dur = n / FPS;
+      CUTINS.push({ f0, f1: f0 + n, n, dur, face: c.face ?? 'jawdrop', ground: c.ground ?? 'amber', beat: b, take: f0 + Math.round(M_actor.cutinTake(dur) * FPS), k: CUTIN_KMAX, reach: 0 });
+    }
+    if (!CUTINS.length) return;
+    // size: up to 1.9 px per rig unit (the mockup), but small enough that the open mouth, overshoot included,
+    // ends at least 24 px above the caption band on every frame (measured from the drawn mouth)
+    const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('width', 10); svg.setAttribute('height', 10); svg.style.cssText = 'position:absolute;left:-9999px;top:0;visibility:hidden';
+    document.body.appendChild(svg);
+    for (const c of CUTINS) {
+      let low = -236;
+      for (let i = 0; i <= c.n; i++) { svg.innerHTML = `<g>${M_actor.cutinMouth(i / FPS, c.face, c.dur)}</g>`; const bb = svg.firstChild.getBBox(); low = Math.max(low, bb.y + bb.height); }
+      c.reach = +(low + 236).toFixed(1);
+      c.k = +Math.min(CUTIN_KMAX, (L.captionTop - 24 - CUTIN_EYE) / Math.max(1, c.reach)).toFixed(3);
+    }
+    svg.remove();
+  }
+  function renderCutin(f, c) {
+    const svg = $('cat');
+    svg.innerHTML = M_actor.cutin((f - c.f0) / FPS, c.face, { cx: WID / 2, eyeY: CUTIN_EYE, k: c.k, dur: c.dur });
+    show(svg, true);
+    return 1;
+  }
+
   // ================================================================ the picture (with motion blur)
   const pic = document.getElementById('pic'), pctx = pic.getContext('2d');
   const mk = () => { const c = document.createElement('canvas'); c.width = WID; c.height = HEI; return c; };
   const tmp = mk(), tctx = tmp.getContext('2d'), acc = mk(), actx = acc.getContext('2d');
   const probeCtx = document.createElement('canvas').getContext('2d'); probeCtx.__probe = true;
   function drawPicture(g, f) {
+    // a reaction cut-in: the picture is the flat ground under his face (no shot, no photo is drawn); the beat's
+    // own shot keeps its clock (every shot is a function of f), so the cut back lands where it would have been
+    const ci = cutinAt(f);
+    if (ci) {
+      g.setTransform(1, 0, 0, 1, 0, 0);
+      if (!g.__probe) { g.globalAlpha = 1; g.fillStyle = CUTIN_GROUND[ci.ground]; g.fillRect(0, 0, WID, HEI); if (DRAWN.on) DRAWN.cutin = true; }
+      return;
+    }
     if (!g.__probe) { g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.fillStyle = C.ink; g.fillRect(0, 0, WID, HEI); }
     else g.setTransform(1, 0, 0, 1, 0, 0);
     for (const b of visible(f)) {
@@ -537,7 +581,7 @@ const E = (() => {
     for (const c of NEXTS) show(c.el, f >= c.a && f < c.z, 'flex');
     // credit slot: every photo on screen, or the source of the facts on line art
     const parts = [];
-    for (const b of visible(f)) {
+    for (const b of (cutinAt(f) ? [] : visible(f))) {           // a cut-in draws no photo and no line art: the slot is empty
       const o = beatXf(b, f); if (o.skip) continue;
       let cr = b.shot.credit?.(f);
       if (cr == null) continue;
@@ -846,6 +890,7 @@ const E = (() => {
     const hits = [], A2 = CAT.actor; if (!A2) return { windows: [], framesOn: 0, share: 0, hits, moves: [], opening: null, loopFrom: null };
     const problems = [];
     for (const [a, b] of CAT.on) for (let f = a; f <= Math.min(b, LAST); f++) {
+      if (cutinAt(f)) continue;                                    // the overlay cat is hidden during a cut-in
       // caption words: the line box minus its padding; photo subjects and numbers: the shots' subject rects
       const caps = captionRects(f).map((r) => [r[0] + 16, r[1] + 8, r[2] - 32, r[3] - 16]);
       const subj = subjectsAt(f);
@@ -866,13 +911,18 @@ const E = (() => {
       const lb = BEATS[BEATS.length - 1];
       if (NF + CAT.firstOn < CAT.loopFrom) problems.push(`the loop beat is too short for the "${CAT.opening}" opening: his arrival takes ${-CAT.firstOn} frames and the loop beat settles at frame ${CAT.loopFrom} (of ${NF}); start the loop beat at least ${-CAT.firstOn + lb.tr.N} frames before the end`);
     }
-    const on = CAT.on.reduce((s, [a, b]) => s + Math.min(b, LAST) - a + 1, 0);
+    // his share of the runtime: the overlay cat's frames plus the cut-in frames (his face fills the frame)
+    const onF = new Uint8Array(NF);
+    for (const [a, b] of CAT.on) for (let f = a; f <= Math.min(b, LAST); f++) onF[f] = 1;
+    for (const c of CUTINS) for (let f = c.f0; f < Math.min(c.f1, NF); f++) onF[f] = 1;
+    const on = onF.reduce((s, x) => s + x, 0);
     return { windows: CAT.on, framesOn: on, share: +(on / NF).toFixed(3), hits, moves: CAT.moves, opening: CAT.opening, loopFrom: CAT.loopFrom, firstOn: CAT.firstOn, problems,
+      cutins: CUTINS.map((c) => ({ frame: c.f0, face: c.face, seconds: +c.dur.toFixed(3), end: c.f1, take: c.take, ground: c.ground, beat: c.beat.id, k: c.k, mouthReach: c.reach })),
       aside: ASIDE ? { f0: ASIDE.f0, f1: ASIDE.f1, end: ASIDE.end, seconds: +((ASIDE.f1 - ASIDE.f0) / FPS).toFixed(2) } : null };
   }
 
   // ================================================================ sound cues (curated)
-  const PRI = { wordmark_echo: 100, next_card_in: 90, reveal_hit: 88, number_slam: 80, chip_in: 72, hard_cut: 70, echo_land: 62, reveal: 60, cat_in: 55, impact: 50, scene_move: 45, cat_chirp: 44, riser: 30, glitch: 25, cat_out: 20 };
+  const PRI = { cutin: 86, wordmark_echo: 100, next_card_in: 90, reveal_hit: 88, number_slam: 80, chip_in: 72, hard_cut: 70, echo_land: 62, reveal: 60, cat_in: 55, impact: 50, scene_move: 45, cat_chirp: 44, riser: 30, glitch: 25, cat_out: 20 };
   function cues() {
     const raw = [];
     const c = (frame, type, note, extra = {}) => raw.push({ frame: Math.round(frame), fps: FPS, t: +(Math.round(frame) / FPS).toFixed(3), type, note, ...extra });
@@ -890,6 +940,7 @@ const E = (() => {
         c(b.reveal, 'reveal_hit', `${b.id}: reveal on "${wd}" (punch-in zoom)`, { pair: 1 });
       }
     }
+    for (const ci of CUTINS) c(ci.f0, 'cutin', `the reaction cut-in (${ci.face}, ${ci.dur.toFixed(2)} s)`, { sfx: 'pop' });
     for (const n of NEXTS) c(n.a, 'chip_in', 'the next dated event appears');
     for (const ch of CHIPS) { c(ch.a, 'chip_in', 'signal delay chip'); c(ch.a + ch.echo, 'echo_land', 'chip echo ring lands', { gain_db: -2 }); }
     if (CAT.actor) {
@@ -970,7 +1021,7 @@ const E = (() => {
     const sg = sm.getContext('2d', { willReadFrequently: true });
     let prev = null; const out = [];
     for (let f = 0; f < NF; f += step) {
-      if (audit) { DRAWN.on = true; DRAWN.photos = new Map(); DRAWN.beats = 0; }
+      if (audit) { DRAWN.on = true; DRAWN.photos = new Map(); DRAWN.beats = 0; DRAWN.cutin = false; }
       drawPicture(tctx, f); sg.drawImage(tmp, 0, 0, SW, SH);
       if (audit) { DRAWN.on = false; auditFrame(f, audit); }
       const d = sg.getImageData(0, 0, SW, SH).data, cur = new Uint8Array(SW * SH);
@@ -990,7 +1041,11 @@ const E = (() => {
     const ce = $('credit'), shown = ce.style.display !== 'none' ? [...ce.querySelectorAll('[data-c]')].map((q) => q.textContent) : [];
     const ex = (o) => { if (A2.examples.length < 8) A2.examples.push({ frame: f, ...o, slot: shown.join(' · ') || null }); };
     if (new Set(shown).size !== shown.length) { A2.duplicateFrames++; }
-    if (DRAWN.photos.size) {
+    if (DRAWN.cutin) {
+      // a cut-in frame draws no photo and no line art: the slot must not claim one
+      A2.cutinFrames++;
+      if (shown.length) { A2.cutinMisses++; ex({ asset: null, credit: null, cutin: true }); }
+    } else if (DRAWN.photos.size) {
       A2.photoFrames++;
       // a photo needs its exact credit as an entry; a sourced graphic (the bars' icons) may carry the "icons " label the bars shot gives it
       for (const [asset, { credit, kind }] of DRAWN.photos) if (!shown.includes(credit) && !(kind === 'graphic' && shown.includes('icons ' + credit))) { A2.photoMisses++; ex({ asset, credit }); }
@@ -1000,7 +1055,7 @@ const E = (() => {
     } else A2.emptyFrames++;
   }
   function frameScan() {
-    const A2 = { photoFrames: 0, photoMisses: 0, sourceFrames: 0, sourceMisses: 0, emptyFrames: 0, duplicateFrames: 0, examples: [] };
+    const A2 = { photoFrames: 0, photoMisses: 0, sourceFrames: 0, sourceMisses: 0, emptyFrames: 0, duplicateFrames: 0, cutinFrames: 0, cutinMisses: 0, examples: [] };
     const motion = pictureMotion(1, A2);
     return { motion, creditAudit: A2 };
   }
@@ -1012,7 +1067,8 @@ const E = (() => {
     lastN = renderPicture(f);
     renderChrome(f);
     renderCaptions(f);
-    lastN = Math.max(lastN, renderCat(f));
+    const ci = cutinAt(f);
+    lastN = Math.max(lastN, ci ? renderCutin(f, ci) : renderCat(f));
   }
 
   return {
@@ -1020,7 +1076,7 @@ const E = (() => {
     enter, move, exitE, clamp01, clamp, lerp, elerp, k, spring, sp, punch, countU, slam, rng,
     markup, plain, FONT, CAP, wrapHook, giantWidth, monoWidth, headlineWidth, drawGiant, drawMono, drawHeadline, mctx,
     track, dot, ring, line, inkDisc, polyLen, polyAt, polySlice, smooth, photo, photoPt, frameCam, frameX, frameY, buildLayers,
-    setupBeats, setupChrome, buildChunks, buildCat, measureFonts, renderAt, cues, lintCat, checkLayout, checkFill,
+    setupBeats, setupChrome, buildChunks, buildCat, setupCutins, CUTINS, cutinAt, measureFonts, renderAt, cues, lintCat, checkLayout, checkFill,
     captionRects, chunkAt, chipOn, dotAt, visible, pIn, pOut, imgPromises, regText,
     get CHUNKS() { return CHUNKS; }, setBlurCap: (fn) => { BLUR_CAP = fn; }, lastSamples: () => lastN,
     captionsAt: renderCaptions,

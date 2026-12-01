@@ -74,6 +74,7 @@ CUE_TYPES = {
     "glitch":        {"sfx": "glitch_short",  "db": -20},
     "scene_move":    {"sfx": "whoosh_long",   "db": -16},
     "cat_chirp":     {"sfx": "cat_mrrp",      "db": -14},
+    "cutin":         {"sfx": "pop",           "db": -12},   # the reaction cut-in (engine: a beat's "cutin")
 }
 
 TARGET_LUFS = -14.0

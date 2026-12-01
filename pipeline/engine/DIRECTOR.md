@@ -205,13 +205,29 @@ He is a guide and a reaction inside the explainer, never the source of a fact. H
 - **The fourth-wall aside** (only with `"fourth_wall": true`): `{ "at": "<first word>", "do": "aside", "until": "<last word>" }`. He comes right up to the lens, large and low in the frame, half-lidded and smug, and taps the glass (a small ring where his paw meets the screen); the picture behind him dims by 30%; the caption for those words is drawn on paper instead of ink, slightly tilted, so it reads as him talking to you; everything snaps back on the next word. At most once per Short, at most 3 s, never on beat 0, never on a reveal word. The line states no fact. The build report records `fourthWall`.
 - Never mirror him, never put him over caption words or a photo's subject, never let him hold a number that is not in the facts.
 
+### Reaction cut-in
+
+A hard cut to his face filling the frame for about one second, then a hard cut back. It is a beat field, not a cat move:
+
+```json
+{ "id": "cannon", "start": "Newton's", "reveal": "never",
+  "cutin": { "at": "miles", "face": "jawdrop", "for": 1.0, "ground": "amber" },
+  "shot": { "type": "orbit", "number": { "value": 17500, "at": "17,500", "land": "miles" } } }
+```
+
+- **When to use it**: once per Short (at most twice in a long-form chapter), on the biggest number or the most surprising fact, one word after it lands. The number must already be readable when the cut comes: in the example the count-up runs on "17,500" and the cut lands on "miles", so the viewer reads the number, then sees him react to it.
+- **Faces**: `jawdrop` (the jaw drops, the pupils shrink to pins, the brows go up: the biggest number), `stunned` (wide eyes, a flat open mouth: a fact that is hard to believe), `delighted` (a big grin, the eyes curved up: good news), `deadpan` (flat lids, a flat mouth: a dry fact). `"for"` is 0.5 to 1.2 s (1.0 is the default). `"ground"` is `amber` (the default: it reads as a different camera at a glance), `ink` or `series`.
+- **What happens**: a 2-frame squash on the cut, the face springs in with a small overshoot, one double take, then the cut back. The beat's shot keeps running on its clock underneath, so the cut back lands where it would have been. The overlay cat is hidden during the cut-in (never two cats); captions, the kicker and chips stay on top; the credit slot is empty (no photo is drawn); a `cutin` cue (`pop`) plays on the cut. The cut-in frames count toward his on-screen share.
+- **When not to use it**: on solemn topics (a death, an accident, a loss), in the first 2 s, on the hook or the loop beat, on the reveal word itself or over it (a beat's `reveal` or a giant number's `at` word), over the fourth-wall aside, or as a second reaction in the same Short. The build refuses all of these except the topic, which is your call.
+- **Photosensitivity**: the amber ground is a large brightness change both ways. Keep every other impact (a reveal hit, a hard cut, a number slam) out of the same second, and run `lab/ultra/anime/tools/pse.py` on the final video (at most 3 flashes in any second).
+
 ## A8. Banned
 
-Starfields or particles, nebula gradients, glow, added lens flares, HUD rings, frosted glass, typewriter text, fade-and-slide-up everywhere, everything entering at once, centred layouts, a top progress bar, emoji, "not to scale" or other filler labels, invented dates, numbers not in the script or its fact table, numbers on axes, photos that do not show what is said, unlabelled AI imagery, a cat that sits still for a whole beat, hard cuts without a hit word, full-frame flashes, an outro, a NEXT card, "follow for more", a fade at the end.
+Starfields or particles, nebula gradients, glow, added lens flares, HUD rings, frosted glass, typewriter text, fade-and-slide-up everywhere, everything entering at once, centred layouts, a top progress bar, emoji, "not to scale" or other filler labels, invented dates, numbers not in the script or its fact table, numbers on axes, photos that do not show what is said, unlabelled AI imagery, a cat that sits still for a whole beat, hard cuts without a hit word, full-frame flashes (the reaction cut-in's flat ground is the one exception, once, under the rules in A7), an outro, a NEXT card, "follow for more", a fade at the end.
 
 ## A9. QA (required, at most 3 fix rounds)
 
-1. `node pipeline/engine/build.mjs <short>`. Fix every validation error (they name the beat and the field) and every failed check. For a Short that loops the build checks, on top of the older checks: the hook type and the 4 to 8 word hook text; the first frame is moving; no static hold of the picture over 3 s; the length is a whole number of beats at 120 BPM and the tail after the last word is under 0.9 s; the loop (the last frame against frame 0 with captions hidden: similarity at least 0.97, or at least 0.93 with a step across the join no larger than the motion around it); the cat's share (25 to 60%), his 8 different moves, his exit before the loop beat; the aside rules; every number on screen against the narration and the fact table; every frame of the picture drawn once without an error.
+1. `node pipeline/engine/build.mjs <short>`. Fix every validation error (they name the beat and the field) and every failed check. For a Short that loops the build checks, on top of the older checks: the hook type and the 4 to 8 word hook text; the first frame is moving; no static hold of the picture over 3 s; the length is a whole number of beats at 120 BPM and the tail after the last word is under 0.9 s; the loop (the last frame against frame 0 with captions hidden: similarity at least 0.97, or at least 0.93 with a step across the join no larger than the motion around it); the cat's share (25 to 60%), his 8 different moves, his exit before the loop beat; the aside rules; the cut-in rules; every number on screen against the narration and the fact table; every frame of the picture drawn once without an error.
 2. Stills at every beat boundary: the build prints `QA frames` (beat boundaries, reveals, the aside, the last frame); render them with `pipeline/engine/tools/stills.sh <short> <frames>` and look at `out/qa_sheet.png` with the Read tool. For each still ask:
    - Does the picture show what is being said on that word?
    - Is the frame full? Would a viewer screenshot it? Is the diagram the star?

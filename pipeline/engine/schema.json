@@ -623,6 +623,49 @@
      "type": "string",
      "description": "Source of the facts on line art (\"NASA\"); shown as \"Source: NASA\" in the credit slot. Required for line-art beats."
     },
+    "cutin": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "at",
+      "face"
+     ],
+     "description": "The reaction cut-in: a hard cut to the cat's face filling the frame, then a hard cut back. For its frames the picture is a flat ground and his face (a 2-frame squash, the face springing in with an overshoot, one double take); the beat's shot keeps its clock underneath, the overlay cat is hidden, captions, kicker and chips stay on top, the credit slot is empty (no photo is drawn), and a 'cutin' sound cue plays on the cut. At most one per Short (two per long-form chapter), never in the first 2 s, never on the hook or the loop beat, never on or over a reveal word (a beat's reveal or a giant number's 'at' word: put it on the word after the number lands), never over the fourth-wall aside, inside its beat.",
+     "properties": {
+      "at": {
+       "$ref": "#/$defs/anchor",
+       "description": "The word the cut lands on: the word after the reveal lands (\"miles\" after \"17,500\")."
+      },
+      "face": {
+       "enum": [
+        "jawdrop",
+        "stunned",
+        "delighted",
+        "deadpan"
+       ],
+       "description": "jawdrop: the jaw drops, the pupils shrink to pins, the brows go up (the biggest number). stunned: wide eyes, a flat open mouth. delighted: a big grin, the eyes curved up. deadpan: flat lids, a flat mouth, one brow up."
+      },
+      "for": {
+       "type": "number",
+       "minimum": 0.5,
+       "maximum": 1.2,
+       "default": 1.0,
+       "description": "Seconds on screen (0.5 to 1.2)."
+      },
+      "ground": {
+       "enum": [
+        "amber",
+        "ink",
+        "series"
+       ],
+       "default": "amber",
+       "description": "The flat ground behind his face: amber (the default, an explicit exception to the black ground for this element only), ink, or the series color."
+      },
+      "note": {
+       "type": "string"
+      }
+     }
+    },
     "chip": {
      "type": "object",
      "required": [

@@ -109,20 +109,20 @@
   "gain_db": -2
  },
  {
+  "frame": 929,
+  "fps": 30,
+  "t": 30.967,
+  "type": "cutin",
+  "note": "the reaction cut-in (jawdrop, 1.00 s)",
+  "sfx": "pop"
+ },
+ {
   "frame": 983,
   "fps": 30,
   "t": 32.767,
   "type": "scene_move",
   "note": "cannon: a photo lens opens from the craft",
   "gain_db": -2
- },
- {
-  "frame": 1108,
-  "fps": 30,
-  "t": 36.933,
-  "type": "scene_move",
-  "note": "cannon irises into the dot, loop opens",
-  "gain_db": -1
  },
  {
   "frame": 1159,

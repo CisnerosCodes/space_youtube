@@ -15,8 +15,8 @@
 //
 // World space: frame pixels, y down. The actor's anchor is the point between his feet (rig 0,540).
 // He is never mirrored: there is no flip anywhere, so the solid disc eye stays viewer-left.
-import { PAL, clamp, lerp, n, el, uid, state, merge, lerpState, ARMS, LEGS, EXPR, faceOf, TAIL } from './core.mjs';
-import { draw, keyPoints, bodyXfPt } from './catA.mjs';
+import { PAL, clamp, lerp, n, el, uid, state, merge, lerpState, ARMS, LEGS, EXPR, faceOf, TAIL, CLOSEUP_FACES } from './core.mjs';
+import { draw, keyPoints, bodyXfPt, mouthOnly } from './catA.mjs';
 
 export const FPS = 30;
 const FEET = 540;            // rig y of the anchor
@@ -1075,5 +1075,63 @@ export function motionBlur(frame, t, nS = 1, shutter = 0.5, fps = FPS) {
   for (let g = 0; g < N / 4; g++) groups.push(stack(samples.slice(g * 4, g * 4 + 4).map(frame)));
   return stack(groups);
 }
+// ---------------------------------------------------------------- the reaction cut-in (a close-up)
+// A hard cut to his face filling the frame for about a second (the engine's beat-level "cutin"). A pure
+// function of lt, the seconds since the cut: two frames of anticipation (a small squash, the lids drop, the
+// head dips), then the face springs in with a small overshoot; one double take (the eyes grow and the head
+// snaps up once) at `take`; a small tremble on the hold for the shocked faces. The engine cuts back hard.
+// The body keeps its rest pose (arms down, never mirrored); only the head, face and ears act.
+const CUTIN_ANT = state({ lidL: 0.3, lidR: 0.3, browL: { dy: 8, a: 6 }, browR: { dy: 8, a: 6 }, mouth: { w: 20, sm: 0, op: 0, sk: 0 },
+  hsq: 0.35, headDy: 14, earL: 16, earR: 16 });
+const CUTIN_FEEL = {   // spring (zeta, Hz) into the face, double-take amount, tremble on the hold
+  jawdrop: { z: 0.42, fr: 3.6, take: 1, shake: 1 },
+  stunned: { z: 0.45, fr: 3.8, take: 1, shake: 0.7 },
+  delighted: { z: 0.5, fr: 3.4, take: 0.8, shake: 0 },
+  deadpan: { z: 0.75, fr: 4.2, take: 0.6, shake: 0 },
+};
+// blend two states; u may leave 0..1 (a spring overshoots), numbers extrapolate, strings switch at 0.5
+function mixX(a, b, u) {
+  if (u === 0) return a; if (u === 1) return b;
+  const out = {};
+  for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) {
+    const va = a[k], vb = b[k];
+    if (va === undefined) { out[k] = vb; continue; }
+    if (vb === undefined) { out[k] = va; continue; }
+    if (typeof va === 'number' && typeof vb === 'number') out[k] = va + (vb - va) * u;
+    else if (Array.isArray(va) && Array.isArray(vb)) out[k] = va.map((v, i) => v + (vb[i] - v) * u);
+    else if (va && vb && typeof va === 'object' && typeof vb === 'object') out[k] = mixX(va, vb, u);
+    else out[k] = u < 0.5 ? va : vb;
+  }
+  return out;
+}
+export const cutinTake = (dur = 1) => clamp(0.55 * dur, 0.35, Math.max(0.35, dur - 0.25));
+export function cutinState(lt, face = 'jawdrop', dur = 1) {
+  const F = EXPR[face] ?? EXPR.jawdrop, feel = CUTIN_FEEL[face] ?? CUTIN_FEEL.jawdrop;
+  const a0 = 2 / FPS;                                   // the 2-frame squash
+  if (lt < a0) return merge(CUTIN_ANT, { hsq: 0.25 + 0.1 * clamp(lt * FPS), headDy: 10 + 4 * clamp(lt * FPS) });
+  let s = mixX(CUTIN_ANT, F, spring(lt - a0 + 1 / FPS, feel.z, feel.fr));   // frame 2 is already on its way
+  // a lid or a pupil size never overshoots below zero
+  for (const k of ['lidL', 'lidR', 'lowL', 'lowR', 'jaw']) s[k] = Math.max(0, s[k]);
+  s.mouth = { ...s.mouth, op: clamp(s.mouth.op), sm: clamp(s.mouth.sm, -1, 1), rnd: clamp(s.mouth.rnd) };
+  const tk = cutinTake(dur), A = feel.take;
+  const dt = (spring(lt - tk, 0.4, 4) - 0.4 * spring(lt - tk - 0.12, 0.4, 4)) * A;
+  const hold = clamp((lt - 0.25) * 4), tr = hold * feel.shake;
+  s = merge(s, {
+    look: [s.look[0] + Math.sin(lt * 71) * 0.06 * tr, s.look[1] + Math.cos(lt * 59) * 0.05 * tr], tilt: s.tilt + Math.sin(lt * 47) * 0.9 * tr,
+    fxAmt: clamp((lt - 0.1) * 8), eyeScale: s.eyeScale + 0.1 * dt, hsq: s.hsq - 0.08 * dt, headDy: s.headDy - 8 * dt,
+    lidL: Math.max(0, s.lidL - 0.25 * dt), lidR: Math.max(0, s.lidR - 0.25 * dt),
+    browL: { ...s.browL, dy: s.browL.dy - 6 * dt }, browR: { ...s.browR, dy: s.browR.dy - 6 * dt }, earL: s.earL - 6 * dt, earR: s.earR - 6 * dt,
+  });
+  return s;
+}
+// The close-up placed in the frame: the point between his eyes (rig 0, -236) at (cx, eyeY), k px per rig unit.
+// o: { cx, eyeY, k, dur, lk (outer keyline multiplier, default 0.8) }. Returns a <g> in frame pixels.
+export function cutin(lt, face, o) {
+  const s = cutinState(lt, face, o.dur ?? 1), k = o.k;
+  return `<g transform="translate(${n(o.cx)} ${n(o.eyeY + 236 * k)}) scale(${n(k * 1000) / 1000})">${draw(s, { lk: o.lk ?? 0.8 })}</g>`;
+}
+// The mouth alone at lt, in rig space (for the engine's fit: the mouth ends above the caption band).
+export const cutinMouth = (lt, face, dur = 1) => mouthOnly(cutinState(lt, face, dur));
+
 export const MOVE_NAMES = Object.keys(MOVES);
 export const GESTURE_NAMES = Object.keys(G);

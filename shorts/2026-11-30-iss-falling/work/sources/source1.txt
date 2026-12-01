@@ -1,5 +1,5 @@
 URL: https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/
-FETCHED: 2026-12-01T07:31:25Z
+FETCHED: 2026-12-01T08:10:34Z
 STATUS: 200
 
 5 Min Read

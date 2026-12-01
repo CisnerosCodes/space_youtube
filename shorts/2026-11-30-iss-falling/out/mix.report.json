@@ -28,7 +28,7 @@
   },
   "final": {
     "integrated_lufs": -13.9,
-    "true_peak_dbtp": -2.2,
+    "true_peak_dbtp": -2.1,
     "lra": 2.7,
     "loudnorm_mode": "linear",
     "limiter": {
@@ -281,6 +281,20 @@
       "wrapped": false
     },
     {
+      "frame": 929,
+      "fps": 30,
+      "type": "cutin",
+      "sfx": "pop",
+      "t_cue": 30.967,
+      "t_peak": 31.0,
+      "start": 30.997,
+      "base_db": -12.0,
+      "auto": false,
+      "gain_db": -24.4,
+      "on_speech": true,
+      "wrapped": false
+    },
+    {
       "frame": 983,
       "fps": 30,
       "type": "scene_move",
@@ -291,20 +305,6 @@
       "base_db": -18,
       "auto": false,
       "gain_db": -29.0,
-      "on_speech": true,
-      "wrapped": false
-    },
-    {
-      "frame": 1108,
-      "fps": 30,
-      "type": "scene_move",
-      "sfx": "whoosh_long",
-      "t_cue": 36.933,
-      "t_peak": 36.967,
-      "start": 36.172,
-      "base_db": -17,
-      "auto": false,
-      "gain_db": -28.0,
       "on_speech": true,
       "wrapped": false
     },

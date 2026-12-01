@@ -27,6 +27,10 @@ export const CAT_TRACKS = ['expr', 'look'];
 export const ENTER_HOW = ['skid', 'drop', 'float', 'pop'];
 export const EXIT_HOW = ['zip', 'float', 'jet', 'tether'];
 export const EXPRESSIONS = ['neutral', 'curious', 'excited', 'shocked', 'sad', 'skeptical', 'angry', 'happy', 'wink', 'keen', 'wow', 'doh', 'meh', 'focus', 'relief', 'dizzy'];
+// the reaction cut-in (a beat's "cutin"): the close-up faces of the rig (core.mjs CLOSEUP_FACES) and the grounds
+export const CUTIN_FACES = ['jawdrop', 'stunned', 'delighted', 'deadpan'];
+export const CUTIN_GROUNDS = ['amber', 'ink', 'series'];
+export const CUTIN_MAX_S = 1.2, CUTIN_MIN_S = 0.5;
 export const GLYPHS = ['dish', 'dome', 'rocket', 'rover', 'spiral', 'blob', 'planet', 'binary'];
 const ANCHOR_KEYS = new Set(['start', 'end', 'at', 'land', 'until', 'exit_at', 'mute_at', 'image_at', 'date_at', 'by_at', 'data_at', 'text_at', 'label_at', 'value_at', 'depart', 'arrive', 'from_at', 'closest_at']);
 const ANCHOR_ARRAYS = new Set(['punch', 'pulse', 'headline_at']);
@@ -343,6 +347,20 @@ export function validate(shotlist, captions, shortDir, { bedsJson, toolNames = [
         if (i === 0) err(`${p}.next`, 'the next event belongs on a payoff beat, not on the hook');
       }
     }
+    // the reaction cut-in: { at, face, for, ground } (timing rules are checked with the cat, below)
+    if (b.cutin != null) {
+      const c = b.cutin, q2 = `${p}.cutin`;
+      if (!isObj(c)) err(q2, 'must be { "at": "<word>", "face": "jawdrop", "for": 1.0, "ground": "amber" }');
+      else {
+        for (const kk of Object.keys(c)) if (!['at', 'face', 'for', 'ground', 'note'].includes(kk)) err(`${q2}.${kk}`, 'is not a cut-in field (use at, face, for, ground)');
+        if (c.at == null) err(`${q2}.at`, 'is required: the word the cut lands on (the word after the reveal lands)');
+        if (!CUTIN_FACES.includes(c.face)) err(`${q2}.face`, `must be one of ${CUTIN_FACES.join(', ')} (got ${JSON.stringify(c.face)})`);
+        if (c.for != null && (!isNum(c.for) || c.for < CUTIN_MIN_S || c.for > CUTIN_MAX_S)) err(`${q2}.for`, `the cut-in lasts ${CUTIN_MIN_S} to ${CUTIN_MAX_S} s (got ${JSON.stringify(c.for)}); about 1 s reads as a reaction, longer stalls the explainer`);
+        if (c.ground != null && !CUTIN_GROUNDS.includes(c.ground)) err(`${q2}.ground`, `must be one of ${CUTIN_GROUNDS.join(', ')} (got ${JSON.stringify(c.ground)})`);
+        if (i === 0) err(q2, 'never on the hook: the first frames show the hook, not the cat');
+        if (loop && i === beats.length - 1) err(q2, 'never on the loop beat: the hook picture comes back there and runs into frame 0');
+      }
+    }
     // transition
     const t = b.transition;
     if (i === 0 && t != null) err(`${p}.transition`, 'the hook has no transition (frame 0 is a finished composition)');
@@ -517,6 +535,47 @@ export function validate(shotlist, captions, shortDir, { bedsJson, toolNames = [
       if (distinct.size < 8) err('cat.moves', `only ${distinct.size} different moves (${[...distinct].join(', ')}); use at least 8 (entrances, travels, reactions, tools)`);
     }
   }
+  // ---------------------------------------------------------------- the reaction cut-in (timing)
+  // At most one per Short (two per long-form chapter), at most 1.2 s, never in the first 2 s, never on a reveal
+  // word (it follows the reveal: the word after the number lands) and never over one, inside its beat, never
+  // over the fourth-wall aside or another cut-in.
+  const cutins = [];
+  beats.forEach((b, i) => {
+    if (!isObj(b) || !isObj(b.cutin) || b.cutin.at == null) return;
+    const f0 = typeof b.cutin.at === 'number' ? b.cutin.at : anchors[b.cutin.at];
+    if (f0 == null) return;
+    const dur = isNum(b.cutin.for) ? b.cutin.for : 1;
+    cutins.push({ i, f0, f1: f0 + Math.round(dur * FPS), p: `${beatName(i)}.cutin` });
+  });
+  const maxCutins = long ? 2 : 1;
+  if (cutins.length > maxCutins) err(`${cutins[maxCutins].p}`, `at most ${maxCutins} cut-in${maxCutins > 1 ? 's' : ''} per ${long ? 'chapter' : 'Short'} (found ${cutins.length}: beats ${cutins.map((c) => c.i).join(', ')}); keep it for the one number or fact that should land hardest`);
+  // the reveal words: each beat's "reveal" and the word each giant number lands on ("number.at")
+  const revealWords = [];
+  beats.forEach((b, i) => {
+    if (!isObj(b)) return;
+    if (b.reveal != null) { const rf = typeof b.reveal === 'number' ? b.reveal : anchors[b.reveal]; if (rf != null) revealWords.push({ f: rf, what: `the reveal "${b.reveal}" of ${beatName(i)}` }); }
+    const nb = b.shot?.number;
+    if (isObj(nb) && nb.at != null) { const rf = typeof nb.at === 'number' ? nb.at : anchors[nb.at]; if (rf != null) revealWords.push({ f: rf, what: `the number of ${beatName(i)} (on "${nb.at}")` }); }
+  });
+  const asideWin = (() => {
+    const m = isObj(cat) && Array.isArray(cat.moves) ? cat.moves.find((x) => x && x.do === 'aside') : null; if (!m) return null;
+    const f0 = anchors[m.at] ?? m.at, uw = W.find((w) => w.f === (anchors[m.until] ?? m.until)), f1 = uw ? uw.fe : (anchors[m.until] ?? m.until);
+    return typeof f0 === 'number' && typeof f1 === 'number' ? [f0, f1 + 4] : null;
+  })();
+  for (const c of cutins) {
+    if (c.f0 < 60) err(`${c.p}.at`, `starts at frame ${c.f0} (${(c.f0 / FPS).toFixed(2)} s); never in the first 2 s (the first frames show the hook)`);
+    const a0 = starts[c.i], a1 = starts[c.i + 1] ?? NFest;
+    if (a0 != null && (c.f0 < a0 || c.f1 > a1)) err(`${c.p}.at`, `the cut-in (frames ${c.f0} to ${c.f1 - 1}) must sit inside its beat (frames ${a0} to ${a1 - 1}): it covers that beat's shot, which keeps running underneath`);
+    for (const r of revealWords) {
+      const w = W.find((x) => x.f === r.f), next = w ? W[w.i + 1] : null;
+      if (w && c.f0 >= w.f && c.f0 < Math.max(w.fe, w.f + 1)) err(`${c.p}.at`, `lands on ${r.what} itself (frame ${r.f}); the cut-in follows the reveal, never replaces it: put it on the word after it lands${next ? ` ("${next.text}")` : ''}`);
+      else if (r.f > c.f0 && r.f < c.f1) err(`${c.p}.for`, `the cut-in (frames ${c.f0} to ${c.f1 - 1}) would hide ${r.what} at frame ${r.f}; it follows the reveal, never covers it`);
+    }
+    if (asideWin && c.f0 < asideWin[1] && c.f1 > asideWin[0]) err(`${c.p}.at`, `overlaps the fourth-wall aside (frames ${asideWin[0]} to ${asideWin[1]}); keep them apart`);
+    for (const d of cutins) if (d !== c && d.i > c.i && c.f0 < d.f1 && c.f1 > d.f0) err(`${d.p}.at`, `overlaps the cut-in of ${beatName(c.i)}`);
+    if (!revealWords.some((r) => r.f <= c.f0 && c.f0 - r.f <= 120)) warn(`${c.p}.at`, 'no reveal or number lands in the 4 s before this cut-in; it works best one word after the biggest number lands');
+  }
+
   return { errors, warnings, anchors, words: W, ending, numbersKnown: knownNums };
 
 }

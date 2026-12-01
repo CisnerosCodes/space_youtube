@@ -74,6 +74,8 @@ The pressed paw on the glass and the signal arcs are drawn by the scenes, not th
 
 ### Reaction cut-in (recommended first)
 
+Built on Dec 1, 2026: a beat's `"cutin"` in the classic engine (`pipeline/engine/README.md`, The cat; `DIRECTOR.md` A7), with the rig channels merged into `lab/mascot/v3/rig/` (this fork is kept only so the mockup pages rebuild as they were). First use: the cannon beat of `shorts/2026-11-30-iss-falling/`. The list below is the plan as it was written.
+
 - **A new beat-level cut, `"do": "cutin"`**: `{ "at": "hour", "do": "cutin", "face": "jawdrop", "for": 1.0 }`. For that window the frame shows the close-up instead of the current shot; the shot's own clock keeps running underneath, so the cut back lands on the diagram where it would have been. Captions, kicker and credit stay. It is a hard cut both ways, which the design system already asks for.
 - **The rig additions above**, merged into `catA.mjs` and `core.mjs` instead of living in a fork (about 120 lines; every existing call keeps its look because every new channel defaults to off), plus two close-up faces in `EXPR` (`jawdrop`, `doubletake`) and a `closeup(t, face, frame)` placement helper that puts the eye line at y 790 in a Short (480 in long-form) so the mouth always ends above the caption band.
 - **The amber ground** breaks the "black ground" rule on purpose: it is what makes the cut read as a different camera at a glance. It needs an explicit exception in `PLAYBOOK.md` (cut-ins only), or the series color as the ground.

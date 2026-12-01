@@ -224,9 +224,11 @@ if (lay.length) {
 // ---- credit audit: every image drawn on a frame has its exact credit in the slot on that frame; a frame of
 // line art shows its source (measured in the page from what is drawn and what the slot shows)
 const CA = res.creditAudit;
-const creditAudit = { photoFrames: CA.photoFrames, photoMisses: CA.photoMisses, sourceFrames: CA.sourceFrames, sourceMisses: CA.sourceMisses, examples: CA.examples, emptyFrames: CA.emptyFrames, duplicateFrames: CA.duplicateFrames };
+const creditAudit = { photoFrames: CA.photoFrames, photoMisses: CA.photoMisses, sourceFrames: CA.sourceFrames, sourceMisses: CA.sourceMisses, examples: CA.examples, emptyFrames: CA.emptyFrames, duplicateFrames: CA.duplicateFrames,
+  ...(CA.cutinFrames ? { cutinFrames: CA.cutinFrames, cutinMisses: CA.cutinMisses } : {}) };
 if (CA.photoMisses) problems.push(`credit audit: a photo is on screen without its exact credit on ${CA.photoMisses} frame${CA.photoMisses > 1 ? 's' : ''}, first at frame ${CA.examples.find((e) => e.asset)?.frame} (asset "${CA.examples.find((e) => e.asset)?.asset}", credit "${CA.examples.find((e) => e.asset)?.credit}"; the slot shows ${JSON.stringify(CA.examples.find((e) => e.asset)?.slot)})`);
 if (CA.sourceMisses) problems.push(`credit audit: ${CA.sourceMisses} frame${CA.sourceMisses > 1 ? 's' : ''} of line art show no "Source: ..." line, first at frame ${CA.examples.find((e) => !e.asset)?.frame}; give the beat a "source"`);
+if (CA.cutinMisses) problems.push(`credit audit: the credit slot shows an entry on ${CA.cutinMisses} cut-in frame${CA.cutinMisses > 1 ? 's' : ''}, where no photo and no line art is drawn (first at frame ${CA.examples.find((e) => e.cutin)?.frame})`);
 if (CA.duplicateFrames) notes.push(`the credit slot repeats an entry on ${CA.duplicateFrames} frames`);
 const emptyB = {};
 for (const x of res.fill) if (x.emptyShare > 0.4) (emptyB[x.beat] ??= []).push(x.frame);
@@ -285,15 +287,17 @@ const report = {
   beats: res.beats, chunks: res.chunks, cues: res.cues.length,
   cat: { opening: L.opening ?? null, share: L.share, framesOn: L.framesOn, windows: L.windows, moves: L.moves,
     tools: [...new Set((shotlist.cat?.moves ?? []).map((mv) => mv.tool).filter(Boolean))], customTools: Object.keys(shotlist.tools ?? {}), savedToLibrary: savedTools,
+    cutins: (L.cutins ?? []).map((c) => ({ frame: c.frame, face: c.face, seconds: c.seconds, end: c.end, take: c.take, ground: c.ground, beat: c.beat, scale: c.k, mouthReach: c.mouthReach })),
     loopFrom: L.loopFrom ?? null, hits: L.hits.length, hardHits: hard.length, exemptHits: L.hits.filter((h) => h.exempt).length },
   problems, notes, warnings,
-  qaFrames: [...new Set([...res.beats.flatMap((b) => [b.T0, b.word, Math.min(NF - 1, b.T0 + (b.transition.N || 0)), Math.round((b.word + b.T1) / 2), Math.max(0, b.T1 - 1)]), ...reveals.flatMap((r) => [r.frame, r.frame + 3]), ...(L.aside ? [L.aside.f0 + 8, Math.round((L.aside.f0 + L.aside.f1) / 2), L.aside.f1 + 3] : []), NF - 1])].filter((f) => f >= 0 && f < NF).sort((a, b) => a - b),
+  qaFrames: [...new Set([...res.beats.flatMap((b) => [b.T0, b.word, Math.min(NF - 1, b.T0 + (b.transition.N || 0)), Math.round((b.word + b.T1) / 2), Math.max(0, b.T1 - 1)]), ...reveals.flatMap((r) => [r.frame, r.frame + 3]), ...(L.aside ? [L.aside.f0 + 8, Math.round((L.aside.f0 + L.aside.f1) / 2), L.aside.f1 + 3] : []), ...(L.cutins ?? []).flatMap((c) => [c.frame - 1, c.frame, c.frame + 2, c.take + 2, c.end - 1, c.end]), NF - 1])].filter((f) => f >= 0 && f < NF).sort((a, b) => a - b),
 };
 writeFileSync(path.join(outDir, 'build_report.json'), JSON.stringify(report, null, 1));
 writeFileSync(path.join(outDir, 'cat_lint.json'), JSON.stringify(L, null, 1));
 console.log(`${NF} frames (${(NF / 30).toFixed(2)} s); ${res.beats.length} beats; ${res.cues.length} cues -> out/cues.json`);
 console.log(`cat: ${L.opening ? `opening "${L.opening}", ` : ''}${(L.share * 100).toFixed(1)}% on screen, ${L.moves.length} different moves (${L.moves.join(', ')}); lint ${hard.length} frames, ${L.hits.filter((h) => h.exempt).length} exempt (entrances/exits)`);
-console.log(`credits: ${CA.photoFrames} frames with a photo (${CA.photoMisses} without its credit), ${CA.sourceFrames} frames of line art (${CA.sourceMisses} without a source)`);
+for (const c of L.cutins ?? []) console.log(`cut-in: "${c.face}" on ${c.ground}, frames ${c.frame} to ${c.end - 1} (${c.seconds} s, beat ${c.beat}), double take at frame ${c.take}, scale ${c.k} (mouth ${c.mouthReach} rig units below the eye line)`);
+console.log(`credits: ${CA.photoFrames} frames with a photo (${CA.photoMisses} without its credit), ${CA.sourceFrames} frames of line art (${CA.sourceMisses} without a source)${CA.cutinFrames ? `, ${CA.cutinFrames} cut-in frames (${CA.cutinMisses} with a credit)` : ''}`);
 if (loop) console.log(`loop: similarity ${loopReport.similarity} (frame ${NF - 1} against frame 0); steps before / across / after the join ${loopReport.stepBefore} / ${loopReport.stepAcross} / ${loopReport.stepAfter}; tail ${tailS} s; ${NF / 15} beats at 120 BPM`);
 console.log(`rhythm: first frame motion ${rhythm.firstFrameMotion}; longest static hold of the picture ${rhythm.pictureHoldMaxS} s (frame ${hold.at}); ${reveals.length} reveal${reveals.length === 1 ? '' : 's'}${shotlist.hook ? `; hook "${shotlist.hook.type}"` : ''}`);
 for (const sv of savedTools) console.log(`saved the custom tool "${sv}" to pipeline/engine/tools_library/${sv}.json`);
