@@ -9,7 +9,14 @@ import { buildPage } from './page.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const STILLS = [
   // [scene, format, t]
-  ['test', 'short', 0], ['test', 'long', 0],
+  ['reaction', 'short', 1.75], ['reaction', 'long', 1.75],
+  ['deadpan', 'short', 1.0], ['deadpan', 'long', 1.0],
+  ['tooclose', 'short', 1.12], ['tooclose', 'long', 1.12],
+  ['split', 'short', 0.9], ['split', 'long', 0.9],
+  ['eyes', 'short', 1.6], ['eyes', 'long', 1.6],
+  ['sideeye', 'short', 1.4], ['sideeye', 'long', 1.4],
+  ['think', 'short', 2.0], ['think', 'long', 2.0],
+  ['downlink', 'short', 1.9], ['downlink', 'long', 1.9],
 ];
 const filter = process.argv[2];
 const list = STILLS.filter(([s, f]) => !filter || `${s}_${f}`.includes(filter));
