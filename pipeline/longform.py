@@ -74,6 +74,39 @@ def section(desc, name):
     return out
 
 
+DESC_MAX = 4900   # YouTube's limit is 5,000 characters; keep a margin
+
+
+def group_credits(lines, short=False):
+    """'what it is (id): credit' lines -> one line per credit: 'credit: what; what'. With short, an item is its id
+    (the text in its last parentheses) when it has one."""
+    import re
+    groups, drawn = {}, False
+    for line in lines:
+        what, sep, credit = line.rpartition("): ")
+        if sep:
+            what = what + ")"
+        else:
+            what, sep, credit = line.rpartition(": ")
+            if not sep:
+                groups.setdefault(line, [])
+                continue
+        if short:
+            m = re.search(r"\(([^()]*)\)\s*$", what)
+            what = m.group(1) if m else what.split(",")[0]
+        if credit.strip().startswith("Downlink Cat"):      # line art drawn for the video: one line covers it
+            drawn = True
+            continue
+        if what.strip().lower() in ("same page", "(same page)") and groups.get(credit.strip()):
+            continue
+        if what not in groups.setdefault(credit.strip(), []):
+            groups[credit.strip()].append(what.strip())
+    out = [f"{c}: {'; '.join(w)}" if w else c for c, w in groups.items()]
+    if drawn:
+        out.append("Diagrams and line art: Downlink Cat, from the sources above")
+    return out
+
+
 def links_block(ep):
     """Lines for the description from pipeline/links.json (profile, newsletter, one affiliate pick). Empty until
     the owner fills that file in. An affiliate link always carries the disclosure line next to it."""
@@ -141,7 +174,15 @@ def assemble(d):
     extra = links_block(ep)
     if extra:
         desc += [""] + extra
+    head_lines = list(desc)
     desc += ["", "Sources:"] + sources + ["", "Credits:"] + credits + ["", AI_LINE]
+    if len("\n".join(desc)) > DESC_MAX:
+        # YouTube allows 5,000 characters. Group the credits by credit line (every image keeps its exact credit;
+        # each credit is also on screen whenever its image is), and shorten the items when that is still too long.
+        for short in (False, True):
+            desc = head_lines + ["", "Sources:"] + sources + ["", "Credits:"] + group_credits(credits, short) + ["", AI_LINE]
+            if len("\n".join(desc)) <= DESC_MAX:
+                break
     meta = {"title": ep["title"], "description": "\n".join(desc).strip(), "tags": ep.get("tags", []),
             "series": ep.get("show", "This Week in Space"), "show": "Long-form", "format": "long",
             "story_key": ep.get("story_key"), "subjects": ep.get("subjects", []),

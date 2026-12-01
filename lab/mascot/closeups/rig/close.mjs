@@ -338,7 +338,10 @@ export function draw(p = {}, opt = {}) {
       + eyes2(s, { y: HEAD_FACE.eyeY, R: HEAD_FACE.R, fur: ink, lidLine: paper, lidLineW: LW.line, blink: s.blink })
       + brows(s, { y: HEAD_FACE.browY, dx: 68, len: 54, w: LW.band, color: paper })
       + el('path', { d: `M-13,${HEAD_FACE.noseY - 6} L13,${HEAD_FACE.noseY - 6} L0,${HEAD_FACE.noseY + 8} Z`, fill: paper, stroke: paper, 'stroke-width': 6, 'stroke-linejoin': 'round' })
-      + mouth(s.mouth, { y: HEAD_FACE.mouthY + (s.jaw || 0) * 6, H: s.mouth.H ?? 64, line: paper, fill: ink, tongue: TONE.tongue, talk: s.talk })
+      + (s.mouth.flat > 0.5
+        // a flat, unimpressed line (deadpan): no cat "w", a slight skew
+        ? el('path', { d: `M${n(-s.mouth.w)},${n(HEAD_FACE.mouthY - 4 + s.mouth.sk * 5)} L${n(s.mouth.w)},${n(HEAD_FACE.mouthY - 4 - s.mouth.sk * 5)}`, stroke: paper, 'stroke-width': LW.line, 'stroke-linecap': 'round', fill: 'none' })
+        : mouth(s.mouth, { y: HEAD_FACE.mouthY + (s.jaw || 0) * 6, H: s.mouth.H ?? 64, line: paper, fill: ink, tongue: TONE.tongue, talk: s.talk }))
       + '</g>'
       + (s.fx === 'sweat' ? sweat(s) : s.fx === 'signal' ? '' : fx(s, fxo));
   };

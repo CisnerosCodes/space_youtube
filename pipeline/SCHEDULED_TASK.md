@@ -24,9 +24,9 @@ Finish with the runbook's report as your final message, 3 to 6 plain lines, form
 
 Known problem (Nov 29, 2026 run): the push in step 12 is refused because `CisnerosCodes/space_youtube` is not in the task's repositories, so each run's log and Short folder are lost with its container. Since Nov 30 the run no longer depends on that log (step 0 rebuilds it from the channel), but the Short folders and run costs are still lost. The fix is an owner step: add the repository to the scheduled task's sources.
 
-## Weekly long-form (not created yet)
+## Weekly long-form ("Downlink Cat weekly This Week in Space", Sundays at 3:17 am America/Chicago)
 
-`pipeline/LONGFORM.md` is the procedure. Create this task only when the owner asks for it; a long-form video costs more to make and should be watched once by a person before it becomes unattended.
+Created Dec 1, 2026 at the owner's request ("For the next time we can schedule this process and I can just keep tweaking it from there"). It follows `pipeline/LONGFORM.md` from `origin/main` and uploads the episode private, publishing Sunday at 12:00 pm New York. Push notifications are on. It needs the pull request that added `pipeline/LONGFORM.md`'s weekly procedure to be merged before its first run (Dec 6); otherwise it stops and says so. Its prompt, like the daily one, defers to the playbook and the procedure, so tweaks are made in those files.
 
 ## Previous daily prompt (Nov 11 to Nov 30, 2026), for rollback
 

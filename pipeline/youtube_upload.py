@@ -110,7 +110,7 @@ def upload(video, body, token):
         session = r.headers["Location"]
     put = urllib.request.Request(session, data=video.read_bytes(), method="PUT", headers={
         "Authorization": f"Bearer {token}", "Content-Type": "video/mp4", "Content-Length": str(size)})
-    with urllib.request.urlopen(put, timeout=600) as r:
+    with urllib.request.urlopen(put, timeout=3600) as r:   # a long-form file is several hundred MB
         return json.load(r)
 
 
