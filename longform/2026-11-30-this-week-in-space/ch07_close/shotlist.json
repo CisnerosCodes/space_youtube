@@ -1,0 +1,364 @@
+{
+ "version": 1,
+ "style": "classic",
+ "format": "long",
+ "ending": "cut",
+ "series": "JUST DISCOVERED",
+ "title": "This Week in Space: Close",
+ "bed": "bedB_lofi",
+ "facts": "factcheck.md",
+ "stress": [
+  "stadium",
+  "hours.",
+  "never",
+  "Thursday,",
+  "13"
+ ],
+ "assets": {
+  "pair_hera": {
+   "file": "img/pair_hera.jpg",
+   "credit": "ESA",
+   "focus": [
+    0.552,
+    0.13,
+    0.36,
+    0.59
+   ],
+   "note": "ESA image 402769: Hera's Asteroid Framing Camera view of Didymos and Dimorphos with the DART impact site (7 November). A crop on a black canvas, in the right half. Dimorphos is the small one at [0.623, 0.156]."
+  },
+  "crater": {
+   "file": "img/dimorphos_hera.jpg",
+   "credit": "ESA",
+   "focus": [
+    0.62,
+    0.235,
+    0.265,
+    0.37
+   ],
+   "note": "Dimorphos alone, cropped from ESA image 402769 and enlarged 8 times (Lanczos) by ch02_hera; soft by nature (2.7 m per pixel)."
+  },
+  "star": {
+   "file": "img/casa.jpg",
+   "credit": "Image: NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); Image Processing: Joseph DePasquale (STScI)",
+   "focus": [
+    0.5,
+    0.12,
+    0.38,
+    0.34
+   ],
+   "note": "STScI-01M6PRXJ9A7S81CH1C9SJP1MB0, Dust In Cassiopeia A (MIRI Image). The focus box is the bright shell of dust in the upper right of the remnant."
+  },
+  "station_wide": {
+   "file": "img/station_wide.jpg",
+   "credit": "NASA",
+   "focus": [
+    0.3,
+    0.12,
+    0.42,
+    0.72
+   ],
+   "note": "iss066e081311: the International Space Station from Crew Dragon Endeavour, Nov. 8, 2021, Earth's surface behind it."
+  },
+  "cleanroom": {
+   "file": "img/cleanroom.jpg",
+   "credit": "NASA/JPL-Caltech",
+   "focus": [
+    0.38,
+    0.15,
+    0.32,
+    0.6
+   ],
+   "note": "PIA26061: Europa Clipper in the main clean room of JPL's Spacecraft Assembly Facility, Jan. 19, 2024. The focus box is the spacecraft."
+  },
+  "pair_left": {
+   "file": "img/pair_hera_left.jpg",
+   "credit": "ESA",
+   "focus": [
+    0.266,
+    0.376,
+    0.188,
+    0.356
+   ],
+   "note": "ESA image 402769 (Hera's Asteroid Framing Camera view of Didymos and Dimorphos): ch02_hera's small, centred version, moved 451 px left and 262 px down on its black canvas by work/compose_assets.py, so the pair sits in the left half under the show's name and the right half of the last picture stays free for the end screen. Nothing is scaled or repainted. Dimorphos is at x 0.266 to 0.294, y 0.376 to 0.412; Didymos at x 0.338 to 0.454, y 0.546 to 0.732."
+  }
+ },
+ "beats": [
+  {
+   "id": "week",
+   "start": "That#1",
+   "shot": {
+    "type": "photo",
+    "image": "pair_hera",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.07,
+    "camera": [
+     {
+      "at": 0,
+      "focus": [
+       0.5885,
+       0.105,
+       0.07,
+       0.1
+      ],
+      "frame": "right",
+      "y": "top",
+      "fill": 0.095,
+      "frames": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "crater",
+   "start": "crater",
+   "transition": {
+    "type": "morph",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "crater",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.05,
+    "marks": [
+     {
+      "at": "crater+10f",
+      "point": [
+       0.75,
+       0.426
+      ],
+      "r": 275
+     }
+    ],
+    "headline": [
+     "A CRATER THE SIZE OF",
+     "A *SPORTS STADIUM*"
+    ],
+    "headline_at": [
+     "size",
+     "stadium"
+    ],
+    "headline_size": 72,
+    "camera": [
+     {
+      "at": "on#1",
+      "zoom": 1.08,
+      "frames": 60
+     }
+    ]
+   }
+  },
+  {
+   "id": "star",
+   "start": "star",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "star",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.12,
+    "push": 0.06,
+    "layers": 0,
+    "headline": [
+     "A STAR THAT CHANGED,",
+     "POSSIBLY IN ITS",
+     "*LAST HOURS*"
+    ],
+    "headline_at": [
+     "star",
+     "possibly",
+     "last"
+    ],
+    "headline_size": 72,
+    "camera": [
+     {
+      "at": "star",
+      "zoom": 1.3,
+      "frames": 90
+     }
+    ]
+   }
+  },
+  {
+   "id": "station",
+   "start": "space#1",
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12
+   },
+   "reveal": "never",
+   "shot": {
+    "type": "photo",
+    "image": "station_wide",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.12,
+    "push": 0.06,
+    "drift": "down",
+    "headline": [
+     "KEEPS FALLING,",
+     "*NEVER* HITS",
+     "THE GROUND"
+    ],
+    "headline_at": [
+     "keeps",
+     "never",
+     "hits"
+    ],
+    "headline_size": 84,
+    "camera": [
+     {
+      "at": "falling,",
+      "focus": [
+       0.3,
+       0.3,
+       0.42,
+       0.6
+      ],
+      "frame": "right",
+      "y": "center",
+      "zoom": 1.24,
+      "frames": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "clipper",
+   "start": "What",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "reveal": "Thursday,",
+   "shot": {
+    "type": "photo",
+    "image": "cleanroom",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.1,
+    "push": 0.05,
+    "drift": "left",
+    "headline": [
+     "EUROPA CLIPPER",
+     "PASSES EARTH",
+     "*THU 03 DEC*"
+    ],
+    "headline_at": [
+     "Europa",
+     "passes",
+     "Thursday,"
+    ],
+    "headline_size": 96
+   }
+  },
+  {
+   "id": "hera",
+   "start": "Hera",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "pair_left",
+    "frame": "left",
+    "y": "bottom",
+    "zoom": 1,
+    "push": 0.06,
+    "number": {
+     "text": "13 KM",
+     "style": "slam",
+     "at": "13",
+     "size": 180,
+     "data": "HERA _·_ DECEMBER: AROUND 13 KM",
+     "exit_at": "This#1"
+    },
+    "headline": [
+     "THIS WEEK IN *SPACE*",
+     "ON DOWNLINK CAT"
+    ],
+    "headline_at": [
+     "This#2",
+     "Downlink"
+    ],
+    "headline_size": 80,
+    "camera": [
+     {
+      "at": "from",
+      "zoom": 1.05,
+      "frames": 70
+     }
+    ]
+   }
+  }
+ ],
+ "cat": {
+  "scale": 0.3,
+  "opening": {
+   "pose": "zero_g",
+   "to": "left"
+  },
+  "moves": [
+   {
+    "at": "crater",
+    "do": "point",
+    "target": "el:subject"
+   },
+   {
+    "at": "stadium",
+    "do": "nod"
+   },
+   {
+    "at": "an",
+    "do": "exit",
+    "how": "tether"
+   },
+   {
+    "at": "Hera+10f",
+    "do": "enter",
+    "how": "drop",
+    "to": "left"
+   },
+   {
+    "at": "scheduled",
+    "do": "hold",
+    "tool": "telescope"
+   },
+   {
+    "at": "move",
+    "do": "use",
+    "target": "el:subject",
+    "until": "13"
+   },
+   {
+    "at": "13",
+    "do": "point",
+    "target": "el:number"
+   },
+   {
+    "at": "from",
+    "do": "look",
+    "target": "el:subject"
+   },
+   {
+    "at": "asteroids.",
+    "do": "drop"
+   },
+   {
+    "at": "This#2",
+    "do": "wave",
+    "dur": 3.2
+   }
+  ]
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "stt_model": "openai/whisper-large-v3",
+ "created": "2026-11-30T17:46:06Z",
+ "seconds": 78.23,
+ "text": "This is Cassiopeia A. It is what remains after the explosion of a massive star, and NASA's Webb telescope has a new image of its hot dust. It is more than a picture. The dust is a record. This is why. A big star burns in layers. Hydrogen fuses into helium. Then helium fuses into heavier elements, and heavier again, eventually stopping at iron in the core, with lighter elements fusing in the layers around it. When the star goes supernova, those elements are scattered into space, and some of them condense into grains of dust. So if you map which dust is where, you are reading the inside of a star that no longer exists. Webb did exactly that, down to individual clumps of dust the size of a solar system. One region was mostly silica dust. Another was dominated by carbon dust. And the map holds a surprise: evidence of a shell merger. The layers inside the star mixed before the explosion. How long before? One of the scientists says it is telling us what was happening, they think, in the hours leading up to the collapse. Hours. For a star. Clouds like this one will eventually seed a new generation of stars and planets. From a star that is gone, to a spacecraft that is very much on its way. It gets here Thursday.",
+ "direction": "You are a young, nerdy science creator in your early twenties, a little scrawny, filming a vertical video for your followers. Talk like a popular creator on TikTok or YouTube Shorts, not a narrator: conversational, a grin in your voice, genuinely hyped. Hit the hook hard, take a tiny beat before each reveal, punch the key words (Cassiopeia A, record, layers, iron, dust, solar system, silica, carbon, shell merger, hours), speed up through setup lines and slow down on the payoff. Energy: high. A little more cat: a playful purr on a few r sounds and a small 'mrr'-like rise on the question line. Still natural, never a meow. Wonder, not hype. Slow on 'The dust is a record.' and on 'Hours. For a star.' with a real pause between those two short sentences. The last line hands over to the next story.",
+ "usd": 0.055982,
+ "cost": {
+  "tts_usd": 0.054129,
+  "stt_usd": 0.001853,
+  "total_usd": 0.055982,
+  "estimated": false,
+  "note": "tts cost from /generation (retried while 404); estimated at 0.000227 USD per audio second when it never answered"
+ },
+ "takes_tried": 3,
+ "chosen_take": 3,
+ "verified": true,
+ "diff": {
+  "ok": false,
+  "counts": {
+   "content": 1,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 0,
+   "contraction": 0
+  },
+  "script_tokens": 227,
+  "heard_tokens": 228,
+  "differences": [
+   {
+    "script": "",
+    "heard": "cell.",
+    "script_index": null,
+    "heard_index": [
+     131
+    ],
+    "kind": "content"
+   }
+  ],
+  "joined": []
+ },
+ "gaps": [
+  {
+   "from": 40.41,
+   "to": 43.09,
+   "clip": "take2.gap_40.41.mp3",
+   "clip_text": "down to individual clumps of dust the size of a solar cell.",
+   "inserted": "down to individual clumps of dust the size of a solar cell.",
+   "kind": "dropped words"
+  }
+ ],
+ "takes": [
+  {
+   "take": 1,
+   "file": "work/voice/take1.mp3",
+   "seconds": 79.58,
+   "generation_id": "gen-tts-1796060683-Zb8qniUDPN0a3G6Vb8Ay",
+   "stt_usd": 0.000621,
+   "gaps": [
+    {
+     "from": 46.86,
+     "to": 49.44,
+     "clip": "take1.gap_46.86.mp3",
+     "clip_text": "time.  One region was mostly silica dust, another",
+     "inserted": "time. One region was mostly silica dust,",
+     "kind": "dropped words"
+    }
+   ],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 1,
+     "spelling": 0,
+     "minor": 1,
+     "joined": 0,
+     "contraction": 0
+    },
+    "script_tokens": 227,
+    "heard_tokens": 228,
+    "differences": [
+     {
+      "script": "at",
+      "heard": "an",
+      "script_index": [
+       62
+      ],
+      "heard_index": [
+       62
+      ],
+      "kind": "minor"
+     },
+     {
+      "script": "",
+      "heard": "time.",
+      "script_index": null,
+      "heard_index": [
+       132
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": []
+   },
+   "tts_usd": 0.018043,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 2,
+   "file": "work/voice/take2.mp3",
+   "seconds": 77.39,
+   "generation_id": "gen-tts-1796060709-28wMsKZp3KsL7XPjnw13",
+   "stt_usd": 0.000605,
+   "gaps": [
+    {
+     "from": 40.41,
+     "to": 43.09,
+     "clip": "take2.gap_40.41.mp3",
+     "clip_text": "down to individual clumps of dust the size of a solar cell.",
+     "inserted": "down to individual clumps of dust the size of a solar cell.",
+     "kind": "dropped words"
+    }
+   ],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 1,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 0,
+     "contraction": 0
+    },
+    "script_tokens": 227,
+    "heard_tokens": 228,
+    "differences": [
+     {
+      "script": "",
+      "heard": "cell.",
+      "script_index": null,
+      "heard_index": [
+       131
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": []
+   },
+   "tts_usd": 0.017548,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 3,
+   "file": "work/voice/take3.mp3",
+   "seconds": 81.78,
+   "generation_id": "gen-tts-1796060734-dWEO6HK25gYxMLabiAw3",
+   "stt_usd": 0.000627,
+   "gaps": [
+    {
+     "from": 70.13,
+     "to": 71.34,
+     "clip": "take3.gap_70.13.mp3",
+     "clip_text": "A star.",
+     "inserted": null,
+     "kind": "pause"
+    }
+   ],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 1,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 0,
+     "contraction": 0
+    },
+    "script_tokens": 227,
+    "heard_tokens": 227,
+    "differences": [
+     {
+      "script": "Hours.",
+      "heard": "Ours.",
+      "script_index": [
+       189
+      ],
+      "heard_index": [
+       189
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": []
+   },
+   "tts_usd": 0.018538,
+   "tts_usd_estimated": false
+  }
+ ],
+ "elapsed_s": 83.3,
+ "aliases": {
+  "hours": "ours"
+ },
+ "promoted": "Take 3 promoted: its only difference is the one-word sentence 'Hours.' transcribed as its homophone 'Ours.' (wordnorm content 0 with that alias). Takes 1 and 2 each added a stray word ('time.', 'cell.').",
+ "tightened": {
+  "seconds_before": 81.78,
+  "seconds_after": 78.23,
+  "removed_s": 3.45,
+  "max_pause": 0.5,
+  "keep": 0.35,
+  "cuts": [
+   [
+    14.419,
+    14.738
+   ],
+   [
+    15.579,
+    15.918
+   ],
+   [
+    35.503,
+    35.661
+   ],
+   [
+    47.52,
+    47.892
+   ],
+   [
+    59.949,
+    60.2
+   ],
+   [
+    61.661,
+    61.959
+   ],
+   [
+    68.052,
+    68.433
+   ],
+   [
+    70.636,
+    71.254
+   ],
+   [
+    75.964,
+    76.209
+   ],
+   [
+    80.232,
+    80.47
+   ],
+   [
+    81.555,
+    81.78
+   ]
+  ]
+ }
+}

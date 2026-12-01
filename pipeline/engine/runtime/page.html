@@ -4,9 +4,8 @@
 <meta charset="utf-8">
 <title>__TITLE__</title>
 <!-- built by pipeline/engine/build.mjs: __BUILDINFO__ -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=IBM+Plex+Mono:wght@500&amp;display=block" rel="stylesheet">
 <style>
+  /*__FONTS__*/
   :root { --ink: #0B0B0C; --paper: #F2EFE8; --amber: #F5B83D; --muted: #8C8A85; }
   html, body { margin: 0; background: var(--ink); }
   #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--ink); color: var(--paper); font-family: 'Archivo', sans-serif; }
@@ -17,6 +16,12 @@
   .line { padding: 8px 16px; background: rgba(11,11,12,0.88); font-weight: 700; font-stretch: 100%; font-size: 90px; line-height: 96px; white-space: nowrap; }
   .w { color: var(--paper); }
   .w.on { color: var(--amber); }
+  /* the fourth-wall aside: the cat talking to the viewer, on paper instead of ink, slightly tilted */
+  .aside { transform: rotate(-2deg); transform-origin: 0 50%; }
+  .aside .line { background: var(--paper); }
+  .aside .w { color: var(--ink); }
+  .aside .w.on { color: var(--ink); box-shadow: inset 0 -10px 0 var(--amber); }
+  .nextchip { gap: 16px; }
   #kicker { position: absolute; left: 80px; top: 246px; display: flex; align-items: center; gap: 12px; padding: 8px 16px 8px 12px; font-size: 28px; line-height: 36px; text-transform: uppercase; white-space: nowrap; }
   .chip { position: absolute; left: 80px; top: 302px; display: none; align-items: center; gap: 14px; padding: 8px 16px 8px 12px; font-size: 28px; line-height: 36px; white-space: nowrap; }
   #credit { position: absolute; left: 80px; bottom: 422px; display: none; max-width: 796px; padding: 6px 12px; font-size: 24px; line-height: 28px; }

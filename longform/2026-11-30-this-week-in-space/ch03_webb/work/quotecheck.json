@@ -1,0 +1,122 @@
+[
+ {
+  "line": "1",
+  "claim": "Cassiopeia A is a supernova remnant; Webb reveals its hot dust.",
+  "quote": "NASA’s James Webb Space Telescope reveals the hot dust that makes up Cassiopeia A.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "1",
+  "claim": "Remnants are the clouds left after a massive star explodes, and will seed new stars and planets.",
+  "quote": "Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and will eventually seed a new generation of stars and planets.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Hydrogen fuses into helium.",
+  "quote": "hydrogen within a protostar begins to fuse into helium",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Helium fuses into heavier elements; heavier elements fuse in the core, stopping at iron, with lighter elements in surrounding layers.",
+  "quote": "This process repeats as stars like Cas A’s original star evolve, with increasingly heavier elements fusing in the core (eventually stopping at iron) and lighter elements fusing in surrounding layers.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "In a supernova the elements are scattered and some condense into dust grains.",
+  "quote": "When a star goes supernova, these elements are scattered into the surrounding space, where some of them condense to form dust grains, which can clump together.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Webb mapped individual solar-system-sized dust clumps and found evidence of a shell merger: layers mixing before the explosion.",
+  "quote": "By studying and mapping the composition of these individual, solar-system-sized dust clumps in Cas A, Webb found evidence of a shell merger, a process in which the layers inside a star mix before the explosion.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "One region was mostly silica dust, another dominated by carbon dust.",
+  "quote": "Webb observed that the ejecta in one of the two contained mostly silica dust, while the other was dominated by carbon dust.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "8",
+  "claim": "A scientist on the team says the data tell what was happening, they think, in the hours leading up to core collapse.",
+  "quote": "It’s telling us about what was happening, we think, in the hours leading up to core collapse.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "8",
+  "claim": "The Webb data support a change inside the star possibly just hours before it exploded.",
+  "quote": "The Webb data supports a scenario in which the interior of the star underwent a dramatic change, possibly just hours before its demise.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "MIRI image (img/casa.jpg, STScI-01M6PRXJ9A7S81CH1C9SJP1MB0): Webb's mid-infrared image of the dust of Cassiopeia A, the first image of the release.",
+  "quote": "Image: Dust In Cassiopeia A (MIRI Image)",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "What the MIRI image shows, from its caption on the page.",
+  "quote": "The composition of its dust provides clues to the structure of Cassiopeia A’s original star.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of the MIRI image and of its north-up version, as the page gives it under each.",
+  "quote": "Image: NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); Image Processing: Joseph DePasquale (STScI)",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "North-up version (img/casa_north.jpg, STScI-01M6PSJMR4QPJFZT3R0V745FPY): the same MIRI image of Cassiopeia A's dust, rotated so north is up; the black corners are part of the released image.",
+  "quote": "Image: Dust In Cassiopeia A, North Up (MIRI)",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Spitzer and Webb comparison (STScI-01M6PT7EF5KH628JM4PR035F5T; on screen: its Webb half, img/compare_webb.jpg): the remnant as Spitzer saw it and as Webb sees it, each with a boxed region and its enlarged pullout; the words \"Spitzer\" and \"Webb\" are printed in the image.",
+  "quote": "NASA’s retired Spitzer Space Telescope observed the supernova remnant Cassiopeia A, helping to identify key regions that NASA’s James Webb Space Telescope later examined. Webb’s higher resolution provides finer details into the chemistry of the remnant’s dust.",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Credit of the Spitzer and Webb comparison, as the page gives it under that image (it differs from the MIRI image's credit).",
+  "quote": "Image: NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI)",
+  "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+  "match": true,
+  "page_file": "source1.txt"
+ }
+]

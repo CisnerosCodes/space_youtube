@@ -1,0 +1,156 @@
+{
+ "windows": [
+  [
+   372,
+   889
+  ],
+  [
+   1133,
+   1621
+  ],
+  [
+   1942,
+   2381
+  ]
+ ],
+ "framesOn": 1447,
+ "share": 0.477,
+ "hits": [
+  {
+   "frame": 886,
+   "kind": "caption",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    204,
+    18
+   ]
+  },
+  {
+   "frame": 1613,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    182,
+    40
+   ]
+  },
+  {
+   "frame": 1614,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    180,
+    86
+   ]
+  },
+  {
+   "frame": 1615,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    179,
+    139
+   ]
+  },
+  {
+   "frame": 1616,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    179,
+    199
+   ]
+  },
+  {
+   "frame": 1617,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    179,
+    257
+   ]
+  },
+  {
+   "frame": 1618,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    179,
+    257
+   ]
+  },
+  {
+   "frame": 1619,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    179,
+    212
+   ]
+  },
+  {
+   "frame": 1620,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    179,
+    106
+   ]
+  },
+  {
+   "frame": 2378,
+   "kind": "caption",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    207,
+    19
+   ]
+  }
+ ],
+ "moves": [
+  "enter drop",
+  "point",
+  "gasp",
+  "hold telescope",
+  "use",
+  "shrug",
+  "what",
+  "tilt",
+  "exit zip",
+  "enter skid",
+  "listen",
+  "nod",
+  "bounce",
+  "hold ruler",
+  "thumbs",
+  "exit jet",
+  "enter float",
+  "hold clipboard",
+  "hold pointer"
+ ],
+ "opening": null,
+ "loopFrom": null,
+ "firstOn": null,
+ "problems": [],
+ "aside": null
+}

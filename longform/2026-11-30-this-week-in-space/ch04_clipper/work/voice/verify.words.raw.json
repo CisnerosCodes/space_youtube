@@ -1,0 +1,1312 @@
+{
+ "audio": "voice.mp3",
+ "duration": 91.14,
+ "text": "On Thursday, December 3rd, the largest spacecraft NASA has launched into deep space comes back to Earth.  Briefly, Europa Clipper will come within about 1950 to 2133 miles of us, with its closest approach west of Africa a little after 3 in the afternoon Eastern Time.  It is not stopping. It is in the middle of a 1.8 billion mile journey to Jupiter to find out whether the ocean under the icy shell of the moon Europa has the ingredients for life.  So why swing back past Earth at all?  for speed. A flyby like this is called a gravity assist. The project scientist puts it this way.  The spacecraft comes down into the gravity well of Earth, follows its curve, and shoots out again on a slightly changed trajectory, moving faster than it was before.  And it saves propellant.  Clipper has done this once already.  In March 2025, it sailed 550 miles above the surface of Mars and used that planet's pull to pump the brakes and reshape its orbit around the sun.  This time, the aim is to gain speed.  The team is not wasting the visit.  data and the teams will compare it with existing data about Earth. It is a rehearsal for Europa.  And if you're near the path in Southern Europe or in Africa, NASA says the spacecraft will even  be observable with a relatively large Hobby telescope. After Thursday, the next stop is  Jupiter, April 2030. Clipper is only passing through. Two other spacecraft this week were  headed for something that stays up there.",
+ "words": [
+  {
+   "w": "On",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "w": "Thursday,",
+   "start": 0.08,
+   "end": 0.6
+  },
+  {
+   "w": "December",
+   "start": 0.6,
+   "end": 0.92
+  },
+  {
+   "w": "3rd,",
+   "start": 0.92,
+   "end": 1.42
+  },
+  {
+   "w": "the",
+   "start": 1.42,
+   "end": 1.66
+  },
+  {
+   "w": "largest",
+   "start": 1.66,
+   "end": 2.24
+  },
+  {
+   "w": "spacecraft",
+   "start": 2.24,
+   "end": 2.66
+  },
+  {
+   "w": "NASA",
+   "start": 2.66,
+   "end": 3.16
+  },
+  {
+   "w": "has",
+   "start": 3.16,
+   "end": 3.54
+  },
+  {
+   "w": "launched",
+   "start": 3.54,
+   "end": 3.86
+  },
+  {
+   "w": "into",
+   "start": 3.86,
+   "end": 4.16
+  },
+  {
+   "w": "deep",
+   "start": 4.16,
+   "end": 4.54
+  },
+  {
+   "w": "space",
+   "start": 4.54,
+   "end": 4.86
+  },
+  {
+   "w": "comes",
+   "start": 4.86,
+   "end": 5.32
+  },
+  {
+   "w": "back",
+   "start": 5.32,
+   "end": 5.58
+  },
+  {
+   "w": "to",
+   "start": 5.58,
+   "end": 5.8
+  },
+  {
+   "w": "Earth.",
+   "start": 5.8,
+   "end": 6.16
+  },
+  {
+   "w": "Briefly,",
+   "start": 6.92,
+   "end": 7.56
+  },
+  {
+   "w": "Europa",
+   "start": 7.56,
+   "end": 7.76
+  },
+  {
+   "w": "Clipper",
+   "start": 7.76,
+   "end": 8.14
+  },
+  {
+   "w": "will",
+   "start": 8.14,
+   "end": 8.34
+  },
+  {
+   "w": "come",
+   "start": 8.34,
+   "end": 8.54
+  },
+  {
+   "w": "within",
+   "start": 8.54,
+   "end": 8.78
+  },
+  {
+   "w": "about",
+   "start": 8.78,
+   "end": 9.0
+  },
+  {
+   "w": "1950",
+   "start": 9.0,
+   "end": 9.66
+  },
+  {
+   "w": "to",
+   "start": 9.66,
+   "end": 10.54
+  },
+  {
+   "w": "2133",
+   "start": 10.54,
+   "end": 11.72
+  },
+  {
+   "w": "miles",
+   "start": 11.72,
+   "end": 12.34
+  },
+  {
+   "w": "of",
+   "start": 12.34,
+   "end": 12.64
+  },
+  {
+   "w": "us,",
+   "start": 12.64,
+   "end": 12.9
+  },
+  {
+   "w": "with",
+   "start": 12.9,
+   "end": 13.2
+  },
+  {
+   "w": "its",
+   "start": 13.2,
+   "end": 13.36
+  },
+  {
+   "w": "closest",
+   "start": 13.36,
+   "end": 13.72
+  },
+  {
+   "w": "approach",
+   "start": 13.72,
+   "end": 14.1
+  },
+  {
+   "w": "west",
+   "start": 14.1,
+   "end": 14.5
+  },
+  {
+   "w": "of",
+   "start": 14.5,
+   "end": 14.8
+  },
+  {
+   "w": "Africa",
+   "start": 14.8,
+   "end": 15.22
+  },
+  {
+   "w": "a",
+   "start": 15.22,
+   "end": 15.54
+  },
+  {
+   "w": "little",
+   "start": 15.54,
+   "end": 15.72
+  },
+  {
+   "w": "after",
+   "start": 15.72,
+   "end": 16.06
+  },
+  {
+   "w": "3",
+   "start": 16.06,
+   "end": 16.38
+  },
+  {
+   "w": "in",
+   "start": 16.38,
+   "end": 16.52
+  },
+  {
+   "w": "the",
+   "start": 16.52,
+   "end": 16.6
+  },
+  {
+   "w": "afternoon",
+   "start": 16.6,
+   "end": 16.88
+  },
+  {
+   "w": "Eastern",
+   "start": 16.88,
+   "end": 17.26
+  },
+  {
+   "w": "Time.",
+   "start": 17.26,
+   "end": 17.72
+  },
+  {
+   "w": "It",
+   "start": 17.72,
+   "end": 18.32
+  },
+  {
+   "w": "is",
+   "start": 18.32,
+   "end": 18.54
+  },
+  {
+   "w": "not",
+   "start": 18.54,
+   "end": 18.86
+  },
+  {
+   "w": "stopping.",
+   "start": 18.86,
+   "end": 19.32
+  },
+  {
+   "w": "It",
+   "start": 19.32,
+   "end": 19.68
+  },
+  {
+   "w": "is",
+   "start": 19.68,
+   "end": 19.84
+  },
+  {
+   "w": "in",
+   "start": 19.84,
+   "end": 19.96
+  },
+  {
+   "w": "the",
+   "start": 19.96,
+   "end": 20.06
+  },
+  {
+   "w": "middle",
+   "start": 20.06,
+   "end": 20.24
+  },
+  {
+   "w": "of",
+   "start": 20.24,
+   "end": 20.42
+  },
+  {
+   "w": "a",
+   "start": 20.42,
+   "end": 20.54
+  },
+  {
+   "w": "1",
+   "start": 20.54,
+   "end": 20.66
+  },
+  {
+   "w": ".8",
+   "start": 20.66,
+   "end": 21.28
+  },
+  {
+   "w": "billion",
+   "start": 21.28,
+   "end": 21.66
+  },
+  {
+   "w": "mile",
+   "start": 21.66,
+   "end": 22.1
+  },
+  {
+   "w": "journey",
+   "start": 22.1,
+   "end": 22.48
+  },
+  {
+   "w": "to",
+   "start": 22.48,
+   "end": 22.84
+  },
+  {
+   "w": "Jupiter",
+   "start": 22.84,
+   "end": 23.12
+  },
+  {
+   "w": "to",
+   "start": 23.12,
+   "end": 23.52
+  },
+  {
+   "w": "find",
+   "start": 23.52,
+   "end": 23.72
+  },
+  {
+   "w": "out",
+   "start": 23.72,
+   "end": 23.86
+  },
+  {
+   "w": "whether",
+   "start": 23.86,
+   "end": 24.06
+  },
+  {
+   "w": "the",
+   "start": 24.06,
+   "end": 24.22
+  },
+  {
+   "w": "ocean",
+   "start": 24.22,
+   "end": 24.56
+  },
+  {
+   "w": "under",
+   "start": 24.56,
+   "end": 24.9
+  },
+  {
+   "w": "the",
+   "start": 24.9,
+   "end": 25.0
+  },
+  {
+   "w": "icy",
+   "start": 25.0,
+   "end": 25.32
+  },
+  {
+   "w": "shell",
+   "start": 25.32,
+   "end": 25.66
+  },
+  {
+   "w": "of",
+   "start": 25.66,
+   "end": 25.84
+  },
+  {
+   "w": "the",
+   "start": 25.84,
+   "end": 25.9
+  },
+  {
+   "w": "moon",
+   "start": 25.9,
+   "end": 26.1
+  },
+  {
+   "w": "Europa",
+   "start": 26.1,
+   "end": 26.38
+  },
+  {
+   "w": "has",
+   "start": 26.38,
+   "end": 27.1
+  },
+  {
+   "w": "the",
+   "start": 27.1,
+   "end": 27.24
+  },
+  {
+   "w": "ingredients",
+   "start": 27.24,
+   "end": 27.6
+  },
+  {
+   "w": "for",
+   "start": 27.6,
+   "end": 28.02
+  },
+  {
+   "w": "life.",
+   "start": 28.02,
+   "end": 28.52
+  },
+  {
+   "w": "So",
+   "start": 28.88,
+   "end": 29.2
+  },
+  {
+   "w": "why",
+   "start": 29.2,
+   "end": 29.56
+  },
+  {
+   "w": "swing",
+   "start": 29.56,
+   "end": 29.86
+  },
+  {
+   "w": "back",
+   "start": 29.86,
+   "end": 30.18
+  },
+  {
+   "w": "past",
+   "start": 30.18,
+   "end": 30.5
+  },
+  {
+   "w": "Earth",
+   "start": 30.5,
+   "end": 30.82
+  },
+  {
+   "w": "at",
+   "start": 30.82,
+   "end": 30.94
+  },
+  {
+   "w": "all?",
+   "start": 30.94,
+   "end": 31.24
+  },
+  {
+   "w": "for",
+   "start": 31.59,
+   "end": 31.73
+  },
+  {
+   "w": "speed.",
+   "start": 31.73,
+   "end": 32.15
+  },
+  {
+   "w": "A",
+   "start": 32.29,
+   "end": 32.79
+  },
+  {
+   "w": "flyby",
+   "start": 32.79,
+   "end": 33.03
+  },
+  {
+   "w": "like",
+   "start": 33.03,
+   "end": 33.23
+  },
+  {
+   "w": "this",
+   "start": 33.23,
+   "end": 33.47
+  },
+  {
+   "w": "is",
+   "start": 33.47,
+   "end": 33.67
+  },
+  {
+   "w": "called",
+   "start": 33.67,
+   "end": 33.95
+  },
+  {
+   "w": "a",
+   "start": 33.95,
+   "end": 34.11
+  },
+  {
+   "w": "gravity",
+   "start": 34.11,
+   "end": 34.49
+  },
+  {
+   "w": "assist.",
+   "start": 34.49,
+   "end": 34.99
+  },
+  {
+   "w": "The",
+   "start": 35.25,
+   "end": 35.69
+  },
+  {
+   "w": "project",
+   "start": 35.69,
+   "end": 35.91
+  },
+  {
+   "w": "scientist",
+   "start": 35.91,
+   "end": 36.23
+  },
+  {
+   "w": "puts",
+   "start": 36.23,
+   "end": 36.57
+  },
+  {
+   "w": "it",
+   "start": 36.57,
+   "end": 36.77
+  },
+  {
+   "w": "this",
+   "start": 36.77,
+   "end": 36.99
+  },
+  {
+   "w": "way.",
+   "start": 36.99,
+   "end": 37.25
+  },
+  {
+   "w": "The",
+   "start": 37.71,
+   "end": 37.87
+  },
+  {
+   "w": "spacecraft",
+   "start": 37.87,
+   "end": 38.21
+  },
+  {
+   "w": "comes",
+   "start": 38.21,
+   "end": 38.55
+  },
+  {
+   "w": "down",
+   "start": 38.55,
+   "end": 39.07
+  },
+  {
+   "w": "into",
+   "start": 39.07,
+   "end": 39.35
+  },
+  {
+   "w": "the",
+   "start": 39.35,
+   "end": 39.47
+  },
+  {
+   "w": "gravity",
+   "start": 39.47,
+   "end": 39.79
+  },
+  {
+   "w": "well",
+   "start": 39.79,
+   "end": 40.01
+  },
+  {
+   "w": "of",
+   "start": 40.01,
+   "end": 40.19
+  },
+  {
+   "w": "Earth,",
+   "start": 40.19,
+   "end": 40.59
+  },
+  {
+   "w": "follows",
+   "start": 40.59,
+   "end": 41.15
+  },
+  {
+   "w": "its",
+   "start": 41.15,
+   "end": 41.35
+  },
+  {
+   "w": "curve,",
+   "start": 41.35,
+   "end": 41.83
+  },
+  {
+   "w": "and",
+   "start": 41.83,
+   "end": 41.99
+  },
+  {
+   "w": "shoots",
+   "start": 41.99,
+   "end": 42.31
+  },
+  {
+   "w": "out",
+   "start": 42.31,
+   "end": 42.67
+  },
+  {
+   "w": "again",
+   "start": 42.67,
+   "end": 42.93
+  },
+  {
+   "w": "on",
+   "start": 42.93,
+   "end": 43.23
+  },
+  {
+   "w": "a",
+   "start": 43.23,
+   "end": 43.33
+  },
+  {
+   "w": "slightly",
+   "start": 43.33,
+   "end": 43.59
+  },
+  {
+   "w": "changed",
+   "start": 43.59,
+   "end": 44.01
+  },
+  {
+   "w": "trajectory,",
+   "start": 44.01,
+   "end": 44.71
+  },
+  {
+   "w": "moving",
+   "start": 44.71,
+   "end": 45.07
+  },
+  {
+   "w": "faster",
+   "start": 45.07,
+   "end": 45.61
+  },
+  {
+   "w": "than",
+   "start": 45.61,
+   "end": 45.87
+  },
+  {
+   "w": "it",
+   "start": 45.87,
+   "end": 45.97
+  },
+  {
+   "w": "was",
+   "start": 45.97,
+   "end": 46.09
+  },
+  {
+   "w": "before.",
+   "start": 46.09,
+   "end": 46.63
+  },
+  {
+   "w": "And",
+   "start": 46.63,
+   "end": 47.17
+  },
+  {
+   "w": "it",
+   "start": 47.17,
+   "end": 47.45
+  },
+  {
+   "w": "saves",
+   "start": 47.45,
+   "end": 47.77
+  },
+  {
+   "w": "propellant.",
+   "start": 47.77,
+   "end": 48.55
+  },
+  {
+   "w": "Clipper",
+   "start": 48.55,
+   "end": 49.13
+  },
+  {
+   "w": "has",
+   "start": 49.13,
+   "end": 49.27
+  },
+  {
+   "w": "done",
+   "start": 49.27,
+   "end": 49.45
+  },
+  {
+   "w": "this",
+   "start": 49.45,
+   "end": 49.61
+  },
+  {
+   "w": "once",
+   "start": 49.61,
+   "end": 49.89
+  },
+  {
+   "w": "already.",
+   "start": 49.89,
+   "end": 50.35
+  },
+  {
+   "w": "In",
+   "start": 50.41,
+   "end": 50.71
+  },
+  {
+   "w": "March",
+   "start": 50.71,
+   "end": 50.89
+  },
+  {
+   "w": "2025,",
+   "start": 50.89,
+   "end": 51.73
+  },
+  {
+   "w": "it",
+   "start": 51.73,
+   "end": 51.89
+  },
+  {
+   "w": "sailed",
+   "start": 51.89,
+   "end": 52.11
+  },
+  {
+   "w": "550",
+   "start": 52.11,
+   "end": 52.67
+  },
+  {
+   "w": "miles",
+   "start": 52.67,
+   "end": 53.33
+  },
+  {
+   "w": "above",
+   "start": 53.33,
+   "end": 53.73
+  },
+  {
+   "w": "the",
+   "start": 53.73,
+   "end": 53.97
+  },
+  {
+   "w": "surface",
+   "start": 53.97,
+   "end": 54.21
+  },
+  {
+   "w": "of",
+   "start": 54.21,
+   "end": 54.51
+  },
+  {
+   "w": "Mars",
+   "start": 54.51,
+   "end": 54.79
+  },
+  {
+   "w": "and",
+   "start": 54.79,
+   "end": 55.25
+  },
+  {
+   "w": "used",
+   "start": 55.25,
+   "end": 55.49
+  },
+  {
+   "w": "that",
+   "start": 55.49,
+   "end": 55.77
+  },
+  {
+   "w": "planet's",
+   "start": 55.77,
+   "end": 56.23
+  },
+  {
+   "w": "pull",
+   "start": 56.23,
+   "end": 56.39
+  },
+  {
+   "w": "to",
+   "start": 56.39,
+   "end": 56.59
+  },
+  {
+   "w": "pump",
+   "start": 56.59,
+   "end": 56.79
+  },
+  {
+   "w": "the",
+   "start": 56.79,
+   "end": 56.93
+  },
+  {
+   "w": "brakes",
+   "start": 56.93,
+   "end": 57.19
+  },
+  {
+   "w": "and",
+   "start": 57.19,
+   "end": 57.49
+  },
+  {
+   "w": "reshape",
+   "start": 57.49,
+   "end": 57.97
+  },
+  {
+   "w": "its",
+   "start": 57.97,
+   "end": 58.19
+  },
+  {
+   "w": "orbit",
+   "start": 58.19,
+   "end": 58.45
+  },
+  {
+   "w": "around",
+   "start": 58.45,
+   "end": 58.71
+  },
+  {
+   "w": "the",
+   "start": 58.71,
+   "end": 58.89
+  },
+  {
+   "w": "sun.",
+   "start": 58.89,
+   "end": 59.41
+  },
+  {
+   "w": "This",
+   "start": 59.65,
+   "end": 60.19
+  },
+  {
+   "w": "time,",
+   "start": 60.19,
+   "end": 60.49
+  },
+  {
+   "w": "the",
+   "start": 60.49,
+   "end": 60.77
+  },
+  {
+   "w": "aim",
+   "start": 60.77,
+   "end": 61.05
+  },
+  {
+   "w": "is",
+   "start": 61.05,
+   "end": 61.23
+  },
+  {
+   "w": "to",
+   "start": 61.23,
+   "end": 61.37
+  },
+  {
+   "w": "gain",
+   "start": 61.37,
+   "end": 61.61
+  },
+  {
+   "w": "speed.",
+   "start": 61.61,
+   "end": 62.17
+  },
+  {
+   "w": "The",
+   "start": 62.61,
+   "end": 63.05
+  },
+  {
+   "w": "team",
+   "start": 63.05,
+   "end": 63.23
+  },
+  {
+   "w": "is",
+   "start": 63.23,
+   "end": 63.41
+  },
+  {
+   "w": "not",
+   "start": 63.41,
+   "end": 63.63
+  },
+  {
+   "w": "wasting",
+   "start": 63.63,
+   "end": 64.03
+  },
+  {
+   "w": "the",
+   "start": 64.03,
+   "end": 64.17
+  },
+  {
+   "w": "visit.",
+   "start": 64.17,
+   "end": 64.57
+  },
+  {
+   "w": "data",
+   "start": 67.71,
+   "end": 67.89
+  },
+  {
+   "w": "and",
+   "start": 67.89,
+   "end": 68.27
+  },
+  {
+   "w": "the",
+   "start": 68.27,
+   "end": 68.37
+  },
+  {
+   "w": "teams",
+   "start": 68.37,
+   "end": 68.59
+  },
+  {
+   "w": "will",
+   "start": 68.59,
+   "end": 68.71
+  },
+  {
+   "w": "compare",
+   "start": 68.71,
+   "end": 69.01
+  },
+  {
+   "w": "it",
+   "start": 69.01,
+   "end": 69.21
+  },
+  {
+   "w": "with",
+   "start": 69.21,
+   "end": 69.31
+  },
+  {
+   "w": "existing",
+   "start": 69.31,
+   "end": 69.61
+  },
+  {
+   "w": "data",
+   "start": 69.61,
+   "end": 69.99
+  },
+  {
+   "w": "about",
+   "start": 69.99,
+   "end": 70.31
+  },
+  {
+   "w": "Earth.",
+   "start": 70.31,
+   "end": 70.91
+  },
+  {
+   "w": "It",
+   "start": 70.91,
+   "end": 71.41
+  },
+  {
+   "w": "is",
+   "start": 71.41,
+   "end": 71.49
+  },
+  {
+   "w": "a",
+   "start": 71.49,
+   "end": 71.57
+  },
+  {
+   "w": "rehearsal",
+   "start": 71.57,
+   "end": 71.87
+  },
+  {
+   "w": "for",
+   "start": 71.87,
+   "end": 72.41
+  },
+  {
+   "w": "Europa.",
+   "start": 72.41,
+   "end": 72.95
+  },
+  {
+   "w": "And",
+   "start": 72.95,
+   "end": 73.51
+  },
+  {
+   "w": "if",
+   "start": 73.51,
+   "end": 73.65
+  },
+  {
+   "w": "you're",
+   "start": 73.65,
+   "end": 73.81
+  },
+  {
+   "w": "near",
+   "start": 73.81,
+   "end": 74.01
+  },
+  {
+   "w": "the",
+   "start": 74.01,
+   "end": 74.15
+  },
+  {
+   "w": "path",
+   "start": 74.15,
+   "end": 74.39
+  },
+  {
+   "w": "in",
+   "start": 74.39,
+   "end": 74.65
+  },
+  {
+   "w": "Southern",
+   "start": 74.65,
+   "end": 74.87
+  },
+  {
+   "w": "Europe",
+   "start": 74.87,
+   "end": 75.17
+  },
+  {
+   "w": "or",
+   "start": 75.17,
+   "end": 75.37
+  },
+  {
+   "w": "in",
+   "start": 75.37,
+   "end": 75.47
+  },
+  {
+   "w": "Africa,",
+   "start": 75.47,
+   "end": 76.07
+  },
+  {
+   "w": "NASA",
+   "start": 76.07,
+   "end": 76.43
+  },
+  {
+   "w": "says",
+   "start": 76.43,
+   "end": 76.71
+  },
+  {
+   "w": "the",
+   "start": 76.71,
+   "end": 76.87
+  },
+  {
+   "w": "spacecraft",
+   "start": 76.87,
+   "end": 77.19
+  },
+  {
+   "w": "will",
+   "start": 77.19,
+   "end": 77.53
+  },
+  {
+   "w": "even",
+   "start": 77.53,
+   "end": 77.83
+  },
+  {
+   "w": "be",
+   "start": 77.83,
+   "end": 77.99
+  },
+  {
+   "w": "observable",
+   "start": 77.99,
+   "end": 78.45
+  },
+  {
+   "w": "with",
+   "start": 78.45,
+   "end": 78.73
+  },
+  {
+   "w": "a",
+   "start": 78.73,
+   "end": 78.85
+  },
+  {
+   "w": "relatively",
+   "start": 78.85,
+   "end": 79.29
+  },
+  {
+   "w": "large",
+   "start": 79.29,
+   "end": 79.67
+  },
+  {
+   "w": "Hobby",
+   "start": 79.67,
+   "end": 79.95
+  },
+  {
+   "w": "telescope.",
+   "start": 79.95,
+   "end": 80.51
+  },
+  {
+   "w": "After",
+   "start": 80.97,
+   "end": 81.53
+  },
+  {
+   "w": "Thursday,",
+   "start": 81.53,
+   "end": 82.05
+  },
+  {
+   "w": "the",
+   "start": 82.05,
+   "end": 82.19
+  },
+  {
+   "w": "next",
+   "start": 82.19,
+   "end": 82.39
+  },
+  {
+   "w": "stop",
+   "start": 82.39,
+   "end": 82.61
+  },
+  {
+   "w": "is",
+   "start": 82.61,
+   "end": 82.83
+  },
+  {
+   "w": "Jupiter,",
+   "start": 82.83,
+   "end": 83.29
+  },
+  {
+   "w": "April",
+   "start": 83.29,
+   "end": 83.77
+  },
+  {
+   "w": "2030.",
+   "start": 83.77,
+   "end": 84.51
+  },
+  {
+   "w": "Clipper",
+   "start": 84.69,
+   "end": 85.43
+  },
+  {
+   "w": "is",
+   "start": 85.43,
+   "end": 85.71
+  },
+  {
+   "w": "only",
+   "start": 85.71,
+   "end": 86.03
+  },
+  {
+   "w": "passing",
+   "start": 86.03,
+   "end": 86.39
+  },
+  {
+   "w": "through.",
+   "start": 86.39,
+   "end": 86.93
+  },
+  {
+   "w": "Two",
+   "start": 86.93,
+   "end": 87.45
+  },
+  {
+   "w": "other",
+   "start": 87.45,
+   "end": 87.67
+  },
+  {
+   "w": "spacecraft",
+   "start": 87.67,
+   "end": 88.05
+  },
+  {
+   "w": "this",
+   "start": 88.05,
+   "end": 88.33
+  },
+  {
+   "w": "week",
+   "start": 88.33,
+   "end": 88.55
+  },
+  {
+   "w": "were",
+   "start": 88.55,
+   "end": 88.79
+  },
+  {
+   "w": "headed",
+   "start": 88.79,
+   "end": 88.99
+  },
+  {
+   "w": "for",
+   "start": 88.99,
+   "end": 89.17
+  },
+  {
+   "w": "something",
+   "start": 89.17,
+   "end": 89.43
+  },
+  {
+   "w": "that",
+   "start": 89.43,
+   "end": 89.79
+  },
+  {
+   "w": "stays",
+   "start": 89.79,
+   "end": 90.15
+  },
+  {
+   "w": "up",
+   "start": 90.15,
+   "end": 90.47
+  },
+  {
+   "w": "there.",
+   "start": 90.47,
+   "end": 90.79
+  }
+ ]
+}

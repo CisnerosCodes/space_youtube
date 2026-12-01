@@ -46,3 +46,33 @@ lab/ultra/*/tmp/
 lab/ultra/*/*.mp4
 lab/ultra/cinematic3d/page.html
 pipeline/engine/examples/artemis_anime/out/*.mp4
+
+# engine image caches and raw voice takes
+pipeline/engine/examples/*/out/build/
+shorts/*/work/voice/*.wav
+shorts/*/out/frames/
+
+# agent worktrees (isolated copies of the repo used by rehearsal runs)
+.claude/worktrees/
+
+# the joined long-form episode is rebuilt by pipeline/longform.py assemble from its chapters
+longform/*/out/final.mp4
+
+# long-form chapter intermediates
+longform/*/*/out/video.mp4
+longform/*/*/out/*.part*.mp4
+longform/*/*/out/mix.m4a
+longform/*/*/out/stills/
+longform/*/*/out/build/
+longform/*/*/out/frames/
+longform/*/*/work/img_src/
+longform/*/*/work/voice/*.wav
+longform/*/*/work/sources/
+shorts/*/work/sources/
+
+# long-form video files are too large for GitHub (a 100 s chapter is over 100 MB); they are rebuilt from the
+# chapter folders (build, render, mix) and joined by pipeline/longform.py assemble
+longform/2026-11-30-this-week-in-space/*/out/final.mp4
+longform/*/out/*.mp4
+longform/*/*/out/loop_check.mp4
+longform/*/*/out/*.tmp.mp4

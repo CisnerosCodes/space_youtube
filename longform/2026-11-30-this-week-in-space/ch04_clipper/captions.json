@@ -1,0 +1,2203 @@
+{
+ "generated": "2026-11-30",
+ "aligner": "pipeline/engine/align_captions.mjs",
+ "script": "script.md",
+ "timing": "voice.words.json",
+ "audio": "voice.mp3",
+ "audioPath": "voice.mp3",
+ "duration": 89.736,
+ "transcriptDuration": 89.67,
+ "words": [
+  {
+   "i": 0,
+   "text": "On",
+   "start": 0,
+   "end": 0.08,
+   "matched": true,
+   "src": 0
+  },
+  {
+   "i": 1,
+   "text": "Thursday,",
+   "start": 0.08,
+   "end": 0.6,
+   "matched": true,
+   "src": 1
+  },
+  {
+   "i": 2,
+   "text": "December",
+   "start": 0.6,
+   "end": 0.92,
+   "matched": true,
+   "src": 2
+  },
+  {
+   "i": 3,
+   "text": "3,",
+   "start": 0.92,
+   "end": 1.42,
+   "matched": true,
+   "src": 3
+  },
+  {
+   "i": 4,
+   "text": "the",
+   "start": 1.42,
+   "end": 1.66,
+   "matched": true,
+   "src": 4
+  },
+  {
+   "i": 5,
+   "text": "largest",
+   "start": 1.66,
+   "end": 2.24,
+   "matched": true,
+   "src": 5
+  },
+  {
+   "i": 6,
+   "text": "spacecraft",
+   "start": 2.24,
+   "end": 2.66,
+   "matched": true,
+   "src": 6
+  },
+  {
+   "i": 7,
+   "text": "NASA",
+   "start": 2.66,
+   "end": 3.16,
+   "matched": true,
+   "src": 7
+  },
+  {
+   "i": 8,
+   "text": "has",
+   "start": 3.16,
+   "end": 3.54,
+   "matched": true,
+   "src": 8
+  },
+  {
+   "i": 9,
+   "text": "launched",
+   "start": 3.54,
+   "end": 3.86,
+   "matched": true,
+   "src": 9
+  },
+  {
+   "i": 10,
+   "text": "into",
+   "start": 3.86,
+   "end": 4.16,
+   "matched": true,
+   "src": 10
+  },
+  {
+   "i": 11,
+   "text": "deep",
+   "start": 4.16,
+   "end": 4.54,
+   "matched": true,
+   "src": 11
+  },
+  {
+   "i": 12,
+   "text": "space",
+   "start": 4.54,
+   "end": 4.86,
+   "matched": true,
+   "src": 12
+  },
+  {
+   "i": 13,
+   "text": "comes",
+   "start": 4.86,
+   "end": 5.32,
+   "matched": true,
+   "src": 13
+  },
+  {
+   "i": 14,
+   "text": "back",
+   "start": 5.32,
+   "end": 5.58,
+   "matched": true,
+   "src": 14
+  },
+  {
+   "i": 15,
+   "text": "to",
+   "start": 5.58,
+   "end": 5.8,
+   "matched": true,
+   "src": 15
+  },
+  {
+   "i": 16,
+   "text": "Earth.",
+   "start": 5.8,
+   "end": 6.16,
+   "matched": true,
+   "src": 16
+  },
+  {
+   "i": 17,
+   "text": "Briefly.",
+   "start": 6.92,
+   "end": 7.56,
+   "matched": true,
+   "src": 17
+  },
+  {
+   "i": 18,
+   "text": "Europa",
+   "start": 7.56,
+   "end": 7.76,
+   "matched": true,
+   "src": 18
+  },
+  {
+   "i": 19,
+   "text": "Clipper",
+   "start": 7.76,
+   "end": 8.14,
+   "matched": true,
+   "src": 19
+  },
+  {
+   "i": 20,
+   "text": "will",
+   "start": 8.14,
+   "end": 8.34,
+   "matched": true,
+   "src": 20
+  },
+  {
+   "i": 21,
+   "text": "come",
+   "start": 8.34,
+   "end": 8.54,
+   "matched": true,
+   "src": 21
+  },
+  {
+   "i": 22,
+   "text": "within",
+   "start": 8.54,
+   "end": 8.78,
+   "matched": true,
+   "src": 22
+  },
+  {
+   "i": 23,
+   "text": "about",
+   "start": 8.78,
+   "end": 9,
+   "matched": true,
+   "src": 23
+  },
+  {
+   "i": 24,
+   "text": "1,950",
+   "start": 9,
+   "end": 9.66,
+   "matched": true,
+   "src": 24
+  },
+  {
+   "i": 25,
+   "text": "to",
+   "start": 9.66,
+   "end": 10.54,
+   "matched": true,
+   "src": 25
+  },
+  {
+   "i": 26,
+   "text": "2,133",
+   "start": 10.54,
+   "end": 11.72,
+   "matched": true,
+   "src": 26
+  },
+  {
+   "i": 27,
+   "text": "miles",
+   "start": 11.72,
+   "end": 12.34,
+   "matched": true,
+   "src": 27
+  },
+  {
+   "i": 28,
+   "text": "of",
+   "start": 12.34,
+   "end": 12.64,
+   "matched": true,
+   "src": 28
+  },
+  {
+   "i": 29,
+   "text": "us,",
+   "start": 12.64,
+   "end": 12.9,
+   "matched": true,
+   "src": 29
+  },
+  {
+   "i": 30,
+   "text": "with",
+   "start": 12.9,
+   "end": 13.2,
+   "matched": true,
+   "src": 30
+  },
+  {
+   "i": 31,
+   "text": "its",
+   "start": 13.2,
+   "end": 13.36,
+   "matched": true,
+   "src": 31
+  },
+  {
+   "i": 32,
+   "text": "closest",
+   "start": 13.36,
+   "end": 13.72,
+   "matched": true,
+   "src": 32
+  },
+  {
+   "i": 33,
+   "text": "approach",
+   "start": 13.72,
+   "end": 14.1,
+   "matched": true,
+   "src": 33
+  },
+  {
+   "i": 34,
+   "text": "west",
+   "start": 14.1,
+   "end": 14.5,
+   "matched": true,
+   "src": 34
+  },
+  {
+   "i": 35,
+   "text": "of",
+   "start": 14.5,
+   "end": 14.8,
+   "matched": true,
+   "src": 35
+  },
+  {
+   "i": 36,
+   "text": "Africa,",
+   "start": 14.8,
+   "end": 15.22,
+   "matched": true,
+   "src": 36
+  },
+  {
+   "i": 37,
+   "text": "a",
+   "start": 15.22,
+   "end": 15.54,
+   "matched": true,
+   "src": 37
+  },
+  {
+   "i": 38,
+   "text": "little",
+   "start": 15.54,
+   "end": 15.72,
+   "matched": true,
+   "src": 38
+  },
+  {
+   "i": 39,
+   "text": "after",
+   "start": 15.72,
+   "end": 16.06,
+   "matched": true,
+   "src": 39
+  },
+  {
+   "i": 40,
+   "text": "three",
+   "start": 16.06,
+   "end": 16.38,
+   "matched": true,
+   "src": 40
+  },
+  {
+   "i": 41,
+   "text": "in",
+   "start": 16.38,
+   "end": 16.52,
+   "matched": true,
+   "src": 41
+  },
+  {
+   "i": 42,
+   "text": "the",
+   "start": 16.52,
+   "end": 16.6,
+   "matched": true,
+   "src": 42
+  },
+  {
+   "i": 43,
+   "text": "afternoon,",
+   "start": 16.6,
+   "end": 16.88,
+   "matched": true,
+   "src": 43
+  },
+  {
+   "i": 44,
+   "text": "Eastern",
+   "start": 16.88,
+   "end": 17.26,
+   "matched": true,
+   "src": 44
+  },
+  {
+   "i": 45,
+   "text": "time.",
+   "start": 17.26,
+   "end": 17.72,
+   "matched": true,
+   "src": 45
+  },
+  {
+   "i": 46,
+   "text": "It",
+   "start": 17.72,
+   "end": 18.32,
+   "matched": true,
+   "src": 46
+  },
+  {
+   "i": 47,
+   "text": "is",
+   "start": 18.32,
+   "end": 18.54,
+   "matched": true,
+   "src": 47
+  },
+  {
+   "i": 48,
+   "text": "not",
+   "start": 18.54,
+   "end": 18.86,
+   "matched": true,
+   "src": 48
+  },
+  {
+   "i": 49,
+   "text": "stopping.",
+   "start": 18.86,
+   "end": 19.32,
+   "matched": true,
+   "src": 49
+  },
+  {
+   "i": 50,
+   "text": "It",
+   "start": 19.32,
+   "end": 19.68,
+   "matched": true,
+   "src": 50
+  },
+  {
+   "i": 51,
+   "text": "is",
+   "start": 19.68,
+   "end": 19.84,
+   "matched": true,
+   "src": 51
+  },
+  {
+   "i": 52,
+   "text": "in",
+   "start": 19.84,
+   "end": 19.96,
+   "matched": true,
+   "src": 52
+  },
+  {
+   "i": 53,
+   "text": "the",
+   "start": 19.96,
+   "end": 20.06,
+   "matched": true,
+   "src": 53
+  },
+  {
+   "i": 54,
+   "text": "middle",
+   "start": 20.06,
+   "end": 20.24,
+   "matched": true,
+   "src": 54
+  },
+  {
+   "i": 55,
+   "text": "of",
+   "start": 20.24,
+   "end": 20.42,
+   "matched": true,
+   "src": 55
+  },
+  {
+   "i": 56,
+   "text": "a",
+   "start": 20.42,
+   "end": 20.54,
+   "matched": true,
+   "src": 56
+  },
+  {
+   "i": 57,
+   "text": "1.8",
+   "start": 20.54,
+   "end": 21.28,
+   "matched": true,
+   "src": 57
+  },
+  {
+   "i": 58,
+   "text": "billion-mile",
+   "start": 21.28,
+   "end": 22.08,
+   "matched": true,
+   "src": 58,
+   "phrase": "billion mile"
+  },
+  {
+   "i": 59,
+   "text": "journey",
+   "start": 22.08,
+   "end": 22.48,
+   "matched": true,
+   "src": 60
+  },
+  {
+   "i": 60,
+   "text": "to",
+   "start": 22.48,
+   "end": 22.84,
+   "matched": true,
+   "src": 61
+  },
+  {
+   "i": 61,
+   "text": "Jupiter,",
+   "start": 22.84,
+   "end": 23.12,
+   "matched": true,
+   "src": 62
+  },
+  {
+   "i": 62,
+   "text": "to",
+   "start": 23.12,
+   "end": 23.52,
+   "matched": true,
+   "src": 63
+  },
+  {
+   "i": 63,
+   "text": "find",
+   "start": 23.52,
+   "end": 23.72,
+   "matched": true,
+   "src": 64
+  },
+  {
+   "i": 64,
+   "text": "out",
+   "start": 23.72,
+   "end": 23.86,
+   "matched": true,
+   "src": 65
+  },
+  {
+   "i": 65,
+   "text": "whether",
+   "start": 23.86,
+   "end": 24.06,
+   "matched": true,
+   "src": 66
+  },
+  {
+   "i": 66,
+   "text": "the",
+   "start": 24.06,
+   "end": 24.22,
+   "matched": true,
+   "src": 67
+  },
+  {
+   "i": 67,
+   "text": "ocean",
+   "start": 24.22,
+   "end": 24.56,
+   "matched": true,
+   "src": 68
+  },
+  {
+   "i": 68,
+   "text": "under",
+   "start": 24.56,
+   "end": 24.9,
+   "matched": true,
+   "src": 69
+  },
+  {
+   "i": 69,
+   "text": "the",
+   "start": 24.9,
+   "end": 25,
+   "matched": true,
+   "src": 70
+  },
+  {
+   "i": 70,
+   "text": "icy",
+   "start": 25,
+   "end": 25.32,
+   "matched": true,
+   "src": 71
+  },
+  {
+   "i": 71,
+   "text": "shell",
+   "start": 25.32,
+   "end": 25.66,
+   "matched": true,
+   "src": 72
+  },
+  {
+   "i": 72,
+   "text": "of",
+   "start": 25.66,
+   "end": 25.84,
+   "matched": true,
+   "src": 73
+  },
+  {
+   "i": 73,
+   "text": "the",
+   "start": 25.84,
+   "end": 25.9,
+   "matched": true,
+   "src": 74
+  },
+  {
+   "i": 74,
+   "text": "moon",
+   "start": 25.9,
+   "end": 26.1,
+   "matched": true,
+   "src": 75
+  },
+  {
+   "i": 75,
+   "text": "Europa",
+   "start": 26.1,
+   "end": 26.38,
+   "matched": true,
+   "src": 76
+  },
+  {
+   "i": 76,
+   "text": "has",
+   "start": 26.38,
+   "end": 27.1,
+   "matched": true,
+   "src": 77
+  },
+  {
+   "i": 77,
+   "text": "the",
+   "start": 27.1,
+   "end": 27.24,
+   "matched": true,
+   "src": 78
+  },
+  {
+   "i": 78,
+   "text": "ingredients",
+   "start": 27.24,
+   "end": 27.6,
+   "matched": true,
+   "src": 79
+  },
+  {
+   "i": 79,
+   "text": "for",
+   "start": 27.6,
+   "end": 28.02,
+   "matched": true,
+   "src": 80
+  },
+  {
+   "i": 80,
+   "text": "life.",
+   "start": 28.02,
+   "end": 28.52,
+   "matched": true,
+   "src": 81
+  },
+  {
+   "i": 81,
+   "text": "So",
+   "start": 28.88,
+   "end": 29.2,
+   "matched": true,
+   "src": 82
+  },
+  {
+   "i": 82,
+   "text": "why",
+   "start": 29.2,
+   "end": 29.56,
+   "matched": true,
+   "src": 83
+  },
+  {
+   "i": 83,
+   "text": "swing",
+   "start": 29.56,
+   "end": 29.86,
+   "matched": true,
+   "src": 84
+  },
+  {
+   "i": 84,
+   "text": "back",
+   "start": 29.86,
+   "end": 30.18,
+   "matched": true,
+   "src": 85
+  },
+  {
+   "i": 85,
+   "text": "past",
+   "start": 30.18,
+   "end": 30.5,
+   "matched": true,
+   "src": 86
+  },
+  {
+   "i": 86,
+   "text": "Earth",
+   "start": 30.5,
+   "end": 30.82,
+   "matched": true,
+   "src": 87
+  },
+  {
+   "i": 87,
+   "text": "at",
+   "start": 30.82,
+   "end": 30.94,
+   "matched": true,
+   "src": 88
+  },
+  {
+   "i": 88,
+   "text": "all?",
+   "start": 30.94,
+   "end": 31.24,
+   "matched": true,
+   "src": 89
+  },
+  {
+   "i": 89,
+   "text": "For",
+   "start": 31.59,
+   "end": 31.73,
+   "matched": true,
+   "src": 90
+  },
+  {
+   "i": 90,
+   "text": "speed.",
+   "start": 31.73,
+   "end": 32.15,
+   "matched": true,
+   "src": 91
+  },
+  {
+   "i": 91,
+   "text": "A",
+   "start": 32.29,
+   "end": 32.79,
+   "matched": true,
+   "src": 92
+  },
+  {
+   "i": 92,
+   "text": "flyby",
+   "start": 32.79,
+   "end": 33.03,
+   "matched": true,
+   "src": 93
+  },
+  {
+   "i": 93,
+   "text": "like",
+   "start": 33.03,
+   "end": 33.23,
+   "matched": true,
+   "src": 94
+  },
+  {
+   "i": 94,
+   "text": "this",
+   "start": 33.23,
+   "end": 33.47,
+   "matched": true,
+   "src": 95
+  },
+  {
+   "i": 95,
+   "text": "is",
+   "start": 33.47,
+   "end": 33.67,
+   "matched": true,
+   "src": 96
+  },
+  {
+   "i": 96,
+   "text": "called",
+   "start": 33.67,
+   "end": 33.95,
+   "matched": true,
+   "src": 97
+  },
+  {
+   "i": 97,
+   "text": "a",
+   "start": 33.95,
+   "end": 34.11,
+   "matched": true,
+   "src": 98
+  },
+  {
+   "i": 98,
+   "text": "gravity",
+   "start": 34.11,
+   "end": 34.49,
+   "matched": true,
+   "src": 99
+  },
+  {
+   "i": 99,
+   "text": "assist.",
+   "start": 34.49,
+   "end": 34.99,
+   "matched": true,
+   "src": 100
+  },
+  {
+   "i": 100,
+   "text": "The",
+   "start": 35.25,
+   "end": 35.69,
+   "matched": true,
+   "src": 101
+  },
+  {
+   "i": 101,
+   "text": "project",
+   "start": 35.69,
+   "end": 35.91,
+   "matched": true,
+   "src": 102
+  },
+  {
+   "i": 102,
+   "text": "scientist",
+   "start": 35.91,
+   "end": 36.23,
+   "matched": true,
+   "src": 103
+  },
+  {
+   "i": 103,
+   "text": "puts",
+   "start": 36.23,
+   "end": 36.57,
+   "matched": true,
+   "src": 104
+  },
+  {
+   "i": 104,
+   "text": "it",
+   "start": 36.57,
+   "end": 36.77,
+   "matched": true,
+   "src": 105
+  },
+  {
+   "i": 105,
+   "text": "this",
+   "start": 36.77,
+   "end": 36.99,
+   "matched": true,
+   "src": 106
+  },
+  {
+   "i": 106,
+   "text": "way:",
+   "start": 36.99,
+   "end": 37.25,
+   "matched": true,
+   "src": 107
+  },
+  {
+   "i": 107,
+   "text": "the",
+   "start": 37.71,
+   "end": 37.87,
+   "matched": true,
+   "src": 108
+  },
+  {
+   "i": 108,
+   "text": "spacecraft",
+   "start": 37.87,
+   "end": 38.21,
+   "matched": true,
+   "src": 109
+  },
+  {
+   "i": 109,
+   "text": "comes",
+   "start": 38.21,
+   "end": 38.55,
+   "matched": true,
+   "src": 110
+  },
+  {
+   "i": 110,
+   "text": "down",
+   "start": 38.55,
+   "end": 39.07,
+   "matched": true,
+   "src": 111
+  },
+  {
+   "i": 111,
+   "text": "into",
+   "start": 39.07,
+   "end": 39.35,
+   "matched": true,
+   "src": 112
+  },
+  {
+   "i": 112,
+   "text": "the",
+   "start": 39.35,
+   "end": 39.47,
+   "matched": true,
+   "src": 113
+  },
+  {
+   "i": 113,
+   "text": "gravity",
+   "start": 39.47,
+   "end": 39.79,
+   "matched": true,
+   "src": 114
+  },
+  {
+   "i": 114,
+   "text": "well",
+   "start": 39.79,
+   "end": 40.01,
+   "matched": true,
+   "src": 115
+  },
+  {
+   "i": 115,
+   "text": "of",
+   "start": 40.01,
+   "end": 40.19,
+   "matched": true,
+   "src": 116
+  },
+  {
+   "i": 116,
+   "text": "Earth,",
+   "start": 40.19,
+   "end": 40.59,
+   "matched": true,
+   "src": 117
+  },
+  {
+   "i": 117,
+   "text": "follows",
+   "start": 40.59,
+   "end": 41.15,
+   "matched": true,
+   "src": 118
+  },
+  {
+   "i": 118,
+   "text": "its",
+   "start": 41.15,
+   "end": 41.35,
+   "matched": true,
+   "src": 119
+  },
+  {
+   "i": 119,
+   "text": "curve,",
+   "start": 41.35,
+   "end": 41.83,
+   "matched": true,
+   "src": 120
+  },
+  {
+   "i": 120,
+   "text": "and",
+   "start": 41.83,
+   "end": 41.99,
+   "matched": true,
+   "src": 121
+  },
+  {
+   "i": 121,
+   "text": "shoots",
+   "start": 41.99,
+   "end": 42.31,
+   "matched": true,
+   "src": 122
+  },
+  {
+   "i": 122,
+   "text": "out",
+   "start": 42.31,
+   "end": 42.67,
+   "matched": true,
+   "src": 123
+  },
+  {
+   "i": 123,
+   "text": "again,",
+   "start": 42.67,
+   "end": 42.93,
+   "matched": true,
+   "src": 124
+  },
+  {
+   "i": 124,
+   "text": "on",
+   "start": 42.93,
+   "end": 43.23,
+   "matched": true,
+   "src": 125
+  },
+  {
+   "i": 125,
+   "text": "a",
+   "start": 43.23,
+   "end": 43.33,
+   "matched": true,
+   "src": 126
+  },
+  {
+   "i": 126,
+   "text": "slightly",
+   "start": 43.33,
+   "end": 43.59,
+   "matched": true,
+   "src": 127
+  },
+  {
+   "i": 127,
+   "text": "changed",
+   "start": 43.59,
+   "end": 44.01,
+   "matched": true,
+   "src": 128
+  },
+  {
+   "i": 128,
+   "text": "trajectory,",
+   "start": 44.01,
+   "end": 44.71,
+   "matched": true,
+   "src": 129
+  },
+  {
+   "i": 129,
+   "text": "moving",
+   "start": 44.71,
+   "end": 45.07,
+   "matched": true,
+   "src": 130
+  },
+  {
+   "i": 130,
+   "text": "faster",
+   "start": 45.07,
+   "end": 45.61,
+   "matched": true,
+   "src": 131
+  },
+  {
+   "i": 131,
+   "text": "than",
+   "start": 45.61,
+   "end": 45.87,
+   "matched": true,
+   "src": 132
+  },
+  {
+   "i": 132,
+   "text": "it",
+   "start": 45.87,
+   "end": 45.97,
+   "matched": true,
+   "src": 133
+  },
+  {
+   "i": 133,
+   "text": "was",
+   "start": 45.97,
+   "end": 46.09,
+   "matched": true,
+   "src": 134
+  },
+  {
+   "i": 134,
+   "text": "before.",
+   "start": 46.09,
+   "end": 46.63,
+   "matched": true,
+   "src": 135
+  },
+  {
+   "i": 135,
+   "text": "And",
+   "start": 46.63,
+   "end": 47.17,
+   "matched": true,
+   "src": 136
+  },
+  {
+   "i": 136,
+   "text": "it",
+   "start": 47.17,
+   "end": 47.45,
+   "matched": true,
+   "src": 137
+  },
+  {
+   "i": 137,
+   "text": "saves",
+   "start": 47.45,
+   "end": 47.77,
+   "matched": true,
+   "src": 138
+  },
+  {
+   "i": 138,
+   "text": "propellant.",
+   "start": 47.77,
+   "end": 48.55,
+   "matched": true,
+   "src": 139
+  },
+  {
+   "i": 139,
+   "text": "Clipper",
+   "start": 48.55,
+   "end": 49.13,
+   "matched": true,
+   "src": 140
+  },
+  {
+   "i": 140,
+   "text": "has",
+   "start": 49.13,
+   "end": 49.27,
+   "matched": true,
+   "src": 141
+  },
+  {
+   "i": 141,
+   "text": "done",
+   "start": 49.27,
+   "end": 49.45,
+   "matched": true,
+   "src": 142
+  },
+  {
+   "i": 142,
+   "text": "this",
+   "start": 49.45,
+   "end": 49.61,
+   "matched": true,
+   "src": 143
+  },
+  {
+   "i": 143,
+   "text": "once",
+   "start": 49.61,
+   "end": 49.89,
+   "matched": true,
+   "src": 144
+  },
+  {
+   "i": 144,
+   "text": "already.",
+   "start": 49.89,
+   "end": 50.35,
+   "matched": true,
+   "src": 145
+  },
+  {
+   "i": 145,
+   "text": "In",
+   "start": 50.41,
+   "end": 50.71,
+   "matched": true,
+   "src": 146
+  },
+  {
+   "i": 146,
+   "text": "March",
+   "start": 50.71,
+   "end": 50.89,
+   "matched": true,
+   "src": 147
+  },
+  {
+   "i": 147,
+   "text": "2025",
+   "start": 50.89,
+   "end": 51.73,
+   "matched": true,
+   "src": 148
+  },
+  {
+   "i": 148,
+   "text": "it",
+   "start": 51.73,
+   "end": 51.89,
+   "matched": true,
+   "src": 149
+  },
+  {
+   "i": 149,
+   "text": "sailed",
+   "start": 51.89,
+   "end": 52.11,
+   "matched": true,
+   "src": 150
+  },
+  {
+   "i": 150,
+   "text": "550",
+   "start": 52.11,
+   "end": 52.67,
+   "matched": true,
+   "src": 151
+  },
+  {
+   "i": 151,
+   "text": "miles",
+   "start": 52.67,
+   "end": 53.33,
+   "matched": true,
+   "src": 152
+  },
+  {
+   "i": 152,
+   "text": "above",
+   "start": 53.33,
+   "end": 53.73,
+   "matched": true,
+   "src": 153
+  },
+  {
+   "i": 153,
+   "text": "the",
+   "start": 53.73,
+   "end": 53.97,
+   "matched": true,
+   "src": 154
+  },
+  {
+   "i": 154,
+   "text": "surface",
+   "start": 53.97,
+   "end": 54.21,
+   "matched": true,
+   "src": 155
+  },
+  {
+   "i": 155,
+   "text": "of",
+   "start": 54.21,
+   "end": 54.51,
+   "matched": true,
+   "src": 156
+  },
+  {
+   "i": 156,
+   "text": "Mars,",
+   "start": 54.51,
+   "end": 54.79,
+   "matched": true,
+   "src": 157
+  },
+  {
+   "i": 157,
+   "text": "and",
+   "start": 54.79,
+   "end": 55.25,
+   "matched": true,
+   "src": 158
+  },
+  {
+   "i": 158,
+   "text": "used",
+   "start": 55.25,
+   "end": 55.49,
+   "matched": true,
+   "src": 159
+  },
+  {
+   "i": 159,
+   "text": "that",
+   "start": 55.49,
+   "end": 55.77,
+   "matched": true,
+   "src": 160
+  },
+  {
+   "i": 160,
+   "text": "planet's",
+   "start": 55.77,
+   "end": 56.23,
+   "matched": true,
+   "src": 161
+  },
+  {
+   "i": 161,
+   "text": "pull",
+   "start": 56.23,
+   "end": 56.39,
+   "matched": true,
+   "src": 162
+  },
+  {
+   "i": 162,
+   "text": "to",
+   "start": 56.39,
+   "end": 56.59,
+   "matched": true,
+   "src": 163
+  },
+  {
+   "i": 163,
+   "text": "pump",
+   "start": 56.59,
+   "end": 56.79,
+   "matched": true,
+   "src": 164
+  },
+  {
+   "i": 164,
+   "text": "the",
+   "start": 56.79,
+   "end": 56.93,
+   "matched": true,
+   "src": 165
+  },
+  {
+   "i": 165,
+   "text": "brakes",
+   "start": 56.93,
+   "end": 57.19,
+   "matched": true,
+   "src": 166
+  },
+  {
+   "i": 166,
+   "text": "and",
+   "start": 57.19,
+   "end": 57.49,
+   "matched": true,
+   "src": 167
+  },
+  {
+   "i": 167,
+   "text": "reshape",
+   "start": 57.49,
+   "end": 57.97,
+   "matched": true,
+   "src": 168
+  },
+  {
+   "i": 168,
+   "text": "its",
+   "start": 57.97,
+   "end": 58.19,
+   "matched": true,
+   "src": 169
+  },
+  {
+   "i": 169,
+   "text": "orbit",
+   "start": 58.19,
+   "end": 58.45,
+   "matched": true,
+   "src": 170
+  },
+  {
+   "i": 170,
+   "text": "around",
+   "start": 58.45,
+   "end": 58.71,
+   "matched": true,
+   "src": 171
+  },
+  {
+   "i": 171,
+   "text": "the",
+   "start": 58.71,
+   "end": 58.89,
+   "matched": true,
+   "src": 172
+  },
+  {
+   "i": 172,
+   "text": "Sun.",
+   "start": 58.89,
+   "end": 59.41,
+   "matched": true,
+   "src": 173
+  },
+  {
+   "i": 173,
+   "text": "This",
+   "start": 59.479,
+   "end": 59.713,
+   "matched": true,
+   "src": 174
+  },
+  {
+   "i": 174,
+   "text": "time,",
+   "start": 59.713,
+   "end": 60.013,
+   "matched": true,
+   "src": 175
+  },
+  {
+   "i": 175,
+   "text": "the",
+   "start": 60.013,
+   "end": 60.293,
+   "matched": true,
+   "src": 176
+  },
+  {
+   "i": 176,
+   "text": "aim",
+   "start": 60.293,
+   "end": 60.573,
+   "matched": true,
+   "src": 177
+  },
+  {
+   "i": 177,
+   "text": "is",
+   "start": 60.573,
+   "end": 60.753,
+   "matched": true,
+   "src": 178
+  },
+  {
+   "i": 178,
+   "text": "to",
+   "start": 60.753,
+   "end": 60.893,
+   "matched": true,
+   "src": 179
+  },
+  {
+   "i": 179,
+   "text": "gain",
+   "start": 60.893,
+   "end": 61.133,
+   "matched": true,
+   "src": 180
+  },
+  {
+   "i": 180,
+   "text": "speed.",
+   "start": 61.133,
+   "end": 61.693,
+   "matched": true,
+   "src": 181
+  },
+  {
+   "i": 181,
+   "text": "The",
+   "start": 62.123,
+   "end": 62.324,
+   "matched": true,
+   "src": 182
+  },
+  {
+   "i": 182,
+   "text": "team",
+   "start": 62.324,
+   "end": 62.504,
+   "matched": true,
+   "src": 183
+  },
+  {
+   "i": 183,
+   "text": "is",
+   "start": 62.504,
+   "end": 62.684,
+   "matched": true,
+   "src": 184
+  },
+  {
+   "i": 184,
+   "text": "not",
+   "start": 62.684,
+   "end": 62.904,
+   "matched": true,
+   "src": 185
+  },
+  {
+   "i": 185,
+   "text": "wasting",
+   "start": 62.904,
+   "end": 63.304,
+   "matched": true,
+   "src": 186
+  },
+  {
+   "i": 186,
+   "text": "the",
+   "start": 63.304,
+   "end": 63.444,
+   "matched": true,
+   "src": 187
+  },
+  {
+   "i": 187,
+   "text": "visit.",
+   "start": 63.444,
+   "end": 63.844,
+   "matched": true,
+   "src": 188
+  },
+  {
+   "i": 188,
+   "text": "All",
+   "start": 63.844,
+   "end": 64.044,
+   "matched": true,
+   "src": 189
+  },
+  {
+   "i": 189,
+   "text": "nine",
+   "start": 64.044,
+   "end": 64.404,
+   "matched": true,
+   "src": 190
+  },
+  {
+   "i": 190,
+   "text": "of",
+   "start": 64.404,
+   "end": 64.584,
+   "matched": true,
+   "src": 191
+  },
+  {
+   "i": 191,
+   "text": "the",
+   "start": 64.584,
+   "end": 64.644,
+   "matched": true,
+   "src": 192
+  },
+  {
+   "i": 192,
+   "text": "spacecraft's",
+   "start": 64.644,
+   "end": 65.224,
+   "matched": true,
+   "src": 193
+  },
+  {
+   "i": 193,
+   "text": "instruments",
+   "start": 65.224,
+   "end": 65.484,
+   "matched": true,
+   "src": 194
+  },
+  {
+   "i": 194,
+   "text": "will",
+   "start": 65.484,
+   "end": 65.784,
+   "matched": true,
+   "src": 195
+  },
+  {
+   "i": 195,
+   "text": "be",
+   "start": 65.784,
+   "end": 65.924,
+   "matched": true,
+   "src": 196
+  },
+  {
+   "i": 196,
+   "text": "turned",
+   "start": 65.924,
+   "end": 66.104,
+   "matched": true,
+   "src": 197
+  },
+  {
+   "i": 197,
+   "text": "on",
+   "start": 66.104,
+   "end": 66.384,
+   "matched": true,
+   "src": 198
+  },
+  {
+   "i": 198,
+   "text": "and",
+   "start": 66.384,
+   "end": 66.544,
+   "matched": true,
+   "src": 199
+  },
+  {
+   "i": 199,
+   "text": "collecting",
+   "start": 66.544,
+   "end": 66.844,
+   "matched": true,
+   "src": 200
+  },
+  {
+   "i": 200,
+   "text": "data,",
+   "start": 66.984,
+   "end": 67.384,
+   "matched": true,
+   "src": 201
+  },
+  {
+   "i": 201,
+   "text": "and",
+   "start": 67.384,
+   "end": 67.564,
+   "matched": true,
+   "src": 202
+  },
+  {
+   "i": 202,
+   "text": "the",
+   "start": 67.564,
+   "end": 67.644,
+   "matched": true,
+   "src": 203
+  },
+  {
+   "i": 203,
+   "text": "teams",
+   "start": 67.644,
+   "end": 67.864,
+   "matched": true,
+   "src": 204
+  },
+  {
+   "i": 204,
+   "text": "will",
+   "start": 67.864,
+   "end": 67.984,
+   "matched": true,
+   "src": 205
+  },
+  {
+   "i": 205,
+   "text": "compare",
+   "start": 67.984,
+   "end": 68.264,
+   "matched": true,
+   "src": 206
+  },
+  {
+   "i": 206,
+   "text": "it",
+   "start": 68.264,
+   "end": 68.484,
+   "matched": true,
+   "src": 207
+  },
+  {
+   "i": 207,
+   "text": "with",
+   "start": 68.484,
+   "end": 68.584,
+   "matched": true,
+   "src": 208
+  },
+  {
+   "i": 208,
+   "text": "existing",
+   "start": 68.584,
+   "end": 68.884,
+   "matched": true,
+   "src": 209
+  },
+  {
+   "i": 209,
+   "text": "data",
+   "start": 68.884,
+   "end": 69.264,
+   "matched": true,
+   "src": 210
+  },
+  {
+   "i": 210,
+   "text": "about",
+   "start": 69.264,
+   "end": 69.584,
+   "matched": true,
+   "src": 211
+  },
+  {
+   "i": 211,
+   "text": "Earth.",
+   "start": 69.584,
+   "end": 70.164,
+   "matched": true,
+   "src": 212
+  },
+  {
+   "i": 212,
+   "text": "It",
+   "start": 70.184,
+   "end": 70.684,
+   "matched": true,
+   "src": 213
+  },
+  {
+   "i": 213,
+   "text": "is",
+   "start": 70.684,
+   "end": 70.764,
+   "matched": true,
+   "src": 214
+  },
+  {
+   "i": 214,
+   "text": "a",
+   "start": 70.764,
+   "end": 70.844,
+   "matched": true,
+   "src": 215
+  },
+  {
+   "i": 215,
+   "text": "rehearsal",
+   "start": 70.844,
+   "end": 71.144,
+   "matched": true,
+   "src": 216
+  },
+  {
+   "i": 216,
+   "text": "for",
+   "start": 71.144,
+   "end": 71.684,
+   "matched": true,
+   "src": 217
+  },
+  {
+   "i": 217,
+   "text": "Europa.",
+   "start": 71.684,
+   "end": 72.224,
+   "matched": true,
+   "src": 218
+  },
+  {
+   "i": 218,
+   "text": "And",
+   "start": 72.224,
+   "end": 72.784,
+   "matched": true,
+   "src": 219
+  },
+  {
+   "i": 219,
+   "text": "if",
+   "start": 72.784,
+   "end": 72.924,
+   "matched": true,
+   "src": 220
+  },
+  {
+   "i": 220,
+   "text": "you",
+   "start": 72.924,
+   "end": 73.004,
+   "matched": false,
+   "src": 221,
+   "substituted": "you're"
+  },
+  {
+   "i": 221,
+   "text": "are",
+   "start": 73.004,
+   "end": 73.084,
+   "matched": false,
+   "src": 221,
+   "substituted": "you're"
+  },
+  {
+   "i": 222,
+   "text": "near",
+   "start": 73.084,
+   "end": 73.284,
+   "matched": true,
+   "src": 222
+  },
+  {
+   "i": 223,
+   "text": "the",
+   "start": 73.284,
+   "end": 73.424,
+   "matched": true,
+   "src": 223
+  },
+  {
+   "i": 224,
+   "text": "path,",
+   "start": 73.424,
+   "end": 73.664,
+   "matched": true,
+   "src": 224
+  },
+  {
+   "i": 225,
+   "text": "in",
+   "start": 73.664,
+   "end": 73.904,
+   "matched": true,
+   "src": 225
+  },
+  {
+   "i": 226,
+   "text": "southern",
+   "start": 73.904,
+   "end": 74.144,
+   "matched": true,
+   "src": 226
+  },
+  {
+   "i": 227,
+   "text": "Europe",
+   "start": 74.144,
+   "end": 74.444,
+   "matched": true,
+   "src": 227
+  },
+  {
+   "i": 228,
+   "text": "or",
+   "start": 74.444,
+   "end": 74.644,
+   "matched": true,
+   "src": 228
+  },
+  {
+   "i": 229,
+   "text": "in",
+   "start": 74.644,
+   "end": 74.744,
+   "matched": true,
+   "src": 229
+  },
+  {
+   "i": 230,
+   "text": "Africa,",
+   "start": 74.744,
+   "end": 75.484,
+   "matched": true,
+   "src": 230
+  },
+  {
+   "i": 231,
+   "text": "NASA",
+   "start": 75.484,
+   "end": 75.704,
+   "matched": true,
+   "src": 231
+  },
+  {
+   "i": 232,
+   "text": "says",
+   "start": 75.704,
+   "end": 75.964,
+   "matched": true,
+   "src": 232
+  },
+  {
+   "i": 233,
+   "text": "the",
+   "start": 75.964,
+   "end": 76.144,
+   "matched": true,
+   "src": 233
+  },
+  {
+   "i": 234,
+   "text": "spacecraft",
+   "start": 76.144,
+   "end": 76.464,
+   "matched": true,
+   "src": 234
+  },
+  {
+   "i": 235,
+   "text": "will",
+   "start": 76.464,
+   "end": 76.804,
+   "matched": true,
+   "src": 235
+  },
+  {
+   "i": 236,
+   "text": "even",
+   "start": 76.804,
+   "end": 77.104,
+   "matched": true,
+   "src": 236
+  },
+  {
+   "i": 237,
+   "text": "be",
+   "start": 77.104,
+   "end": 77.264,
+   "matched": true,
+   "src": 237
+  },
+  {
+   "i": 238,
+   "text": "observable",
+   "start": 77.264,
+   "end": 77.724,
+   "matched": true,
+   "src": 238
+  },
+  {
+   "i": 239,
+   "text": "with",
+   "start": 77.724,
+   "end": 78.004,
+   "matched": true,
+   "src": 239
+  },
+  {
+   "i": 240,
+   "text": "a",
+   "start": 78.004,
+   "end": 78.124,
+   "matched": true,
+   "src": 240
+  },
+  {
+   "i": 241,
+   "text": "relatively",
+   "start": 78.124,
+   "end": 78.544,
+   "matched": true,
+   "src": 241
+  },
+  {
+   "i": 242,
+   "text": "large",
+   "start": 78.544,
+   "end": 78.944,
+   "matched": true,
+   "src": 242
+  },
+  {
+   "i": 243,
+   "text": "hobby",
+   "start": 78.944,
+   "end": 79.224,
+   "matched": true,
+   "src": 243
+  },
+  {
+   "i": 244,
+   "text": "telescope.",
+   "start": 79.224,
+   "end": 79.784,
+   "matched": true,
+   "src": 244
+  },
+  {
+   "i": 245,
+   "text": "After",
+   "start": 80.264,
+   "end": 80.824,
+   "matched": true,
+   "src": 245
+  },
+  {
+   "i": 246,
+   "text": "Thursday,",
+   "start": 80.824,
+   "end": 81.324,
+   "matched": true,
+   "src": 246
+  },
+  {
+   "i": 247,
+   "text": "the",
+   "start": 81.324,
+   "end": 81.464,
+   "matched": true,
+   "src": 247
+  },
+  {
+   "i": 248,
+   "text": "next",
+   "start": 81.464,
+   "end": 81.664,
+   "matched": true,
+   "src": 248
+  },
+  {
+   "i": 249,
+   "text": "stop",
+   "start": 81.664,
+   "end": 81.884,
+   "matched": true,
+   "src": 249
+  },
+  {
+   "i": 250,
+   "text": "is",
+   "start": 81.884,
+   "end": 82.104,
+   "matched": true,
+   "src": 250
+  },
+  {
+   "i": 251,
+   "text": "Jupiter.",
+   "start": 82.104,
+   "end": 82.564,
+   "matched": true,
+   "src": 251
+  },
+  {
+   "i": 252,
+   "text": "April",
+   "start": 82.564,
+   "end": 83.044,
+   "matched": true,
+   "src": 252
+  },
+  {
+   "i": 253,
+   "text": "2030.",
+   "start": 83.044,
+   "end": 83.784,
+   "matched": true,
+   "src": 253
+  },
+  {
+   "i": 254,
+   "text": "Clipper",
+   "start": 83.984,
+   "end": 84.435,
+   "matched": true,
+   "src": 254
+  },
+  {
+   "i": 255,
+   "text": "is",
+   "start": 84.435,
+   "end": 84.695,
+   "matched": true,
+   "src": 255
+  },
+  {
+   "i": 256,
+   "text": "only",
+   "start": 84.695,
+   "end": 85.015,
+   "matched": true,
+   "src": 256
+  },
+  {
+   "i": 257,
+   "text": "passing",
+   "start": 85.015,
+   "end": 85.375,
+   "matched": true,
+   "src": 257
+  },
+  {
+   "i": 258,
+   "text": "through.",
+   "start": 85.375,
+   "end": 85.975,
+   "matched": true,
+   "src": 258
+  },
+  {
+   "i": 259,
+   "text": "Two",
+   "start": 85.975,
+   "end": 86.262,
+   "matched": true,
+   "src": 259
+  },
+  {
+   "i": 260,
+   "text": "other",
+   "start": 86.262,
+   "end": 86.482,
+   "matched": true,
+   "src": 260
+  },
+  {
+   "i": 261,
+   "text": "spacecraft",
+   "start": 86.482,
+   "end": 86.862,
+   "matched": true,
+   "src": 261
+  },
+  {
+   "i": 262,
+   "text": "this",
+   "start": 86.862,
+   "end": 87.142,
+   "matched": true,
+   "src": 262
+  },
+  {
+   "i": 263,
+   "text": "week",
+   "start": 87.142,
+   "end": 87.362,
+   "matched": true,
+   "src": 263
+  },
+  {
+   "i": 264,
+   "text": "were",
+   "start": 87.362,
+   "end": 87.622,
+   "matched": true,
+   "src": 264
+  },
+  {
+   "i": 265,
+   "text": "headed",
+   "start": 87.622,
+   "end": 87.802,
+   "matched": true,
+   "src": 265
+  },
+  {
+   "i": 266,
+   "text": "for",
+   "start": 87.802,
+   "end": 87.982,
+   "matched": true,
+   "src": 266
+  },
+  {
+   "i": 267,
+   "text": "something",
+   "start": 87.982,
+   "end": 88.242,
+   "matched": true,
+   "src": 267
+  },
+  {
+   "i": 268,
+   "text": "that",
+   "start": 88.242,
+   "end": 88.602,
+   "matched": true,
+   "src": 268
+  },
+  {
+   "i": 269,
+   "text": "stays",
+   "start": 88.602,
+   "end": 88.962,
+   "matched": true,
+   "src": 269
+  },
+  {
+   "i": 270,
+   "text": "up",
+   "start": 88.962,
+   "end": 89.282,
+   "matched": true,
+   "src": 270
+  },
+  {
+   "i": 271,
+   "text": "there.",
+   "start": 89.282,
+   "end": 89.602,
+   "matched": true,
+   "src": 271
+  }
+ ],
+ "names": [],
+ "interpolated": [],
+ "substituted": [
+  {
+   "script": "you are",
+   "heard": "you're",
+   "at": 72.924
+  }
+ ],
+ "warnings": [
+  "substitution at 72.92 s: script \"you are\" was transcribed as \"you're\" (timed from it; pass --alias youre=you if it is the same word)"
+ ]
+}

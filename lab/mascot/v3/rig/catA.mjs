@@ -8,6 +8,11 @@
 // Paper keyline around the silhouette (two passes: fat paper strokes first, flat shapes on top)
 // plus a thin outer ink rim so the outline also holds on bright photos. No internal lines on fur.
 // The figure is never mirrored: the disc is always viewer-left. Asymmetric poses are built per side.
+// Close-ups (Dec 1, 2026, merged from lab/mascot/closeups/rig/close.mjs; every channel is off by default,
+// so a drawing without them is unchanged): s.jaw drops the chin (the head outline stretches below the
+// cheek tufts) and lowers the mouth; s.hsq squashes or stretches the head (core.headXf); s.mouth.H and
+// s.mouth.flat; per-eye size and 'pin' / 'big' pupils (core.eyes); opt.lk thins the outer keyline for a
+// face drawn at 2 to 5 times his usual size (the face lines keep their weights).
 import {
   PAL, TONE, LW, el, n, P, uid, clamp, lerp, state, merge, EXPR, ARMS, LEGS, headXf, headPt,
   resolveArms, legJoints, pawShapes, tailSpec, tailPath, eyes, brows, mouth, fx,
@@ -19,12 +24,19 @@ export const META = {
   line: 'A young night-shift cat whose face is the channel avatar: the echo mark on ink, a borrowed headset, a jacket one size too big.',
 };
 
-const K = LW.key;
 
 // ---------------------------------------------------------------- geometry
 const HEAD = 'M0,-444 C124,-444 216,-388 228,-284 C232,-252 233,-232 236,-214 L262,-198 L240,-184 L256,-160 L226,-150 '
   + 'C198,-104 120,-84 0,-84 C-120,-84 -198,-104 -226,-150 L-256,-160 L-240,-184 L-262,-198 L-236,-214 '
   + 'C-233,-232 -232,-252 -228,-284 C-216,-388 -124,-444 0,-444 Z';
+// the head outline with the chin dropped by `jaw` (0..1.3): the cheek tufts stay, the lower face stretches
+const headD = (jaw) => {
+  if (!jaw) return HEAD;
+  const j = 110 * jaw, w = 1 - 0.14 * jaw;
+  return 'M0,-444 C124,-444 216,-388 228,-284 C232,-252 233,-232 236,-214 L262,-198 L240,-184 L256,-160 L226,-150 '
+    + `C${n(198 * w)},${n(-104 + j * 0.8)} ${n(120 * w)},${n(-84 + j)} 0,${n(-84 + j)} C${n(-120 * w)},${n(-84 + j)} ${n(-198 * w)},${n(-104 + j * 0.8)} -226,-150 L-256,-160 L-240,-184 L-262,-198 L-236,-214 `
+    + 'C-233,-232 -232,-252 -228,-284 C-216,-388 -124,-444 0,-444 Z';
+};
 const TUFT = 'M-38,-436 C-46,-466 -40,-494 -22,-512 C-20,-490 -12,-474 0,-466 C2,-492 16,-510 40,-518 '
   + 'C30,-496 30,-470 34,-440 Z';
 const EAR = 'M-218,-300 C-230,-372 -226,-452 -204,-510 Q-196,-526 -184,-514 C-148,-480 -104,-440 -64,-410 Z';
@@ -73,6 +85,7 @@ export function resolve(p = {}) {
 // (from state(), merge() or resolve()); a drawCat-style params object is resolved first.
 export function draw(p = {}, opt = {}) {
   const s = p.armL ? p : resolve(p);
+  const K = opt.lk != null ? LW.key * opt.lk : LW.key;      // outer keyline (thinner in close-ups)
   const KL = opt.keyline ?? PAL.paper, RIM = opt.rim ?? PAL.ink, rimW = opt.rimW ?? LW.rim;
   const ink = PAL.ink, paper = PAL.paper;
   const arms = resolveArms(s), legL = legJoints(s, 'L'), legR = legJoints(s, 'R');
@@ -270,12 +283,12 @@ export function draw(p = {}, opt = {}) {
       + eyes(s, { y: HEAD_FACE.eyeY, R: HEAD_FACE.R, fur: ink, lidLine: paper, lidLineW: LW.line, blink: s.blink })
       + brows(s, { y: HEAD_FACE.browY, dx: 68, len: 54, w: LW.band, color: paper })
       + el('path', { d: `M-13,${HEAD_FACE.noseY - 6} L13,${HEAD_FACE.noseY - 6} L0,${HEAD_FACE.noseY + 8} Z`, fill: paper, stroke: paper, 'stroke-width': 6, 'stroke-linejoin': 'round' })
-      + mouth(s.mouth, { y: HEAD_FACE.mouthY, line: paper, fill: ink, tongue: TONE.tongue, talk: s.talk })
+      + mouth(s.mouth, { y: HEAD_FACE.mouthY + (s.jaw || 0) * 6, H: s.mouth.H ?? 64, line: paper, fill: ink, tongue: TONE.tongue, talk: s.talk })
       + '</g>'
       + fx(s, fxo);
   };
   const head = (mode) => {
-    let g = earG(mode, 'L') + earG(mode, 'R') + passShape(mode, 'path', { d: HEAD, fill: ink }) + passShape(mode, 'path', { d: TUFT, fill: ink });
+    let g = earG(mode, 'L') + earG(mode, 'R') + passShape(mode, 'path', { d: headD(s.jaw), fill: ink }) + passShape(mode, 'path', { d: TUFT, fill: ink });
     if (mode === 'fill') { const hs = headset(); g += hs.band + face() + hs.cups; }
     return `<g transform="${headXf(s)}">${g}</g>`;
   };
@@ -309,6 +322,15 @@ export function draw(p = {}, opt = {}) {
   return el('g', { transform: xf }, inner);
 }
 
+// The mouth alone, placed as draw() places it (head transform, look offset), in rig space. The engine
+// measures it to size a close-up so the mouth always ends above the caption band.
+export function mouthOnly(s) {
+  const lx = s.look[0] * 12, ly = s.look[1] * 6;
+  return `<g transform="${headXf(s)}"><g transform="translate(${n(lx)} ${n(ly)})">`
+    + mouth(s.mouth, { y: HEAD_FACE.mouthY + (s.jaw || 0) * 6, H: s.mouth.H ?? 64, line: PAL.paper, fill: PAL.ink, talk: s.talk })
+    + '</g></g>';
+}
+
 // Rig-space key points of the drawn figure (for bounds and attachments), after crouch, before
 // bodyDy / lean / squash. Used by the actor to place props and to keep the cat out of rectangles.
 export function keyPoints(s) {
@@ -320,7 +342,8 @@ export function keyPoints(s) {
   for (const k of ['L', 'R']) { const J = legJoints(s, k); pts.push([J.F[0] - 60, J.F[1] + 26], [J.F[0] + 60, J.F[1] + 26]); }
   const tp = tailPath(s.tail, [70, 306], 380).pts; pts.push(...tp.filter((_, i) => i % 3 === 0).map((p) => [p[0], p[1] + cr]));
   return { pts, pawL: [arms.L.W[0], arms.L.W[1] + cr], pawR: [arms.R.W[0], arms.R.W[1] + cr], head: hp([0, -260]),
-    shoulderL: [arms.L.S[0], arms.L.S[1] + cr], shoulderR: [arms.R.S[0], arms.R.S[1] + cr] };
+    shoulderL: [arms.L.S[0], arms.L.S[1] + cr], shoulderR: [arms.R.S[0], arms.R.S[1] + cr],
+    elbowL: [arms.L.E[0], arms.L.E[1] + cr], elbowR: [arms.R.E[0], arms.R.E[1] + cr] };
 }
 // The bodyDy / lean / squash transform as a function on points (matches draw()).
 export function bodyXfPt(s, [x, y]) {

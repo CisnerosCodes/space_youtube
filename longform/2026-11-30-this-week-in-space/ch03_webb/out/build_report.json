@@ -1,0 +1,599 @@
+{
+ "built": "2026-11-30T18:11:29.383Z",
+ "shortDir": "longform/2026-11-30-this-week-in-space/ch03_webb",
+ "style": "classic",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "ending": "cut",
+ "series": "JUST DISCOVERED",
+ "seriesColor": "#6FD3EE",
+ "bed": "bedE_arp",
+ "frames": 2352,
+ "seconds": 78.4,
+ "buildSeconds": 36.2,
+ "hook": {
+  "type": "reveal",
+  "text": "What an explosion left behind",
+  "lines": [
+   "WHAT AN *EXPLOSION*",
+   "LEFT BEHIND"
+  ]
+ },
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 1775,
+  "photoMisses": 0,
+  "sourceFrames": 577,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
+ "loop": null,
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.307,
+  "pictureHoldMaxS": 4.37,
+  "pictureHoldAtFrame": 729,
+  "pictureHoldLimitS": 6,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 5.141,
+  "reveals": [
+   {
+    "beat": "record",
+    "frame": 403,
+    "word": "record."
+   },
+   {
+    "beat": "merger",
+    "frame": 1624,
+    "word": "shell"
+   },
+   {
+    "beat": "hours",
+    "frame": 1991,
+    "word": "Hours."
+   }
+  ],
+  "lastWordEndS": 78.1,
+  "tailS": 0.3,
+  "beats120": 156.8,
+  "onBeatGrid": false
+ },
+ "next": [],
+ "beats": [
+  {
+   "i": 0,
+   "id": "hook",
+   "type": "hook",
+   "word": 0,
+   "T0": 0,
+   "T1": 196,
+   "end": 208,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "newimage",
+   "type": "photo",
+   "word": 202,
+   "T0": 196,
+   "T1": 303,
+   "end": 315,
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 2,
+   "id": "record",
+   "type": "photo",
+   "word": 310,
+   "T0": 303,
+   "T1": 429,
+   "end": 441,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 403
+  },
+  {
+   "i": 3,
+   "id": "layers",
+   "type": "cutaway",
+   "word": 435,
+   "T0": 429,
+   "T1": 857,
+   "end": 871,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 4,
+   "id": "supernova",
+   "type": "photo",
+   "word": 865,
+   "T0": 857,
+   "T1": 1041,
+   "end": 1053,
+   "transition": {
+    "type": "iris",
+    "frames": 14,
+    "N": 14
+   },
+   "reveal": null
+  },
+  {
+   "i": 5,
+   "id": "map",
+   "type": "photo",
+   "word": 1047,
+   "T0": 1041,
+   "T1": 1235,
+   "end": 1235,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 6,
+   "id": "webb",
+   "type": "photo",
+   "word": 1235,
+   "T0": 1235,
+   "T1": 1396,
+   "end": 1408,
+   "transition": {
+    "type": "cut",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 7,
+   "id": "regions",
+   "type": "photo",
+   "word": 1403,
+   "T0": 1396,
+   "T1": 1523,
+   "end": 1535,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 8,
+   "id": "merger",
+   "type": "photo",
+   "word": 1529,
+   "T0": 1523,
+   "T1": 1645,
+   "end": 1655,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 1624
+  },
+  {
+   "i": 9,
+   "id": "mixed",
+   "type": "cutaway",
+   "word": 1650,
+   "T0": 1645,
+   "T1": 1803,
+   "end": 1815,
+   "transition": {
+    "type": "morph",
+    "frames": 10,
+    "N": 10
+   },
+   "reveal": null
+  },
+  {
+   "i": 10,
+   "id": "quote",
+   "type": "photo",
+   "word": 1809,
+   "T0": 1803,
+   "T1": 1991,
+   "end": 1991,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 11,
+   "id": "hours",
+   "type": "count",
+   "word": 1991,
+   "T0": 1991,
+   "T1": 2051,
+   "end": 2063,
+   "transition": {
+    "type": "cut",
+    "N": 0
+   },
+   "reveal": 1991
+  },
+  {
+   "i": 12,
+   "id": "seed",
+   "type": "photo",
+   "word": 2058,
+   "T0": 2051,
+   "T1": 2192,
+   "end": 2204,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 13,
+   "id": "handover",
+   "type": "photo",
+   "word": 2198,
+   "T0": 2192,
+   "T1": 2352,
+   "end": 2352,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 0,
+   "f1": 62,
+   "aside": false,
+   "text": "This is Cassiopeia A."
+  },
+  {
+   "f0": 62,
+   "f1": 135,
+   "aside": false,
+   "text": "It is what remains after the explosion of"
+  },
+  {
+   "f0": 135,
+   "f1": 310,
+   "aside": false,
+   "text": "a massive star, and NASA's Webb telescope / has a new image of its hot dust."
+  },
+  {
+   "f0": 310,
+   "f1": 375,
+   "aside": false,
+   "text": "It is more than a picture."
+  },
+  {
+   "f0": 375,
+   "f1": 435,
+   "aside": false,
+   "text": "The dust is a record."
+  },
+  {
+   "f0": 435,
+   "f1": 454,
+   "aside": false,
+   "text": "This is why."
+  },
+  {
+   "f0": 454,
+   "f1": 529,
+   "aside": false,
+   "text": "A big star burns in layers."
+  },
+  {
+   "f0": 529,
+   "f1": 580,
+   "aside": false,
+   "text": "Hydrogen fuses into helium."
+  },
+  {
+   "f0": 580,
+   "f1": 709,
+   "aside": false,
+   "text": "Then helium fuses into heavier elements, / and heavier again, eventually stopping"
+  },
+  {
+   "f0": 709,
+   "f1": 834,
+   "aside": false,
+   "text": "at iron in the core, with lighter elements / fusing in the layers around it."
+  },
+  {
+   "f0": 834,
+   "f1": 964,
+   "aside": false,
+   "text": "When the star goes supernova, / those elements are scattered into space,"
+  },
+  {
+   "f0": 964,
+   "f1": 1047,
+   "aside": false,
+   "text": "and some of them condense into grains / of dust."
+  },
+  {
+   "f0": 1047,
+   "f1": 1109,
+   "aside": false,
+   "text": "So if you map which dust is where,"
+  },
+  {
+   "f0": 1109,
+   "f1": 1235,
+   "aside": false,
+   "text": "you are reading the inside of a star / that no longer exists."
+  },
+  {
+   "f0": 1235,
+   "f1": 1289,
+   "aside": false,
+   "text": "Webb did exactly that,"
+  },
+  {
+   "f0": 1289,
+   "f1": 1403,
+   "aside": false,
+   "text": "down to individual clumps of dust the size / of a solar system."
+  },
+  {
+   "f0": 1403,
+   "f1": 1466,
+   "aside": false,
+   "text": "One region was mostly silica dust."
+  },
+  {
+   "f0": 1466,
+   "f1": 1529,
+   "aside": false,
+   "text": "Another was dominated by carbon dust."
+  },
+  {
+   "f0": 1529,
+   "f1": 1593,
+   "aside": false,
+   "text": "And the map holds a surprise:"
+  },
+  {
+   "f0": 1593,
+   "f1": 1650,
+   "aside": false,
+   "text": "evidence of a shell merger."
+  },
+  {
+   "f0": 1650,
+   "f1": 1765,
+   "aside": false,
+   "text": "The layers inside the star mixed before / the explosion."
+  },
+  {
+   "f0": 1765,
+   "f1": 1809,
+   "aside": false,
+   "text": "How long before?"
+  },
+  {
+   "f0": 1809,
+   "f1": 1872,
+   "aside": false,
+   "text": "One of the scientists says it is telling"
+  },
+  {
+   "f0": 1872,
+   "f1": 1991,
+   "aside": false,
+   "text": "us what was happening, they think, / in the hours leading up to the collapse."
+  },
+  {
+   "f0": 1991,
+   "f1": 2022,
+   "aside": false,
+   "text": "Hours."
+  },
+  {
+   "f0": 2022,
+   "f1": 2058,
+   "aside": false,
+   "text": "For a star."
+  },
+  {
+   "f0": 2058,
+   "f1": 2198,
+   "aside": false,
+   "text": "Clouds like this one will eventually seed / a new generation of stars and planets."
+  },
+  {
+   "f0": 2198,
+   "f1": 2225,
+   "aside": false,
+   "text": "From a star that is gone,"
+  },
+  {
+   "f0": 2225,
+   "f1": 2320,
+   "aside": false,
+   "text": "to a spacecraft that is very much / on its way."
+  },
+  {
+   "f0": 2320,
+   "f1": 2352,
+   "aside": false,
+   "text": "It gets here Thursday."
+  }
+ ],
+ "cues": 18,
+ "cat": {
+  "opening": "magnifier",
+  "share": 0.528,
+  "framesOn": 1241,
+  "windows": [
+   [
+    0,
+    177
+   ],
+   [
+    448,
+    847
+   ],
+   [
+    1539,
+    2071
+   ],
+   [
+    2204,
+    2330
+   ],
+   [
+    2333,
+    2335
+   ]
+  ],
+  "moves": [
+   "open magnifier",
+   "nod",
+   "exit zip",
+   "enter drop",
+   "hold pointer",
+   "use",
+   "enter skid",
+   "hold magnifier",
+   "gasp",
+   "point",
+   "push",
+   "listen",
+   "what",
+   "shrug",
+   "enter pop",
+   "wave",
+   "exit jet"
+  ],
+  "tools": [
+   "pointer",
+   "magnifier"
+  ],
+  "customTools": [],
+  "savedToLibrary": [],
+  "loopFrom": null,
+  "hits": 50,
+  "hardHits": 0,
+  "exemptHits": 50
+ },
+ "problems": [],
+ "notes": [
+  "18 cues; 27 to 40 expected for 78.4 s"
+ ],
+ "warnings": [
+  "beats[3] (id 'layers'): runs 14.3 s; give it inner moves (camera keys, marks, a count) so the picture changes at least every 1.5 s"
+ ],
+ "qaFrames": [
+  0,
+  98,
+  195,
+  196,
+  202,
+  208,
+  253,
+  302,
+  303,
+  310,
+  315,
+  370,
+  403,
+  406,
+  428,
+  429,
+  435,
+  441,
+  646,
+  856,
+  857,
+  865,
+  871,
+  953,
+  1040,
+  1041,
+  1047,
+  1053,
+  1141,
+  1234,
+  1235,
+  1316,
+  1395,
+  1396,
+  1403,
+  1408,
+  1463,
+  1522,
+  1523,
+  1529,
+  1535,
+  1587,
+  1624,
+  1627,
+  1644,
+  1645,
+  1650,
+  1655,
+  1727,
+  1802,
+  1803,
+  1809,
+  1815,
+  1900,
+  1990,
+  1991,
+  1994,
+  2021,
+  2050,
+  2051,
+  2058,
+  2063,
+  2125,
+  2191,
+  2192,
+  2198,
+  2204,
+  2275,
+  2351
+ ]
+}

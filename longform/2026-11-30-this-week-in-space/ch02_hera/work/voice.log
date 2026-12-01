@@ -1,0 +1,9 @@
+take1: voicing 313 words ...
+take1: 106.08 s, content 2, spelling 0, minor 0
+  [content] script: 'boulder'  heard: 'bolder'
+  [content] script: 'they did in'  heard: 'the date and'
+take2: voicing 313 words ...
+take2: 102.46 s, content 0, spelling 1, minor 0
+  [spelling] script: "Hera's"  heard: "Harris'"
+cost lookup ...
+ch02_hera: take 2 of 2, 102.46 s, 0.048897 USD, verified=True

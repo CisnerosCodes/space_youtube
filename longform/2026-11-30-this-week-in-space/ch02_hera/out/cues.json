@@ -1,0 +1,136 @@
+[
+ {
+  "frame": 173,
+  "fps": 30,
+  "t": 5.767,
+  "type": "hard_cut",
+  "note": "hard cut on \"On\" into impact"
+ },
+ {
+  "frame": 375,
+  "fps": 30,
+  "t": 12.5,
+  "type": "cat_in",
+  "note": "the cat enters (drop)"
+ },
+ {
+  "frame": 494,
+  "fps": 30,
+  "t": 16.467,
+  "type": "number_slam",
+  "note": "pair: 33 slams in"
+ },
+ {
+  "frame": 655,
+  "fps": 30,
+  "t": 21.833,
+  "type": "hard_cut",
+  "note": "pair leaves left, unknown arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 1001,
+  "fps": 30,
+  "t": 33.367,
+  "type": "hard_cut",
+  "note": "sent leaves up, hera arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 1248,
+  "fps": 30,
+  "t": 41.6,
+  "type": "reveal_hit",
+  "note": "arrived: reveal on \"all\" (punch-in zoom)"
+ },
+ {
+  "frame": 1248,
+  "fps": 30,
+  "t": 41.6,
+  "type": "reveal",
+  "note": "arrived: swell into the reveal on \"all\""
+ },
+ {
+  "frame": 1433,
+  "fps": 30,
+  "t": 47.767,
+  "type": "reveal_hit",
+  "note": "crater: reveal on \"stadium.\" (punch-in zoom)"
+ },
+ {
+  "frame": 1433,
+  "fps": 30,
+  "t": 47.767,
+  "type": "reveal",
+  "note": "crater: swell into the reveal on \"stadium.\""
+ },
+ {
+  "frame": 1564,
+  "fps": 30,
+  "t": 52.133,
+  "type": "number_slam",
+  "note": "size: 151 slams in"
+ },
+ {
+  "frame": 1690,
+  "fps": 30,
+  "t": 56.333,
+  "type": "hard_cut",
+  "note": "rest leaves left, fields arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 1864,
+  "fps": 30,
+  "t": 62.133,
+  "type": "reveal_hit",
+  "note": "tumble: reveal on \"tumbling\" (punch-in zoom)"
+ },
+ {
+  "frame": 1864,
+  "fps": 30,
+  "t": 62.133,
+  "type": "reveal",
+  "note": "tumble: swell into the reveal on \"tumbling\""
+ },
+ {
+  "frame": 1910,
+  "fps": 30,
+  "t": 63.667,
+  "type": "hard_cut",
+  "note": "tumble leaves left, boulders arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 2213,
+  "fps": 30,
+  "t": 73.767,
+  "type": "number_slam",
+  "note": "distance: marker 1 settles (Right now: about 25-30 KM)",
+  "gain_db": -2
+ },
+ {
+  "frame": 2359,
+  "fps": 30,
+  "t": 78.633,
+  "type": "number_slam",
+  "note": "distance: marker 2 settles (In December: around 13 KM)",
+  "gain_db": -2
+ },
+ {
+  "frame": 2542,
+  "fps": 30,
+  "t": 84.733,
+  "type": "hard_cut",
+  "note": "cubesats leaves left, radar arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 2754,
+  "fps": 30,
+  "t": 91.8,
+  "type": "hard_cut",
+  "note": "before leaves left, after arrives",
+  "sfx": "whoosh_short"
+ }
+]

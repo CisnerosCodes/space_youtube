@@ -1,0 +1,157 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "stt_model": "openai/whisper-large-v3",
+ "created": "2026-11-30T17:42:15Z",
+ "seconds": 78.36,
+ "text": "This is Cassiopeia A. It is what remains after the explosion of a massive star, and NASA's Webb telescope has a new image of its hot dust. It is more than a picture. The dust is a record. This is why. A big star burns in layers. Hydrogen fuses into helium. Then helium fuses into heavier elements, and heavier again, eventually stopping at iron in the core, with lighter elements fusing in the layers around it. When the star goes supernova, those elements are scattered into space, and some of them condense into grains of dust. So if you map which dust is where, you are reading the inside of a star that no longer exists. Webb did exactly that, down to individual clumps of dust the size of a solar system. One region was mostly silica dust. Another was dominated by carbon dust. And the map holds a surprise: evidence of a shell merger. The layers inside the star mixed before the explosion. How long before? One of the scientists says it is telling us what was happening, they think, in the hours leading up to the collapse. Hours. For a star. Clouds like this one will eventually seed a new generation of stars and planets. From a star that is gone, to a spacecraft that is very much on its way. It gets here Thursday.",
+ "direction": "You are a young, nerdy science creator in your early twenties, a little scrawny, filming a vertical video for your followers. Talk like a popular creator on TikTok or YouTube Shorts, not a narrator: conversational, a grin in your voice, genuinely hyped. Hit the hook hard, take a tiny beat before each reveal, punch the key words (Cassiopeia A, record, layers, iron, dust, solar system, silica, carbon, shell merger, hours), speed up through setup lines and slow down on the payoff. Energy: high. A little more cat: a playful purr on a few r sounds and a small 'mrr'-like rise on the question line. Still natural, never a meow. Wonder, not hype. Slow on 'The dust is a record.' and on 'Hours. For a star.' with a real pause between those two short sentences. The last line hands over to the next story.",
+ "usd": 0.018844,
+ "cost": {
+  "tts_usd": 0.018241,
+  "stt_usd": 0.000603,
+  "total_usd": 0.018844,
+  "estimated": false,
+  "note": "tts cost from /generation (retried while 404); estimated at 0.000227 USD per audio second when it never answered"
+ },
+ "takes_tried": 1,
+ "chosen_take": 1,
+ "verified": true,
+ "diff": {
+  "ok": true,
+  "counts": {
+   "content": 0,
+   "spelling": 0,
+   "minor": 3,
+   "joined": 0
+  },
+  "script_tokens": 227,
+  "heard_tokens": 227,
+  "differences": [
+   {
+    "script": "This",
+    "heard": "",
+    "script_index": [
+     0
+    ],
+    "heard_index": null,
+    "kind": "minor"
+   },
+   {
+    "script": "",
+    "heard": "were",
+    "script_index": null,
+    "heard_index": [
+     159
+    ],
+    "kind": "minor"
+   },
+   {
+    "script": "is",
+    "heard": "has",
+    "script_index": [
+     211
+    ],
+    "heard_index": [
+     211
+    ],
+    "kind": "minor"
+   }
+  ],
+  "joined": []
+ },
+ "gaps": [],
+ "takes": [
+  {
+   "take": 1,
+   "file": "work/voice/take1.mp3",
+   "seconds": 80.45,
+   "generation_id": "gen-tts-1796060490-FkCvinAyg9tfgJsPG2cE",
+   "stt_usd": 0.000603,
+   "gaps": [],
+   "diff": {
+    "ok": true,
+    "counts": {
+     "content": 0,
+     "spelling": 0,
+     "minor": 3,
+     "joined": 0
+    },
+    "script_tokens": 227,
+    "heard_tokens": 227,
+    "differences": [
+     {
+      "script": "This",
+      "heard": "",
+      "script_index": [
+       0
+      ],
+      "heard_index": null,
+      "kind": "minor"
+     },
+     {
+      "script": "",
+      "heard": "were",
+      "script_index": null,
+      "heard_index": [
+       159
+      ],
+      "kind": "minor"
+     },
+     {
+      "script": "is",
+      "heard": "has",
+      "script_index": [
+       211
+      ],
+      "heard_index": [
+       211
+      ],
+      "kind": "minor"
+     }
+    ],
+    "joined": []
+   },
+   "tts_usd": 0.018241,
+   "tts_usd_estimated": false
+  }
+ ],
+ "elapsed_s": 44.8,
+ "tightened": {
+  "seconds_before": 80.45,
+  "seconds_after": 78.36,
+  "removed_s": 2.03,
+  "max_pause": 0.5,
+  "keep": 0.35,
+  "cuts": [
+   [
+    13.189,
+    13.445
+   ],
+   [
+    40.986,
+    41.14
+   ],
+   [
+    58.678,
+    58.95
+   ],
+   [
+    66.58,
+    66.872
+   ],
+   [
+    68.93,
+    69.497
+   ],
+   [
+    78.757,
+    79.104
+   ],
+   [
+    80.312,
+    80.45
+   ]
+  ]
+ }
+}

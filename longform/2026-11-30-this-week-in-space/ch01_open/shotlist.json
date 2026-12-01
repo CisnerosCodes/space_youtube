@@ -1,0 +1,638 @@
+{
+ "version": 1,
+ "style": "classic",
+ "format": "long",
+ "ending": "cut",
+ "series": "JUST DISCOVERED",
+ "title": "This Week in Space: Open",
+ "bed": "bedI_darkpulse",
+ "facts": "factcheck.md",
+ "hook": {
+  "type": "reveal",
+  "text": "Humans left a crater on this asteroid",
+  "lines": [
+   "HUMANS LEFT",
+   "A *CRATER* ON",
+   "THIS ASTEROID"
+  ]
+ },
+ "stress": [
+  "purpose.",
+  "crater.",
+  "stadium.",
+  "tumbling.",
+  "hours",
+  "12,800-pound",
+  "falling.",
+  "never"
+ ],
+ "assets": {
+  "dart_view": {
+   "file": "img/dimorphos_2022.jpg",
+   "credit": "NASA/Johns Hopkins APL",
+   "focus": [
+    0.586,
+    0.111,
+    0.327,
+    0.63
+   ],
+   "note": "DART's DRACO image of the whole of Dimorphos, 11 seconds before impact (nasa.gov, DART's Final Images Prior to Impact). From ch02_hera: the square frame on a black 16:9 canvas, edges feathered to black."
+  },
+  "impact": {
+   "file": "img/impact_2s.jpg",
+   "credit": "NASA/Johns Hopkins APL",
+   "focus": [
+    0.3,
+    0.3,
+    0.4,
+    0.4
+   ],
+   "note": "DRACO's last complete image, 2 seconds before impact: boulders on Dimorphos. The original frame, full bleed."
+  },
+  "pair_hera": {
+   "file": "img/pair_hera.jpg",
+   "credit": "ESA",
+   "focus": [
+    0.552,
+    0.13,
+    0.36,
+    0.59
+   ],
+   "note": "ESA image 402769: Hera's Asteroid Framing Camera view of Didymos and Dimorphos with the DART impact site (7 November). A crop on a black canvas, in the right half. Dimorphos is the small one at [0.623, 0.156]."
+  },
+  "crater": {
+   "file": "img/dimorphos_hera.jpg",
+   "credit": "ESA",
+   "focus": [
+    0.62,
+    0.235,
+    0.265,
+    0.37
+   ],
+   "note": "Dimorphos alone, cropped from ESA image 402769 and enlarged 8 times (Lanczos) by ch02_hera; soft by nature (2.7 m per pixel)."
+  },
+  "tumble": {
+   "file": "img/tumble_strip.jpg",
+   "credit": "ESA",
+   "focus": [
+    0.0156,
+    0.296,
+    0.4813,
+    0.278
+   ],
+   "note": "Six frames of ESA animation 402772 (Dimorphos orbiting Didymos, seen from the south), each cropped around Dimorphos, in time order from left to right. Always shown with the label HERA TIME-LAPSE."
+  },
+  "star_wide": {
+   "file": "img/casa_north.jpg",
+   "credit": "Image: NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); Image Processing: Joseph DePasquale (STScI)",
+   "focus": [
+    0.2,
+    0.2,
+    0.6,
+    0.62
+   ],
+   "note": "STScI-01M6PSJMR4QPJFZT3R0V745FPY, Dust In Cassiopeia A, North Up (MIRI). The focus box is the ring of the remnant; the black corners are part of the released image."
+  },
+  "star": {
+   "file": "img/casa.jpg",
+   "credit": "Image: NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); Image Processing: Joseph DePasquale (STScI)",
+   "focus": [
+    0.5,
+    0.12,
+    0.38,
+    0.34
+   ],
+   "note": "STScI-01M6PRXJ9A7S81CH1C9SJP1MB0, Dust In Cassiopeia A (MIRI Image). The focus box is the bright shell of dust in the upper right of the remnant."
+  },
+  "cleanroom": {
+   "file": "img/cleanroom.jpg",
+   "credit": "NASA/JPL-Caltech",
+   "focus": [
+    0.38,
+    0.15,
+    0.32,
+    0.6
+   ],
+   "note": "PIA26061: Europa Clipper in the main clean room of JPL's Spacecraft Assembly Facility, Jan. 19, 2024. The focus box is the spacecraft."
+  },
+  "flyby": {
+   "file": "img/flyby_concept.jpg",
+   "credit": "NASA/JPL-Caltech",
+   "focus": [
+    0.3,
+    0.08,
+    0.5,
+    0.84
+   ],
+   "note": "ARTIST'S CONCEPT (1-Clipper_EGA_still, the lead image of the Nov. 25 post): Europa Clipper passing Earth. Always shown with the ARTIST'S CONCEPT label."
+  },
+  "cargo": {
+   "file": "img/approach.jpg",
+   "credit": "NASA",
+   "focus": [
+    0.44,
+    0.42,
+    0.13,
+    0.18
+   ],
+   "note": "iss075e0279522: Progress 97 approaching the station above Algeria, Nov. 26, 2026. The focus box is the cargo ship; the dark shape on the right is part of the station."
+  },
+  "station": {
+   "file": "img/station.jpg",
+   "credit": "NASA",
+   "focus": [
+    0.4,
+    0.3,
+    0.2,
+    0.55
+   ],
+   "note": "iss066e079547: the International Space Station from Crew Dragon Endeavour, Nov. 8, 2021. The focus box is the module stack."
+  },
+  "station_wide": {
+   "file": "img/station_wide.jpg",
+   "credit": "NASA",
+   "focus": [
+    0.3,
+    0.12,
+    0.42,
+    0.72
+   ],
+   "note": "iss066e081311: the station from the same flyaround, Earth's surface behind it."
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "start": "Four",
+   "shot": {
+    "type": "hook",
+    "image": "dart_view",
+    "frame": "right",
+    "y": "center",
+    "fill": 0.37,
+    "push": 0.07,
+    "drift": "left",
+    "headline_size": 96,
+    "camera": [
+     {
+      "at": 0,
+      "fill": 0.56,
+      "frame": "right",
+      "y": "center",
+      "frames": 88
+     }
+    ],
+    "punch": [
+     "Four"
+    ]
+   }
+  },
+  {
+   "id": "impact",
+   "start": "purpose.",
+   "hit": true,
+   "transition": {
+    "type": "cut"
+   },
+   "shot": {
+    "type": "photo",
+    "image": "impact",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.02,
+    "push": 0.07,
+    "drift": "down",
+    "camera": [
+     {
+      "at": "purpose.",
+      "zoom": 1.22,
+      "frames": 48
+     }
+    ]
+   }
+  },
+  {
+   "id": "seen",
+   "start": "This#1",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "pair_hera",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.05,
+    "marks": [
+     {
+      "at": "we",
+      "point": [
+       0.6229,
+       0.1556
+      ],
+      "r": 64,
+      "label": "DIMORPHOS, SEEN BY HERA",
+      "until": "crater.-5f"
+     }
+    ],
+    "camera": [
+     {
+      "at": "finally",
+      "focus": [
+       0.5885,
+       0.105,
+       0.07,
+       0.1
+      ],
+      "frame": "right",
+      "y": "top",
+      "fill": 0.095,
+      "frames": 30
+     }
+    ]
+   }
+  },
+  {
+   "id": "crater",
+   "start": "crater.",
+   "transition": {
+    "type": "morph",
+    "frames": 12
+   },
+   "reveal": "stadium.",
+   "shot": {
+    "type": "photo",
+    "image": "crater",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.05,
+    "marks": [
+     {
+      "at": "crater.+8f",
+      "point": [
+       0.75,
+       0.426
+      ],
+      "r": 275,
+      "label": "THE FLATTENED FACE"
+     }
+    ],
+    "headline": [
+     "THE SIZE OF A",
+     "*SPORTS STADIUM*"
+    ],
+    "headline_at": [
+     "size",
+     "stadium."
+    ],
+    "headline_size": 96,
+    "camera": [
+     {
+      "at": "It#1",
+      "zoom": 1.08,
+      "frames": 56
+     }
+    ]
+   }
+  },
+  {
+   "id": "tumble",
+   "start": "And#1",
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "tumble",
+    "frame": "center",
+    "y": "center",
+    "fill": 0.94,
+    "push": 0.04,
+    "headline": [
+     "HERA TIME-LAPSE"
+    ],
+    "headline_size": 40,
+    "camera": [
+     {
+      "at": "asteroid#2",
+      "focus": [
+       0.503,
+       0.296,
+       0.4813,
+       0.278
+      ],
+      "frame": "center",
+      "y": "center",
+      "fill": 0.94,
+      "frames": 50
+     }
+    ]
+   }
+  },
+  {
+   "id": "star",
+   "start": "Also",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "star_wide",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.06,
+    "layers": 0,
+    "camera": [
+     {
+      "at": "Also",
+      "zoom": 1.14,
+      "frames": 66
+     }
+    ]
+   }
+  },
+  {
+   "id": "hours",
+   "start": "possibly",
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "star",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.5,
+    "push": 0.06,
+    "layers": 0,
+    "headline": [
+     "POSSIBLY JUST *HOURS*",
+     "BEFORE IT EXPLODED"
+    ],
+    "headline_at": [
+     "just",
+     "before"
+    ],
+    "headline_size": 76,
+    "camera": [
+     {
+      "at": "possibly",
+      "focus": [
+       0.52,
+       0.2,
+       0.3,
+       0.3
+      ],
+      "zoom": 1.75,
+      "frames": 90
+     }
+    ],
+    "punch": [
+     "hours"
+    ]
+   }
+  },
+  {
+   "id": "clipper",
+   "start": "12,800-pound",
+   "hit": true,
+   "transition": {
+    "type": "cut"
+   },
+   "shot": {
+    "type": "photo",
+    "image": "cleanroom",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.1,
+    "push": 0.06,
+    "drift": "left",
+    "number": {
+     "value": 12800,
+     "style": "slam",
+     "at": "12,800-pound",
+     "data": "POUNDS _·_ EUROPA CLIPPER"
+    }
+   }
+  },
+  {
+   "id": "flyby",
+   "start": "about",
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 10
+   },
+   "shot": {
+    "type": "photo",
+    "image": "flyby",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.06,
+    "headline": [
+     "ARTIST'S CONCEPT"
+    ],
+    "headline_size": 40,
+    "camera": [
+     {
+      "at": "skim",
+      "zoom": 1.16,
+      "frames": 40
+     }
+    ]
+   }
+  },
+  {
+   "id": "cargo",
+   "start": "And#2",
+   "transition": {
+    "type": "iris",
+    "frames": 10
+   },
+   "shot": {
+    "type": "photo",
+    "image": "cargo",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.45,
+    "push": 0.06,
+    "drift": "left",
+    "marks": [
+     {
+      "at": "two",
+      "point": [
+       0.505,
+       0.51
+      ],
+      "r": 200,
+      "label": "CARGO SHIP ARRIVING · NOV. 26"
+     }
+    ]
+   }
+  },
+  {
+   "id": "falling",
+   "start": "station",
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 12
+   },
+   "reveal": "falling.",
+   "shot": {
+    "type": "photo",
+    "image": "station",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.08,
+    "push": 0.06,
+    "drift": "down",
+    "headline": [
+     "RIGHT NOW",
+     "*FALLING*"
+    ],
+    "headline_at": [
+     "right",
+     "falling."
+    ],
+    "headline_size": 130
+   }
+  },
+  {
+   "id": "why",
+   "start": "Why",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "station_wide",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.12,
+    "push": 0.06,
+    "drift": "up",
+    "headline": [
+     "WHY IT *NEVER*",
+     "HITS THE GROUND"
+    ],
+    "headline_at": [
+     "Why",
+     "hits"
+    ],
+    "headline_size": 84
+   }
+  },
+  {
+   "id": "title",
+   "start": "This#3",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "pair_hera",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1,
+    "push": 0.06,
+    "headline": [
+     "THIS WEEK",
+     "IN *SPACE*"
+    ],
+    "headline_at": [
+     "This#3",
+     "This#3+5f"
+    ],
+    "headline_size": 150,
+    "camera": [
+     {
+      "at": "This#4",
+      "zoom": 1.1,
+      "frames": 46
+     }
+    ]
+   }
+  }
+ ],
+ "cat": {
+  "scale": 0.3,
+  "moves": [
+   {
+    "at": "finally",
+    "do": "enter",
+    "how": "drop",
+    "to": "left"
+   },
+   {
+    "at": "crater.",
+    "do": "point",
+    "target": "el:subject"
+   },
+   {
+    "at": "size",
+    "do": "tilt"
+   },
+   {
+    "at": "stadium.",
+    "do": "gasp",
+    "target": "el:subject"
+   },
+   {
+    "at": "stadium.+5f",
+    "do": "exit",
+    "how": "zip",
+    "to": "left"
+   },
+   {
+    "at": "station+8f",
+    "do": "enter",
+    "how": "skid",
+    "to": "left"
+   },
+   {
+    "at": "right",
+    "do": "point",
+    "target": "el:subject"
+   },
+   {
+    "at": "falling.",
+    "do": "gasp",
+    "target": "el:subject"
+   },
+   {
+    "at": "Why",
+    "do": "what"
+   },
+   {
+    "at": "best",
+    "do": "thumbs"
+   },
+   {
+    "at": "stay",
+    "do": "nod"
+   },
+   {
+    "at": "This#3+8f",
+    "do": "expr",
+    "expr": "happy"
+   },
+   {
+    "at": "This#4",
+    "do": "wave"
+   }
+  ]
+ }
+}

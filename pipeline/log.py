@@ -20,7 +20,10 @@ from datetime import datetime, timedelta, timezone
 LOG_DIR = pathlib.Path(os.environ.get("DOWNLINK_LOG_DIR") or pathlib.Path(__file__).resolve().parent / "log")  # env override for tests
 RUNS = LOG_DIR / "runs.jsonl"
 PUBLISHED = LOG_DIR / "published.jsonl"
-SERIES = ["Launch Day", "Just Discovered", "How Does That Work", "By the Numbers"]
+# Two shows (PLAYBOOK.md, Positioning). Each series belongs to one.
+SHOWS = {"Space News": ["Launch Day", "Just Discovered"],
+         "Space Explained": ["How Does That Work", "By the Numbers", "What If", "Space History"]}
+SERIES = [s for group in SHOWS.values() for s in group]
 OUTCOMES = ["researched", "scripted", "voiced", "rendered", "approved", "uploaded", "published", "rejected", "failed", "skipped"]
 WEEKLY_BUDGET_USD = 4.0  # PLAYBOOK.md, Spending
 
@@ -36,6 +39,14 @@ def norm_series(s):
         if x.lower() == s.strip().lower():
             return x
     raise SystemExit(f"unknown series {s!r}; expected one of {SERIES}")
+
+
+def show_of(series):
+    """"Space News" or "Space Explained" for a series name; None when the series is unknown."""
+    for show, group in SHOWS.items():
+        if series in group:
+            return show
+    return None
 
 
 def read_jsonl(path):
@@ -120,10 +131,22 @@ def append_published(short_dir, upload=None, meta=None):
     if any(r.get("video_id") == upload["video_id"] for r in read_jsonl(PUBLISHED)):
         return None
     when = upload.get("publish_at") or upload.get("uploaded_at")
+    # a long-form episode names its show ("This Week in Space"), which is not one of the six Short series
+    series = meta.get("series") if meta.get("format") == "long" else norm_series(meta.get("series"))
+    br = {}
+    try:
+        br = json.loads((d / "out" / "build_report.json").read_text())
+    except (OSError, ValueError):
+        pass
+    # The rotation gates in autopublish.py read these: what the story was, how it opened, which bed it used.
     rec = {"logged": now_iso(), "date": when[:10], "publish_at": upload.get("publish_at"),
-           "short_id": d.name, "series": norm_series(meta.get("series")), "title": meta.get("title"),
+           "short_id": d.name, "series": series, "show": show_of(series), "title": meta.get("title"),
            "video_id": upload["video_id"], "url": upload.get("url"), "privacy_at_upload": upload.get("privacy"),
-           "uploaded_at": upload.get("uploaded_at"), "short_dir": str(d)}
+           "uploaded_at": upload.get("uploaded_at"), "short_dir": str(d),
+           "story_key": meta.get("story_key"), "follow_up_of": meta.get("follow_up_of"),
+           "hook_type": meta.get("hook_type") or (br.get("hook") or {}).get("type"),
+           "cat_opening": (br.get("cat") or {}).get("opening"), "bed": br.get("bed") or meta.get("bed"),
+           "fourth_wall": bool(meta.get("fourth_wall")), "format": meta.get("format", "short")}
     if not rec["series"]:
         print(f"warning: {d / 'metadata.json'} has no series; series_rotation.py cannot use this line", file=sys.stderr)
     _append(PUBLISHED, rec)

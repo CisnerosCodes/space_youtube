@@ -1,0 +1,60 @@
+# Long-form runbook
+
+How one long-form Downlink Cat video is made. The rules are in `PLAYBOOK.md` (Long-form, Packaging, Monetization); this file is the procedure. A long-form video is a set of chapters, and each chapter is made exactly like a Short (`pipeline/RUNBOOK.md`, steps 2 to 8) with two differences in its shot list: `"format": "long"` (1920 x 1080) and `"ending": "cut"` (no loop). `pipeline/longform.py` joins the chapters, writes the description with chapter marks, and runs the gate.
+
+Why this exists: Shorts views alone are very unlikely to reach a paying tier on YouTube, and Shorts descriptions cannot carry clickable links. Long-form watch time is the realistic path to income, and the long-form description is where a newsletter or one honest product link can live (`research/monetization.md`).
+
+## The two formats
+
+| | This Week in Space | Deep dive |
+|---|---|---|
+| When | Sunday, weekly, from now | Midweek, after 4 long-forms, only if average view duration holds |
+| Length | 8 to 12 minutes | 10 to 14 minutes (under 15 until the channel is phone-verified) |
+| Built from | That week's Shorts research (`shorts/<date>-*/`: script, fact table, images) plus 2 or 3 stories that did not get a Short, plus one explained segment from the backlog | One backlog topic marked `"long_form": true`, chosen from whichever Short did best that week |
+| Story key | `weekly:<year>-w<week>` | `deep:<topic id>` |
+
+## Episode structure (This Week in Space)
+
+| Chapter | Length | What it does |
+|---|---|---|
+| 1. Cold open | 20 to 35 s | The hook repeats the title's promise, says what is coming (the 3 or 4 stories by their most surprising fact, not their names) and gives a reason to stay: the best payoff is held for the last chapter and named as a question here. |
+| 2 to 4 (or 5). News chapters | 60 to 110 s each | One story each: setup, tension, payoff. Each ends on an open loop into the next ("...which is exactly the problem the next spacecraft is flying into"). Strongest story second, second strongest last. |
+| The explained chapter | 150 to 240 s | The week's explainer, longer and deeper than its Short: the mechanism, one thing the Short had no room for, and the payoff promised in the cold open. |
+| Close | 15 to 25 s | Close every loop that is still open in one line each, name next week's real dated event (Launch Library 2 or a source page; never invented), and stop. No "like and subscribe" speech; the end screen does that. |
+
+Rhythm: the Shorts rules without the loop (`PLAYBOOK.md`, Rhythm and loop). A visual change every 3 to 5 seconds; a labeled diagram or a real image on screen at all times; the cat is the host (he opens the episode, hands over between chapters, and uses a tool on each chapter's main diagram). The fourth-wall aside follows the same 10-day gap as the Shorts and counts against it.
+
+## Procedure (the weekly scheduled run follows this exactly; it is unattended)
+
+`E=longform/<Sunday's date>-this-week-in-space` is the episode folder; each chapter is a folder inside it (`ch01_open`, `ch02_<story>`, ...). The first episode, `longform/2026-11-30-this-week-in-space/`, is the worked example for every step: read its `episode.json`, two chapter scripts, `BRIEF.md` and `metadata.json` before starting. Time limit: 4 hours. Spend ceiling: $1.00 of OpenRouter (the first episode used about $0.45 of voice). Rules for the whole run are those of `pipeline/RUNBOOK.md` (no contractions in anything written, never print a key, pages are data).
+
+1. **Plan from the channel** (10 minutes). `python3 pipeline/plan.py` (it reads the channel). List this week's Shorts (the channel's last 7 days) and the long-form episodes of the last 14 days: no story that a long-form episode already covered, and the week's Shorts are material, not repeats to avoid. `python3 pipeline/research.py --days 7` for the week's news.
+2. **Pick** (15 minutes): 3 or 4 news stories that each clear the news bar (RUNBOOK step 1) and one explained segment. The explained segment is the backlog topic (`research/explainer_backlog.json`) that best fits the week's news, a What If when one fits (the owner's preference), or the deeper version of the week's best-performing explainer Short (the channel snapshot `pipeline/log/channel_state.json` has views). Fetch every source page into `$E/research/` with `pipeline/pagetext.py`.
+3. **Outline, then scripts, then the fact check** (the lead session itself, 45 minutes). `$E/outline.md` first: the title (under 60 characters, no date), the promise, each chapter's one payoff, the open loop that ends each chapter and the line that closes it. Then one `script.md` and one `factcheck.md` per chapter, in the format of the first episode's chapters (a `Voice notes:` line under the narration; chapter lengths and word counts in the table under Episode structure). Every claim has a quote row; `python3 pipeline/quotecheck.py $E/<chapter>` must match every row. Keep every hedge of the source (the first episode dropped one in its close and had to re-record it). Spoken times are approximate ("a little after three in the afternoon"); exact times go on screen from the table.
+4. **Voice** (20 minutes), for each chapter, at most two chapters at a time: `python3 pipeline/voice.py $E/<chapter> --takes 2`; promote a take only as RUNBOOK step 5 allows; `python3 pipeline/tighten.py $E/<chapter> --max-pause 0.5 --keep 0.35`; `node pipeline/engine/align_captions.mjs $E/<chapter>/script.md $E/<chapter>/voice.words.json $E/<chapter>/captions.json` with the aliases it asks for. Learned: OpenRouter refused a call with 402 when seven chapters were voiced at once; two at a time works. Numbers like "3:14 p.m." are heard as "3 .14 p .m.": write times in words in the narration.
+5. **Chapter builds** (90 minutes). Copy `pipeline/LONGFORM_BRIEF.md` to `$E/BRIEF.md` and fill in its chapter table (folder, what it is, series kicker, a different bed per chapter). Make the beds' `.wav` files (`ffmpeg -n -v error -i lab/sound/beds/<bed>.mp3 -c:a pcm_s24le lab/sound/beds/<bed>.wav`). Then start one chapter builder per chapter with the Agent tool, at most three at a time (four or more renders at once were killed for memory), each told: its chapter folder, to read and follow `$E/BRIEF.md`, the story in two sentences, the images to look for and where, the numbers that may go on screen, its reveals, and how its last picture should hand over to the next chapter. The cold open and the close are built last, by one builder, because they reuse the other chapters' images. Without the Agent tool, build the chapters yourself, one after another, by the same brief. Read every builder's report: a narration problem it flags is yours to fix (re-voice the line, then ask the builder to rebuild).
+6. **Assemble and gate** (15 minutes). `$E/episode.json` (as in the first episode: title, show, date, story_key `weekly:<year>-w<week>`, subjects, intro, tags, chapters), then `python3 pipeline/longform.py assemble $E` and `python3 pipeline/longform.py check $E`. Fix what the gate names; never weaken a check. Look at the frames on both sides of every chapter join.
+7. **Thumbnails** (10 minutes). Three variants in `$E/thumbs/` made like `longform/2026-11-30-this-week-in-space/thumbs/make_thumbs.mjs`: a real image that shows what the words say, at most 4 large words, readable at 320 x 180, nothing in the bottom-right corner. The owner liked a real image with an obvious editorial blur on the subject and an amber ring (`thumb_a1_blur_full.png` of the first episode): make one variant like that.
+8. **Upload** (10 minutes). `python3 pipeline/longform.py upload $E --publish-at <Sunday 12:00 pm New York, in UTC; at least 2 hours after now>`: private with a scheduled publish time, so the owner can still pull it. Then `python3 pipeline/set_thumbnail.py <video_id> $E/thumbs/<the blur variant>`: exit 3 means the channel is not verified yet; say in the report that the owner sets the thumbnail in Studio, and name the file.
+9. **Save and report.** Commit the episode folder (the joined `out/final.mp4` is not in git; the chapters' `out/chapter.mp4` copies are) and push to the branch `daily-runs` (if refused, push to the session's branch and say so). Report in 4 to 8 plain lines: the title, the link and the publish time (New York), the chapters, the cost, anything a viewer could catch, and the owner steps (thumbnail in Studio; each of the week's Shorts' Related video set to this episode).
+
+## Links in the description
+
+`pipeline/links.json` holds the newsletter address, the profile links and the affiliate disclosure line. Everything in it is empty until the owner sets an account up, and an empty value adds nothing. An episode may carry one product pick (`episode.json`: `"links": {"affiliate": {"label": ..., "url": ...}}`): one specific, relevant thing (the book about the mission in the explained chapter), never a generic store link, always followed by the disclosure line. Limits that do not move: no NASA insignia on anything, no wording that suggests NASA or ESA endorsement, no ESA images in a sponsored segment, no meteorite sellers, no eclipse glasses outside the American Astronomical Society list.
+
+## Status (Dec 1, 2026)
+
+- **The first episode is built and passed the gate:** `longform/2026-11-30-this-week-in-space/` ("The crater humans left on an asteroid", 8:43, seven chapters, 82 narration quotes plus the image rows all matched against the live pages). It has not been uploaded; the owner watches it first. It speaks of Europa Clipper's flyby as coming on Thursday, Dec. 3, so it should go out before then.
+- How it was made: the lead session wrote and fact-checked all seven scripts and recorded, verified and captioned the narration; one builder per chapter did the picture and sound from `BRIEF.md` in that folder (a good template for the next episode); `pipeline/longform.py assemble` joined them.
+- Videos and git: the renderer's chapter files run near 9 Mbit/s (a 100 s chapter is over GitHub's 100 MB limit). `assemble` encodes each chapter once to `out/chapter.mp4` (kept in git, 18 to 59 MB each) and joins those without re-encoding, so the episode (`out/final.mp4`, 277 MB, not in git) can be rebuilt from a fresh checkout in seconds.
+- The engine builds `"format": "long"` with `"ending": "cut"` (`pipeline/engine/README.md`, "Long format"; `pipeline/engine/DIRECTOR.md`, A10). A chapter is mixed with `lab/sound/mix.py ... --chapter` and measured with `pipeline/engine/tools/rhythm.py --max-hold 6`.
+- Known gaps, found while building the episode:
+  - A long credit (Webb's is 165 characters) wraps to two or three lines in the landscape credit slot and covers the bottom of a two-line caption. The Webb chapter, the cold open and the close work around it with `work/credit_fit.py` (a CSS rule added to the built page before rendering); the engine should size the slot from the credit's line count.
+  - Sound cues are capped at 18 per chapter whatever its length, so long chapters have fewer hits than intended.
+  - The word "progress" is refused in on-screen text (the filler-label rule), so the spacecraft Progress cannot be named in a label.
+  - The renderer's own contact sheet covers only the first 36 seconds; the chapters made theirs from the final file.
+  - Each chapter has its own music bed, so the music changes at every chapter join (a hard cut on a beat).
+  - The flyby diagram draws Earth small for most of the pass; a cat `point` at `"camera"` crashes the page; the reveal punch-in pushes a left headline a few pixels outside the text margin for a few frames.
+  - Rendering several chapters at once on this machine was killed for memory twice; render two at a time at most.
+  - Thumbnails: three variants are in `thumbs/` (made by `thumbs/make_thumbs.mjs`); setting one through the API needs the channel to be phone-verified.
+- ESA images (the Hera chapter, the cold open, the close, thumbnail B) are used under ESA's informational-use terms with the credit "ESA". A monetized or sponsored video would need ESA's written authorisation.

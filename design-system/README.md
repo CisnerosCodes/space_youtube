@@ -1,18 +1,19 @@
-Downlink Cat (named Signal Delay until Oct 16, 2026) is a faceless daily space-news channel: one real space story a day, explained in under a minute, with the source on screen. This system governs every Short (1080 x 1920, 9:16), the weekly long-form video, thumbnails, and channel art. The frame is photo-first and fast; the type is calm and precise; amber is the only accent.
+Downlink Cat (named Signal Delay until Oct 16, 2026) is a faceless space channel: space news and space explained, in under a minute, with the source on screen. This system governs every Short (1080 x 1920, 9:16), the weekly long-form video, thumbnails, and channel art. The frame is photo-first and fast; the type is calm and precise; amber is the only accent.
 
 ## Content fundamentals
 
-- **Voice.** Plain, specific, present tense. Name the real thing and its real number: "Artemis I lifts off." "A 3-minute, 27-second burn sends Orion home." No hype words, no questions as hooks, no emoji.
+- **Voice.** Plain, specific, present tense. Name the real thing and its real number: "Artemis I lifts off." "A 3-minute, 27-second burn sends Orion home." No hype words, no emoji. Hooks rotate between a question, a striking number, a line that starts mid-thought and a cold reveal (`PLAYBOOK.md`, Rhythm and loop).
 - **Facts.** Every fact on screen comes from the video's source list. Never round a number into a different claim. Dates are written `MON 19 OCT` (data) or `Dec. 11` (captions).
 - **Captions** are the narration, word for word, in sentence case. 1 to 4 words per line, at most 2 lines per chunk.
-- **Series.** Every Short belongs to one of four named series and shows it for the whole Short: `LAUNCH DAY`, `JUST DISCOVERED`, `HOW DOES THAT WORK`, `BY THE NUMBERS`.
-- **Ending.** Every Short ends on the NEXT card: `NEXT ON <SERIES>`, one line naming a real upcoming event, its date, and a pointer ("Follow for the launch", or "This week in space · Sunday").
+- **Series.** Every Short belongs to one of six named series and shows it for the whole Short. Space News: `LAUNCH DAY`, `JUST DISCOVERED`. Space Explained: `HOW DOES THAT WORK`, `BY THE NUMBERS`, `WHAT IF`, `SPACE HISTORY`.
+- **Ending.** Every Short loops (since Nov 30, 2026): it ends on the payoff, the last spoken line runs into the first, and the last frame returns to the opening picture. No NEXT card, no outro, no wordmark hold. A real dated upcoming event appears as on-screen text during the payoff. (The NEXT card remains in the engine for older Shorts.)
 - **Credits.** Every photo on screen shows its credit exactly as supplied (`NASA/Joel Kowsky`, `NASA/Bill Ingalls`, `NASA`).
 
 ## Visual foundations
 
 ### Color
 - Set every text box, diagram and the NEXT card on `ink`.
+- Each series has one flat series color for its kicker mark, the hook accent and secondary diagram strokes (flame, ice, amber, lime, violet, sand; `PLAYBOOK.md`), so the first frames of consecutive Shorts differ. Amber remains the brand accent.
 - Set all text in `paper`. Use `amber` only for: the newest caption word, series marks, the chip value and echo mark, diagram strokes, key numbers on `ink`, and CAT in the wordmark.
 - Put `muted` on `ink` only, for units and secondary labels; never on a photo.
 - Put each caption line on `caption-box`. When giant `paper` type sits directly on a photo, add a flat `photo-scrim` between 25% and 35% and measure: the worst pixel under the type must reach 4.5:1. Never a gradient.
@@ -51,8 +52,9 @@ Starfields or particles, purple or blue nebula gradients, glow, bloom, added len
 
 ## The mascot
 - The Night Shift cat: a young, nerdy black cat whose eyes are the echo mark, in a headset and an oversized jacket. Drawn by code from one rig, never generated, never mirrored (the solid disc stays viewer-left).
-- He is a guide and a reaction, not the source of facts: he enters, travels, points, reacts and exits; facts come from the narration and the on-screen sources.
+- He is small and he is the presenter: a guide and a reaction, not the source of facts. He enters, travels, points, reacts, uses a tool on the diagram and exits; facts come from the narration and the on-screen sources. About once every two weeks he breaks the fourth wall for one line (`PLAYBOOK.md`).
 - He never covers caption words or the subject of a photo.
+- The reaction cut-in (his face filling the frame for about 1 s, once per Short) may sit on a flat amber ground: the one exception to the black ground, for this element only.
 
 ## Iconography
 - Four series marks, amber, 28 x 28 (assets in Series): an upward triangle (`LAUNCH DAY`), a four-point diamond (`JUST DISCOVERED`), a circle with a crosshair (`HOW DOES THAT WORK`), three ascending bars (`BY THE NUMBERS`).

@@ -10,6 +10,10 @@
   ],
   [
    457,
+   457
+  ],
+  [
+   459,
    617
   ],
   [
@@ -17,8 +21,8 @@
    1015
   ]
  ],
- "framesOn": 572,
- "share": 0.563,
+ "framesOn": 571,
+ "share": 0.562,
  "hits": [
   {
    "frame": 7,
@@ -2011,5 +2015,10 @@
   "bounce",
   "hop",
   "wave"
- ]
+ ],
+ "opening": null,
+ "loopFrom": null,
+ "firstOn": null,
+ "problems": [],
+ "aside": null
 }

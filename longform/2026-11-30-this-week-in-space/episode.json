@@ -1,0 +1,18 @@
+{
+ "title": "The crater humans left on an asteroid",
+ "show": "This Week in Space",
+ "date": "2026-12-01",
+ "story_key": "weekly:2026-w48",
+ "subjects": ["Hera", "Dimorphos", "Cassiopeia A", "Europa Clipper", "Cygnus XL", "space station"],
+ "intro": "This Week in Space, for the week ending Nov. 30, 2026. ESA's Hera spacecraft reached the asteroid that NASA's DART hit in 2022 and found a crater the size of a sports stadium. NASA's Webb telescope read the dust of an exploded star. Europa Clipper flies past Earth on Thursday, Dec. 3, at 3:14 p.m. EST. Two cargo ships headed for the International Space Station. And the explainer: why the space station is falling, and never lands.",
+ "tags": ["This Week in Space", "space news", "Hera", "DART", "Dimorphos", "James Webb Space Telescope", "Cassiopeia A", "Europa Clipper", "International Space Station", "Cygnus XL", "orbit", "Downlink Cat"],
+ "chapters": [
+  {"dir": "ch01_open", "title": "This week in space"},
+  {"dir": "ch02_hera", "title": "The crater DART left on an asteroid"},
+  {"dir": "ch03_webb", "title": "Webb reads the dust of a dead star"},
+  {"dir": "ch04_clipper", "title": "Europa Clipper flies past Earth on Thursday"},
+  {"dir": "ch05_cargo", "title": "Two cargo ships for the space station"},
+  {"dir": "ch06_falling", "title": "Why the space station never lands"},
+  {"dir": "ch07_close", "title": "What is next"}
+ ]
+}

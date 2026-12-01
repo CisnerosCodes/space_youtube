@@ -1,0 +1,761 @@
+{
+ "version": 1,
+ "style": "classic",
+ "format": "long",
+ "ending": "cut",
+ "series": "JUST DISCOVERED",
+ "title": "Webb Reads the Dust",
+ "bed": "bedE_arp",
+ "facts": "factcheck.md",
+ "hook": {
+  "type": "reveal",
+  "text": "What an explosion left behind",
+  "lines": [
+   "WHAT AN *EXPLOSION*",
+   "LEFT BEHIND"
+  ]
+ },
+ "stress": [
+  "Cassiopeia",
+  "record.",
+  "layers.",
+  "iron",
+  "dust.",
+  "solar",
+  "system.",
+  "silica",
+  "carbon",
+  "shell",
+  "merger.",
+  "hours",
+  "Hours."
+ ],
+ "assets": {
+  "casa": {
+   "file": "img/casa.jpg",
+   "credit": "Image: NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); Image Processing: Joseph DePasquale (STScI)",
+   "focus": [
+    0.5,
+    0.12,
+    0.38,
+    0.34
+   ],
+   "note": "STScI-01M6PRXJ9A7S81CH1C9SJP1MB0, Dust In Cassiopeia A (MIRI Image). The focus box is the bright shell of dust in the upper right of the remnant."
+  },
+  "casa_whole": {
+   "file": "img/casa.jpg",
+   "credit": "Image: NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); Image Processing: Joseph DePasquale (STScI)",
+   "focus": [
+    0.04,
+    0.02,
+    0.92,
+    0.94
+   ],
+   "note": "The same file as casa, with the whole remnant as the focus box: for the lens and for the pull-back."
+  },
+  "north": {
+   "file": "img/casa_north.jpg",
+   "credit": "Image: NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); Image Processing: Joseph DePasquale (STScI)",
+   "focus": [
+    0.2,
+    0.2,
+    0.6,
+    0.62
+   ],
+   "note": "STScI-01M6PSJMR4QPJFZT3R0V745FPY, Dust In Cassiopeia A, North Up (MIRI). The focus box is the ring of the remnant; the black corners are part of the released image."
+  },
+  "webbcol": {
+   "file": "img/compare_webb.jpg",
+   "credit": "Image: NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University); Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI)",
+   "focus": [
+    0.04,
+    0.47,
+    0.92,
+    0.4
+   ],
+   "note": "STScI-01M6PT7EF5KH628JM4PR035F5T, Dust in Cassiopeia A (Spitzer and Webb): the right half of the released comparison (x 2552 to 5104, y 0 to 3200 of 5104 x 3725), cropped from the original so the Webb pullout is at full resolution. The focus box is the Webb view of the remnant with its boxed region; the Webb pullout is x 0.035 to 0.935, y 0.055 to 0.465 of this crop, and the word Webb printed in it is at x 0.055 to 0.18, y 0.065 to 0.105."
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "start": "This#1",
+   "shot": {
+    "type": "hook",
+    "image": "casa",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.12,
+    "push": 0.05,
+    "layers": 0,
+    "headline_size": 100,
+    "camera": [
+     {
+      "at": 6,
+      "focus": [
+       0.27,
+       0.6,
+       0.42,
+       0.32
+      ],
+      "frame": "right",
+      "y": "bottom",
+      "zoom": 1.12,
+      "frames": 196
+     }
+    ]
+   }
+  },
+  {
+   "id": "newimage",
+   "start": "NASA's",
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "casa",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.9,
+    "push": 0.05,
+    "layers": 0,
+    "camera": [
+     {
+      "at": "telescope",
+      "focus": [
+       0.52,
+       0.2,
+       0.2,
+       0.2
+      ],
+      "zoom": 1.9,
+      "frames": 90
+     }
+    ],
+    "punch": [
+     "hot"
+    ]
+   }
+  },
+  {
+   "id": "record",
+   "start": "It#2",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "reveal": "record.",
+   "shot": {
+    "type": "photo",
+    "image": "north",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.0,
+    "push": 0.06,
+    "layers": 0,
+    "headline": [
+     "THE DUST IS",
+     "A *RECORD*"
+    ],
+    "headline_at": [
+     "dust#2",
+     "record."
+    ],
+    "headline_size": 120,
+    "camera": [
+     {
+      "at": "It#2",
+      "zoom": 1.1,
+      "frames": 100
+     }
+    ]
+   }
+  },
+  {
+   "id": "layers",
+   "start": "This#2",
+   "transition": {
+    "type": "morph",
+    "frames": 12
+   },
+   "source": "NASA",
+   "shot": {
+    "type": "cutaway",
+    "side": "right",
+    "body": {
+     "label": "A massive star"
+    },
+    "layers": [
+     {
+      "label": "Hydrogen",
+      "r": 1,
+      "at": "Hydrogen"
+     },
+     {
+      "label": "Helium",
+      "r": 0.8,
+      "at": "helium.#1"
+     },
+     {
+      "label": "Heavier elements",
+      "r": 0.6,
+      "at": "heavier#1"
+     },
+     {
+      "label": "Heavier again",
+      "r": 0.42,
+      "at": "heavier#2"
+     },
+     {
+      "label": "Iron core",
+      "r": 0.24,
+      "at": "iron"
+     }
+    ]
+   }
+  },
+  {
+   "id": "supernova",
+   "start": "supernova,",
+   "transition": {
+    "type": "iris",
+    "frames": 14
+   },
+   "shot": {
+    "type": "photo",
+    "image": "casa_whole",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.9,
+    "push": 0.05,
+    "layers": 0,
+    "camera": [
+     {
+      "at": "those",
+      "zoom": 1.0,
+      "frames": 96
+     },
+     {
+      "at": "some",
+      "focus": [
+       0.36,
+       0.76,
+       0.26,
+       0.16
+      ],
+      "zoom": 1.9,
+      "frames": 64
+     }
+    ],
+    "punch": [
+     "grains"
+    ]
+   }
+  },
+  {
+   "id": "map",
+   "start": "So",
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "webbcol",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.0,
+    "push": 0.05,
+    "layers": 0,
+    "headline": [
+     "READING THE *INSIDE*",
+     "OF A STAR"
+    ],
+    "headline_at": [
+     "reading",
+     "star#4"
+    ],
+    "headline_size": 92,
+    "camera": [
+     {
+      "at": "which",
+      "zoom": 1.12,
+      "frames": 150
+     }
+    ],
+    "punch": [
+     "map#1"
+    ]
+   }
+  },
+  {
+   "id": "webb",
+   "start": "Webb#2",
+   "hit": true,
+   "transition": {
+    "type": "cut"
+   },
+   "shot": {
+    "type": "photo",
+    "image": "webbcol",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.154,
+    "push": 0.04,
+    "layers": 0,
+    "headline": [
+     "DUST CLUMPS THE SIZE",
+     "OF A *SOLAR SYSTEM*"
+    ],
+    "headline_at": [
+     "clumps",
+     "solar"
+    ],
+    "headline_size": 84,
+    "camera": [
+     {
+      "at": "did",
+      "focus": [
+       0.14,
+       0.12,
+       0.78,
+       0.345
+      ],
+      "frame": "center",
+      "y": "bottom",
+      "fill": 1.0,
+      "zoom": 1.0,
+      "frames": 60
+     }
+    ]
+   }
+  },
+  {
+   "id": "regions",
+   "start": "One#1",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "casa",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.0,
+    "push": 0.06,
+    "layers": 0,
+    "headline": [
+     "*SILICA* DUST",
+     "*CARBON* DUST"
+    ],
+    "headline_at": [
+     "silica",
+     "carbon"
+    ],
+    "headline_size": 110,
+    "camera": [
+     {
+      "at": "One#1",
+      "zoom": 1.1,
+      "frames": 120
+     }
+    ]
+   }
+  },
+  {
+   "id": "merger",
+   "start": "And#4",
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12
+   },
+   "reveal": "shell",
+   "shot": {
+    "type": "photo",
+    "image": "north",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.1,
+    "push": 0.06,
+    "layers": 0,
+    "headline": [
+     "EVIDENCE OF A",
+     "*SHELL MERGER*"
+    ],
+    "headline_at": [
+     "evidence",
+     "shell"
+    ],
+    "headline_size": 110,
+    "camera": [
+     {
+      "at": "And#4",
+      "zoom": 1.0,
+      "frames": 90
+     }
+    ]
+   }
+  },
+  {
+   "id": "mixed",
+   "start": "The#9",
+   "transition": {
+    "type": "morph",
+    "frames": 10
+   },
+   "source": "NASA",
+   "shot": {
+    "type": "cutaway",
+    "side": "right",
+    "body": {
+     "label": "The star, before the explosion"
+    },
+    "layers": [
+     {
+      "label": "Hydrogen",
+      "r": 1,
+      "at": "layers#3"
+     },
+     {
+      "label": "Helium",
+      "r": 0.8,
+      "at": "layers#3"
+     },
+     {
+      "label": "Layers mixed",
+      "r": 0.6,
+      "at": "mixed",
+      "id": "mix"
+     },
+     {
+      "label": "Iron core",
+      "r": 0.24,
+      "at": "layers#3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "quote",
+   "start": "One#2",
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "casa",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.6,
+    "push": 0.05,
+    "layers": 0,
+    "headline": [
+     "“…WE THINK, IN THE *HOURS*",
+     "LEADING UP TO CORE COLLAPSE.”"
+    ],
+    "headline_at": [
+     "they",
+     "leading"
+    ],
+    "headline_size": 70,
+    "camera": [
+     {
+      "at": 1780,
+      "focus": [
+       0.62,
+       0.5,
+       0.24,
+       0.24
+      ],
+      "zoom": 1.6,
+      "frames": 1
+     },
+     {
+      "at": "One#2",
+      "focus": [
+       0.45,
+       0.76,
+       0.25,
+       0.16
+      ],
+      "zoom": 1.6,
+      "frames": 170
+     }
+    ]
+   }
+  },
+  {
+   "id": "hours",
+   "start": "Hours.#2",
+   "hit": true,
+   "transition": {
+    "type": "cut"
+   },
+   "reveal": "Hours.#2",
+   "shot": {
+    "type": "count",
+    "image": "casa_whole",
+    "side": "right",
+    "layers": 0,
+    "push": 0.05,
+    "number": {
+     "text": "HOURS",
+     "style": "slam",
+     "at": "Hours.#2",
+     "data": [
+      {
+       "at": "Hours.#2",
+       "text": "LEADING UP TO THE COLLAPSE"
+      },
+      {
+       "at": "For",
+       "text": "LEADING UP TO THE COLLAPSE _·_ FOR A STAR"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "seed",
+   "start": "Clouds",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "casa",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.3,
+    "push": 0.05,
+    "layers": 0,
+    "camera": [
+     {
+      "at": "Clouds",
+      "focus": [
+       0.6,
+       0.03,
+       0.36,
+       0.5
+      ],
+      "zoom": 1.3,
+      "frames": 130
+     }
+    ],
+    "punch": [
+     "seed"
+    ]
+   }
+  },
+  {
+   "id": "handover",
+   "start": "From",
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "north",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.14,
+    "push": 0.05,
+    "layers": 0,
+    "camera": [
+     {
+      "at": "From",
+      "zoom": 1.0,
+      "frames": 120
+     }
+    ]
+   }
+  }
+ ],
+ "cat": {
+  "scale": 0.3,
+  "opening": {
+   "pose": "magnifier",
+   "to": "left"
+  },
+  "moves": [
+   {
+    "at": "what#1",
+    "do": "look",
+    "target": "el:subject"
+   },
+   {
+    "at": "explosion#1",
+    "do": "expr",
+    "expr": "wow"
+   },
+   {
+    "at": "massive",
+    "do": "nod"
+   },
+   {
+    "at": "star,#1",
+    "do": "exit",
+    "how": "zip",
+    "to": "left"
+   },
+   {
+    "at": "why.",
+    "do": "enter",
+    "how": "drop",
+    "to": "left"
+   },
+   {
+    "at": "big",
+    "do": "hold",
+    "tool": "pointer"
+   },
+   {
+    "at": "layers.#1",
+    "do": "use",
+    "target": "el:body"
+   },
+   {
+    "at": "Hydrogen",
+    "do": "use",
+    "target": "el:layer0"
+   },
+   {
+    "at": "helium.#1",
+    "do": "use",
+    "target": "el:layer1"
+   },
+   {
+    "at": "heavier#1",
+    "do": "use",
+    "target": "el:layer2"
+   },
+   {
+    "at": "heavier#2",
+    "do": "use",
+    "target": "el:layer3"
+   },
+   {
+    "at": "iron",
+    "do": "use",
+    "target": "el:layer4",
+    "until": "core,"
+   },
+   {
+    "at": "lighter",
+    "do": "nod"
+   },
+   {
+    "at": "layers#2",
+    "do": "use",
+    "target": "el:layer1",
+    "until": "it.#3"
+   },
+   {
+    "at": "When",
+    "do": "exit",
+    "how": "zip",
+    "to": "left"
+   },
+   {
+    "at": "And#4+8f",
+    "do": "enter",
+    "how": "skid",
+    "to": "left"
+   },
+   {
+    "at": "holds",
+    "do": "hold",
+    "tool": "magnifier"
+   },
+   {
+    "at": "a#7",
+    "do": "use",
+    "target": "el:subject",
+    "until": "surprise:"
+   },
+   {
+    "at": "shell",
+    "do": "gasp",
+    "target": "el:subject"
+   },
+   {
+    "at": "The#9",
+    "do": "drop"
+   },
+   {
+    "at": "layers#3",
+    "do": "point",
+    "target": "el:body"
+   },
+   {
+    "at": "mixed-4f",
+    "do": "push",
+    "target": "el:mix"
+   },
+   {
+    "at": "explosion.#2",
+    "do": "listen"
+   },
+   {
+    "at": "How",
+    "do": "what"
+   },
+   {
+    "at": "before?#2",
+    "do": "shrug"
+   },
+   {
+    "at": "scientists",
+    "do": "listen"
+   },
+   {
+    "at": "they",
+    "do": "nod"
+   },
+   {
+    "at": "Hours.#2",
+    "do": "gasp",
+    "target": "el:number"
+   },
+   {
+    "at": "Clouds",
+    "do": "exit",
+    "how": "zip",
+    "to": "left"
+   },
+   {
+    "at": "From+6f",
+    "do": "enter",
+    "how": "pop",
+    "box": "caption",
+    "along": 0.12
+   },
+   {
+    "at": "gone,",
+    "do": "wave"
+   },
+   {
+    "at": "spacecraft",
+    "do": "point",
+    "target": "right"
+   },
+   {
+    "at": "way.",
+    "do": "exit",
+    "how": "jet",
+    "to": "right"
+   }
+  ]
+ }
+}

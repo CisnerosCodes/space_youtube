@@ -1,0 +1,542 @@
+{
+ "audio": "voice.mp3",
+ "duration": 39.89,
+ "text": "The space station?  is falling.  Right now.  Up there, gravity is still about 90% as strong.  So why do astronauts float?  Do not say zero gravity. I can hear you thinking it.  Newton's Answer  A cannon on a very tall mountain. Fire it, and the ball falls to Earth. Fire it faster, and it lands farther away.  At the proper speed, the curve of its fall matches the curve of Earth. It keeps falling. It never lands.  For the station, that speed is 17,500 miles per hour. The crew floats because everything is falling together around the Earth.  Which is why, at this exact moment,",
+ "words": [
+  {
+   "w": "The",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "w": "space",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "station?",
+   "start": 0.24,
+   "end": 0.8
+  },
+  {
+   "w": "is",
+   "start": 1.08,
+   "end": 1.24
+  },
+  {
+   "w": "falling.",
+   "start": 1.24,
+   "end": 2.02
+  },
+  {
+   "w": "Right",
+   "start": 2.156,
+   "end": 2.376
+  },
+  {
+   "w": "now.",
+   "start": 2.376,
+   "end": 2.656
+  },
+  {
+   "w": "Up",
+   "start": 2.91,
+   "end": 3.11
+  },
+  {
+   "w": "there,",
+   "start": 3.11,
+   "end": 3.39
+  },
+  {
+   "w": "gravity",
+   "start": 3.39,
+   "end": 3.81
+  },
+  {
+   "w": "is",
+   "start": 3.81,
+   "end": 3.93
+  },
+  {
+   "w": "still",
+   "start": 3.93,
+   "end": 4.15
+  },
+  {
+   "w": "about",
+   "start": 4.15,
+   "end": 4.43
+  },
+  {
+   "w": "90",
+   "start": 4.43,
+   "end": 4.95
+  },
+  {
+   "w": "%",
+   "start": 4.95,
+   "end": 5.31
+  },
+  {
+   "w": "as",
+   "start": 5.31,
+   "end": 5.47
+  },
+  {
+   "w": "strong.",
+   "start": 5.47,
+   "end": 5.91
+  },
+  {
+   "w": "So",
+   "start": 5.91,
+   "end": 6.23
+  },
+  {
+   "w": "why",
+   "start": 6.23,
+   "end": 6.69
+  },
+  {
+   "w": "do",
+   "start": 6.69,
+   "end": 7.03
+  },
+  {
+   "w": "astronauts",
+   "start": 7.03,
+   "end": 7.63
+  },
+  {
+   "w": "float?",
+   "start": 7.63,
+   "end": 8.39
+  },
+  {
+   "w": "Do",
+   "start": 8.839,
+   "end": 8.979
+  },
+  {
+   "w": "not",
+   "start": 8.979,
+   "end": 9.199
+  },
+  {
+   "w": "say",
+   "start": 9.199,
+   "end": 9.419
+  },
+  {
+   "w": "zero",
+   "start": 9.419,
+   "end": 9.719
+  },
+  {
+   "w": "gravity.",
+   "start": 9.719,
+   "end": 10.139
+  },
+  {
+   "w": "I",
+   "start": 10.139,
+   "end": 10.419
+  },
+  {
+   "w": "can",
+   "start": 10.419,
+   "end": 10.579
+  },
+  {
+   "w": "hear",
+   "start": 10.579,
+   "end": 10.879
+  },
+  {
+   "w": "you",
+   "start": 10.879,
+   "end": 11.119
+  },
+  {
+   "w": "thinking",
+   "start": 11.119,
+   "end": 11.359
+  },
+  {
+   "w": "it.",
+   "start": 11.359,
+   "end": 11.659
+  },
+  {
+   "w": "Newton's",
+   "start": 11.734,
+   "end": 12.191
+  },
+  {
+   "w": "Answer",
+   "start": 12.191,
+   "end": 12.471
+  },
+  {
+   "w": "A",
+   "start": 12.841,
+   "end": 13.001
+  },
+  {
+   "w": "cannon",
+   "start": 13.001,
+   "end": 13.341
+  },
+  {
+   "w": "on",
+   "start": 13.341,
+   "end": 13.661
+  },
+  {
+   "w": "a",
+   "start": 13.661,
+   "end": 13.781
+  },
+  {
+   "w": "very",
+   "start": 13.781,
+   "end": 14.081
+  },
+  {
+   "w": "tall",
+   "start": 14.081,
+   "end": 14.381
+  },
+  {
+   "w": "mountain.",
+   "start": 14.381,
+   "end": 14.861
+  },
+  {
+   "w": "Fire",
+   "start": 14.861,
+   "end": 15.461
+  },
+  {
+   "w": "it,",
+   "start": 15.461,
+   "end": 15.701
+  },
+  {
+   "w": "and",
+   "start": 15.701,
+   "end": 15.921
+  },
+  {
+   "w": "the",
+   "start": 15.921,
+   "end": 16.041
+  },
+  {
+   "w": "ball",
+   "start": 16.041,
+   "end": 16.241
+  },
+  {
+   "w": "falls",
+   "start": 16.241,
+   "end": 16.581
+  },
+  {
+   "w": "to",
+   "start": 16.581,
+   "end": 16.741
+  },
+  {
+   "w": "Earth.",
+   "start": 16.741,
+   "end": 17.061
+  },
+  {
+   "w": "Fire",
+   "start": 17.061,
+   "end": 17.581
+  },
+  {
+   "w": "it",
+   "start": 17.581,
+   "end": 17.741
+  },
+  {
+   "w": "faster,",
+   "start": 17.741,
+   "end": 18.461
+  },
+  {
+   "w": "and",
+   "start": 18.461,
+   "end": 18.901
+  },
+  {
+   "w": "it",
+   "start": 18.901,
+   "end": 19.021
+  },
+  {
+   "w": "lands",
+   "start": 19.021,
+   "end": 19.281
+  },
+  {
+   "w": "farther",
+   "start": 19.281,
+   "end": 19.521
+  },
+  {
+   "w": "away.",
+   "start": 19.521,
+   "end": 20.061
+  },
+  {
+   "w": "At",
+   "start": 20.061,
+   "end": 20.501
+  },
+  {
+   "w": "the",
+   "start": 20.501,
+   "end": 20.641
+  },
+  {
+   "w": "proper",
+   "start": 20.641,
+   "end": 21.141
+  },
+  {
+   "w": "speed,",
+   "start": 21.141,
+   "end": 21.861
+  },
+  {
+   "w": "the",
+   "start": 21.861,
+   "end": 22.061
+  },
+  {
+   "w": "curve",
+   "start": 22.061,
+   "end": 22.501
+  },
+  {
+   "w": "of",
+   "start": 22.501,
+   "end": 22.761
+  },
+  {
+   "w": "its",
+   "start": 22.761,
+   "end": 22.881
+  },
+  {
+   "w": "fall",
+   "start": 22.881,
+   "end": 23.121
+  },
+  {
+   "w": "matches",
+   "start": 23.121,
+   "end": 23.741
+  },
+  {
+   "w": "the",
+   "start": 23.741,
+   "end": 24.181
+  },
+  {
+   "w": "curve",
+   "start": 24.181,
+   "end": 24.461
+  },
+  {
+   "w": "of",
+   "start": 24.461,
+   "end": 24.721
+  },
+  {
+   "w": "Earth.",
+   "start": 24.721,
+   "end": 25.301
+  },
+  {
+   "w": "It",
+   "start": 25.301,
+   "end": 25.861
+  },
+  {
+   "w": "keeps",
+   "start": 25.861,
+   "end": 26.101
+  },
+  {
+   "w": "falling.",
+   "start": 26.101,
+   "end": 26.581
+  },
+  {
+   "w": "It",
+   "start": 26.581,
+   "end": 26.841
+  },
+  {
+   "w": "never",
+   "start": 26.841,
+   "end": 27.201
+  },
+  {
+   "w": "lands.",
+   "start": 27.201,
+   "end": 27.801
+  },
+  {
+   "w": "For",
+   "start": 27.801,
+   "end": 28.181
+  },
+  {
+   "w": "the",
+   "start": 28.181,
+   "end": 28.241
+  },
+  {
+   "w": "station,",
+   "start": 28.241,
+   "end": 28.661
+  },
+  {
+   "w": "that",
+   "start": 28.661,
+   "end": 29.001
+  },
+  {
+   "w": "speed",
+   "start": 29.001,
+   "end": 29.221
+  },
+  {
+   "w": "is",
+   "start": 29.221,
+   "end": 29.561
+  },
+  {
+   "w": "17",
+   "start": 29.561,
+   "end": 29.961
+  },
+  {
+   "w": ",500",
+   "start": 29.961,
+   "end": 30.961
+  },
+  {
+   "w": "miles",
+   "start": 30.961,
+   "end": 31.521
+  },
+  {
+   "w": "per",
+   "start": 31.521,
+   "end": 31.821
+  },
+  {
+   "w": "hour.",
+   "start": 31.821,
+   "end": 32.321
+  },
+  {
+   "w": "The",
+   "start": 32.321,
+   "end": 32.761
+  },
+  {
+   "w": "crew",
+   "start": 32.761,
+   "end": 32.941
+  },
+  {
+   "w": "floats",
+   "start": 32.941,
+   "end": 33.281
+  },
+  {
+   "w": "because",
+   "start": 33.281,
+   "end": 33.581
+  },
+  {
+   "w": "everything",
+   "start": 33.581,
+   "end": 34.121
+  },
+  {
+   "w": "is",
+   "start": 34.121,
+   "end": 34.541
+  },
+  {
+   "w": "falling",
+   "start": 34.541,
+   "end": 34.821
+  },
+  {
+   "w": "together",
+   "start": 34.821,
+   "end": 35.361
+  },
+  {
+   "w": "around",
+   "start": 35.361,
+   "end": 36.061
+  },
+  {
+   "w": "the",
+   "start": 36.061,
+   "end": 36.541
+  },
+  {
+   "w": "Earth.",
+   "start": 36.541,
+   "end": 36.901
+  },
+  {
+   "w": "Which",
+   "start": 37.146,
+   "end": 37.366
+  },
+  {
+   "w": "is",
+   "start": 37.366,
+   "end": 37.446
+  },
+  {
+   "w": "why,",
+   "start": 37.446,
+   "end": 37.846
+  },
+  {
+   "w": "at",
+   "start": 37.846,
+   "end": 38.426
+  },
+  {
+   "w": "this",
+   "start": 38.426,
+   "end": 38.626
+  },
+  {
+   "w": "exact",
+   "start": 38.626,
+   "end": 39.086
+  },
+  {
+   "w": "moment,",
+   "start": 39.086,
+   "end": 39.686
+  }
+ ]
+}

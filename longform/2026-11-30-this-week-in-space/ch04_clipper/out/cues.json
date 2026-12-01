@@ -1,0 +1,132 @@
+[
+ {
+  "frame": 140,
+  "fps": 30,
+  "t": 4.667,
+  "type": "hard_cut",
+  "note": "liftoff leaves left, back arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 221,
+  "fps": 30,
+  "t": 7.367,
+  "type": "hard_cut",
+  "note": "back leaves up, distance arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 233,
+  "fps": 30,
+  "t": 7.767,
+  "type": "cat_in",
+  "note": "the cat enters (pop)"
+ },
+ {
+  "frame": 270,
+  "fps": 30,
+  "t": 9,
+  "type": "number_slam",
+  "note": "distance: 1,950 counts up",
+  "gain_db": -2
+ },
+ {
+  "frame": 387,
+  "fps": 30,
+  "t": 12.9,
+  "type": "chip_in",
+  "note": "the next dated event appears"
+ },
+ {
+  "frame": 482,
+  "fps": 30,
+  "t": 16.067,
+  "type": "number_slam",
+  "note": "west: 3:14 P.M. EST slams in"
+ },
+ {
+  "frame": 616,
+  "fps": 30,
+  "t": 20.533,
+  "type": "number_slam",
+  "note": "journey: 1.8 BILLION slams in"
+ },
+ {
+  "frame": 952,
+  "fps": 30,
+  "t": 31.733,
+  "type": "reveal_hit",
+  "note": "why: reveal on \"speed.\" (punch-in zoom)"
+ },
+ {
+  "frame": 952,
+  "fps": 30,
+  "t": 31.733,
+  "type": "reveal",
+  "note": "why: swell into the reveal on \"speed.\""
+ },
+ {
+  "frame": 1023,
+  "fps": 30,
+  "t": 34.1,
+  "type": "number_slam",
+  "note": "flyby: GRAVITY ASSIST slams in"
+ },
+ {
+  "frame": 1136,
+  "fps": 30,
+  "t": 37.867,
+  "type": "scene_move",
+  "note": "flyby: a photo lens opens from the craft",
+  "gain_db": -2
+ },
+ {
+  "frame": 1241,
+  "fps": 30,
+  "t": 41.367,
+  "type": "scene_move",
+  "note": "flyby: closest approach: the path bends"
+ },
+ {
+  "frame": 1352,
+  "fps": 30,
+  "t": 45.067,
+  "type": "reveal_hit",
+  "note": "flyby: reveal on \"faster\" (punch-in zoom)"
+ },
+ {
+  "frame": 1352,
+  "fps": 30,
+  "t": 45.067,
+  "type": "reveal",
+  "note": "flyby: swell into the reveal on \"faster\""
+ },
+ {
+  "frame": 1563,
+  "fps": 30,
+  "t": 52.1,
+  "type": "number_slam",
+  "note": "mars: 550 slams in"
+ },
+ {
+  "frame": 1915,
+  "fps": 30,
+  "t": 63.833,
+  "type": "number_slam",
+  "note": "instruments: ALL NINE slams in"
+ },
+ {
+  "frame": 2477,
+  "fps": 30,
+  "t": 82.567,
+  "type": "reveal_hit",
+  "note": "jupiter: reveal on \"April\" (punch-in zoom)"
+ },
+ {
+  "frame": 2477,
+  "fps": 30,
+  "t": 82.567,
+  "type": "reveal",
+  "note": "jupiter: swell into the reveal on \"April\""
+ }
+]

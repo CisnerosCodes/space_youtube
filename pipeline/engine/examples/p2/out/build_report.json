@@ -1,9 +1,47 @@
 {
- "built": "2026-10-19T16:49:37.415Z",
+ "built": "2026-12-01T07:59:08.606Z",
  "shortDir": "pipeline/engine/examples/p2",
+ "style": "classic",
+ "format": "short",
+ "size": [
+  1080,
+  1920
+ ],
+ "ending": "next",
+ "series": "JUST DISCOVERED",
+ "seriesColor": "#6FD3EE",
+ "bed": "bedD_tense",
  "frames": 951,
  "seconds": 31.7,
- "buildSeconds": 8.4,
+ "buildSeconds": 13.6,
+ "hook": null,
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 284,
+  "photoMisses": 0,
+  "sourceFrames": 667,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
+ "loop": null,
+ "rhythm": {
+  "firstFrameMoving": false,
+  "firstFrameMotion": 0.006,
+  "pictureHoldMaxS": 2.4,
+  "pictureHoldAtFrame": 572,
+  "pictureHoldLimitS": 3,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 0.517,
+  "reveals": [],
+  "lastWordEndS": 30,
+  "tailS": 1.7,
+  "beats120": 63.4,
+  "onBeatGrid": false
+ },
+ "next": [],
  "beats": [
   {
    "i": 0,
@@ -16,7 +54,8 @@
    "transition": {
     "type": "none",
     "N": 0
-   }
+   },
+   "reveal": null
   },
   {
    "i": 1,
@@ -30,7 +69,8 @@
     "type": "morph",
     "frames": 12,
     "N": 12
-   }
+   },
+   "reveal": null
   },
   {
    "i": 2,
@@ -44,7 +84,8 @@
     "type": "iris",
     "frames": 14,
     "N": 14
-   }
+   },
+   "reveal": null
   },
   {
    "i": 3,
@@ -58,7 +99,8 @@
     "type": "iris",
     "frames": 14,
     "N": 14
-   }
+   },
+   "reveal": null
   },
   {
    "i": 4,
@@ -72,7 +114,8 @@
     "type": "iris",
     "frames": 14,
     "N": 14
-   }
+   },
+   "reveal": null
   },
   {
    "i": 5,
@@ -86,7 +129,8 @@
     "type": "morph",
     "frames": 12,
     "N": 12
-   }
+   },
+   "reveal": null
   },
   {
    "i": 6,
@@ -101,7 +145,8 @@
     "dir": "up",
     "frames": 12,
     "N": 12
-   }
+   },
+   "reveal": null
   },
   {
    "i": 7,
@@ -114,115 +159,137 @@
    "transition": {
     "type": "cut",
     "N": 0
-   }
+   },
+   "reveal": null
   }
  ],
  "chunks": [
   {
    "f0": 3,
    "f1": 65,
+   "aside": false,
    "text": "A flash lasting / one thousandth"
   },
   {
    "f0": 65,
    "f1": 104,
+   "aside": false,
    "text": "of a second left / when the universe"
   },
   {
    "f0": 104,
    "f1": 172,
+   "aside": false,
    "text": "was only three / billion years old."
   },
   {
    "f0": 172,
    "f1": 227,
+   "aside": false,
    "text": "Astronomers just / confirmed the"
   },
   {
    "f0": 227,
    "f1": 303,
+   "aside": false,
    "text": "farthest fast radio / burst ever seen."
   },
   {
    "f0": 303,
    "f1": 327,
+   "aside": false,
    "text": "Nobody knows"
   },
   {
    "f0": 327,
    "f1": 357,
+   "aside": false,
    "text": "what makes / these bursts."
   },
   {
    "f0": 357,
    "f1": 399,
+   "aside": false,
    "text": "So what was / out there?"
   },
   {
    "f0": 399,
    "f1": 441,
+   "aside": false,
    "text": "Ground / telescopes saw"
   },
   {
    "f0": 441,
    "f1": 489,
+   "aside": false,
    "text": "nothing at / that spot."
   },
   {
    "f0": 489,
    "f1": 540,
+   "aside": false,
    "text": "Webb found / a galaxy."
   },
   {
    "f0": 540,
    "f1": 603,
+   "aside": false,
    "text": "A dwarf, one / thousand times"
   },
   {
    "f0": 603,
    "f1": 650,
+   "aside": false,
    "text": "less massive / than expected."
   },
   {
    "f0": 650,
    "f1": 669,
+   "aside": false,
    "text": "That makes"
   },
   {
    "f0": 669,
    "f1": 703,
+   "aside": false,
    "text": "a neutron / star merger"
   },
   {
    "f0": 703,
    "f1": 770,
+   "aside": false,
    "text": "very unlikely, / the team says."
   },
   {
    "f0": 770,
    "f1": 793,
+   "aside": false,
    "text": "MeerKAT may"
   },
   {
    "f0": 793,
    "f1": 858,
+   "aside": false,
    "text": "find several more / every year."
   },
   {
    "f0": 858,
    "f1": 884,
+   "aside": false,
    "text": "Follow / Downlink Cat"
   },
   {
    "f0": 884,
    "f1": 951,
+   "aside": false,
    "text": "for the next one."
   }
  ],
  "cues": 16,
  "cat": {
-  "share": 0.595,
-  "framesOn": 566,
+  "opening": null,
+  "share": 0.594,
+  "framesOn": 565,
   "windows": [
    [
     6,
@@ -230,6 +297,10 @@
    ],
    [
     353,
+    353
+   ],
+   [
+    355,
     498
    ],
    [
@@ -257,6 +328,10 @@
    "thumbs",
    "wave"
   ],
+  "tools": [],
+  "customTools": [],
+  "savedToLibrary": [],
+  "loopFrom": null,
   "hits": 91,
   "hardHits": 0,
   "exemptHits": 77

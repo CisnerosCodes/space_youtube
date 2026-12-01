@@ -1,0 +1,1087 @@
+{
+ "audio": "take2.mp3",
+ "duration": 77.39,
+ "text": "This is Cassiopeia A.  It is what remains after the explosion of a massive star.  And NASA's Webb telescope has a new image of its hot dust.  It is more than a picture.  The dust is a record.  This is why. A big star burns in layers. Hydrogen fuses into helium. Then helium fuses into heavier  elements and heavier again, eventually stopping at iron in the core, with lighter elements fusing  in the layers around it. When the star goes supernova, those elements are scattered into  space, and some of them condense into grains of dust. So if you map which dust is where,  you are reading the inside of a star that no longer exists. Webb did exactly that,  system. One region was mostly silica dust, another was dominated by carbon dust. And the map holds a surprise: evidence of a shell merger. The layers inside the star mixed before the explosion. How long before? One of the scientists says it is telling us what was happening, they think, in the hours leading up to the collapse. Hours for a star. Clouds like this one will eventually seed a new generation of stars and planets.  from a star that is gone to a spacecraft that is very much on its way.  It gets here Thursday.",
+ "words": [
+  {
+   "w": "This",
+   "start": 0,
+   "end": 0.18
+  },
+  {
+   "w": "is",
+   "start": 0.18,
+   "end": 0.54
+  },
+  {
+   "w": "Cassiopeia",
+   "start": 0.54,
+   "end": 1.5
+  },
+  {
+   "w": "A.",
+   "start": 1.5,
+   "end": 1.76
+  },
+  {
+   "w": "It",
+   "start": 2.1,
+   "end": 2.22
+  },
+  {
+   "w": "is",
+   "start": 2.22,
+   "end": 2.34
+  },
+  {
+   "w": "what",
+   "start": 2.34,
+   "end": 2.48
+  },
+  {
+   "w": "remains",
+   "start": 2.48,
+   "end": 2.76
+  },
+  {
+   "w": "after",
+   "start": 2.76,
+   "end": 3.12
+  },
+  {
+   "w": "the",
+   "start": 3.12,
+   "end": 3.26
+  },
+  {
+   "w": "explosion",
+   "start": 3.26,
+   "end": 3.7
+  },
+  {
+   "w": "of",
+   "start": 3.7,
+   "end": 4.08
+  },
+  {
+   "w": "a",
+   "start": 4.08,
+   "end": 4.2
+  },
+  {
+   "w": "massive",
+   "start": 4.2,
+   "end": 4.88
+  },
+  {
+   "w": "star.",
+   "start": 4.88,
+   "end": 5.44
+  },
+  {
+   "w": "And",
+   "start": 5.62,
+   "end": 6.0
+  },
+  {
+   "w": "NASA's",
+   "start": 6.0,
+   "end": 6.46
+  },
+  {
+   "w": "Webb",
+   "start": 6.46,
+   "end": 6.62
+  },
+  {
+   "w": "telescope",
+   "start": 6.62,
+   "end": 6.94
+  },
+  {
+   "w": "has",
+   "start": 6.94,
+   "end": 7.32
+  },
+  {
+   "w": "a",
+   "start": 7.32,
+   "end": 7.48
+  },
+  {
+   "w": "new",
+   "start": 7.48,
+   "end": 7.8
+  },
+  {
+   "w": "image",
+   "start": 7.8,
+   "end": 8.14
+  },
+  {
+   "w": "of",
+   "start": 8.14,
+   "end": 8.38
+  },
+  {
+   "w": "its",
+   "start": 8.38,
+   "end": 8.5
+  },
+  {
+   "w": "hot",
+   "start": 8.5,
+   "end": 8.8
+  },
+  {
+   "w": "dust.",
+   "start": 8.8,
+   "end": 9.4
+  },
+  {
+   "w": "It",
+   "start": 9.4,
+   "end": 9.84
+  },
+  {
+   "w": "is",
+   "start": 9.84,
+   "end": 10.0
+  },
+  {
+   "w": "more",
+   "start": 10.0,
+   "end": 10.48
+  },
+  {
+   "w": "than",
+   "start": 10.48,
+   "end": 10.7
+  },
+  {
+   "w": "a",
+   "start": 10.7,
+   "end": 10.86
+  },
+  {
+   "w": "picture.",
+   "start": 10.86,
+   "end": 11.22
+  },
+  {
+   "w": "The",
+   "start": 11.22,
+   "end": 11.5
+  },
+  {
+   "w": "dust",
+   "start": 11.5,
+   "end": 11.78
+  },
+  {
+   "w": "is",
+   "start": 11.78,
+   "end": 12.08
+  },
+  {
+   "w": "a",
+   "start": 12.08,
+   "end": 12.18
+  },
+  {
+   "w": "record.",
+   "start": 12.18,
+   "end": 12.7
+  },
+  {
+   "w": "This",
+   "start": 13.11,
+   "end": 13.31
+  },
+  {
+   "w": "is",
+   "start": 13.31,
+   "end": 13.45
+  },
+  {
+   "w": "why.",
+   "start": 13.45,
+   "end": 13.73
+  },
+  {
+   "w": "A",
+   "start": 13.91,
+   "end": 14.55
+  },
+  {
+   "w": "big",
+   "start": 14.55,
+   "end": 14.73
+  },
+  {
+   "w": "star",
+   "start": 14.73,
+   "end": 14.99
+  },
+  {
+   "w": "burns",
+   "start": 14.99,
+   "end": 15.35
+  },
+  {
+   "w": "in",
+   "start": 15.35,
+   "end": 15.59
+  },
+  {
+   "w": "layers.",
+   "start": 15.59,
+   "end": 16.21
+  },
+  {
+   "w": "Hydrogen",
+   "start": 16.35,
+   "end": 16.99
+  },
+  {
+   "w": "fuses",
+   "start": 16.99,
+   "end": 17.37
+  },
+  {
+   "w": "into",
+   "start": 17.37,
+   "end": 17.61
+  },
+  {
+   "w": "helium.",
+   "start": 17.61,
+   "end": 18.17
+  },
+  {
+   "w": "Then",
+   "start": 18.17,
+   "end": 18.55
+  },
+  {
+   "w": "helium",
+   "start": 18.55,
+   "end": 19.01
+  },
+  {
+   "w": "fuses",
+   "start": 19.01,
+   "end": 19.49
+  },
+  {
+   "w": "into",
+   "start": 19.49,
+   "end": 19.69
+  },
+  {
+   "w": "heavier",
+   "start": 19.69,
+   "end": 19.97
+  },
+  {
+   "w": "elements",
+   "start": 19.97,
+   "end": 20.33
+  },
+  {
+   "w": "and",
+   "start": 20.33,
+   "end": 20.57
+  },
+  {
+   "w": "heavier",
+   "start": 20.57,
+   "end": 20.81
+  },
+  {
+   "w": "again,",
+   "start": 20.81,
+   "end": 21.29
+  },
+  {
+   "w": "eventually",
+   "start": 21.29,
+   "end": 21.97
+  },
+  {
+   "w": "stopping",
+   "start": 21.97,
+   "end": 22.35
+  },
+  {
+   "w": "at",
+   "start": 22.35,
+   "end": 22.55
+  },
+  {
+   "w": "iron",
+   "start": 22.55,
+   "end": 22.97
+  },
+  {
+   "w": "in",
+   "start": 22.97,
+   "end": 23.27
+  },
+  {
+   "w": "the",
+   "start": 23.27,
+   "end": 23.31
+  },
+  {
+   "w": "core,",
+   "start": 23.31,
+   "end": 23.73
+  },
+  {
+   "w": "with",
+   "start": 23.73,
+   "end": 23.91
+  },
+  {
+   "w": "lighter",
+   "start": 23.91,
+   "end": 24.21
+  },
+  {
+   "w": "elements",
+   "start": 24.21,
+   "end": 24.53
+  },
+  {
+   "w": "fusing",
+   "start": 24.53,
+   "end": 24.87
+  },
+  {
+   "w": "in",
+   "start": 24.87,
+   "end": 25.09
+  },
+  {
+   "w": "the",
+   "start": 25.09,
+   "end": 25.13
+  },
+  {
+   "w": "layers",
+   "start": 25.13,
+   "end": 25.35
+  },
+  {
+   "w": "around",
+   "start": 25.35,
+   "end": 25.59
+  },
+  {
+   "w": "it.",
+   "start": 25.59,
+   "end": 26.05
+  },
+  {
+   "w": "When",
+   "start": 26.11,
+   "end": 26.59
+  },
+  {
+   "w": "the",
+   "start": 26.59,
+   "end": 26.73
+  },
+  {
+   "w": "star",
+   "start": 26.73,
+   "end": 26.91
+  },
+  {
+   "w": "goes",
+   "start": 26.91,
+   "end": 27.09
+  },
+  {
+   "w": "supernova,",
+   "start": 27.09,
+   "end": 27.91
+  },
+  {
+   "w": "those",
+   "start": 27.91,
+   "end": 28.25
+  },
+  {
+   "w": "elements",
+   "start": 28.25,
+   "end": 28.61
+  },
+  {
+   "w": "are",
+   "start": 28.61,
+   "end": 28.85
+  },
+  {
+   "w": "scattered",
+   "start": 28.85,
+   "end": 29.27
+  },
+  {
+   "w": "into",
+   "start": 29.27,
+   "end": 29.53
+  },
+  {
+   "w": "space,",
+   "start": 29.53,
+   "end": 30.05
+  },
+  {
+   "w": "and",
+   "start": 30.05,
+   "end": 30.27
+  },
+  {
+   "w": "some",
+   "start": 30.27,
+   "end": 30.55
+  },
+  {
+   "w": "of",
+   "start": 30.55,
+   "end": 30.71
+  },
+  {
+   "w": "them",
+   "start": 30.71,
+   "end": 30.89
+  },
+  {
+   "w": "condense",
+   "start": 30.89,
+   "end": 31.39
+  },
+  {
+   "w": "into",
+   "start": 31.39,
+   "end": 31.49
+  },
+  {
+   "w": "grains",
+   "start": 31.49,
+   "end": 31.71
+  },
+  {
+   "w": "of",
+   "start": 31.71,
+   "end": 31.95
+  },
+  {
+   "w": "dust.",
+   "start": 31.95,
+   "end": 32.47
+  },
+  {
+   "w": "So",
+   "start": 32.55,
+   "end": 33.07
+  },
+  {
+   "w": "if",
+   "start": 33.07,
+   "end": 33.19
+  },
+  {
+   "w": "you",
+   "start": 33.19,
+   "end": 33.29
+  },
+  {
+   "w": "map",
+   "start": 33.29,
+   "end": 33.51
+  },
+  {
+   "w": "which",
+   "start": 33.51,
+   "end": 33.81
+  },
+  {
+   "w": "dust",
+   "start": 33.81,
+   "end": 34.11
+  },
+  {
+   "w": "is",
+   "start": 34.11,
+   "end": 34.41
+  },
+  {
+   "w": "where,",
+   "start": 34.41,
+   "end": 34.85
+  },
+  {
+   "w": "you",
+   "start": 34.85,
+   "end": 35.23
+  },
+  {
+   "w": "are",
+   "start": 35.23,
+   "end": 35.35
+  },
+  {
+   "w": "reading",
+   "start": 35.35,
+   "end": 35.67
+  },
+  {
+   "w": "the",
+   "start": 35.67,
+   "end": 35.87
+  },
+  {
+   "w": "inside",
+   "start": 35.87,
+   "end": 36.27
+  },
+  {
+   "w": "of",
+   "start": 36.27,
+   "end": 36.49
+  },
+  {
+   "w": "a",
+   "start": 36.49,
+   "end": 36.57
+  },
+  {
+   "w": "star",
+   "start": 36.57,
+   "end": 36.81
+  },
+  {
+   "w": "that",
+   "start": 36.81,
+   "end": 37.09
+  },
+  {
+   "w": "no",
+   "start": 37.09,
+   "end": 37.33
+  },
+  {
+   "w": "longer",
+   "start": 37.33,
+   "end": 37.73
+  },
+  {
+   "w": "exists.",
+   "start": 37.73,
+   "end": 38.33
+  },
+  {
+   "w": "Webb",
+   "start": 38.73,
+   "end": 39.19
+  },
+  {
+   "w": "did",
+   "start": 39.19,
+   "end": 39.39
+  },
+  {
+   "w": "exactly",
+   "start": 39.39,
+   "end": 39.87
+  },
+  {
+   "w": "that,",
+   "start": 39.87,
+   "end": 40.41
+  },
+  {
+   "w": "system.",
+   "start": 43.09,
+   "end": 43.75
+  },
+  {
+   "w": "One",
+   "start": 43.81,
+   "end": 44.47
+  },
+  {
+   "w": "region",
+   "start": 44.47,
+   "end": 44.73
+  },
+  {
+   "w": "was",
+   "start": 44.73,
+   "end": 45.03
+  },
+  {
+   "w": "mostly",
+   "start": 45.03,
+   "end": 45.39
+  },
+  {
+   "w": "silica",
+   "start": 45.39,
+   "end": 45.75
+  },
+  {
+   "w": "dust,",
+   "start": 45.75,
+   "end": 46.19
+  },
+  {
+   "w": "another",
+   "start": 46.19,
+   "end": 46.53
+  },
+  {
+   "w": "was",
+   "start": 46.53,
+   "end": 46.85
+  },
+  {
+   "w": "dominated",
+   "start": 46.85,
+   "end": 47.31
+  },
+  {
+   "w": "by",
+   "start": 47.31,
+   "end": 47.65
+  },
+  {
+   "w": "carbon",
+   "start": 47.65,
+   "end": 47.93
+  },
+  {
+   "w": "dust.",
+   "start": 47.93,
+   "end": 48.41
+  },
+  {
+   "w": "And",
+   "start": 48.41,
+   "end": 48.85
+  },
+  {
+   "w": "the",
+   "start": 48.85,
+   "end": 48.95
+  },
+  {
+   "w": "map",
+   "start": 48.95,
+   "end": 49.19
+  },
+  {
+   "w": "holds",
+   "start": 49.19,
+   "end": 49.51
+  },
+  {
+   "w": "a",
+   "start": 49.51,
+   "end": 49.73
+  },
+  {
+   "w": "surprise:",
+   "start": 49.73,
+   "end": 50.47
+  },
+  {
+   "w": "evidence",
+   "start": 50.47,
+   "end": 51.11
+  },
+  {
+   "w": "of",
+   "start": 51.11,
+   "end": 51.45
+  },
+  {
+   "w": "a",
+   "start": 51.45,
+   "end": 51.57
+  },
+  {
+   "w": "shell",
+   "start": 51.57,
+   "end": 51.87
+  },
+  {
+   "w": "merger.",
+   "start": 51.87,
+   "end": 52.41
+  },
+  {
+   "w": "The",
+   "start": 52.41,
+   "end": 52.91
+  },
+  {
+   "w": "layers",
+   "start": 52.91,
+   "end": 53.17
+  },
+  {
+   "w": "inside",
+   "start": 53.17,
+   "end": 53.53
+  },
+  {
+   "w": "the",
+   "start": 53.53,
+   "end": 53.79
+  },
+  {
+   "w": "star",
+   "start": 53.79,
+   "end": 53.99
+  },
+  {
+   "w": "mixed",
+   "start": 53.99,
+   "end": 54.31
+  },
+  {
+   "w": "before",
+   "start": 54.31,
+   "end": 54.73
+  },
+  {
+   "w": "the",
+   "start": 54.73,
+   "end": 55.07
+  },
+  {
+   "w": "explosion.",
+   "start": 55.07,
+   "end": 55.73
+  },
+  {
+   "w": "How",
+   "start": 55.97,
+   "end": 56.63
+  },
+  {
+   "w": "long",
+   "start": 56.63,
+   "end": 56.83
+  },
+  {
+   "w": "before?",
+   "start": 56.83,
+   "end": 57.37
+  },
+  {
+   "w": "One",
+   "start": 57.47,
+   "end": 58.13
+  },
+  {
+   "w": "of",
+   "start": 58.13,
+   "end": 58.23
+  },
+  {
+   "w": "the",
+   "start": 58.23,
+   "end": 58.29
+  },
+  {
+   "w": "scientists",
+   "start": 58.29,
+   "end": 58.61
+  },
+  {
+   "w": "says",
+   "start": 58.61,
+   "end": 58.91
+  },
+  {
+   "w": "it",
+   "start": 58.91,
+   "end": 59.13
+  },
+  {
+   "w": "is",
+   "start": 59.13,
+   "end": 59.23
+  },
+  {
+   "w": "telling",
+   "start": 59.23,
+   "end": 59.47
+  },
+  {
+   "w": "us",
+   "start": 59.47,
+   "end": 59.67
+  },
+  {
+   "w": "what",
+   "start": 59.67,
+   "end": 59.89
+  },
+  {
+   "w": "was",
+   "start": 59.89,
+   "end": 60.03
+  },
+  {
+   "w": "happening,",
+   "start": 60.03,
+   "end": 60.51
+  },
+  {
+   "w": "they",
+   "start": 60.51,
+   "end": 60.69
+  },
+  {
+   "w": "think,",
+   "start": 60.69,
+   "end": 61.11
+  },
+  {
+   "w": "in",
+   "start": 61.11,
+   "end": 61.47
+  },
+  {
+   "w": "the",
+   "start": 61.47,
+   "end": 61.57
+  },
+  {
+   "w": "hours",
+   "start": 61.57,
+   "end": 62.07
+  },
+  {
+   "w": "leading",
+   "start": 62.07,
+   "end": 62.53
+  },
+  {
+   "w": "up",
+   "start": 62.53,
+   "end": 62.81
+  },
+  {
+   "w": "to",
+   "start": 62.81,
+   "end": 62.95
+  },
+  {
+   "w": "the",
+   "start": 62.95,
+   "end": 63.03
+  },
+  {
+   "w": "collapse.",
+   "start": 63.03,
+   "end": 63.69
+  },
+  {
+   "w": "Hours",
+   "start": 63.97,
+   "end": 64.63
+  },
+  {
+   "w": "for",
+   "start": 64.63,
+   "end": 65.15
+  },
+  {
+   "w": "a",
+   "start": 65.15,
+   "end": 65.29
+  },
+  {
+   "w": "star.",
+   "start": 65.29,
+   "end": 65.93
+  },
+  {
+   "w": "Clouds",
+   "start": 66.35,
+   "end": 67.01
+  },
+  {
+   "w": "like",
+   "start": 67.01,
+   "end": 67.05
+  },
+  {
+   "w": "this",
+   "start": 67.05,
+   "end": 67.23
+  },
+  {
+   "w": "one",
+   "start": 67.23,
+   "end": 67.37
+  },
+  {
+   "w": "will",
+   "start": 67.37,
+   "end": 67.55
+  },
+  {
+   "w": "eventually",
+   "start": 67.55,
+   "end": 67.95
+  },
+  {
+   "w": "seed",
+   "start": 67.95,
+   "end": 68.39
+  },
+  {
+   "w": "a",
+   "start": 68.39,
+   "end": 68.51
+  },
+  {
+   "w": "new",
+   "start": 68.51,
+   "end": 68.69
+  },
+  {
+   "w": "generation",
+   "start": 68.69,
+   "end": 69.03
+  },
+  {
+   "w": "of",
+   "start": 69.03,
+   "end": 69.41
+  },
+  {
+   "w": "stars",
+   "start": 69.41,
+   "end": 69.71
+  },
+  {
+   "w": "and",
+   "start": 69.71,
+   "end": 70.13
+  },
+  {
+   "w": "planets.",
+   "start": 70.13,
+   "end": 70.79
+  },
+  {
+   "w": "from",
+   "start": 71.61,
+   "end": 71.81
+  },
+  {
+   "w": "a",
+   "start": 71.81,
+   "end": 71.91
+  },
+  {
+   "w": "star",
+   "start": 71.91,
+   "end": 72.09
+  },
+  {
+   "w": "that",
+   "start": 72.09,
+   "end": 72.21
+  },
+  {
+   "w": "is",
+   "start": 72.21,
+   "end": 72.33
+  },
+  {
+   "w": "gone",
+   "start": 72.33,
+   "end": 72.53
+  },
+  {
+   "w": "to",
+   "start": 72.53,
+   "end": 73.05
+  },
+  {
+   "w": "a",
+   "start": 73.05,
+   "end": 73.19
+  },
+  {
+   "w": "spacecraft",
+   "start": 73.19,
+   "end": 73.61
+  },
+  {
+   "w": "that",
+   "start": 73.61,
+   "end": 73.97
+  },
+  {
+   "w": "is",
+   "start": 73.97,
+   "end": 74.15
+  },
+  {
+   "w": "very",
+   "start": 74.15,
+   "end": 74.47
+  },
+  {
+   "w": "much",
+   "start": 74.47,
+   "end": 74.77
+  },
+  {
+   "w": "on",
+   "start": 74.77,
+   "end": 75.05
+  },
+  {
+   "w": "its",
+   "start": 75.05,
+   "end": 75.23
+  },
+  {
+   "w": "way.",
+   "start": 75.23,
+   "end": 75.49
+  },
+  {
+   "w": "It",
+   "start": 75.9,
+   "end": 76.1
+  },
+  {
+   "w": "gets",
+   "start": 76.1,
+   "end": 76.3
+  },
+  {
+   "w": "here",
+   "start": 76.3,
+   "end": 76.42
+  },
+  {
+   "w": "Thursday.",
+   "start": 76.42,
+   "end": 76.82
+  }
+ ]
+}

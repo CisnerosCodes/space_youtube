@@ -1,0 +1,191 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "stt_model": "openai/whisper-large-v3",
+ "created": "2026-11-30T17:42:14Z",
+ "seconds": 127.55,
+ "text": "The space station is falling. Right now. And so is everyone on it. That sounds wrong, because everybody knows there is no gravity in space. Except there is. Many people think gravity does not exist up there, and NASA calls that a mistake. The station orbits at an altitude between 200 and 250 miles. At that altitude, Earth's gravity is about 90 percent of what it is on the surface. If you weighed 100 pounds on the ground, and you could climb a ladder all the way up to the station, you would weigh 90 pounds at the top. So why do astronauts float? Start with something simpler. Drop an apple, and it falls. Throw it, and it still falls. It just lands farther away. Newton turned that into a thought experiment. Imagine a cannon at the top of a very tall mountain. Fire it, and the cannonball falls to Earth. The greater the speed, the farther it travels before landing. Now keep going. There is a proper speed where the curve of its fall matches the curve of Earth. The ball keeps falling toward the ground, and it never hits it. That is an orbit. Continuous free fall, around the Earth. For the space station, that speed is 17,500 miles per hour. Five miles every second. It circles the whole planet about every 90 minutes, so in 24 hours the crew travels through 16 sunrises and sunsets. And this is why they float. In a vacuum, gravity makes all objects fall at the same rate. A hammer and a feather, with no air in the way, fall together. So picture a free-fall ride at an amusement park. If you let go of something at the start of the drop, it falls right along with you, and it appears to float in front of you. That is the station. The spacecraft, its crew, and everything aboard are all falling together. Not toward the Earth. Around it. You can get the same effect on the ground, for a moment. NASA has a shaft some 500 feet deep, where a test package can fall in a vacuum for just over 5 seconds. Five seconds of weightlessness. The station is the drop that never ends. One more thing. The Moon stays in orbit for the same reason. The Moon is falling around the Earth too. So those two cargo ships were never flying up to something parked in the sky. They were sent after something that is falling, and never lands.",
+ "direction": "You are a young, nerdy science creator in your early twenties, a little scrawny, filming a vertical video for your followers. Talk like a popular creator on TikTok or YouTube Shorts, not a narrator: conversational, a grin in your voice, genuinely hyped. Hit the hook hard, take a tiny beat before each reveal, punch the key words (falling, 90 percent, 90 pounds, float, cannon, never, orbit, 17,500, 16, together, Around, 500, Moon), speed up through setup lines and slow down on the payoff. Energy: high. A little more cat: a playful purr on a few r sounds and a small 'mrr'-like rise on the question line. Still natural, never a meow. This is the payoff chapter of the show: an explainer told with delight, building step by step. Fast and light through the setup, a half-beat pause before each reveal, slow and punched on 'it never hits it', 'That is an orbit.', 'Around it.' and 'The Moon is falling around the Earth too.' The final line closes the story: land it.",
+ "usd": 0.06197,
+ "cost": {
+  "tts_usd": 0.059968,
+  "stt_usd": 0.002002,
+  "total_usd": 0.06197,
+  "estimated": false,
+  "note": "tts cost from /generation (retried while 404); estimated at 0.000227 USD per audio second when it never answered"
+ },
+ "takes_tried": 2,
+ "chosen_take": 2,
+ "verified": true,
+ "diff": {
+  "ok": true,
+  "counts": {
+   "content": 0,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 1
+  },
+  "script_tokens": 419,
+  "heard_tokens": 418,
+  "differences": [],
+  "joined": [
+   {
+    "script": "free fall,",
+    "heard": "freefall",
+    "script_index": [
+     197
+    ],
+    "heard_index": [
+     197
+    ],
+    "kind": "joined"
+   }
+  ]
+ },
+ "gaps": [],
+ "takes": [
+  {
+   "take": 1,
+   "file": "work/voice/take1.mp3",
+   "seconds": 132.62,
+   "generation_id": "gen-tts-1796060459-VfbENOeD64HXXt0Z1oUG",
+   "stt_usd": 0.001016,
+   "gaps": [
+    {
+     "from": 79.48,
+     "to": 81.78,
+     "clip": "take1.gap_79.48.mp3",
+     "clip_text": "In a vacuum, gravity makes all objects fall at the same time.",
+     "inserted": "In a vacuum, gravity makes",
+     "kind": "dropped words"
+    }
+   ],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 1,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 0
+    },
+    "script_tokens": 419,
+    "heard_tokens": 417,
+    "differences": [
+     {
+      "script": "objects fall",
+      "heard": "",
+      "script_index": [
+       250
+      ],
+      "heard_index": null,
+      "kind": "content"
+     }
+    ],
+    "joined": []
+   },
+   "tts_usd": 0.0301055,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 2,
+   "file": "work/voice/take2.mp3",
+   "seconds": 131.53,
+   "generation_id": "gen-tts-1796060494-O7vEyopQ9ZaXv1xcKX02",
+   "stt_usd": 0.000986,
+   "gaps": [],
+   "diff": {
+    "ok": true,
+    "counts": {
+     "content": 0,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 1
+    },
+    "script_tokens": 419,
+    "heard_tokens": 418,
+    "differences": [],
+    "joined": [
+     {
+      "script": "free fall,",
+      "heard": "freefall",
+      "script_index": [
+       197
+      ],
+      "heard_index": [
+       197
+      ],
+      "kind": "joined"
+     }
+    ]
+   },
+   "tts_usd": 0.0298625,
+   "tts_usd_estimated": false
+  }
+ ],
+ "elapsed_s": 75.5,
+ "tightened": {
+  "seconds_before": 131.53,
+  "seconds_after": 127.55,
+  "removed_s": 3.85,
+  "max_pause": 0.5,
+  "keep": 0.35,
+  "cuts": [
+   [
+    4.67,
+    4.907
+   ],
+   [
+    15.569,
+    15.832
+   ],
+   [
+    30.212,
+    30.368
+   ],
+   [
+    32.354,
+    32.774
+   ],
+   [
+    36.257,
+    36.435
+   ],
+   [
+    39.62,
+    39.894
+   ],
+   [
+    64.391,
+    64.6
+   ],
+   [
+    95.099,
+    95.437
+   ],
+   [
+    101.838,
+    102.335
+   ],
+   [
+    112.676,
+    112.865
+   ],
+   [
+    115.268,
+    115.641
+   ],
+   [
+    116.432,
+    116.698
+   ],
+   [
+    129.897,
+    130.102
+   ],
+   [
+    131.279,
+    131.53
+   ]
+  ]
+ }
+}

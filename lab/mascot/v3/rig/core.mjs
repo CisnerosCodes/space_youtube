@@ -5,6 +5,10 @@
 // v3 changes against v2: limbs are numeric specs solved by two-bone IK (arms and legs blend
 // smoothly between any two poses), new crouch / squash / lean channels, a thumbs-up paw, props,
 // extra faces for the acting library. The eyes, brows, mouth and effects are unchanged from v2.
+// Close-up channels (Dec 1, 2026, merged from lab/mascot/closeups/rig/close.mjs), all off by default so
+// every existing drawing is unchanged: jaw (the chin drops), hsq (head squash and stretch), eyeSL / eyeSR
+// (per-eye size), pupils 'pin' and 'big', mouth.H (mouth depth) and mouth.flat (a flat line), plus four
+// close-up faces in EXPR (jawdrop, stunned, delighted, deadpan) for the reaction cut-in.
 
 export const PAL = { ink: '#0B0B0C', paper: '#F2EFE8', amber: '#F5B83D', muted: '#8C8A85' };
 
@@ -95,7 +99,7 @@ export const DEFAULT = {
   eyeScale: 1,
   pupil: 'tall', pw: 1, look: [0, 0], glint: 1,
   browL: { dy: 0, a: 0 }, browR: { dy: 0, a: 0 },
-  mouth: { w: 30, sm: 0.35, op: 0, rnd: 0, sk: 0, fang: 0 },
+  mouth: { w: 30, sm: 0.35, op: 0, rnd: 0, sk: 0, fang: 0, H: 64, flat: 0 },   // H = mouth depth, flat 1 = a flat line
   armL: { ...ARM0 }, armR: { ...ARM0 },
   legL: { ...LEG0 }, legR: { ...LEG0 },
   tail: { ...TAIL0 },
@@ -107,6 +111,9 @@ export const DEFAULT = {
   fx: null, fxAmt: 1,
   blink: 0, talk: 0, twitchL: 0, twitchR: 0,
   props: { ...PROPS0 },
+  // close-up channels (off by default): jaw 0..1.3 drops the chin; hsq -1..1 squashes (+) or stretches (-)
+  // the head about the neck top; eyeSL / eyeSR scale one eye on top of eyeScale
+  jaw: 0, hsq: 0, eyeSL: 1, eyeSR: 1,
 };
 const NESTED = ['browL', 'browR', 'mouth', 'armL', 'armR', 'legL', 'legR', 'tail', 'props'];
 export function state(over = {}) {
@@ -223,7 +230,18 @@ export const EXPR = {
   focus: state({ lidL: 0.22, lidR: 0.22, lidAL: 10, lidAR: 10, browL: { dy: 0, a: 12 }, browR: { dy: 0, a: 12 }, mouth: { w: 26, sm: 0.5, sk: 0.5 }, earL: -12, earR: -12 }),
   relief: state({ lidL: 0.45, lidR: 0.45, lowL: 0.25, lowR: 0.25, browL: { dy: -20, a: -16 }, browR: { dy: -20, a: -16 }, mouth: { w: 36, sm: 0.8, op: 0.25 }, earL: 10, earR: 10 }),
   dizzy: state({ pupil: 'dot', pw: 0.8, glint: 0, eyeScale: 1.05, browL: { dy: -30, a: 14 }, browR: { dy: -40, a: -14 }, mouth: { w: 30, sm: -0.2, op: 0.4, rnd: 0.6, sk: 0.6 }, earL: 30, earR: -10 }),
+  // close-up faces (the reaction cut-in, actor.mjs cutin()): drawn about 1.9 times his usual size, so the
+  // channels go further than the small-cat faces; the body stays in its rest pose
+  jawdrop: state({ eyeScale: 1.42, eyeSL: 1.04, eyeSR: 0.98, pupil: 'pin', pw: 1, glint: 0, browL: { dy: -80, a: -4 }, browR: { dy: -74, a: 4 },
+    mouth: { w: 50, sm: 0, op: 1, rnd: 1, sk: 0, H: 92 }, jaw: 0.6, hsq: -0.26, headDy: -22, earL: -34, earR: -30, earSqL: 1.12, earSqR: 1.12, fx: 'shock' }),
+  stunned: state({ eyeScale: 1.34, pupil: 'dot', pw: 0.7, glint: 0, browL: { dy: -62, a: 0 }, browR: { dy: -62, a: 0 },
+    mouth: { w: 54, sm: 0, op: 0.7, rnd: 0, sk: 0, H: 64, flat: 1 }, jaw: 0.3, hsq: -0.12, headDy: -6, earL: -26, earR: -26, earSqL: 1.06, earSqR: 1.06 }),
+  delighted: state({ eyeScale: 1.12, pupil: 'round', pw: 1.1, lowL: 0.56, lowR: 0.56, browL: { dy: -40, a: -6 }, browR: { dy: -40, a: -6 },
+    mouth: { w: 74, sm: 1, op: 0.85, rnd: 0, sk: 0, fang: 1, H: 86 }, jaw: 0.35, hsq: -0.14, headDy: -12, tilt: 4, earL: -22, earR: -22, fx: 'spark' }),
+  deadpan: state({ lidL: 0.5, lidR: 0.5, lowL: 0.06, lowR: 0.06, look: [0, 0.02], browL: { dy: 6, a: 0 }, browR: { dy: -44, a: -12 },
+    mouth: { w: 26, sm: 0, op: 0, sk: 0.35, flat: 1 }, earL: 16, earR: 10, earSqL: 0.94, earSqR: 0.94 }),
 };
+export const CLOSEUP_FACES = ['jawdrop', 'stunned', 'delighted', 'deadpan'];
 export const EXPR_ORDER = ['curious', 'excited', 'shocked', 'sad', 'skeptical', 'angry'];
 export const EXPR_LABEL = { neutral: 'NEUTRAL', curious: 'CURIOUS', excited: 'EXCITED', shocked: 'SHOCKED', sad: 'SAD', skeptical: 'SKEPTICAL', angry: 'ANGRY' };
 export const EXPR_NOTE = {
@@ -244,8 +262,18 @@ export function faceOf(name) {
 
 // ---------------------------------------------------------------- skeleton
 export const NECK_TOP = [0, -84];
-export function headXf(s) { return `rotate(${n(s.tilt)} ${NECK_TOP[0]} ${NECK_TOP[1]}) translate(${n(s.headDx)} ${n(s.headDy)})`; }
-export function headPt(s, p) { return rotP([p[0] + s.headDx, p[1] + s.headDy], NECK_TOP, s.tilt); }
+// hsq (close-ups): squash (+, wider and shorter) or stretch (-) about the neck top, volume roughly kept
+const hsqXY = (q) => [1 + 0.16 * q, 1 - 0.22 * q];
+export function headXf(s) {
+  const base = `rotate(${n(s.tilt)} ${NECK_TOP[0]} ${NECK_TOP[1]}) translate(${n(s.headDx)} ${n(s.headDy)})`;
+  if (!s.hsq) return base;
+  const [sx, sy] = hsqXY(s.hsq);
+  return base + ` translate(0 ${NECK_TOP[1]}) scale(${n(sx * 1000) / 1000} ${n(sy * 1000) / 1000}) translate(0 ${-NECK_TOP[1]})`;
+}
+export function headPt(s, p) {
+  if (s.hsq) { const [sx, sy] = hsqXY(s.hsq); p = [p[0] * sx, NECK_TOP[1] + (p[1] - NECK_TOP[1]) * sy]; }
+  return rotP([p[0] + s.headDx, p[1] + s.headDy], NECK_TOP, s.tilt);
+}
 
 export const SHOULDER = [128, 40];
 export const BONE = 120;            // upper arm and forearm length
@@ -369,11 +397,14 @@ export function tailPath(spec, base = [64, 300], len = 330, w0 = 30, w1 = 19) {
 // The echo mark: viewer-left a solid amber disc, viewer-right a hollow amber ring with the same
 // outer radius, ring stroke 6/22 of the radius, centres 60/22 radii apart (as in the logo).
 // The spacing scales with the eyes so the logo proportions hold at every eyeScale.
+// Close-ups: eyeSL / eyeSR scale one eye (the spacing keeps the logo proportions of the unscaled pair);
+// pupils 'pin' (a tiny dot: shock) and 'big' (wide and soft).
 export function eyes(s, o) {
-  const R = (o.R ?? 50) * s.eyeScale, dx = (R * 30) / 22, y = o.y;
+  const R0 = (o.R ?? 50) * s.eyeScale, dx = (R0 * 30) / 22, y = o.y;
   const fur = o.fur, ll = o.lidLine, lw = o.lidLineW ?? LW.line, blink = clamp(o.blink ?? 0);
   let out = '';
   for (const side of ['L', 'R']) {
+    const es = s['eyeS' + side] ?? 1, R = es === 1 ? R0 : R0 * es;
     const cx = side === 'L' ? -dx : dx, cy = y, id = uid('eye');
     const lidBase = s['lid' + side], la = s['lidA' + side], low = s['low' + side];
     const lid = lidBase + (1 - lidBase) * blink;
@@ -386,7 +417,11 @@ export function eyes(s, o) {
       if (s.pupil === 'tall') g += el('ellipse', { cx: px, cy: py, rx: R * 0.2 * pr, ry: R * 0.42 * pr, fill: fur });
       else if (s.pupil === 'round') g += el('circle', { cx: px, cy: py, r: R * 0.3 * pr, fill: fur });
       else if (s.pupil === 'dot') g += el('circle', { cx: px, cy: py, r: R * 0.2 * pr, fill: fur });
-      if (s.glint > 0 && s.pupil !== 'dot' && s.pupil !== 'none')
+      else if (s.pupil === 'pin') g += el('circle', { cx: px, cy: py, r: R * 0.075 * pr, fill: fur });
+      else if (s.pupil === 'big') g += el('circle', { cx: px, cy: py, r: R * 0.46 * pr, fill: fur });
+      if (s.pupil === 'big' && s.glint > 0)
+        g += el('circle', { cx: px + R * 0.1, cy: py - R * 0.2 * pr, r: R * 0.085 * s.glint * 1.3, fill: PAL.paper });
+      else if (s.glint > 0 && s.pupil !== 'dot' && s.pupil !== 'none' && s.pupil !== 'pin')
         g += el('circle', { cx: px + R * 0.08, cy: py - R * (s.pupil === 'tall' ? 0.2 : 0.12) * pr, r: R * 0.085 * s.glint, fill: PAL.paper });
     }
     // top lid: fur slab whose lower edge drops with `lid`, slanted by `la`, sagging a little
@@ -438,6 +473,13 @@ export function mouth(m, o) {
   const dip = 13 * (1 - op) * (1 - Math.abs(m.sk) * 0.6) - op * rnd * H * 0.32;
   const st = { stroke: o.line, 'stroke-width': o.lw ?? LW.line, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' };
   const T = `translate(0 ${n(o.y)})`;
+  // close-ups: a flat, unimpressed line (deadpan), slightly skewed; the cat "w" reads as content, not flat
+  // and, opened (op > 0), a flat open mouth: a wide, short slot with straight lips (stunned)
+  if (m.flat > 0.5) {
+    if (m.op < 0.04) return el('path', { d: `M${n(-m.w)},${n(-4 + m.sk * 5)} L${n(m.w)},${n(-4 - m.sk * 5)}`, fill: 'none', ...st, transform: T });
+    const h = Math.max(8, m.op * H * 0.7), r = Math.min(h / 2, 16);
+    return el('rect', { x: -m.w, y: -6, width: 2 * m.w, height: h, rx: r, fill: o.fill, ...st, transform: T });
+  }
   // upper lip: two U-curves meeting under the nose (the cat "w"), flattening as it opens
   const upper = `M${P(Lc)} C${n(Lc[0])},${n(Lc[1] + dip * 1.1)} ${n(-w * 0.12)},${n(dip * 1.1)} 0,0`
     + ` C${n(w * 0.12)},${n(dip * 1.1)} ${n(Rc[0])},${n(Rc[1] + dip * 1.1)} ${P(Rc)}`;

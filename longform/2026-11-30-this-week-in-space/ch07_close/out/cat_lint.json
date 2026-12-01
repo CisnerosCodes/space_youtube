@@ -1,0 +1,64 @@
+{
+ "windows": [
+  [
+   0,
+   136
+  ],
+  [
+   558,
+   806
+  ]
+ ],
+ "framesOn": 386,
+ "share": 0.478,
+ "hits": [
+  {
+   "frame": 133,
+   "kind": "subject",
+   "during": "exit tether",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    189,
+    26
+   ]
+  },
+  {
+   "frame": 134,
+   "kind": "subject",
+   "during": "exit tether",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    192,
+    120
+   ]
+  },
+  {
+   "frame": 135,
+   "kind": "subject",
+   "during": "exit tether",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    195,
+    193
+   ]
+  }
+ ],
+ "moves": [
+  "open zero_g",
+  "point",
+  "nod",
+  "exit tether",
+  "enter drop",
+  "hold telescope",
+  "use",
+  "wave"
+ ],
+ "opening": "zero_g",
+ "loopFrom": null,
+ "firstOn": null,
+ "problems": [],
+ "aside": null
+}

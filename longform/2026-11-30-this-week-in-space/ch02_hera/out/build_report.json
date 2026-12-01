@@ -1,0 +1,775 @@
+{
+ "built": "2026-11-30T18:22:12.917Z",
+ "shortDir": "longform/2026-11-30-this-week-in-space/ch02_hera",
+ "style": "classic",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "ending": "cut",
+ "series": "JUST DISCOVERED",
+ "seriesColor": "#6FD3EE",
+ "bed": "bedD_tense",
+ "frames": 3035,
+ "seconds": 101.167,
+ "buildSeconds": 293.6,
+ "hook": {
+  "type": "question",
+  "text": "What did DART do to this asteroid?",
+  "lines": [
+   "WHAT DID DART DO",
+   "TO THIS *ASTEROID?*"
+  ]
+ },
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 2822,
+  "photoMisses": 0,
+  "sourceFrames": 213,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
+ "loop": null,
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.346,
+  "pictureHoldMaxS": 3.17,
+  "pictureHoldAtFrame": 2939,
+  "pictureHoldLimitS": 6,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 2.487,
+  "reveals": [
+   {
+    "beat": "arrived",
+    "frame": 1248,
+    "word": "all"
+   },
+   {
+    "beat": "crater",
+    "frame": 1433,
+    "word": "stadium."
+   },
+   {
+    "beat": "tumble",
+    "frame": 1864,
+    "word": "tumbling"
+   }
+  ],
+  "lastWordEndS": 100.867,
+  "tailS": 0.3,
+  "beats120": 202.33333333333334,
+  "onBeatGrid": false
+ },
+ "next": [],
+ "beats": [
+  {
+   "i": 0,
+   "id": "hook",
+   "type": "hook",
+   "word": 0,
+   "T0": 0,
+   "T1": 173,
+   "end": 173,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "impact",
+   "type": "photo",
+   "word": 173,
+   "T0": 173,
+   "T1": 234,
+   "end": 246,
+   "transition": {
+    "type": "cut",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 2,
+   "id": "test",
+   "type": "photo",
+   "word": 241,
+   "T0": 234,
+   "T1": 344,
+   "end": 356,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 3,
+   "id": "pair",
+   "type": "photo",
+   "word": 350,
+   "T0": 344,
+   "T1": 655,
+   "end": 667,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 4,
+   "id": "unknown",
+   "type": "photo",
+   "word": 661,
+   "T0": 655,
+   "T1": 877,
+   "end": 889,
+   "transition": {
+    "type": "push",
+    "frames": 12,
+    "dir": "left",
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 5,
+   "id": "sent",
+   "type": "photo",
+   "word": 884,
+   "T0": 877,
+   "T1": 1001,
+   "end": 1013,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 6,
+   "id": "hera",
+   "type": "photo",
+   "word": 1007,
+   "T0": 1001,
+   "T1": 1114,
+   "end": 1126,
+   "transition": {
+    "type": "push",
+    "frames": 12,
+    "dir": "up",
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 7,
+   "id": "arrived",
+   "type": "photo",
+   "word": 1121,
+   "T0": 1114,
+   "T1": 1298,
+   "end": 1310,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 1248
+  },
+  {
+   "i": 8,
+   "id": "crater",
+   "type": "photo",
+   "word": 1304,
+   "T0": 1298,
+   "T1": 1529,
+   "end": 1541,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 1433
+  },
+  {
+   "i": 9,
+   "id": "size",
+   "type": "count",
+   "word": 1536,
+   "T0": 1529,
+   "T1": 1620,
+   "end": 1632,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 10,
+   "id": "rest",
+   "type": "photo",
+   "word": 1626,
+   "T0": 1620,
+   "T1": 1690,
+   "end": 1702,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 11,
+   "id": "fields",
+   "type": "photo",
+   "word": 1696,
+   "T0": 1690,
+   "T1": 1785,
+   "end": 1797,
+   "transition": {
+    "type": "push",
+    "frames": 12,
+    "dir": "left",
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 12,
+   "id": "tumble",
+   "type": "photo",
+   "word": 1792,
+   "T0": 1785,
+   "T1": 1910,
+   "end": 1922,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 1864
+  },
+  {
+   "i": 13,
+   "id": "boulders",
+   "type": "photo",
+   "word": 1916,
+   "T0": 1910,
+   "T1": 2160,
+   "end": 2172,
+   "transition": {
+    "type": "push",
+    "frames": 12,
+    "dir": "left",
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 14,
+   "id": "distance",
+   "type": "gauge",
+   "word": 2166,
+   "T0": 2160,
+   "T1": 2376,
+   "end": 2388,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 15,
+   "id": "cubesats",
+   "type": "photo",
+   "word": 2383,
+   "T0": 2376,
+   "T1": 2542,
+   "end": 2554,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 16,
+   "id": "radar",
+   "type": "photo",
+   "word": 2548,
+   "T0": 2542,
+   "T1": 2678,
+   "end": 2690,
+   "transition": {
+    "type": "push",
+    "frames": 12,
+    "dir": "left",
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 17,
+   "id": "before",
+   "type": "photo",
+   "word": 2685,
+   "T0": 2678,
+   "T1": 2754,
+   "end": 2766,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 18,
+   "id": "after",
+   "type": "photo",
+   "word": 2760,
+   "T0": 2754,
+   "T1": 2851,
+   "end": 2863,
+   "transition": {
+    "type": "push",
+    "frames": 12,
+    "dir": "left",
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 19,
+   "id": "pebble",
+   "type": "photo",
+   "word": 2858,
+   "T0": 2851,
+   "T1": 3035,
+   "end": 3035,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 0,
+   "f1": 69,
+   "aside": false,
+   "text": "In September 2022, NASA's DART"
+  },
+  {
+   "f0": 69,
+   "f1": 173,
+   "aside": false,
+   "text": "spacecraft flew straight into a small / asteroid called Dimorphos."
+  },
+  {
+   "f0": 173,
+   "f1": 205,
+   "aside": false,
+   "text": "On purpose."
+  },
+  {
+   "f0": 205,
+   "f1": 241,
+   "aside": false,
+   "text": "It was a test:"
+  },
+  {
+   "f0": 241,
+   "f1": 322,
+   "aside": false,
+   "text": "can we push an asteroid off its path?"
+  },
+  {
+   "f0": 322,
+   "f1": 350,
+   "aside": false,
+   "text": "It worked."
+  },
+  {
+   "f0": 350,
+   "f1": 415,
+   "aside": false,
+   "text": "Dimorphos circles a bigger asteroid,"
+  },
+  {
+   "f0": 415,
+   "f1": 538,
+   "aside": false,
+   "text": "Didymos, and the hit shortened that orbit / by 33 minutes."
+  },
+  {
+   "f0": 538,
+   "f1": 577,
+   "aside": false,
+   "text": "Much more than predicted."
+  },
+  {
+   "f0": 577,
+   "f1": 661,
+   "aside": false,
+   "text": "But telescopes on Earth could only / measure the orbit."
+  },
+  {
+   "f0": 661,
+   "f1": 751,
+   "aside": false,
+   "text": "Nobody could see what the hit had done / to the asteroid itself."
+  },
+  {
+   "f0": 751,
+   "f1": 796,
+   "aside": false,
+   "text": "Did it leave a crater?"
+  },
+  {
+   "f0": 796,
+   "f1": 833,
+   "aside": false,
+   "text": "Did it change shape?"
+  },
+  {
+   "f0": 833,
+   "f1": 884,
+   "aside": false,
+   "text": "Or did it stay the same?"
+  },
+  {
+   "f0": 884,
+   "f1": 1007,
+   "aside": false,
+   "text": "So the European Space Agency sent / a second spacecraft to go and look."
+  },
+  {
+   "f0": 1007,
+   "f1": 1067,
+   "aside": false,
+   "text": "It is called Hera, it is about"
+  },
+  {
+   "f0": 1067,
+   "f1": 1157,
+   "aside": false,
+   "text": "the size of a small car, / and it has just arrived."
+  },
+  {
+   "f0": 1157,
+   "f1": 1177,
+   "aside": false,
+   "text": "The answer,"
+  },
+  {
+   "f0": 1177,
+   "f1": 1299,
+   "aside": false,
+   "text": "says Hera's principal investigator, / turns out to be all three at once."
+  },
+  {
+   "f0": 1299,
+   "f1": 1348,
+   "aside": false,
+   "text": "The face that DART struck has been"
+  },
+  {
+   "f0": 1348,
+   "f1": 1453,
+   "aside": false,
+   "text": "flattened into an impact crater the size / of a sports stadium."
+  },
+  {
+   "f0": 1453,
+   "f1": 1536,
+   "aside": false,
+   "text": "It extends across the asteroid's entire width."
+  },
+  {
+   "f0": 1536,
+   "f1": 1616,
+   "aside": false,
+   "text": "Dimorphos is only 151 meters across."
+  },
+  {
+   "f0": 1616,
+   "f1": 1690,
+   "aside": false,
+   "text": "The rest of it does not show / major changes."
+  },
+  {
+   "f0": 1690,
+   "f1": 1792,
+   "aside": false,
+   "text": "Its boulder fields look just like they did / in DART's 2022 images."
+  },
+  {
+   "f0": 1792,
+   "f1": 1823,
+   "aside": false,
+   "text": "There is more."
+  },
+  {
+   "f0": 1823,
+   "f1": 1916,
+   "aside": false,
+   "text": "The impact left Dimorphos tumbling / wildly in its orbit."
+  },
+  {
+   "f0": 1916,
+   "f1": 1977,
+   "aside": false,
+   "text": "And Hera found hundreds of boulders,"
+  },
+  {
+   "f0": 1977,
+   "f1": 2091,
+   "aside": false,
+   "text": "each just a few meters in size, / orbiting the pair of asteroids."
+  },
+  {
+   "f0": 2091,
+   "f1": 2166,
+   "aside": false,
+   "text": "The team has to take those into account / as it moves in closer."
+  },
+  {
+   "f0": 2166,
+   "f1": 2276,
+   "aside": false,
+   "text": "Right now Hera is flying about 25 / to 30 kilometers away."
+  },
+  {
+   "f0": 2276,
+   "f1": 2383,
+   "aside": false,
+   "text": "In December it is scheduled to approach / to around 13."
+  },
+  {
+   "f0": 2383,
+   "f1": 2456,
+   "aside": false,
+   "text": "And in January, it plans to release two"
+  },
+  {
+   "f0": 2456,
+   "f1": 2548,
+   "aside": false,
+   "text": "shoebox-sized CubeSats to venture / closer still."
+  },
+  {
+   "f0": 2548,
+   "f1": 2685,
+   "aside": false,
+   "text": "One of them carries radar, to probe / an asteroid's interior for the first time."
+  },
+  {
+   "f0": 2685,
+   "f1": 2760,
+   "aside": false,
+   "text": "DART showed that we can change / an asteroid's orbit."
+  },
+  {
+   "f0": 2760,
+   "f1": 2858,
+   "aside": false,
+   "text": "Hera is now showing what happened / to the asteroid itself."
+  },
+  {
+   "f0": 2858,
+   "f1": 2967,
+   "aside": false,
+   "text": "And an asteroid is a pebble next / to what Webb looked at this week:"
+  },
+  {
+   "f0": 2967,
+   "f1": 3035,
+   "aside": false,
+   "text": "the wreck of an exploded star."
+  }
+ ],
+ "cues": 18,
+ "cat": {
+  "opening": null,
+  "share": 0.477,
+  "framesOn": 1447,
+  "windows": [
+   [
+    372,
+    889
+   ],
+   [
+    1133,
+    1621
+   ],
+   [
+    1942,
+    2381
+   ]
+  ],
+  "moves": [
+   "enter drop",
+   "point",
+   "gasp",
+   "hold telescope",
+   "use",
+   "shrug",
+   "what",
+   "tilt",
+   "exit zip",
+   "enter skid",
+   "listen",
+   "nod",
+   "bounce",
+   "hold ruler",
+   "thumbs",
+   "exit jet",
+   "enter float",
+   "hold clipboard",
+   "hold pointer"
+  ],
+  "tools": [
+   "telescope",
+   "ruler",
+   "clipboard",
+   "pointer"
+  ],
+  "customTools": [],
+  "savedToLibrary": [],
+  "loopFrom": null,
+  "hits": 10,
+  "hardHits": 0,
+  "exemptHits": 10
+ },
+ "problems": [],
+ "notes": [
+  "18 cues; 35 to 52 expected for 101.2 s"
+ ],
+ "warnings": [
+  "beats[3] (id 'pair'): runs 10.4 s; give it inner moves (camera keys, marks, a count) so the picture changes at least every 1.5 s",
+  "beats[13] (id 'boulders'): runs 8.3 s; give it inner moves (camera keys, marks, a count) so the picture changes at least every 1.5 s"
+ ],
+ "qaFrames": [
+  0,
+  87,
+  172,
+  173,
+  204,
+  233,
+  234,
+  241,
+  246,
+  293,
+  343,
+  344,
+  350,
+  356,
+  503,
+  654,
+  655,
+  661,
+  667,
+  769,
+  876,
+  877,
+  884,
+  889,
+  943,
+  1000,
+  1001,
+  1007,
+  1013,
+  1061,
+  1113,
+  1114,
+  1121,
+  1126,
+  1210,
+  1248,
+  1251,
+  1297,
+  1298,
+  1304,
+  1310,
+  1417,
+  1433,
+  1436,
+  1528,
+  1529,
+  1536,
+  1541,
+  1578,
+  1619,
+  1620,
+  1626,
+  1632,
+  1658,
+  1689,
+  1690,
+  1696,
+  1702,
+  1741,
+  1784,
+  1785,
+  1792,
+  1797,
+  1851,
+  1864,
+  1867,
+  1909,
+  1910,
+  1916,
+  1922,
+  2038,
+  2159,
+  2160,
+  2166,
+  2172,
+  2271,
+  2375,
+  2376,
+  2383,
+  2388,
+  2463,
+  2541,
+  2542,
+  2548,
+  2554,
+  2613,
+  2677,
+  2678,
+  2685,
+  2690,
+  2720,
+  2753,
+  2754,
+  2760,
+  2766,
+  2806,
+  2850,
+  2851,
+  2858,
+  2863,
+  2947,
+  3034
+ ]
+}

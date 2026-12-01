@@ -1,0 +1,136 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "stt_model": "openai/whisper-large-v3",
+ "created": "2026-11-30T17:38:39Z",
+ "seconds": 97.99,
+ "text": "In September 2022, NASA's DART spacecraft flew straight into a small asteroid called Dimorphos. On purpose. It was a test: can we push an asteroid off its path? It worked. Dimorphos circles a bigger asteroid, Didymos, and the hit shortened that orbit by 33 minutes. Much more than predicted. But telescopes on Earth could only measure the orbit. Nobody could see what the hit had done to the asteroid itself. Did it leave a crater? Did it change shape? Or did it stay the same? So the European Space Agency sent a second spacecraft to go and look. It is called Hera, it is about the size of a small car, and it has just arrived. The answer, says Hera's principal investigator, turns out to be all three at once. The face that DART struck has been flattened into an impact crater the size of a sports stadium. It extends across the asteroid's entire width. Dimorphos is only 151 meters across. The rest of it does not show major changes. Its boulder fields look just like they did in DART's 2022 images. There is more. The impact left Dimorphos tumbling wildly in its orbit. And Hera found hundreds of boulders, each just a few meters in size, orbiting the pair of asteroids. The team has to take those into account as it moves in closer. Right now Hera is flying about 25 to 30 kilometers away. In December it is scheduled to approach to around 13. And in January, it plans to release two shoebox-sized CubeSats to venture closer still. One of them carries radar, to probe an asteroid's interior for the first time. DART showed that we can change an asteroid's orbit. Hera is now showing what happened to the asteroid itself. And an asteroid is a pebble next to what Webb looked at this week: the wreck of an exploded star.",
+ "direction": "You are a young, nerdy science creator in your early twenties, a little scrawny, filming a vertical video for your followers. Talk like a popular creator on TikTok or YouTube Shorts, not a narrator: conversational, a grin in your voice, genuinely hyped. Hit the hook hard, take a tiny beat before each reveal, punch the key words (On purpose, 33, all three, stadium, 151, tumbling, hundreds, 13, radar), speed up through setup lines and slow down on the payoff. Energy: high. A little more cat: a playful purr on a few r sounds and a small 'mrr'-like rise on the question line. Still natural, never a meow. A story told to a friend. Speed through the setup, slow down and punch 'all three at once' and 'the size of a sports stadium'. The last line is a handover to the next story: lift it.",
+ "usd": 0.02305,
+ "cost": {
+  "tts_usd": 0.022253,
+  "stt_usd": 0.000796,
+  "total_usd": 0.02305,
+  "estimated": false,
+  "note": "tts cost from /generation (retried while 404); estimated at 0.000227 USD per audio second when it never answered"
+ },
+ "takes_tried": 1,
+ "chosen_take": 1,
+ "verified": false,
+ "diff": {
+  "ok": false,
+  "counts": {
+   "content": 1,
+   "spelling": 1,
+   "minor": 0,
+   "joined": 0
+  },
+  "script_tokens": 314,
+  "heard_tokens": 315,
+  "differences": [
+   {
+    "script": "Didymos,",
+    "heard": "Didymus,",
+    "script_index": [
+     35
+    ],
+    "heard_index": [
+     35
+    ],
+    "kind": "spelling"
+   },
+   {
+    "script": "",
+    "heard": "said...",
+    "script_index": null,
+    "heard_index": [
+     90
+    ],
+    "kind": "content"
+   }
+  ],
+  "joined": []
+ },
+ "gaps": [
+  {
+   "from": 25.92,
+   "to": 30,
+   "clip": "take1.gap_25.92.mp3",
+   "clip_text": "Did it change shape?  Or did it stay the same?  So the European Space Agency said...",
+   "inserted": "change shape? Or did it stay the same? So the European Space Agency said...",
+   "kind": "dropped words"
+  },
+  {
+   "from": 57.2,
+   "to": 60,
+   "clip": "take1.gap_57.20.mp3",
+   "clip_text": "and Darts 2022 images.  There is more.",
+   "inserted": "2022 images. There is more.",
+   "kind": "dropped words"
+  }
+ ],
+ "takes": [
+  {
+   "take": 1,
+   "file": "work/voice/take1.mp3",
+   "seconds": 97.99,
+   "generation_id": "gen-tts-1796060288-v4u8Y1l1VQy6yHqYABnn",
+   "stt_usd": 0.000796,
+   "gaps": [
+    {
+     "from": 25.92,
+     "to": 30,
+     "clip": "take1.gap_25.92.mp3",
+     "clip_text": "Did it change shape?  Or did it stay the same?  So the European Space Agency said...",
+     "inserted": "change shape? Or did it stay the same? So the European Space Agency said...",
+     "kind": "dropped words"
+    },
+    {
+     "from": 57.2,
+     "to": 60,
+     "clip": "take1.gap_57.20.mp3",
+     "clip_text": "and Darts 2022 images.  There is more.",
+     "inserted": "2022 images. There is more.",
+     "kind": "dropped words"
+    }
+   ],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 1,
+     "spelling": 1,
+     "minor": 0,
+     "joined": 0
+    },
+    "script_tokens": 314,
+    "heard_tokens": 315,
+    "differences": [
+     {
+      "script": "Didymos,",
+      "heard": "Didymus,",
+      "script_index": [
+       35
+      ],
+      "heard_index": [
+       35
+      ],
+      "kind": "spelling"
+     },
+     {
+      "script": "",
+      "heard": "said...",
+      "script_index": null,
+      "heard_index": [
+       90
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": []
+   },
+   "tts_usd": 0.0222535,
+   "tts_usd_estimated": false
+  }
+ ],
+ "elapsed_s": 31.5
+}

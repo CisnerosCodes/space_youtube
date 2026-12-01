@@ -1,9 +1,32 @@
 {
- "built": "2026-10-19T17:15:39.408Z",
+ "built": "2026-11-30T09:01:54.229Z",
  "shortDir": "shorts/2026-10-19-artemis-heat-shield",
+ "style": "classic",
+ "ending": "next",
+ "series": "HOW DOES THAT WORK",
+ "seriesColor": "#F5B83D",
+ "bed": "bedA_pluck",
  "frames": 1016,
  "seconds": 33.867,
- "buildSeconds": 11.9,
+ "buildSeconds": 11.6,
+ "hook": null,
+ "fourthWall": false,
+ "aside": null,
+ "loop": null,
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.458,
+  "pictureHoldMaxS": 2.7,
+  "pictureHoldAtFrame": 588,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 1.732,
+  "reveals": [],
+  "lastWordEndS": 32.167,
+  "tailS": 1.7,
+  "beats120": 67.73333333333333,
+  "onBeatGrid": false
+ },
+ "next": [],
  "beats": [
   {
    "i": 0,
@@ -16,7 +39,8 @@
    "transition": {
     "type": "none",
     "N": 0
-   }
+   },
+   "reveal": null
   },
   {
    "i": 1,
@@ -30,7 +54,8 @@
     "type": "morph",
     "frames": 12,
     "N": 12
-   }
+   },
+   "reveal": null
   },
   {
    "i": 2,
@@ -44,7 +69,8 @@
     "type": "iris",
     "frames": 14,
     "N": 14
-   }
+   },
+   "reveal": null
   },
   {
    "i": 3,
@@ -59,7 +85,8 @@
     "dir": "down",
     "frames": 12,
     "N": 12
-   }
+   },
+   "reveal": null
   },
   {
    "i": 4,
@@ -73,7 +100,8 @@
     "type": "iris",
     "frames": 12,
     "N": 12
-   }
+   },
+   "reveal": null
   },
   {
    "i": 5,
@@ -87,7 +115,8 @@
     "type": "morph",
     "frames": 14,
     "N": 14
-   }
+   },
+   "reveal": null
   },
   {
    "i": 6,
@@ -101,7 +130,8 @@
     "type": "iris",
     "frames": 14,
     "N": 14
-   }
+   },
+   "reveal": null
   },
   {
    "i": 7,
@@ -116,7 +146,8 @@
     "dir": "right",
     "frames": 14,
     "N": 14
-   }
+   },
+   "reveal": null
   },
   {
    "i": 8,
@@ -129,125 +160,149 @@
    "transition": {
     "type": "cut",
     "N": 0
-   }
+   },
+   "reveal": null
   }
  ],
  "chunks": [
   {
    "f0": 5,
    "f1": 72,
+   "aside": false,
    "text": "Orion came home / at 39 times the"
   },
   {
    "f0": 72,
    "f1": 117,
+   "aside": false,
    "text": "speed of sound, / and the cabin"
   },
   {
    "f0": 117,
    "f1": 163,
+   "aside": false,
    "text": "stayed in / the mid-70s."
   },
   {
    "f0": 163,
    "f1": 194,
+   "aside": false,
    "text": "Outside, it passed"
   },
   {
    "f0": 194,
    "f1": 260,
+   "aside": false,
    "text": "4,000 degrees / Fahrenheit."
   },
   {
    "f0": 260,
    "f1": 320,
+   "aside": false,
    "text": "The heat shield / took it:"
   },
   {
    "f0": 320,
    "f1": 388,
+   "aside": false,
    "text": "186 blocks / of Avcoat."
   },
   {
    "f0": 388,
    "f1": 417,
+   "aside": false,
    "text": "After Artemis I,"
   },
   {
    "f0": 417,
    "f1": 459,
+   "aside": false,
    "text": "NASA changed / the path home."
   },
   {
    "f0": 459,
    "f1": 480,
+   "aside": false,
    "text": "How?"
   },
   {
    "f0": 480,
    "f1": 507,
+   "aside": false,
    "text": "It capped how"
   },
   {
    "f0": 507,
    "f1": 546,
+   "aside": false,
    "text": "far Orion could / fly through"
   },
   {
    "f0": 546,
    "f1": 597,
+   "aside": false,
    "text": "the atmosphere, / so less time"
   },
   {
    "f0": 597,
    "f1": 621,
+   "aside": false,
    "text": "in the temperature / range"
   },
   {
    "f0": 621,
    "f1": 662,
+   "aside": false,
    "text": "that damaged / Artemis I."
   },
   {
    "f0": 662,
    "f1": 688,
+   "aside": false,
    "text": "The result:"
   },
   {
    "f0": 688,
    "f1": 741,
+   "aside": false,
    "text": "nine spots / of char loss."
   },
   {
    "f0": 741,
    "f1": 812,
+   "aside": false,
    "text": "Artemis I had 103."
   },
   {
    "f0": 812,
    "f1": 858,
+   "aside": false,
    "text": "NASA updates / its Moon plans"
   },
   {
    "f0": 858,
    "f1": 911,
+   "aside": false,
    "text": "on Friday, / October 23."
   },
   {
    "f0": 911,
    "f1": 942,
+   "aside": false,
    "text": "Follow / Downlink Cat"
   },
   {
    "f0": 942,
    "f1": 1016,
+   "aside": false,
    "text": "for the update."
   }
  ],
  "cues": 17,
  "cat": {
-  "share": 0.563,
-  "framesOn": 572,
+  "opening": null,
+  "share": 0.562,
+  "framesOn": 571,
   "windows": [
    [
     7,
@@ -259,6 +314,10 @@
    ],
    [
     457,
+    457
+   ],
+   [
+    459,
     617
    ],
    [
@@ -283,6 +342,10 @@
    "hop",
    "wave"
   ],
+  "tools": [],
+  "customTools": [],
+  "savedToLibrary": [],
+  "loopFrom": null,
   "hits": 201,
   "hardHits": 0,
   "exemptHits": 89

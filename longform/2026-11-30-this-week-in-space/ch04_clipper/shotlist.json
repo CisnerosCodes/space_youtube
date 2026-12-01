@@ -1,0 +1,1083 @@
+{
+ "version": 1,
+ "style": "classic",
+ "format": "long",
+ "ending": "cut",
+ "series": "LAUNCH DAY",
+ "title": "Clipper Earth Flyby",
+ "bed": "bedG_cinepulse",
+ "facts": "factcheck.md",
+ "hook": {
+  "type": "reveal",
+  "text": "NASA's largest deep-space craft is coming back",
+  "lines": [
+   "NASA'S LARGEST",
+   "DEEP-SPACE CRAFT",
+   "IS COMING *BACK*"
+  ]
+ },
+ "stress": [
+  "Thursday,",
+  "largest",
+  "1,950",
+  "1.8",
+  "speed.",
+  "gravity",
+  "faster",
+  "550",
+  "nine",
+  "April",
+  "2030."
+ ],
+ "assets": {
+  "cleanroom": {
+   "file": "img/cleanroom.jpg",
+   "credit": "NASA/JPL-Caltech",
+   "focus": [
+    0.38,
+    0.15,
+    0.32,
+    0.6
+   ],
+   "note": "PIA26061: Europa Clipper in the main clean room of JPL's Spacecraft Assembly Facility, Jan. 19, 2024. The focus box is the spacecraft."
+  },
+  "cleanroom_top": {
+   "file": "img/cleanroom.jpg",
+   "credit": "NASA/JPL-Caltech",
+   "focus": [
+    0.4,
+    0.14,
+    0.3,
+    0.42
+   ],
+   "note": "PIA26061 again, framed on the upper half of the spacecraft."
+  },
+  "liftoff": {
+   "file": "img/liftoff.jpg",
+   "credit": "NASA/Kim Shiflett",
+   "focus": [
+    0.42,
+    0.36,
+    0.14,
+    0.36
+   ],
+   "note": "KSC-20241014-PH-KLS01_0060: the Falcon Heavy carrying Europa Clipper lifts off from Launch Complex 39A, Oct. 14, 2024."
+  },
+  "flyby": {
+   "file": "img/flyby_concept.jpg",
+   "credit": "NASA/JPL-Caltech",
+   "focus": [
+    0.3,
+    0.08,
+    0.5,
+    0.84
+   ],
+   "note": "ARTIST'S CONCEPT (1-Clipper_EGA_still, the lead image of the Nov. 25 post): Europa Clipper passing Earth. Always shown with the ARTIST'S CONCEPT label."
+  },
+  "flyby_close": {
+   "file": "img/flyby_concept.jpg",
+   "credit": "NASA/JPL-Caltech",
+   "focus": [
+    0.3,
+    0.1,
+    0.2,
+    0.78
+   ],
+   "note": "The same artist's concept, framed on the spacecraft."
+  },
+  "earth": {
+   "file": "img/earth_epic.jpg",
+   "credit": "NASA",
+   "focus": [
+    0.1,
+    0.1,
+    0.8,
+    0.8
+   ],
+   "note": "GSFC_20171208_Archive_e000676: Earth from DSCOVR's EPIC camera, July 6, 2015; Africa in the centre, Europe above it. The focus box is the whole disc (for lenses)."
+  },
+  "earth_af": {
+   "file": "img/earth_epic.jpg",
+   "credit": "NASA",
+   "focus": [
+    0.28,
+    0.36,
+    0.44,
+    0.44
+   ],
+   "note": "The same EPIC image, framed on Africa."
+  },
+  "earth_eu": {
+   "file": "img/earth_epic.jpg",
+   "credit": "NASA",
+   "focus": [
+    0.28,
+    0.2,
+    0.4,
+    0.36
+   ],
+   "note": "The same EPIC image, framed on Europe and North Africa."
+  },
+  "apollo": {
+   "file": "img/earth_apollo.jpg",
+   "credit": "NASA",
+   "focus": [
+    0.17,
+    0.17,
+    0.66,
+    0.67
+   ],
+   "note": "AS17-148-22727: Earth photographed by the Apollo 17 crew, Dec. 7, 1972."
+  },
+  "path": {
+   "file": "img/path_concept.jpg",
+   "credit": "NASA/JPL-Caltech",
+   "focus": [
+    0.2,
+    0.12,
+    0.6,
+    0.7
+   ],
+   "note": "ARTIST'S CONCEPT (PIA26432): the long, looping path of Europa Clipper to the Jupiter system. Always shown with the ARTIST'S CONCEPT label."
+  },
+  "path_in": {
+   "file": "img/path_concept.jpg",
+   "credit": "NASA/JPL-Caltech",
+   "focus": [
+    0.3,
+    0.2,
+    0.5,
+    0.6
+   ],
+   "note": "The same artist's concept, framed closer on the loops around the Sun."
+  },
+  "jupiter": {
+   "file": "img/jupiter.jpg",
+   "credit": "NASA/JPL/Space Science Institute",
+   "focus": [
+    0.0,
+    0.04,
+    1.0,
+    0.92
+   ],
+   "note": "PIA04866: Cassini's true color mosaic of Jupiter, from narrow angle camera images taken at its closest approach. The focus box is the whole planet (for the lens)."
+  },
+  "europa": {
+   "file": "img/europa.jpg",
+   "credit": "NASA/JPL-Caltech/SETI Institute",
+   "focus": [
+    0.25,
+    0.12,
+    0.5,
+    0.55
+   ],
+   "note": "PIA19048: Europa from Galileo images of the late 1990s."
+  },
+  "europa_close": {
+   "file": "img/europa.jpg",
+   "credit": "NASA/JPL-Caltech/SETI Institute",
+   "focus": [
+    0.5,
+    0.14,
+    0.3,
+    0.36
+   ],
+   "note": "PIA19048 again, framed on the cracks and ridges."
+  },
+  "mars": {
+   "file": "img/mars_ir.jpg",
+   "credit": "NASA/JPL-Caltech/ASU",
+   "focus": [
+    0.12,
+    0.12,
+    0.8,
+    0.8
+   ],
+   "note": "PIA26565: Mars in infrared, a composite of images by Europa Clipper's E-THEMIS at the March 1, 2025 flyby."
+  },
+  "mars_globe": {
+   "file": "img/mars_globe.jpg",
+   "credit": "NASA/JPL/USGS",
+   "focus": [
+    0.2,
+    0.28,
+    0.6,
+    0.5
+   ],
+   "note": "PIA00407: a global color view of Mars."
+  },
+  "apollo_south": {
+   "file": "img/earth_apollo.jpg",
+   "credit": "NASA",
+   "focus": [
+    0.3,
+    0.48,
+    0.4,
+    0.3
+   ],
+   "note": "AS17-148-22727 again, framed on the cloud systems of the southern hemisphere."
+  },
+  "jupiter_grs": {
+   "file": "img/jupiter.jpg",
+   "credit": "NASA/JPL/Space Science Institute",
+   "focus": [
+    0.2,
+    0.45,
+    0.6,
+    0.3
+   ],
+   "note": "PIA04866 again, framed on the belts around the Great Red Spot."
+  }
+ },
+ "beats": [
+  {
+   "id": "craft",
+   "start": "On#1",
+   "shot": {
+    "type": "hook",
+    "image": "cleanroom",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.1,
+    "push": 0.06,
+    "drift": "left",
+    "headline_size": 72
+   }
+  },
+  {
+   "id": "liftoff",
+   "start": "NASA#1",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "liftoff",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.3,
+    "push": 0.06,
+    "drift": "up"
+   }
+  },
+  {
+   "id": "back",
+   "start": "comes#1",
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "flyby",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.0,
+    "push": 0.06,
+    "drift": "left",
+    "punch": [
+     "Briefly."
+    ],
+    "marks": [
+     {
+      "at": 138,
+      "point": [
+       0.435,
+       0.505
+      ],
+      "r": 92,
+      "label": "ARTIST'S CONCEPT"
+     }
+    ]
+   }
+  },
+  {
+   "id": "distance",
+   "start": "Europa#1",
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12
+   },
+   "shot": {
+    "type": "count",
+    "image": "earth",
+    "side": "right",
+    "number": {
+     "value": 1950,
+     "style": "count",
+     "at": "1,950",
+     "data": [
+      {
+       "at": "2,133",
+       "text": "TO 2,133 MILES _·_ 3,140 TO 3,450 KM"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "west",
+   "start": "with#1",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "next": {
+    "text": "EUROPA CLIPPER FLYBY",
+    "date": "THU 03 DEC",
+    "at": "with#1"
+   },
+   "shot": {
+    "type": "photo",
+    "image": "earth_af",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.0,
+    "push": 0.05,
+    "camera": [
+     {
+      "at": "west",
+      "focus": [
+       0.1,
+       0.4,
+       0.3,
+       0.34
+      ],
+      "frame": "center",
+      "fill": 0.42,
+      "frames": 40
+     }
+    ],
+    "number": {
+     "text": "3:14 P.M. EST",
+     "style": "slam",
+     "at": "three",
+     "data": "CLOSEST APPROACH _·_ WEST OF AFRICA"
+    }
+   }
+  },
+  {
+   "id": "path",
+   "start": "It#1",
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "path_in",
+    "frame": "center",
+    "y": "top",
+    "zoom": 1.22,
+    "push": 0.06,
+    "drift": "left",
+    "punch": [
+     "stopping."
+    ],
+    "marks": [
+     {
+      "at": 524,
+      "point": [
+       0.535,
+       0.762
+      ],
+      "r": 70,
+      "label": "ARTIST'S CONCEPT"
+     }
+    ]
+   }
+  },
+  {
+   "id": "journey",
+   "start": "1.8",
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12
+   },
+   "shot": {
+    "type": "count",
+    "image": "jupiter",
+    "side": "right",
+    "number": {
+     "text": "1.8 BILLION",
+     "style": "slam",
+     "at": "1.8",
+     "data": [
+      {
+       "at": "billion-mile",
+       "text": "MILES TO JUPITER _·_ 2.9 BILLION KM"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "europa",
+   "start": "find",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "europa",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.0,
+    "push": 0.05,
+    "camera": [
+     {
+      "at": "icy",
+      "focus": [
+       0.5,
+       0.14,
+       0.3,
+       0.36
+      ],
+      "frame": "center",
+      "fill": 0.5,
+      "frames": 44
+     },
+     {
+      "at": "ingredients",
+      "focus": [
+       0.28,
+       0.3,
+       0.34,
+       0.3
+      ],
+      "frame": "center",
+      "fill": 0.5,
+      "frames": 44
+     }
+    ]
+   }
+  },
+  {
+   "id": "why",
+   "start": "So",
+   "transition": {
+    "type": "morph",
+    "frames": 12
+   },
+   "reveal": "speed.#1",
+   "shot": {
+    "type": "photo",
+    "image": "apollo",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.0,
+    "push": 0.05,
+    "drift": "right",
+    "number": {
+     "text": "FOR SPEED",
+     "style": "slam",
+     "at": "speed.#1"
+    }
+   }
+  },
+  {
+   "id": "flyby",
+   "start": "A#3",
+   "transition": {
+    "type": "morph",
+    "frames": 12
+   },
+   "source": "NASA",
+   "reveal": "faster",
+   "shot": {
+    "type": "orbit",
+    "mode": "flyby",
+    "rate": 0.3,
+    "closest_at": "curve,",
+    "planet": {
+     "r": 44
+    },
+    "number": {
+     "text": "GRAVITY ASSIST",
+     "style": "slam",
+     "at": "gravity#1",
+     "exit_at": "way:"
+    },
+    "labels": [
+     {
+      "text": "Earth",
+      "on": "planet",
+      "prefer": [
+       "below",
+       "above"
+      ]
+     },
+     {
+      "text": "Europa Clipper",
+      "value": "12,800 pounds",
+      "on": "craft",
+      "at": "assist.",
+      "until": "spacecraft#2",
+      "prefer": [
+       "right",
+       "se",
+       "below"
+      ]
+     },
+     {
+      "text": "Closest approach",
+      "value": "1,950 to 2,133 miles",
+      "on": "planet",
+      "at": "curve,",
+      "until": "trajectory,",
+      "prefer": [
+       "left",
+       "sw",
+       "nw"
+      ]
+     },
+     {
+      "text": "Faster than before",
+      "on": "craft",
+      "at": "faster",
+      "prefer": [
+       "sw",
+       "below"
+      ],
+      "color": "amber"
+     }
+    ],
+    "camera": [
+     {
+      "at": 960,
+      "zoom": 3.4,
+      "center": "planet",
+      "screen": [
+       1280,
+       440
+      ]
+     },
+     {
+      "at": "flyby",
+      "zoom": 1.5,
+      "center": "planet",
+      "screen": [
+       1470,
+       210
+      ],
+      "frames": 40
+     },
+     {
+      "at": "project",
+      "zoom": 2.0,
+      "center": "planet",
+      "screen": [
+       1400,
+       250
+      ],
+      "frames": 60
+     },
+     {
+      "at": "comes#2",
+      "zoom": 3.6,
+      "center": "planet",
+      "screen": [
+       1300,
+       310
+      ],
+      "frames": 56
+     },
+     {
+      "at": "its#2",
+      "zoom": 3.3,
+      "center": "planet",
+      "screen": [
+       1330,
+       580
+      ],
+      "frames": 30
+     },
+     {
+      "at": "again,",
+      "zoom": 1.6,
+      "center": "planet",
+      "screen": [
+       1440,
+       640
+      ],
+      "frames": 50
+     },
+     {
+      "at": "moving",
+      "zoom": 1.2,
+      "center": "planet",
+      "screen": [
+       1500,
+       670
+      ],
+      "frames": 50
+     }
+    ],
+    "lens": {
+     "image": "cleanroom",
+     "at": "spacecraft#2",
+     "until": "curve,",
+     "r": 185,
+     "pos": [
+      700,
+      530
+     ]
+    }
+   }
+  },
+  {
+   "id": "mars",
+   "start": "Clipper#2",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "count",
+    "image": "mars",
+    "side": "right",
+    "number": {
+     "value": 550,
+     "style": "slam",
+     "at": "550",
+     "data": [
+      {
+       "at": "Clipper#2",
+       "text": "MARS IN INFRARED _·_ SEEN BY EUROPA CLIPPER"
+      },
+      {
+       "at": "miles#2",
+       "text": "MILES ABOVE MARS _·_ 884 KM _·_ MARCH 2025"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "brakes",
+   "start": "and#3",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "mars_globe",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.0,
+    "push": 0.06,
+    "drift": "right",
+    "punch": [
+     "brakes"
+    ]
+   }
+  },
+  {
+   "id": "reshape",
+   "start": "reshape",
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "path_in",
+    "frame": "center",
+    "y": "top",
+    "zoom": 1.3,
+    "push": 0.06,
+    "drift": "up",
+    "marks": [
+     {
+      "at": 1717,
+      "point": [
+       0.535,
+       0.762
+      ],
+      "r": 76,
+      "label": "ARTIST'S CONCEPT"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gain",
+   "start": "This#4",
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "flyby_close",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.25,
+    "push": 0.06,
+    "drift": "right",
+    "punch": [
+     "speed.#2"
+    ],
+    "marks": [
+     {
+      "at": 1776,
+      "point": [
+       0.435,
+       0.505
+      ],
+      "r": 112,
+      "label": "ARTIST'S CONCEPT"
+     }
+    ]
+   }
+  },
+  {
+   "id": "instruments",
+   "start": "The#15",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "cleanroom_top",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.45,
+    "push": 0.05,
+    "drift": "up",
+    "camera": [
+     {
+      "at": "turned",
+      "focus": [
+       0.4,
+       0.4,
+       0.3,
+       0.36
+      ],
+      "frame": "right",
+      "zoom": 1.45,
+      "frames": 44
+     }
+    ],
+    "number": {
+     "text": "ALL NINE",
+     "style": "slam",
+     "at": "All#2",
+     "data": [
+      {
+       "at": "instruments",
+       "text": "INSTRUMENTS ON _·_ COLLECTING DATA"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "compare",
+   "start": "compare",
+   "transition": {
+    "type": "push",
+    "dir": "right",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "apollo_south",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.35,
+    "push": 0.06,
+    "drift": "left"
+   }
+  },
+  {
+   "id": "rehearsal",
+   "start": "It#8",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "europa_close",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.5,
+    "push": 0.06,
+    "drift": "left"
+   }
+  },
+  {
+   "id": "watch",
+   "start": "And#7",
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "earth_eu",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.15,
+    "push": 0.05,
+    "marks": [
+     {
+      "at": "southern",
+      "point": [
+       0.43,
+       0.345
+      ],
+      "r": 84,
+      "label": "SOUTHERN EUROPE"
+     },
+     {
+      "at": "Africa,#2",
+      "point": [
+       0.47,
+       0.5
+      ],
+      "r": 120,
+      "label": "AFRICA"
+     }
+    ],
+    "camera": [
+     {
+      "at": "NASA#2",
+      "focus": [
+       0.28,
+       0.24,
+       0.4,
+       0.36
+      ],
+      "frame": "right",
+      "zoom": 1.32,
+      "frames": 50
+     }
+    ]
+   }
+  },
+  {
+   "id": "jupiter",
+   "start": "After#2",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "reveal": "April",
+   "shot": {
+    "type": "photo",
+    "image": "jupiter_grs",
+    "frame": "right",
+    "y": "center",
+    "zoom": 1.15,
+    "push": 0.06,
+    "drift": "left",
+    "number": {
+     "text": "APRIL 2030",
+     "style": "slam",
+     "at": "April",
+     "data": "IN ORBIT AT JUPITER"
+    }
+   }
+  },
+  {
+   "id": "passing",
+   "start": "Clipper#3",
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "flyby",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.06,
+    "push": 0.06,
+    "drift": "left",
+    "marks": [
+     {
+      "at": 2512,
+      "point": [
+       0.435,
+       0.505
+      ],
+      "r": 96,
+      "label": "ARTIST'S CONCEPT"
+     }
+    ]
+   }
+  },
+  {
+   "id": "stays",
+   "start": "Two",
+   "transition": {
+    "type": "iris",
+    "frames": 12
+   },
+   "shot": {
+    "type": "photo",
+    "image": "apollo",
+    "frame": "center",
+    "y": "center",
+    "zoom": 1.0,
+    "push": 0.06,
+    "drift": "up"
+   }
+  }
+ ],
+ "cat": {
+  "scale": 0.3,
+  "opening": {
+   "pose": "jet",
+   "to": "left"
+  },
+  "moves": [
+   {
+    "at": "largest",
+    "do": "point",
+    "target": "el:subject"
+   },
+   {
+    "at": "NASA#1",
+    "do": "exit",
+    "how": "zip",
+    "to": "left"
+   },
+   {
+    "at": "Europa#1",
+    "do": "enter",
+    "how": "pop",
+    "box": "caption",
+    "along": 0.08
+   },
+   {
+    "at": "about#1",
+    "do": "look",
+    "target": "el:lens"
+   },
+   {
+    "at": "1,950",
+    "do": "gasp",
+    "target": "el:number"
+   },
+   {
+    "at": "miles#1",
+    "do": "point",
+    "target": "el:lens"
+   },
+   {
+    "at": "with#1",
+    "do": "exit",
+    "how": "tether"
+   },
+   {
+    "at": "flyby",
+    "do": "enter",
+    "how": "drop",
+    "to": "left"
+   },
+   {
+    "at": "called",
+    "do": "hold",
+    "tool": "pointer"
+   },
+   {
+    "at": "project",
+    "do": "listen"
+   },
+   {
+    "at": "spacecraft#2",
+    "do": "use",
+    "target": "el:craft",
+    "follow": true,
+    "until": "curve,"
+   },
+   {
+    "at": "shoots",
+    "do": "look",
+    "target": "dot"
+   },
+   {
+    "at": "faster",
+    "do": "gasp",
+    "target": "dot"
+   },
+   {
+    "at": "propellant.",
+    "do": "thumbs"
+   },
+   {
+    "at": "already.",
+    "do": "drop"
+   },
+   {
+    "at": "March",
+    "do": "point",
+    "target": "el:lens"
+   },
+   {
+    "at": "550",
+    "do": "tilt"
+   },
+   {
+    "at": "and#3",
+    "do": "exit",
+    "how": "zip",
+    "to": "left"
+   },
+   {
+    "at": "And#7",
+    "do": "enter",
+    "how": "skid",
+    "to": "left"
+   },
+   {
+    "at": "near",
+    "do": "hold",
+    "tool": "telescope"
+   },
+   {
+    "at": "southern",
+    "do": "point",
+    "target": "el:mark0"
+   },
+   {
+    "at": "observable",
+    "do": "use",
+    "target": [
+     1500,
+     180
+    ],
+    "until": "telescope."
+   },
+   {
+    "at": "Jupiter.#2",
+    "do": "bounce"
+   },
+   {
+    "at": "April",
+    "do": "nod"
+   },
+   {
+    "at": "Clipper#3",
+    "do": "exit",
+    "how": "jet",
+    "to": "up"
+   }
+  ]
+ }
+}

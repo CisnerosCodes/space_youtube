@@ -1,0 +1,367 @@
+{
+ "audio": "take2.mp3",
+ "duration": 27.16,
+ "text": "That is the week.  A crater the size of a sports stadium on an asteroid.  A star that changed, possibly in its last hours.  And a space station that keeps falling and never hits the ground.  What is next?  EuropaCleber passes Earth on Thursday, December 3rd.  And in December, Hera is scheduled to move into around 13 kilometers from its two asteroids.  This has been This Week in Space on Downlink Cap.",
+ "words": [
+  {
+   "w": "That",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "w": "is",
+   "start": 0.1,
+   "end": 0.42
+  },
+  {
+   "w": "the",
+   "start": 0.42,
+   "end": 0.76
+  },
+  {
+   "w": "week.",
+   "start": 0.76,
+   "end": 1.14
+  },
+  {
+   "w": "A",
+   "start": 1.38,
+   "end": 1.52
+  },
+  {
+   "w": "crater",
+   "start": 1.52,
+   "end": 1.82
+  },
+  {
+   "w": "the",
+   "start": 1.82,
+   "end": 2.04
+  },
+  {
+   "w": "size",
+   "start": 2.04,
+   "end": 2.34
+  },
+  {
+   "w": "of",
+   "start": 2.34,
+   "end": 2.56
+  },
+  {
+   "w": "a",
+   "start": 2.56,
+   "end": 2.7
+  },
+  {
+   "w": "sports",
+   "start": 2.7,
+   "end": 3.14
+  },
+  {
+   "w": "stadium",
+   "start": 3.14,
+   "end": 3.62
+  },
+  {
+   "w": "on",
+   "start": 3.62,
+   "end": 4.0
+  },
+  {
+   "w": "an",
+   "start": 4.0,
+   "end": 4.12
+  },
+  {
+   "w": "asteroid.",
+   "start": 4.12,
+   "end": 4.64
+  },
+  {
+   "w": "A",
+   "start": 4.64,
+   "end": 5.2
+  },
+  {
+   "w": "star",
+   "start": 5.2,
+   "end": 5.46
+  },
+  {
+   "w": "that",
+   "start": 5.46,
+   "end": 5.68
+  },
+  {
+   "w": "changed,",
+   "start": 5.68,
+   "end": 6.38
+  },
+  {
+   "w": "possibly",
+   "start": 6.38,
+   "end": 6.72
+  },
+  {
+   "w": "in",
+   "start": 6.72,
+   "end": 6.94
+  },
+  {
+   "w": "its",
+   "start": 6.94,
+   "end": 7.1
+  },
+  {
+   "w": "last",
+   "start": 7.1,
+   "end": 7.34
+  },
+  {
+   "w": "hours.",
+   "start": 7.34,
+   "end": 7.86
+  },
+  {
+   "w": "And",
+   "start": 8.44,
+   "end": 8.82
+  },
+  {
+   "w": "a",
+   "start": 8.82,
+   "end": 8.88
+  },
+  {
+   "w": "space",
+   "start": 8.88,
+   "end": 9.08
+  },
+  {
+   "w": "station",
+   "start": 9.08,
+   "end": 9.3
+  },
+  {
+   "w": "that",
+   "start": 9.3,
+   "end": 9.54
+  },
+  {
+   "w": "keeps",
+   "start": 9.54,
+   "end": 9.9
+  },
+  {
+   "w": "falling",
+   "start": 9.9,
+   "end": 10.36
+  },
+  {
+   "w": "and",
+   "start": 10.36,
+   "end": 10.76
+  },
+  {
+   "w": "never",
+   "start": 10.76,
+   "end": 11.4
+  },
+  {
+   "w": "hits",
+   "start": 11.4,
+   "end": 11.82
+  },
+  {
+   "w": "the",
+   "start": 11.82,
+   "end": 12.06
+  },
+  {
+   "w": "ground.",
+   "start": 12.06,
+   "end": 12.6
+  },
+  {
+   "w": "What",
+   "start": 12.96,
+   "end": 13.48
+  },
+  {
+   "w": "is",
+   "start": 13.48,
+   "end": 13.7
+  },
+  {
+   "w": "next?",
+   "start": 13.7,
+   "end": 14.22
+  },
+  {
+   "w": "EuropaCleber",
+   "start": 14.73,
+   "end": 15.27
+  },
+  {
+   "w": "passes",
+   "start": 15.27,
+   "end": 15.55
+  },
+  {
+   "w": "Earth",
+   "start": 15.55,
+   "end": 15.95
+  },
+  {
+   "w": "on",
+   "start": 15.95,
+   "end": 16.31
+  },
+  {
+   "w": "Thursday,",
+   "start": 16.31,
+   "end": 16.87
+  },
+  {
+   "w": "December",
+   "start": 16.87,
+   "end": 17.11
+  },
+  {
+   "w": "3rd.",
+   "start": 17.11,
+   "end": 17.61
+  },
+  {
+   "w": "And",
+   "start": 17.61,
+   "end": 18.25
+  },
+  {
+   "w": "in",
+   "start": 18.25,
+   "end": 18.41
+  },
+  {
+   "w": "December,",
+   "start": 18.41,
+   "end": 18.87
+  },
+  {
+   "w": "Hera",
+   "start": 18.87,
+   "end": 19.11
+  },
+  {
+   "w": "is",
+   "start": 19.11,
+   "end": 19.33
+  },
+  {
+   "w": "scheduled",
+   "start": 19.33,
+   "end": 19.63
+  },
+  {
+   "w": "to",
+   "start": 19.63,
+   "end": 19.83
+  },
+  {
+   "w": "move",
+   "start": 19.83,
+   "end": 20.03
+  },
+  {
+   "w": "into",
+   "start": 20.03,
+   "end": 20.23
+  },
+  {
+   "w": "around",
+   "start": 20.23,
+   "end": 20.55
+  },
+  {
+   "w": "13",
+   "start": 20.55,
+   "end": 21.29
+  },
+  {
+   "w": "kilometers",
+   "start": 21.29,
+   "end": 21.99
+  },
+  {
+   "w": "from",
+   "start": 21.99,
+   "end": 22.61
+  },
+  {
+   "w": "its",
+   "start": 22.61,
+   "end": 22.75
+  },
+  {
+   "w": "two",
+   "start": 22.75,
+   "end": 22.93
+  },
+  {
+   "w": "asteroids.",
+   "start": 22.93,
+   "end": 23.47
+  },
+  {
+   "w": "This",
+   "start": 24.45,
+   "end": 24.59
+  },
+  {
+   "w": "has",
+   "start": 24.59,
+   "end": 24.75
+  },
+  {
+   "w": "been",
+   "start": 24.75,
+   "end": 24.95
+  },
+  {
+   "w": "This",
+   "start": 24.95,
+   "end": 25.15
+  },
+  {
+   "w": "Week",
+   "start": 25.15,
+   "end": 25.37
+  },
+  {
+   "w": "in",
+   "start": 25.37,
+   "end": 25.49
+  },
+  {
+   "w": "Space",
+   "start": 25.49,
+   "end": 25.69
+  },
+  {
+   "w": "on",
+   "start": 25.69,
+   "end": 26.17
+  },
+  {
+   "w": "Downlink",
+   "start": 26.17,
+   "end": 26.55
+  },
+  {
+   "w": "Cap.",
+   "start": 26.55,
+   "end": 26.85
+  }
+ ]
+}

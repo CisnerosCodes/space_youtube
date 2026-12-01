@@ -1,0 +1,274 @@
+[
+ {
+  "line": "1",
+  "claim": "The station is constantly falling toward Earth's surface.",
+  "quote": "Gravity pulls on the space station, too. As a result, it is constantly falling toward Earth’s surface.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "Many people mistakenly think gravity does not exist in space.",
+  "quote": "Many people mistakenly think that gravity does not exist in space.",
+  "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "3",
+  "claim": "The station orbits between 200 and 250 miles up.",
+  "quote": "The International Space Station orbits Earth at an altitude between 200 and 250 miles.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Gravity there is about 90 percent of surface gravity.",
+  "quote": "At that altitude, Earth’s gravity is about 90 percent of what it is on the planet’s surface.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "A 100-pound person would weigh 90 pounds at the top of a ladder to the station.",
+  "quote": "if a person who weighed 100 pounds on Earth’s surface could climb a ladder all the way to the space station, that person would weigh 90 pounds at the top of the ladder.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "With 90 percent of gravity, why do astronauts float: free fall.",
+  "quote": "If 90 percent of Earth’s gravity reaches the space station, then why do astronauts float there? The answer is because they are in free fall.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "5",
+  "claim": "A dropped apple is in free fall; a thrown object also starts falling at once.",
+  "quote": "As soon as you drop something (like an apple) it is in a state of free fall. The same is true if you throw something; it immediately starts falling towards Earth.",
+  "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Newton's thought experiment: a cannon on a very tall mountain.",
+  "quote": "Newton developed a thought experiment to demonstrate this concept. Imagine placing a cannon at the top of a very tall mountain.",
+  "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "6",
+  "claim": "The cannonball falls to Earth; the greater the speed, the farther it travels before landing.",
+  "quote": "Once fired, a cannonball falls to Earth. The greater the speed, the farther it will travel before landing.",
+  "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "7",
+  "claim": "At the proper speed: continuous free fall around Earth, an orbit.",
+  "quote": "If fired with the proper speed, the cannonball would achieve a state of continuous free-fall around Earth, which we call orbit.",
+  "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "7",
+  "claim": "The curve of its fall matches the curve of Earth; it keeps falling and never hits the ground.",
+  "quote": "An orbiting spacecraft moves at the right speed so the curve of its fall matches the curve of Earth. Because of this, the spacecraft keeps falling toward the ground but never hits it.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "9",
+  "claim": "The station moves at 17,500 miles per hour.",
+  "quote": "It also is moving at a very fast speed – 17,500 miles per hour.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "9",
+  "claim": "Five miles per second; an orbit about every 90 minutes.",
+  "quote": "traveling at a speed of five miles per second, orbiting Earth about every 90 minutes",
+  "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "9",
+  "claim": "16 orbits, 16 sunrises and sunsets in 24 hours.",
+  "quote": "In 24 hours, the space station makes 16 orbits of Earth, traveling through 16 sunrises and sunsets.",
+  "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "10",
+  "claim": "In a vacuum all objects fall at the same rate; a hammer and a feather without air fall at the same acceleration.",
+  "quote": "In a vacuum, gravity causes all objects to fall at the same rate. The mass of the object does not matter. If a person drops a hammer and a feather, air will make the feather fall more slowly. But if there were no air, they would fall at the same acceleration.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "11",
+  "claim": "On a free-fall ride, an object let go at the start falls with the person and appears to float in front of them.",
+  "quote": "Some amusement parks have free-fall rides, in which a cabin is dropped along a tall tower. If a person let go of an object at the beginning of the fall, the person and the object would fall at the same acceleration. Because of that, the object would appear to float in front of the person.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "12",
+  "claim": "The spacecraft, crew and objects aboard all fall toward but around Earth, together.",
+  "quote": "The spacecraft, its crew and any objects aboard are all falling toward but around Earth. Since they are all falling together, the crew and objects appear to float when compared with the spacecraft.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "12",
+  "claim": "Not toward Earth, around it.",
+  "quote": "But they’re not falling towards Earth, they’re falling around it.",
+  "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "13",
+  "claim": "NASA Glenn's drop shaft is some 500 feet deep; packages free fall in a vacuum for just over 5 seconds.",
+  "quote": "It is a large shaft some 500 feet deep that allows test packages to free fall in a vacuum for just over 5 seconds.",
+  "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "14",
+  "claim": "The Moon stays in orbit for the same reason; it is falling around Earth.",
+  "quote": "The moon stays in orbit around Earth for this same reason. The moon also is falling around Earth.",
+  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Hook and closing photo: the International Space Station from Crew Dragon Endeavour, Nov. 8, 2021 (iss066e079547). Credit NASA.",
+  "quote": "The International Space Station is pictured from the SpaceX Crew Dragon Endeavour during a flyaround of the orbiting lab",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss066e079547",
+  "match": true,
+  "page_file": "source4.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Station photo from the same flyaround, with Earth's surface behind it (iss066e081311). Credit NASA.",
+  "quote": "The International Space Station is pictured from the SpaceX Crew Dragon Endeavour during a flyaround of the orbiting lab",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss066e081311",
+  "match": true,
+  "page_file": "source5.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Station photo from the same flyaround, above Earth's horizon (iss066e081189). Credit NASA.",
+  "quote": "The International Space Station is pictured from the SpaceX Crew Dragon Endeavour during a flyaround of the orbiting lab",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss066e081189",
+  "match": true,
+  "page_file": "source6.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The station against Earth's horizon, photographed from space shuttle Endeavour on STS-130 (s130e006575). Credit NASA.",
+  "quote": "the International Space Station is featured in this image photographed by an STS-130 crew member",
+  "url": "https://images-api.nasa.gov/search?nasa_id=s130e006575",
+  "match": true,
+  "page_file": "source7.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "An astronaut floating inside the station's Kibo laboratory (iss023e020654). Credit NASA.",
+  "quote": "enjoys her first in-space experience of weightlessness as she floats in the Kibo laboratory aboard the International Space Station",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss023e020654",
+  "match": true,
+  "page_file": "source8.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Expedition 67 crew members with fresh fruit floating around them (iss067e117728). Credit NASA.",
+  "quote": "Expedition 67 crew members pose with fresh fruit flying weightlessly in microgravity delivered recently aboard the Progress 81 (81P) cargo craft.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss067e117728",
+  "match": true,
+  "page_file": "source9.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Expedition 67 crew members with fresh fruit floating around them, second frame (iss067e117737). Credit NASA.",
+  "quote": "Expedition 67 crew members pose with fresh fruit flying weightlessly in microgravity delivered recently aboard the Progress 81 (81P) cargo craft.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss067e117737",
+  "match": true,
+  "page_file": "source10.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "A water bubble floating in front of an astronaut's face aboard the station (iss036e018295). Credit NASA.",
+  "quote": "watches a water bubble float freely between her and the camera",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss036e018295",
+  "match": true,
+  "page_file": "source11.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "An orbital sunrise photographed from the station (iss072e487315). Credit NASA.",
+  "quote": "An orbital sunrise illuminates the cloud tops in this photograph from the International Space Station",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss072e487315",
+  "match": true,
+  "page_file": "source12.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Apollo 15, on the Moon, 2 Aug. 1971: David Scott's hammer and feather demonstration, a still from the television transmission (S71-43788). Credit NASA.",
+  "quote": "S71-43788 (2 Aug. 1971) --- Astronaut David R. Scott, Apollo 15 commander, watches a geological hammer and a feather hit the lunar surface simultaneously",
+  "url": "https://images-api.nasa.gov/search?nasa_id=S71-43788",
+  "match": true,
+  "page_file": "source13.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The drop vehicle above the vacuum chamber of the Zero Gravity Research Facility at NASA Glenn (GRC-2004-C-00575). Credit NASA.",
+  "quote": "Mezzanine view of the drop vehicle and release mechanism being positioned over the vacuum chamber with a technician signaling the crane operator in the Zero Gravity Research Facility.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=GRC-2004-C-00575",
+  "match": true,
+  "page_file": "source14.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "A test package falling in the shaft of the Zero Gravity Research Facility (GRC-1966-C-03681). Credit NASA.",
+  "quote": "The experiments were enclosed in a large experiment package that was suspended inside the chamber. A vacuum was introduced to the chamber before the package was released.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=GRC-1966-C-03681",
+  "match": true,
+  "page_file": "source15.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "An experiment vehicle reaching the deceleration pit at the bottom of the Zero Gravity Research Facility (0003823). Credit NASA/Glenn Research Center.",
+  "quote": "An experiment vehicle plunges into the deceleration pit at the end of a 5.18-second drop in the Zero-Gravity Research Facility at NASA's Glenn Research Center.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=0003823",
+  "match": true,
+  "page_file": "source16.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The Moon crossing the face of Earth, seen by the EPIC camera on the DSCOVR spacecraft (2015). Credit NASA/NOAA.",
+  "quote": "This animation still image shows the far side of the moon, illuminated by the sun, as it crosses between the DISCOVR spacecraft's Earth Polychromatic Imaging Camera (EPIC) camera and telescope, and the Earth - one million miles away.",
+  "url": "https://images-api.nasa.gov/search?nasa_id=from-a-million-miles-away-nasa-camera-shows-moon-crossing-face-of-earth_20129140980_o",
+  "match": true,
+  "page_file": "source17.txt"
+ }
+]
