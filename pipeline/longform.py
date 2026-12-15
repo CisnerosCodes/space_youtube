@@ -29,6 +29,8 @@ check (the long-form publish gate; the same truth rules as a Short):
   title      under 60 characters, no date (pipeline/rules.py)
   loudness   each chapter's mix within -14 LUFS plus or minus 1
   repeat     the episode's story_key has not run; no title too close to one from the last 14 days
+  paused     (correction test, owner, Dec 15, 2026) the weekly long-form is paused until the channel passes 100
+             subscribers; the gate refuses while the channel snapshot shows fewer (existing episodes stay up)
 upload: check, then pipeline/youtube_upload.py (private with a scheduled publish time), then the log line.
 """
 import argparse, json, subprocess, sys
@@ -41,6 +43,7 @@ ROOT = Path(__file__).resolve().parent.parent
 LINKS = ROOT / "pipeline" / "links.json"
 AI_LINE = "Narration: AI voice. Music: AI-generated (Google Lyria). Mascot: original animation."
 MIN_S, MAX_S = 8 * 60, 15 * 60
+RESUME_AT_SUBSCRIBERS = 100   # correction test, rule 2: long-form resumes only after the channel passes 100
 
 
 def load(p):
@@ -242,12 +245,18 @@ def check(d, offline=False):
     history, ch_fail, _ = channel_history(offline)
     if ch_fail:
         fails.append(ch_fail)
+    import channel_sync
+    subs = (channel_sync.load_state() or {}).get("subscribers")
+    if subs is None or subs <= RESUME_AT_SUBSCRIBERS:
+        fails.append(f"paused: the weekly long-form is paused until the channel passes {RESUME_AT_SUBSCRIBERS} subscribers "
+                     f"(now {subs}); PLAYBOOK.md, Correction test, rule 2")
+    when = rules.parse_utc((ep.get("date") or "2000-01-01") + "T17:00:00Z")
+    fails += rules.same_day_rules(history, when)
     key = meta.get("story_key")
     if not key:
         fails.append("story: episode.json needs a story_key (for example weekly:2026-w49)")
     elif any(r.get("story_key") == key for r in history):
         fails.append(f"story: {key} has already run")
-    when = rules.parse_utc((ep.get("date") or "2000-01-01") + "T17:00:00Z")
     fails += rules.title_similarity(meta, [r for r in history if r.get("format") == "long"], when)
     return fails
 

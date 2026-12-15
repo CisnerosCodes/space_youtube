@@ -12,9 +12,28 @@ them and uploads nothing when any fails. Standard library only.
   loop_rules(video)                          first and last frame match; no silence over 0.4 s at either end
 
 The history is everything on the channel, so "the last 14 days" means what viewers actually saw.
+
+Correction test from Dec 15, 2026 (PLAYBOOK.md, Correction test; the owner's rules 1 to 7):
+  peg_rules(meta, history, when, factcheck)  a Short is news-pegged or evergreen; at most 2 evergreen in any 7 Shorts
+  packaging_rules(meta, history, when)       names the object or mission, a concrete hook, an evergreen title is a
+                                             direct question or a "what happens if" premise, no title frame twice in 7 days
+  opening_rules(meta, report)                the hook picture holds at least 1.5 s and its on-screen text names the subject
+  same_day_rules(history, when)              never two uploads (Short or long-form) on the same UTC day
 """
 import difflib, json, re, subprocess
 from datetime import datetime, timedelta, timezone
+
+# ---------------------------------------------------------------- correction test (owner, Dec 15, 2026)
+TEST_START = datetime(2026, 12, 15, tzinfo=timezone.utc)   # the peg quota counts Shorts from this day on
+TEST_REVIEW = datetime(2026, 12, 28, tzinfo=timezone.utc)  # review day; the rules stay until the owner changes them
+PUBLISH_HOUR_UTC = 17                                      # rule 1: one Short a day at 17:00 UTC
+MAX_EVERGREEN_PER_7 = 2                                    # rule 3: at least 5 of every 7 Shorts are news-pegged
+NEWS_PEG_PAST_HOURS = 72                                   # rule 3: a real event from the last 72 hours
+NEWS_PEG_FUTURE_DAYS = 14                                  # rule 3: or a dated upcoming one (horizon set by the pipeline)
+OPENING_MIN_FRAMES = 45                                    # rule 6: 1.5 s at 30 fps
+FRAME_WINDOW_DAYS = 7                                      # rule 5: no title pattern from the last 7 days
+PEGS = ("news", "evergreen")
+TITLE_HOOKS = ("number", "date", "consequence")
 
 WINDOW_DAYS = 14
 TITLE_MAX = 59                 # "under 60 characters"
@@ -128,8 +147,140 @@ def title_rules(meta, now=None):
         fails.append(f"title: {len(title)} characters; the limit is under 60 (it is cut off in the Shorts feed)")
     dates = date_in_title(title, now)
     if dates:
-        fails.append(f"title: carries a date ({', '.join(dates)}); the date goes in the description and on screen, not the title")
+        # Correction test, rule 5: a date is a concrete hook for a news-pegged Short when it is part of the sentence
+        # ("Europa Clipper Slingshots Past Earth on Dec. 3"). The old stamp in brackets ("(Nov. 9, 2026)") stays out.
+        stamped = re.search(r"\([^)]*\d[^)]*\)", title)
+        if meta.get("peg") != "news":
+            fails.append(f"title: carries a date ({', '.join(dates)}); only a news-pegged Short may name its event date in the title")
+        elif stamped:
+            fails.append(f"title: a date stamp in brackets ({stamped.group(0)}); name the event date inside the sentence or leave it to the description")
     return fails
+
+
+# ---------------------------------------------------------------- correction test (Dec 15, 2026)
+
+NUMBER_WORDS = set("""one two three four five six seven eight nine ten eleven twelve twenty thirty forty fifty hundred
+thousand million billion trillion twice double doubled triple half first last""".split())
+WHAT_IF = re.compile(r"^\s*what\s+(?:happens|would\s+happen|if)\b", re.I)
+
+
+def _words(text):
+    return " " + " ".join(re.findall(r"[a-z0-9]+", (text or "").lower().replace("’", "'").replace("'s", ""))) + " "
+
+
+def has_phrase(text, phrase):
+    """True when the words of `phrase` appear together in `text` (case, punctuation and possessives ignored)."""
+    p = _words(phrase)
+    return bool(p.strip()) and p in _words(text)
+
+
+def peg_of(row):
+    """news or evergreen for a history row: the record tag first, else the story key, else the show (a row with
+    nothing to go on counts as evergreen, so the quota errs toward news)."""
+    if row.get("peg") in PEGS:
+        return row["peg"]
+    key = row.get("story_key") or ""
+    if key.startswith("explainer:"):
+        return "evergreen"
+    if key or row.get("show") == "Space News":
+        return "news"
+    return "evergreen"
+
+
+def peg_rules(meta, history, when, factcheck_md=None):
+    """Rule 3 and 4: a declared peg; a news peg is a real dated event in the window and its page is a fact source;
+    at most 2 evergreen Shorts among any 7 Shorts published from the test start on."""
+    fails, peg = [], meta.get("peg")
+    if peg not in PEGS:
+        return [f'peg: metadata.peg must be "news" or "evergreen" (got {peg!r}); see PLAYBOOK.md, Correction test']
+    if peg == "news":
+        ev = meta.get("peg_event") or {}
+        if not ev.get("what") or not ev.get("date") or not str(ev.get("source", "")).startswith("http"):
+            fails.append('peg: a news peg needs metadata.peg_event {"what", "date": "YYYY-MM-DD", "source": the primary page URL}')
+        else:
+            try:
+                d = parse_utc(ev["date"] if "T" in ev["date"] else ev["date"] + "T12:00:00Z")
+            except ValueError:
+                d = None
+            if d is None:
+                fails.append(f"peg: peg_event.date is not a date ({ev['date']!r})")
+            elif not (when - timedelta(hours=NEWS_PEG_PAST_HOURS + 12) <= d <= when + timedelta(days=NEWS_PEG_FUTURE_DAYS)):
+                # +12 h: an event date is a day, so its noon stands for the whole day
+                fails.append(f"peg: the event ({ev['date']}) is neither in the last {NEWS_PEG_PAST_HOURS} hours nor in the next "
+                             f"{NEWS_PEG_FUTURE_DAYS} days of the publish time; take the explainer path (if the evergreen quota allows) or another story")
+            if factcheck_md is not None and ev["source"] not in factcheck_md:
+                fails.append("peg: peg_event.source is not a source in factcheck.md; the date must be quoted from its primary page")
+    shorts = sorted((r for r in history if row_time(r) and is_short(r) and TEST_START <= row_time(r) < when
+                     and r.get("video_id") != meta.get("video_id")), key=row_time)
+    window = shorts[-6:]                    # this Short and the 6 before it make the 7
+    used = [r for r in window if peg_of(r) == "evergreen"]
+    if peg == "evergreen" and len(used) >= MAX_EVERGREEN_PER_7:
+        fails.append(f"peg: {len(used)} of the last {len(window)} Shorts were evergreen ("
+                     + "; ".join(f'{r.get("date")} "{r.get("title")}"' for r in used)
+                     + f"); at most {MAX_EVERGREEN_PER_7} in any 7. Today must be news-pegged")
+    return fails
+
+
+def title_frame(title, subjects=()):
+    """The opening shape of a title: its first two words, with the subject as <s> and numbers as #."""
+    p = pattern_of(title, subjects)
+    return tuple(p[:2]) if len(p) >= 2 else tuple(p)
+
+
+def packaging_rules(meta, history, when):
+    """Rule 4 and 5: the title names the object or mission, carries a concrete hook, and does not reuse the opening
+    shape of a title from the last 7 days; an evergreen title is a direct question or a "what happens if" premise."""
+    fails, title = [], (meta.get("title") or "").strip()
+    subjects = meta.get("subjects") or []
+    if not any(has_phrase(title, s) for s in subjects):
+        fails.append(f"title: names none of the subjects ({', '.join(subjects) or 'none declared'}); name the object or mission")
+    hook = meta.get("title_hook")
+    bare = _words(title)                  # the number in a name ("Voyager 2", "Artemis II") is not a hook
+    for s in sorted(subjects, key=len, reverse=True):
+        bare = bare.replace(_words(s), " ")
+    words = set(bare.split())
+    if hook not in TITLE_HOOKS:
+        fails.append(f'title: metadata.title_hook must be one of {", ".join(TITLE_HOOKS)} (got {hook!r}): the concrete hook the title carries')
+    elif hook == "number" and not (re.search(r"\d", bare) or words & NUMBER_WORDS):
+        fails.append("title: title_hook is number, but the title has no number")
+    elif hook == "date" and not date_in_title(title, when):
+        fails.append("title: title_hook is date, but the title has no date")
+    if meta.get("peg") == "evergreen" and not (title.rstrip().endswith("?") or WHAT_IF.match(title)):
+        fails.append('title: an evergreen title is a direct question ("...?") or a "What happens if" premise; no abstract or poetic titles')
+    frame = title_frame(title, subjects)
+    for r in in_window(history, when, days=FRAME_WINDOW_DAYS):
+        if not is_short(r) or r.get("video_id") == meta.get("video_id"):
+            continue
+        if len(frame) == 2 and title_frame(r.get("title") or "", r.get("subjects") or ()) == frame:
+            fails.append(f'title: opens like "{r.get("title")}" ({r.get("date")}): "{" ".join(frame)} ..."; '
+                         f"no title pattern repeats within {FRAME_WINDOW_DAYS} days")
+    return fails
+
+
+def opening_rules(meta, report):
+    """Rule 6: the first 1.5 s show the subject and state the hook on screen. The engine already puts the hook
+    picture and its text on frame 0 with no cat; this checks that the hook beat holds 1.5 s and its text names the
+    subject or carries the title's number."""
+    rep, fails = report or {}, []
+    beats = rep.get("beats") or []
+    if not beats or beats[0].get("type") != "hook" or beats[0].get("T0", 1) != 0:
+        return ["opening: the first beat must be the hook, from frame 0 (rebuild with a hook beat)"]
+    if (beats[0].get("T1") or 0) - beats[0]["T0"] < OPENING_MIN_FRAMES:
+        fails.append(f"opening: the hook picture holds {beats[0].get('T1')} frames; the subject and the hook stay on screen at least {OPENING_MIN_FRAMES} frames (1.5 s)")
+    text = ((rep.get("hook") or {}).get("text") or "").replace("*", "")
+    named = any(has_phrase(text, s) for s in meta.get("subjects") or [])
+    if not text:
+        fails.append("opening: no on-screen hook text in the build report")
+    elif not (named or re.search(r"\d", text)):
+        fails.append(f'opening: the on-screen hook ("{text}") names no subject and no number; state the hook, not a mood')
+    return fails
+
+
+def same_day_rules(history, when, exclude_video=None):
+    """Rule 1: never two uploads on the same UTC day, a long-form video included."""
+    day = when.date()
+    return [f'once: "{r.get("title")}" ({r.get("video_id")}) already goes out on {day}; never two uploads on the same day'
+            for r in history if row_time(r) and row_time(r).date() == day and r.get("video_id") != exclude_video]
 
 
 def same_subject(meta, row):

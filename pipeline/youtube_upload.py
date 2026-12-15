@@ -46,6 +46,8 @@ def record_tags(meta, report=None):
         out.append(f"dc-bed-{bed}")
     if meta.get("fourth_wall"):
         out.append("dc-aside")
+    if meta.get("peg") in ("news", "evergreen"):
+        out.append(f"dc-peg-{meta['peg']}")   # correction test: the peg quota counts from the channel
     return out
 
 
