@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-15T15:29:16Z",
+ "fetched": "2026-12-15T17:10:38Z",
  "channel_id": "UC30o4V9vQ6ReBOpbCY2_7lg",
  "title": "Downlink Cat",
  "subscribers": 20,
  "views": 14447,
- "video_count": 35,
+ "video_count": 36,
  "videos": [
   {
    "video_id": "RnfeV1Nu2hU",
@@ -511,7 +511,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 524,
-   "views": 118,
+   "views": 116,
    "likes": 0,
    "comments": 0,
    "series": null
@@ -679,7 +679,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 588,
-   "views": 59,
+   "views": 57,
    "likes": 0,
    "comments": 0,
    "series": "What If"
@@ -907,7 +907,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 41,
-   "views": 168,
+   "views": 171,
    "likes": 2,
    "comments": 0,
    "series": "What If"
@@ -935,7 +935,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 38,
-   "views": 132,
+   "views": 141,
    "likes": 1,
    "comments": 0,
    "series": "By the Numbers"
@@ -959,9 +959,9 @@
     "space explained",
     "spacecraft"
    ],
-   "publish_at": "2026-12-15T17:00:00Z",
-   "privacy": "private",
-   "scheduled": true,
+   "publish_at": "2026-12-15T17:00:09Z",
+   "privacy": "public",
+   "scheduled": false,
    "seconds": 40,
    "views": 0,
    "likes": 0,
