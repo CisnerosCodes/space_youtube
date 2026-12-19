@@ -6,8 +6,9 @@ usage:
   python3 pipeline/plan.py --backlog            # every explainer topic and whether it has run
 
 It reads the channel (pipeline/channel_sync.py, which also repairs the publish log), then prints:
-  show        whether a news Short is allowed today or the day must be Space Explained (at least 3 Explained in any
-              7 days, so at most 4 News; and never News when nothing clears the news bar)
+  peg         (correction test, from Dec 15, 2026) whether today may be evergreen or must be news-pegged: at most 2
+              evergreen Shorts in any 7, so at least 5 are pegged to a real event from the last 72 hours or a dated
+              upcoming one. This replaces the old show mix (at most 4 News in 7 days) while the test runs.
   series      the series blocked by the Short before and after the slot, and the allowed ones, least recent first
   avoid       the last Short's hook type, cat opening pose and music bed (the gate refuses a repeat of each)
   recent      the titles of the last 14 days: no story, main noun phrase or title pattern from these
@@ -27,7 +28,6 @@ The plan advises; pipeline/autopublish.py enforces. Exit 0 with a plan, exit 2 w
 import argparse, hashlib, json, sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import log as runlog  # noqa: E402
@@ -36,16 +36,16 @@ import rules  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 BACKLOG = ROOT / "research" / "explainer_backlog.json"
 FW_ODDS = {10: 15, 11: 20, 12: 30, 13: 40, 14: 50, 15: 60, 16: 75, 17: 90}   # days since the last aside -> percent
-MAX_NEWS_PER_7_DAYS = 4
+MAX_NEWS_PER_7_DAYS = 4   # the old show mix; suspended by the correction test (rules.MAX_EVERGREEN_PER_7)
 # Owner preference (Dec 1, 2026): "a lot of people like the hypotheticals... visuals and easy explanations are very
 # important in those". Among topics that fit equally well, a What If goes first whenever its series is allowed.
 PREFERRED = ("What If",)
 
 
 def slot(date):
-    """The publish slot of a date: 12:00 America/New_York, in UTC."""
+    """The publish slot of a date: 17:00 UTC (correction test, rule 1; it was 12:00 New York before Dec 15, 2026)."""
     y, m, d = (int(x) for x in date.split("-"))
-    return datetime(y, m, d, 12, 0, tzinfo=ZoneInfo("America/New_York")).astimezone(timezone.utc)
+    return datetime(y, m, d, rules.PUBLISH_HOUR_UTC, 0, tzinfo=timezone.utc)
 
 
 def fourth_wall_today(history, when, date):
@@ -121,12 +121,18 @@ def plan(history, date):
     allowed = [s for s in runlog.SERIES if s not in blocked]
     allowed.sort(key=lambda s: (last_run[s] is not None, last_run[s] or when))
     mix = rules.show_mix(history, when, days=6)
-    news_allowed = mix.get("Space News", 0) < MAX_NEWS_PER_7_DAYS
-    same_day = [r for r in history if rules.row_time(r) and rules.is_short(r) and abs((rules.row_time(r) - when).total_seconds()) < 20 * 3600]
+    news_allowed = True   # correction test: news is never capped; the evergreen quota below decides the day
+    recent = sorted((r for r in history if rules.row_time(r) and rules.is_short(r) and rules.TEST_START <= rules.row_time(r) < when),
+                    key=rules.row_time)[-6:]
+    evergreen_used = [r for r in recent if rules.peg_of(r) == "evergreen"]
+    evergreen_allowed = len(evergreen_used) < rules.MAX_EVERGREEN_PER_7
+    same_day = [r for r in history if rules.row_time(r) and ((rules.is_short(r) and abs((rules.row_time(r) - when).total_seconds()) < 20 * 3600)
+                                                            or rules.row_time(r).date() == when.date())]
     fw = fourth_wall_today(history, when, date)
     waiting = waiting_shorts(history)
     for w in waiting:
         w["series_allowed_today"] = w["series"] in allowed
+    # a pegged explainer (an explainer tied to a dated event, like the Europa Clipper flyby Shorts) may be any series
     picks, total, made = pick_explainer(history, when, [s for s in allowed if runlog.show_of(s) == "Space Explained"], waiting)
     if picks and picks[0]["tone"] == "solemn":
         fw["today"] = False
@@ -136,8 +142,15 @@ def plan(history, date):
         "date": date, "slot_utc": when.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "already_scheduled": [{"title": r.get("title"), "publish_at": r.get("publish_at")} for r in same_day],
         "show": {"news_allowed": news_allowed, "last_6_days": {k: v for k, v in mix.items() if k},
-                 "rule": "News only when a story clears the news bar; otherwise Space Explained. "
-                         + ("" if news_allowed else f"Today must be Space Explained: {mix.get('Space News', 0)} News Shorts ran in the last 6 days.")},
+                 "rule": "Correction test: the show mix is suspended; the peg decides the day."},
+        "peg": {"evergreen_allowed": evergreen_allowed, "evergreen_in_last_6": len(evergreen_used),
+                "last_6": [{"date": r.get("date"), "title": r.get("title"), "peg": rules.peg_of(r)} for r in recent],
+                "rule": (f"Evergreen allowed today ({len(evergreen_used)} of the last {len(recent)} Shorts were evergreen; at most "
+                         f"{rules.MAX_EVERGREEN_PER_7} in any 7). A news peg still goes first when a story clears the news bar."
+                         if evergreen_allowed else
+                         f"Today MUST be news-pegged: {len(evergreen_used)} of the last {len(recent)} Shorts were evergreen. "
+                         f"A story from the last {rules.NEWS_PEG_PAST_HOURS} hours, else a dated event in the next {rules.NEWS_PEG_FUTURE_DAYS} days "
+                         "(RUNBOOK step 1, the pegged path).")},
         "series": {"allowed": allowed, "blocked": blocked,
                    "last_run": {s: (t.strftime("%Y-%m-%d") if t else None) for s, t in last_run.items()}},
         "avoid": {"hook_type": prev.get("hook_type") if prev else None, "cat_opening": prev.get("cat_opening") if prev else None,
@@ -177,7 +190,7 @@ def main():
     print(f"{p['date']} (slot {p['slot_utc']}); channel read {info.get('channel_read')}; log lines repaired: {info.get('log_lines_repaired', 0)}")
     if p["already_scheduled"]:
         print("  ALREADY SCHEDULED for this slot: " + "; ".join(f"{r['title']} ({r['publish_at']})" for r in p["already_scheduled"]) + ". Make nothing today.")
-    print(f"  show: {p['show']['rule']} Last 6 days: {p['show']['last_6_days']}")
+    print(f"  peg: {p['peg']['rule']}")
     print(f"  series allowed (least recent first): {', '.join(p['series']['allowed'])}")
     for s, why in p["series"]["blocked"].items():
         print(f"  not {s}: {why}")

@@ -146,7 +146,9 @@ def append_published(short_dir, upload=None, meta=None):
            "story_key": meta.get("story_key"), "follow_up_of": meta.get("follow_up_of"),
            "hook_type": meta.get("hook_type") or (br.get("hook") or {}).get("type"),
            "cat_opening": (br.get("cat") or {}).get("opening"), "bed": br.get("bed") or meta.get("bed"),
-           "fourth_wall": bool(meta.get("fourth_wall")), "format": meta.get("format", "short")}
+           "fourth_wall": bool(meta.get("fourth_wall")), "format": meta.get("format", "short"),
+           "subjects": meta.get("subjects"), "peg": meta.get("peg"), "peg_event": meta.get("peg_event"),
+           "title_hook": meta.get("title_hook")}
     if not rec["series"]:
         print(f"warning: {d / 'metadata.json'} has no series; series_rotation.py cannot use this line", file=sys.stderr)
     _append(PUBLISHED, rec)
