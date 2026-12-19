@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-18T17:10:43Z",
+ "fetched": "2026-12-19T17:10:36Z",
  "channel_id": "UC30o4V9vQ6ReBOpbCY2_7lg",
  "title": "Downlink Cat",
  "subscribers": 19,
- "views": 14844,
- "video_count": 39,
+ "views": 14914,
+ "video_count": 40,
  "videos": [
   {
    "video_id": "RnfeV1Nu2hU",
@@ -878,7 +878,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 600,
-   "views": 233,
+   "views": 235,
    "likes": 3,
    "comments": 0,
    "series": null
@@ -1020,7 +1020,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 42,
-   "views": 28,
+   "views": 30,
    "likes": 0,
    "comments": 0,
    "series": "Space History"
@@ -1048,10 +1048,39 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 42,
+   "views": 66,
+   "likes": 1,
+   "comments": 0,
+   "series": "Just Discovered"
+  },
+  {
+   "video_id": "Bqo9aSrKZoM",
+   "title": "Your first day living on the Moon would be rough",
+   "tags": [
+    "Apollo",
+    "Downlink Cat",
+    "Moon",
+    "NASA",
+    "What If",
+    "dc-bed-bedB_lofi",
+    "dc-hook-midthought",
+    "dc-key-explainer--live-on-moon",
+    "dc-pose-stride",
+    "living on the Moon",
+    "lunar surface",
+    "moon gravity",
+    "moon temperature",
+    "space explained",
+    "what if"
+   ],
+   "publish_at": "2026-12-19T17:00:11Z",
+   "privacy": "public",
+   "scheduled": false,
+   "seconds": 41,
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "series": "Just Discovered"
+   "series": "What If"
   }
  ]
 }
