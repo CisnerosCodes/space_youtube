@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-19T17:10:36Z",
+ "fetched": "2026-12-20T17:10:50Z",
  "channel_id": "UC30o4V9vQ6ReBOpbCY2_7lg",
  "title": "Downlink Cat",
  "subscribers": 19,
- "views": 14914,
- "video_count": 40,
+ "views": 15075,
+ "video_count": 41,
  "videos": [
   {
    "video_id": "RnfeV1Nu2hU",
@@ -679,7 +679,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 588,
-   "views": 59,
+   "views": 60,
    "likes": 0,
    "comments": 0,
    "series": "What If"
@@ -878,7 +878,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 600,
-   "views": 235,
+   "views": 238,
    "likes": 3,
    "comments": 0,
    "series": null
@@ -935,7 +935,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 38,
-   "views": 164,
+   "views": 170,
    "likes": 1,
    "comments": 0,
    "series": "By the Numbers"
@@ -1048,7 +1048,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 42,
-   "views": 66,
+   "views": 78,
    "likes": 1,
    "comments": 0,
    "series": "Just Discovered"
@@ -1077,10 +1077,38 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 41,
+   "views": 142,
+   "likes": 2,
+   "comments": 0,
+   "series": "What If"
+  },
+  {
+   "video_id": "AV3fqXltgOE",
+   "title": "Webb may have found the first stars ever born",
+   "tags": [
+    "Hebe galaxy",
+    "James Webb Space Telescope",
+    "Just Discovered",
+    "NASA",
+    "Population III",
+    "Webb",
+    "astronomy",
+    "dc-bed-bedE_arp",
+    "dc-hook-number",
+    "dc-key-webb-hebe--population-iii-stars",
+    "dc-pose-magnifier",
+    "early universe",
+    "first stars",
+    "space news"
+   ],
+   "publish_at": "2026-12-20T17:00:06Z",
+   "privacy": "public",
+   "scheduled": false,
+   "seconds": 44,
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "series": "What If"
+   "series": "Just Discovered"
   }
  ]
 }
