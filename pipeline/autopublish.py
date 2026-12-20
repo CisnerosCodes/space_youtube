@@ -6,8 +6,8 @@ usage:
   python3 pipeline/autopublish.py <short_dir> --dry-run --offline     # tests: use the last channel snapshot
 
 Every gate below must pass, or nothing is uploaded. The Short is uploaded private with a scheduled publish
-time (default 12:00 America/New_York today; at least --veto-minutes after the upload), so the owner can still
-delete or reschedule it in YouTube Studio before it goes public.
+time (default 17:00 UTC today, the correction test's slot; at least --veto-minutes after the upload), so the owner
+can still delete or reschedule it in YouTube Studio before it goes public.
 
 Gates:
   channel    a fresh read of the channel itself (pipeline/channel_sync.py) repairs the publish log first; without it
@@ -30,7 +30,14 @@ Gates:
   mix        out/mix.report.json: integrated loudness -14 LUFS plus or minus 1, true peak at or below -1.5 dBTP
   video      ffprobe: 1080x1920, 15 to 60 seconds (25 to 48 for a loop ending)
   quotes     pipeline/quotecheck.py refetches every source now and every quote still matches (exit 0)
-  once       not already uploaded; no other Short scheduled within 20 hours of this one (one Short a day)
+  once       not already uploaded; no other Short scheduled within 20 hours of this one, and no other upload of any
+             kind (long-form included) on the same UTC day
+  peg        (correction test) news-pegged or evergreen; a news peg is a dated event from the last 72 hours or the
+             next 14 days, quoted in factcheck.md; at most 2 evergreen Shorts in any 7
+  packaging  (correction test) the title names the object or mission, carries a concrete hook (number, date or
+             consequence), an evergreen title is a direct question or a "What happens if" premise, and no title
+             opens like one from the last 7 days
+  opening    (correction test) the hook picture holds 1.5 s and its on-screen text names the subject or a number
 
 Writes <short_dir>/out/gate.json. On success, appends an auto_approved line to pipeline/log/queue.jsonl and runs
 pipeline/youtube_upload.py (which writes upload.json and the published.jsonl line).
@@ -39,7 +46,6 @@ Exit 0: uploaded (or would be, with --dry-run). Exit 1: a gate failed, nothing u
 import argparse, json, math, subprocess, sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import rules  # noqa: E402
@@ -71,8 +77,8 @@ def parse_utc(s):
 def publish_time(now, veto_minutes, override=None):
     if override:
         return parse_utc(override)
-    ny = ZoneInfo("America/New_York")
-    target = now.astimezone(ny).replace(hour=12, minute=0, second=0, microsecond=0).astimezone(timezone.utc)
+    # Correction test, rule 1 (owner, Dec 15, 2026): one Short a day at 17:00 UTC (was 12:00 New York).
+    target = now.replace(hour=rules.PUBLISH_HOUR_UTC, minute=0, second=0, microsecond=0)
     earliest = now + timedelta(minutes=veto_minutes)
     if target < earliest:  # a late run: keep the veto window, round up to the next quarter hour
         q = math.ceil(earliest.timestamp() / 900) * 900
@@ -125,7 +131,7 @@ def gates(d, when, skip_quotes=False, offline=False):
 
     meta = load(d / "metadata.json") or {}
     title, desc = meta.get("title", ""), meta.get("description", "")
-    fails += rules.title_rules(meta)
+    fails += rules.title_rules(meta, when)
     series = meta.get("series")
     if series not in runlog.SERIES:
         fails.append(f"metadata: series must be one of {', '.join(runlog.SERIES)} (got {series!r})")
@@ -174,6 +180,11 @@ def gates(d, when, skip_quotes=False, offline=False):
     fails += rules.title_similarity(meta, history, when)
     fails += rules.rotation_rules(meta, br, history, when)
     fails += rules.fourth_wall_rules(meta, br, history, when)
+    # the correction test (PLAYBOOK.md, Correction test)
+    fails += rules.peg_rules(meta, history, when, (d / "factcheck.md").read_text() if (d / "factcheck.md").exists() else None)
+    fails += rules.packaging_rules(meta, history, when)
+    if br is not None:
+        fails += rules.opening_rules(meta, br)
     info["show_mix_7d"] = {str(k): v for k, v in rules.show_mix(history, when).items() if k}
 
     loop = (br or {}).get("ending") == "loop"
@@ -239,7 +250,8 @@ def gates(d, when, skip_quotes=False, offline=False):
             fails.append(f"once: {d.name} is already in published.jsonl ({rec.get('video_id')})")
         at = rec.get("publish_at")
         if at and rules.is_short(rec) and abs((parse_utc(at) - when).total_seconds()) < 20 * 3600:
-            fails.append(f"once: {rec.get('short_id')} is already scheduled at {at}, within 20 hours")
+            fails.append(f"once: {rec.get('short_id') or rec.get('title')} is already scheduled at {at}, within 20 hours")
+    fails += rules.same_day_rules(history, when)
     return fails, info
 
 

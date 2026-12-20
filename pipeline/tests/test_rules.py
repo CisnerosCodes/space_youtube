@@ -127,7 +127,10 @@ def test_record_tags():
     tags = youtube_upload.body_for(meta, "2026-12-01T17:00:00Z", rep)["snippet"]["tags"]
     back = channel_sync.record_from_tags(tags)
     assert back == {"story_key": "explainer:body-in-space", "hook_type": "question", "cat_opening": "zero_g",
-                    "bed": "bedC_chip", "fourth_wall": True}, back
+                    "bed": "bedC_chip", "fourth_wall": True, "peg": None}, back
+    meta["peg"] = "evergreen"
+    assert channel_sync.record_from_tags(youtube_upload.body_for(meta, "x", rep)["snippet"]["tags"])["peg"] == "evergreen"
+    del meta["peg"]
     assert channel_sync.series_from_tags(tags) == "What If"
     plain = channel_sync.record_from_tags(["space", "What If"])       # an upload from before the record tags
     assert plain["story_key"] is None and plain["fourth_wall"] is None
@@ -156,9 +159,56 @@ def test_long_form_takes_no_short_slot():
     later = rules.parse_utc("2026-12-02T17:00:00Z")
     assert not any("same word" in f for f in rules.title_similarity(meta2, [prev, longf], later))
 
+def test_correction_test():
+    """The owner's rules of Dec 15, 2026, checked against the titles that worked and the ones that did not."""
+    when = rules.parse_utc("2026-12-16T17:00:00Z")
+    def pk(title, subjects, peg, hook):
+        return rules.packaging_rules({"title": title, "subjects": subjects, "peg": peg, "title_hook": hook}, [], when)
+    # winners: concrete, named, pegged to an event or a direct question
+    assert pk("What happens if you fall into Jupiter", ["Jupiter"], "evergreen", "consequence") == []
+    assert pk("Why Europa Clipper Is Coming Back to Earth", ["Europa Clipper"], "news", "consequence") == []
+    assert pk("How did Voyager 2 more than double its speed?", ["Voyager 2"], "evergreen", "number") == []
+    assert rules.title_rules({"title": "Europa Clipper Slingshots Past Earth on Dec. 3", "peg": "news"}, when) == []
+    # weak: poetic and abstract
+    assert pk("570 light-years apart, and still not touching", ["Gaia"], "evergreen", "number")       # names nothing, no question
+    assert pk("Europa has an ocean with no beach anywhere", ["Europa"], "evergreen", "consequence")   # not a question
+    assert pk("How spacecraft steal speed from planets", ["Voyager 2"], "evergreen", "consequence")   # names no mission
+    assert pk("Voyager 2 stole speed", ["Voyager 2"], "news", "number")                                # no number in it
+    # dates: only a news peg, never as a bracketed stamp
+    assert rules.title_rules({"title": "Europa Clipper Slingshots Past Earth on Dec. 3", "peg": "evergreen"}, when)
+    assert rules.title_rules({"title": "Chandra Unmasks an Impostor Star (Nov. 9)", "peg": "news"}, when)
+    # no title opens the same way twice in 7 days
+    prev = {"publish_at": "2026-12-14T17:00:00Z", "date": "2026-12-14", "title": "What happens if you fall into Jupiter",
+            "subjects": ["Jupiter"], "video_id": "p1"}
+    f = rules.packaging_rules({"title": "What happens if you stand on Titan", "subjects": ["Titan"], "peg": "evergreen",
+                               "title_hook": "consequence"}, [prev], when)
+    assert any("opens like" in x for x in f), f
+    # the quota: at most 2 evergreen in any 7 Shorts, counted from the test start
+    def row(day, peg, vid):
+        return {"publish_at": f"2026-12-{day}T17:00:00Z", "date": f"2026-12-{day}", "title": vid, "video_id": vid, "peg": peg}
+    hist = [row(14, "evergreen", "old")] + [row(15, "evergreen", "a"), row(16, "news", "b"), row(17, "evergreen", "c")]
+    t18 = rules.parse_utc("2026-12-18T17:00:00Z")
+    assert any("at most 2" in x for x in rules.peg_rules({"peg": "evergreen"}, hist, t18))   # Dec 14 does not count; 15 and 17 do
+    assert rules.peg_rules({"peg": "evergreen"}, hist[:3], t18) == []
+    news = {"peg": "news", "peg_event": {"what": "launch", "date": "2026-12-20", "source": "https://www.nasa.gov/x"}}
+    assert rules.peg_rules(news, hist, t18, "| 1 | c | \"q\" | https://www.nasa.gov/x |") == []
+    old = dict(news, peg_event={"what": "launch", "date": "2026-12-10", "source": "https://www.nasa.gov/x"})
+    assert any("neither in the last" in x for x in rules.peg_rules(old, hist, t18, "https://www.nasa.gov/x"))
+    assert any("not a source" in x for x in rules.peg_rules(news, hist, t18, "nothing"))
+    assert rules.peg_of({"story_key": "explainer:gravity-assist"}) == "evergreen"
+    # opening: the hook holds 1.5 s and names the subject
+    rep = {"beats": [{"type": "hook", "T0": 0, "T1": 81}], "hook": {"text": "Voyager 2 stole speed from the planets"}}
+    assert rules.opening_rules({"subjects": ["Voyager 2"]}, rep) == []
+    assert rules.opening_rules({"subjects": ["Voyager 2"]}, {"beats": [{"type": "hook", "T0": 0, "T1": 30}], "hook": rep["hook"]})
+    assert rules.opening_rules({"subjects": ["Io"]}, {"beats": rep["beats"], "hook": {"text": "The ground rises like the sea"}})
+    # never two uploads on the same day, long-form included
+    longf = {"publish_at": "2026-12-16T22:00:00Z", "date": "2026-12-16", "title": "Episode", "video_id": "L", "format": "long"}
+    assert rules.same_day_rules([longf], when) and not rules.same_day_rules([prev], when)
+
+
 if __name__ == "__main__":
     accepted, blocked = test_replay()
-    test_titles(); test_follow_up(); test_rotation_and_fourth_wall(); test_record_tags(); test_long_form_takes_no_short_slot()
+    test_titles(); test_follow_up(); test_rotation_and_fourth_wall(); test_record_tags(); test_long_form_takes_no_short_slot(); test_correction_test()
     print(f"replay: {len(accepted)} of {len(HISTORY)} Shorts would have gone out; {len(blocked)} blocked:")
     for i, fails in blocked.items():
         print(f"  {HISTORY[i][0][:10]}  {HISTORY[i][2]}\n      {fails[0][:170]}")

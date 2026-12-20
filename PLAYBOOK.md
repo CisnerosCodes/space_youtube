@@ -2,20 +2,35 @@
 
 The rules every script, video, title and upload must follow. The pipeline reads this file; change it here, not in code. Rules marked **(gate)** are also enforced by `pipeline/autopublish.py`, which uploads nothing when one fails.
 
+## Correction test, Dec 15 to Dec 28, 2026 (owner decision; read this first)
+Why: from Nov 30 channel views per day held (about 223 a day before, 268 after), but the median Short at 7 or more days old fell from 427 views (Nov 11 to 28) to 247 (Dec 1 on), and subscribers per 1,000 views fell from 1.7 to 0.8. Three things changed at once on Nov 30 (cadence about doubled, topics moved from dated news to evergreen explainers, the style went back to v1). Dated news Shorts were consistent (every one from Nov 11 to 28 landed between 172 and 1,220 views); evergreen Shorts ranged from 4 to 1,236, and the Shorts feed tested and dropped the abstract ones. Long-form has not worked yet (116, 57 and 185 views), and the back catalog is dead (the 18 videos before Dec 1 gained 72 views together in 14 days): all growth comes from new Shorts.
+
+This test changes cadence, pegging and packaging only. **The style does not change** (the v1 look: black Full Bleed, amber Telemetry type, the small Night Shift cat), and neither does channel branding, so the test measures one thing at a time. Where a rule below conflicts with a rule further down this file, this section wins until the owner closes the test.
+
+1. **(gate) Exactly one Short a day, published at 17:00 UTC.** Never two uploads (Short or long-form) on the same UTC day.
+2. **(gate) The weekly long-form is paused** until the channel passes 100 subscribers. The scheduled weekly task is disabled and `pipeline/longform.py` refuses to upload below 100. Existing long-form videos stay up; nothing is deleted.
+3. **(gate) At least 5 of every 7 Shorts are news-pegged**: tied to a real space event from the last 72 hours, or to a dated upcoming one (the pipeline accepts up to 14 days ahead). A pegged Short may be any series: an explainer tied to a dated event counts ("Why Europa Clipper Is Coming Back to Earth", 1,220 views, ran on the flyby's peg). `metadata.json` declares `"peg": "news"` with `"peg_event": {"what", "date", "source"}` (the source is a primary page quoted in `factcheck.md`), or `"peg": "evergreen"`. The quota counts Shorts published from Dec 15 on. This replaces the show mix below (at most 4 News, at least 3 Explained in 7 days) while the test runs.
+4. **(gate) Evergreen Shorts, at most 2 in any 7, have a direct question title or a concrete "What happens if" premise.** No abstract or poetic titles. Worked: "What happens if you fall into Jupiter" (1,236). Did not: "Europa has an ocean with no beach anywhere", "570 light-years apart, and still not touching".
+5. **(gate) Every title** names the object or mission (one of `subjects`), carries a concrete hook (`"title_hook"`: a number, a date, or a consequence), is under 60 characters, and does not open the way a title from the last 7 days opened (its first two words, with the subject and numbers set aside). A news-pegged title may name its event date inside the sentence ("Europa Clipper Slingshots Past Earth on Dec. 3"); a bracketed date stamp ("(Nov. 9, 2026)") is still refused. Worked: "Europa Clipper Slingshots Past Earth on Dec. 3, 2026" (1,187), "Japan Just Launched a Heist on a Mars Moon" (1,451).
+6. **(gate) The first 1.5 seconds show the subject and state the hook on screen.** No slow intro. The hook beat holds at least 45 frames on a real image or the hero diagram of the subject, and its on-screen text names the subject or carries the number.
+7. **Views at 48 hours and 7 days are logged for every upload** (`pipeline/views.py`, `pipeline/log/views.jsonl`, the table in `pipeline/log/test_2026-12-15.md`). Every channel read appends a snapshot; a views tracker task snapshots the channel at 17:10 UTC each day, when a Short is exactly 2 and 7 days old.
+
+**Success criteria on Dec 28:** median Short views at 48 hours at or above 300; no Short under 50 views; subscribers per 1,000 views above 1.2 (subscribers gained over channel views gained from the first snapshot of Dec 15). The report gives the per-video table (date, title, news or evergreen, 48 h views, 7 d views), what changed, and what broke. Nothing else about style, cadence or channel settings changes without the owner.
+
 ## Identity
 - Name: Downlink Cat (renamed from Signal Delay on Oct 16, 2026). Handle: @downlinkcat (fallback @downlinkcathq if taken). Channel ID: UC30o4V9vQ6ReBOpbCY2_7lg (created Oct 14, 2026).
 - Why the rename: another space channel, "Signal Delay" (@SignalDelay-22, UCKmS_6B0Ip8dmGbfHjfcTsA, joined Oct 6, 2026), was first in the same niche, with a weekly show. Before naming anything again, search YouTube channels, handles, TikTok, Instagram and X for the exact name, not only handle availability.
 - "Signal delay" stays as a science label on screen (the one-way light time chip); it never names the channel. Google account: Brand Account under latentdrives@gmail.com.
 - **Positioning (owner decision, Nov 30, 2026): "Space news and space explained."** The goal is to be the space channel, not a news feed. News stops being found within days; explainers keep being found for years. The channel description uses the same words.
-- Output: one Short a day at most (30 to 45 seconds), plus long-form: one weekly video now, a second weekly video after the first four (see Long-form).
+- Output: one Short a day at most (30 to 45 seconds), plus long-form: one weekly video now, a second weekly video after the first four (see Long-form). **During the correction test: exactly one Short a day at 17:00 UTC, and the long-form is paused until 100 subscribers.**
 - Voice: one anonymous AI narrator (Puck, `VOICE.md`), never a clone of a real person. The narrator is the Night Shift cat.
 - Visual identity: the v1 design system in `design-system/` (Full Bleed ground, Telemetry type, amber accent, labeled line diagrams, real images with credits).
 
 ## Two shows, six series
 | Show | What | When |
 |---|---|---|
-| **Space News** | Today's real event: a launch, a discovery, a mission milestone, a close approach, a solar storm. | Only when a story clears the news bar (`pipeline/RUNBOOK.md`, step 1). At most 4 in any 7 days. |
-| **Space Explained** | Evergreen: how something works, how big something is, what would happen if, the history behind a mission. | Every day the news bar is not met, and at least 3 days in any 7 regardless. A day without news is never a day without a Short. |
+| **Space News** | Today's real event: a launch, a discovery, a mission milestone, a close approach, a solar storm. | Only when a story clears the news bar (`pipeline/RUNBOOK.md`, step 1). At most 4 in any 7 days (suspended by the correction test). |
+| **Space Explained** | Evergreen: how something works, how big something is, what would happen if, the history behind a mission. | Every day the news bar is not met, and at least 3 days in any 7 regardless (suspended by the correction test: at most 2 evergreen Shorts in any 7; an explainer pegged to a dated event counts as news-pegged). A day without news is never a day without a Short. |
 
 | Series | Show | What it is | Series color |
 |---|---|---|---|
@@ -81,12 +96,12 @@ RHYTHM AND LOOP RULES (Shorts, 30-45 s)
 - Facts come only from the sources in the video's source list. A news wire or a feed is a lead, never the fact source: every on-screen claim traces to the primary page.
 
 ## Packaging
-- **(gate)** Titles are under 60 characters and carry no date. The date goes in the description and on screen. Write the title to make a viewer curious, and deliver what it promises ("The space station is falling right now" rather than "How the ISS stays in orbit (Nov. 30, 2026)").
+- **(gate)** Titles are under 60 characters and carry no date (correction test: a news-pegged title may name its event date inside the sentence; see Correction test, rule 5, for the full title rules). The date goes in the description and on screen. Write the title to make a viewer curious, and deliver what it promises ("The space station is falling right now" rather than "How the ISS stays in orbit (Nov. 30, 2026)").
 - Vary the opening: rotate the hook type (question, number, mid-thought, cold reveal), the cat's opening pose and the series color.
 - Long-form needs custom thumbnails: 3 variants per video (1280 x 720, a real photo or the hero diagram, at most 4 large words, readable at 320 x 180, nothing in the bottom-right corner), so a weak one can be swapped. `thumbnails.set` returns 403 until the channel is phone-verified.
 - Description block for every upload: 2 to 4 plain sentences (the date of a news event goes here), `Sources:`, `Credits:`, then `Narration: AI voice. Music: AI-generated (Google Lyria). Mascot: original animation.`
 
-## Long-form (start now)
+## Long-form (paused from Dec 15, 2026 until the channel passes 100 subscribers; Correction test, rule 2)
 - **Weekly: "This Week in Space"**, 8 to 12 minutes, posted Sunday. Two halves: the week's news (that week's Shorts research plus 2 or 3 stories that did not get a Short) and one explained segment. Chapters per story.
 - **Second weekly, after 4 long-forms and only if average view duration holds:** one single-topic deep dive, 10 to 14 minutes, posted midweek, on the topic of whichever Short outperformed that week. Stay under 15 minutes until the channel is phone-verified.
 - Script structure: the hook repeats the title's promise, says what is coming and gives a reason to stay. Each chapter runs setup, tension, payoff and ends on an open loop into the next; close every loop. A labeled diagram or a real image every 3 to 5 seconds, the cat as host.
@@ -121,7 +136,7 @@ If any target is missed, change the format before adding volume. Two of three ar
 1. Enable the YouTube Analytics API in Google Cloud project 717931832477 (Cloud console, signed in as latentdrives, which requires MFA). Retention is the third review metric.
 2. Phone-verify the channel in Studio and check Settings, Channel, Feature eligibility. This unlocks custom thumbnails and videos over 15 minutes, and the Related video link is reported to depend on advanced features.
 3. Change the channel description to "Space news and space explained."
-4. Attach `CisnerosCodes/space_youtube` to the scheduled daily task so each run can push its logs.
+4. Attach `CisnerosCodes/space_youtube` to the scheduled daily task so each run can push its logs. Still open on Dec 15, 2026: every daily run's push to `daily-runs` is refused with 403 because the repository is not one of the task's sources, so `published.jsonl` in git stopped at Nov 11 and each run's Short folder and costs are lost with its container. A session cannot change a scheduled task's sources; only the owner can, in the Claude app (open the "Downlink Cat daily Short" task, add the repository, save). Until then the views log is kept by the views tracker task, which runs in a session that can push.
 
 ## Upload path (verified Oct 15, 2026)
 - Uploads use the "Channel Ops" OAuth client (project playtest-channel, In production, unverified) on latentdrives@gmail.com, minted per channel with Hermes' `ytmint.py`. No Google Cloud work is needed for a Brand Account on latentdrives.
