@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-20T17:22:39Z",
+ "fetched": "2026-12-21T17:10:42Z",
  "channel_id": "UC30o4V9vQ6ReBOpbCY2_7lg",
  "title": "Downlink Cat",
- "subscribers": 19,
- "views": 15075,
- "video_count": 41,
+ "subscribers": 20,
+ "views": 15340,
+ "video_count": 42,
  "videos": [
   {
    "video_id": "RnfeV1Nu2hU",
@@ -178,7 +178,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 36,
-   "views": 369,
+   "views": 370,
    "likes": 3,
    "comments": 0,
    "series": "How Does That Work"
@@ -679,7 +679,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 588,
-   "views": 60,
+   "views": 61,
    "likes": 0,
    "comments": 0,
    "series": "What If"
@@ -851,7 +851,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 42,
-   "views": 703,
+   "views": 704,
    "likes": 4,
    "comments": 0,
    "series": "Just Discovered"
@@ -878,7 +878,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 600,
-   "views": 238,
+   "views": 241,
    "likes": 3,
    "comments": 0,
    "series": null
@@ -907,7 +907,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 41,
-   "views": 171,
+   "views": 172,
    "likes": 2,
    "comments": 0,
    "series": "What If"
@@ -935,7 +935,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 38,
-   "views": 170,
+   "views": 171,
    "likes": 1,
    "comments": 0,
    "series": "By the Numbers"
@@ -963,7 +963,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 40,
-   "views": 176,
+   "views": 177,
    "likes": 2,
    "comments": 0,
    "series": "How Does That Work"
@@ -991,7 +991,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 37,
-   "views": 60,
+   "views": 61,
    "likes": 1,
    "comments": 0,
    "series": "Just Discovered"
@@ -1020,8 +1020,8 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 42,
-   "views": 30,
-   "likes": 0,
+   "views": 32,
+   "likes": 1,
    "comments": 0,
    "series": "Space History"
   },
@@ -1048,7 +1048,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 42,
-   "views": 78,
+   "views": 82,
    "likes": 1,
    "comments": 0,
    "series": "Just Discovered"
@@ -1077,7 +1077,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 41,
-   "views": 142,
+   "views": 157,
    "likes": 2,
    "comments": 0,
    "series": "What If"
@@ -1105,10 +1105,40 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 44,
+   "views": 323,
+   "likes": 7,
+   "comments": 0,
+   "series": "Just Discovered"
+  },
+  {
+   "video_id": "ZZMHr4JKHGA",
+   "title": "Crew-13 Dragon Changes Ports on Dec. 21 for Starliner",
+   "tags": [
+    "Crew-13",
+    "Downlink Cat",
+    "Dragon",
+    "Harmony module",
+    "ISS",
+    "Launch Day",
+    "NASA",
+    "Starliner",
+    "Starliner-1",
+    "dc-bed-bedG_cinepulse",
+    "dc-hook-reveal",
+    "dc-key-crew-13--dragon-port-relocation-2026-12-21",
+    "dc-peg-news",
+    "dc-pose-peek",
+    "space news",
+    "space station"
+   ],
+   "publish_at": "2026-12-21T17:00:11Z",
+   "privacy": "public",
+   "scheduled": false,
+   "seconds": 41,
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "series": "Just Discovered"
+   "series": "Launch Day"
   }
  ]
 }
