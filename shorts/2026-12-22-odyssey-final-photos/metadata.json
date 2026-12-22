@@ -1,0 +1,36 @@
+{
+ "title": "Mars Odyssey's Last Photos After 25 Years",
+ "title_hook": "number",
+ "peg": "news",
+ "peg_event": {
+  "what": "NASA released some of Mars Odyssey's final images",
+  "date": "2026-12-21",
+  "source": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+ },
+ "description": "NASA's 2001 Mars Odyssey mission ended on Dec. 7, 2026, when its tanks showed it was almost out of fuel. On Dec. 21, NASA shared some of the last views it captured before entering safe mode on Nov. 6. Its fixed heat camera also saw volcanoes and the moon Phobos after engineers found a way to flip the spacecraft.\n\nSources:\nhttps://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/\nhttps://images-api.nasa.gov/search?nasa_id=PIA26557\n\nCredits:\nFinal images: NASA/JPL-Caltech/ASU\nArsia Mons: NASA/JPL-Caltech/ASU\nPhobos: NASA/JPL-Caltech/ASU/SSI\nSpacecraft before launch: NASA\n\nNarration: AI voice. Music: AI-generated (Google Lyria). Mascot: original animation.",
+ "tags": [
+  "Space History",
+  "Mars Odyssey",
+  "Mars",
+  "NASA",
+  "Phobos",
+  "Arsia Mons",
+  "Gale Crater",
+  "space history",
+  "space news",
+  "Downlink Cat"
+ ],
+ "series": "Space History",
+ "show": "Space Explained",
+ "story_key": "mars-odyssey:final-images",
+ "subjects": [
+  "Mars Odyssey",
+  "Odyssey"
+ ],
+ "hook_type": "number",
+ "fourth_wall": false,
+ "tone": "normal",
+ "ai_disclosure": true,
+ "related_long_form": null,
+ "made_for_kids": false
+}

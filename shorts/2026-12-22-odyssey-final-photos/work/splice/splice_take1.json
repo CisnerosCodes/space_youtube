@@ -1,0 +1,83 @@
+{
+ "when": "2026-12-22T11:19:29Z",
+ "why": "take 1 added a word after the loop line",
+ "text": "Even the moon Phobos got snapped that way. Not a bad album for one orbiter to fill in",
+ "take": "work/splice/take1.wav",
+ "takes": [
+  {
+   "take": 1,
+   "generation_id": "gen-tts-1797938351-gIAxKaDJYyQSRi9m50li",
+   "seconds": 4.73,
+   "diff": {
+    "ok": true,
+    "counts": {
+     "content": 0,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 0,
+     "contraction": 0
+    },
+    "script_tokens": 18,
+    "heard_tokens": 18,
+    "differences": [],
+    "joined": []
+   },
+   "tts_usd": 0.001082,
+   "tts_usd_estimated": false
+  }
+ ],
+ "reused_take": false,
+ "cut_s": 36.065042,
+ "orig_onset_s": 36.232,
+ "take_onset_s": 2.204,
+ "offset_s": 34.028,
+ "take_gain_db": 1.1,
+ "orig_tail_lufs": -15.0,
+ "take_tail_lufs": -16.1,
+ "orig_rms_at_cut_db": -70.6,
+ "take_rms_at_cut_db": -70.9,
+ "max_step_at_cut": 0.000988,
+ "crossfade_ms": 10,
+ "seconds": 38.758,
+ "original": "voice.orig.mp3",
+ "lossless": "work/splice/splice_take1.wav",
+ "usd": 0.002169,
+ "usd_estimated": false,
+ "diff": {
+  "ok": false,
+  "counts": {
+   "content": 2,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 0,
+   "contraction": 0
+  },
+  "script_tokens": 114,
+  "heard_tokens": 115,
+  "differences": [
+   {
+    "script": "",
+    "heard": "Crazy.",
+    "script_index": null,
+    "heard_index": [
+     15
+    ],
+    "kind": "content"
+   },
+   {
+    "script": "Dec.",
+    "heard": "December",
+    "script_index": [
+     27
+    ],
+    "heard_index": [
+     28
+    ],
+    "kind": "content"
+   }
+  ],
+  "joined": []
+ },
+ "method": "take aligned so its first word of the last sentence lands on the original onset (20 ms RMS); cut at the quietest point of the pause, at a zero crossing, 10 ms raised-cosine crossfade; take gain matches the tail loudness",
+ "elapsed_s": 18.3
+}

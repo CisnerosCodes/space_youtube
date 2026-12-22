@@ -1,0 +1,459 @@
+{
+ "built": "2026-12-22T11:25:47.682Z",
+ "shortDir": "shorts/2026-12-22-odyssey-final-photos",
+ "style": "classic",
+ "format": "short",
+ "size": [
+  1080,
+  1920
+ ],
+ "ending": "loop",
+ "series": "SPACE HISTORY",
+ "seriesColor": "#D9C7A0",
+ "bed": "bedB_lofi",
+ "frames": 1140,
+ "seconds": 38,
+ "buildSeconds": 9.9,
+ "hook": {
+  "type": "number",
+  "text": "What did Mars Odyssey see last?",
+  "lines": [
+   "WHAT DID MARS",
+   "ODYSSEY SEE *LAST?*"
+  ]
+ },
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 871,
+  "photoMisses": 0,
+  "sourceFrames": 269,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
+ "loop": {
+  "similarity": 0.9923,
+  "firstFrame": 0,
+  "lastFrame": 1139,
+  "threshold": 0.97,
+  "meanAbsDiff": 0.711,
+  "stepBefore": 0.809,
+  "stepAcross": 0.711,
+  "stepAfter": 0.811,
+  "firstPng": "out/loop_first.png",
+  "lastPng": "out/loop_last.png",
+  "captions": "hidden for the comparison",
+  "pngSize": "540 x 960 (half size)",
+  "continuous": true,
+  "ok": true
+ },
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.147,
+  "pictureHoldMaxS": 1.2,
+  "pictureHoldAtFrame": 921,
+  "pictureHoldLimitS": 3,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 3.57,
+  "reveals": [
+   {
+    "beat": "end",
+    "frame": 330,
+    "word": "7"
+   },
+   {
+    "beat": "flip",
+    "frame": 633,
+    "word": "flip"
+   },
+   {
+    "beat": "arsia",
+    "frame": 958,
+    "word": "12"
+   }
+  ],
+  "lastWordEndS": 37.567,
+  "tailS": 0.433,
+  "beats120": 76,
+  "onBeatGrid": true
+ },
+ "next": [],
+ "beats": [
+  {
+   "i": 0,
+   "id": "hook",
+   "type": "hook",
+   "word": 1,
+   "T0": 0,
+   "T1": 157,
+   "end": 169,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "last",
+   "type": "photo",
+   "word": 164,
+   "T0": 157,
+   "T1": 310,
+   "end": 322,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 2,
+   "id": "end",
+   "type": "photo",
+   "word": 316,
+   "T0": 310,
+   "T1": 443,
+   "end": 455,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 330
+  },
+  {
+   "i": 3,
+   "id": "flip",
+   "type": "diagram",
+   "word": 450,
+   "T0": 443,
+   "T1": 714,
+   "end": 726,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 633
+  },
+  {
+   "i": 4,
+   "id": "clouds",
+   "type": "photo",
+   "word": 721,
+   "T0": 714,
+   "T1": 909,
+   "end": 921,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 5,
+   "id": "arsia",
+   "type": "count",
+   "word": 916,
+   "T0": 909,
+   "T1": 997,
+   "end": 1009,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 958
+  },
+  {
+   "i": 6,
+   "id": "phobos",
+   "type": "photo",
+   "word": 1003,
+   "T0": 997,
+   "T1": 1061,
+   "end": 1075,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 7,
+   "id": "loop",
+   "type": "loop",
+   "word": 1069,
+   "T0": 1061,
+   "T1": 1140,
+   "end": 1140,
+   "transition": {
+    "type": "iris",
+    "frames": 14,
+    "N": 14
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 1,
+   "f1": 78,
+   "aside": false,
+   "text": "25 years at Mars, / and these are"
+  },
+  {
+   "f0": 78,
+   "f1": 110,
+   "aside": false,
+   "text": "some of the / last things"
+  },
+  {
+   "f0": 110,
+   "f1": 164,
+   "aside": false,
+   "text": "Mars Odyssey / saw."
+  },
+  {
+   "f0": 164,
+   "f1": 220,
+   "aside": false,
+   "text": "Craters, / sand dunes,"
+  },
+  {
+   "f0": 220,
+   "f1": 250,
+   "aside": false,
+   "text": "and Gale Crater,"
+  },
+  {
+   "f0": 250,
+   "f1": 316,
+   "aside": false,
+   "text": "home of the / Curiosity rover."
+  },
+  {
+   "f0": 316,
+   "f1": 330,
+   "aside": false,
+   "text": "On Dec."
+  },
+  {
+   "f0": 330,
+   "f1": 364,
+   "aside": false,
+   "text": "7 the mission"
+  },
+  {
+   "f0": 364,
+   "f1": 406,
+   "aside": false,
+   "text": "ended, when / its tanks showed"
+  },
+  {
+   "f0": 406,
+   "f1": 450,
+   "aside": false,
+   "text": "it was almost out / of fuel."
+  },
+  {
+   "f0": 450,
+   "f1": 504,
+   "aside": false,
+   "text": "Its heat camera / was fixed in place,"
+  },
+  {
+   "f0": 504,
+   "f1": 570,
+   "aside": false,
+   "text": "built to point down / at the surface."
+  },
+  {
+   "f0": 570,
+   "f1": 623,
+   "aside": false,
+   "text": "So engineers / eventually found"
+  },
+  {
+   "f0": 623,
+   "f1": 654,
+   "aside": false,
+   "text": "a way to flip / the whole"
+  },
+  {
+   "f0": 654,
+   "f1": 721,
+   "aside": false,
+   "text": "spacecraft and / face the horizon."
+  },
+  {
+   "f0": 721,
+   "f1": 757,
+   "aside": false,
+   "text": "From there, / scientists could"
+  },
+  {
+   "f0": 757,
+   "f1": 840,
+   "aside": false,
+   "text": "study clouds high / in the Martian sky."
+  },
+  {
+   "f0": 840,
+   "f1": 890,
+   "aside": false,
+   "text": "As a bonus, / it caught giant"
+  },
+  {
+   "f0": 890,
+   "f1": 948,
+   "aside": false,
+   "text": "volcanoes like / Arsia Mons,"
+  },
+  {
+   "f0": 948,
+   "f1": 1003,
+   "aside": false,
+   "text": "almost 12 miles / high."
+  },
+  {
+   "f0": 1003,
+   "f1": 1016,
+   "aside": false,
+   "text": "Even the moon"
+  },
+  {
+   "f0": 1016,
+   "f1": 1069,
+   "aside": false,
+   "text": "Phobos got / snapped that way."
+  },
+  {
+   "f0": 1069,
+   "f1": 1094,
+   "aside": false,
+   "text": "Not a bad album"
+  },
+  {
+   "f0": 1094,
+   "f1": 1140,
+   "aside": false,
+   "text": "for one orbiter / to fill in"
+  }
+ ],
+ "cues": 18,
+ "cat": {
+  "opening": "magnifier",
+  "share": 0.442,
+  "framesOn": 504,
+  "windows": [
+   [
+    0,
+    91
+   ],
+   [
+    450,
+    752
+   ],
+   [
+    918,
+    918
+   ],
+   [
+    920,
+    996
+   ],
+   [
+    1109,
+    1139
+   ]
+  ],
+  "moves": [
+   "open magnifier",
+   "exit zip",
+   "enter pop",
+   "hold pointer",
+   "use",
+   "nod",
+   "hold wrench",
+   "what",
+   "bounce",
+   "point",
+   "exit jet",
+   "enter skid",
+   "gasp",
+   "wave"
+  ],
+  "tools": [
+   "pointer",
+   "wrench"
+  ],
+  "customTools": [],
+  "savedToLibrary": [],
+  "cutins": [],
+  "loopFrom": 1109,
+  "hits": 70,
+  "hardHits": 0,
+  "exemptHits": 70
+ },
+ "problems": [],
+ "notes": [],
+ "warnings": [
+  "beats[3] (id 'flip'): runs 9.0 s; give it inner moves (camera keys, marks, a count) so the picture changes at least every 1.5 s"
+ ],
+ "qaFrames": [
+  0,
+  1,
+  79,
+  156,
+  157,
+  164,
+  169,
+  237,
+  309,
+  310,
+  316,
+  322,
+  330,
+  333,
+  380,
+  442,
+  443,
+  450,
+  455,
+  582,
+  633,
+  636,
+  713,
+  714,
+  721,
+  726,
+  815,
+  908,
+  909,
+  916,
+  921,
+  957,
+  958,
+  961,
+  996,
+  997,
+  1003,
+  1009,
+  1032,
+  1060,
+  1061,
+  1069,
+  1075,
+  1105,
+  1139
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "audio": "take1.mp3",
+ "duration": 4.73,
+ "text": "Even the moon Phobos got snapped that way. Not a bad album for one orbiter to fill in.",
+ "words": [
+  {
+   "w": "Even",
+   "start": 0.04,
+   "end": 0.18
+  },
+  {
+   "w": "the",
+   "start": 0.2,
+   "end": 0.281
+  },
+  {
+   "w": "moon",
+   "start": 0.321,
+   "end": 0.461
+  },
+  {
+   "w": "Phobos",
+   "start": 0.601,
+   "end": 1.062
+  },
+  {
+   "w": "got",
+   "start": 1.102,
+   "end": 1.243
+  },
+  {
+   "w": "snapped",
+   "start": 1.283,
+   "end": 1.543
+  },
+  {
+   "w": "that",
+   "start": 1.563,
+   "end": 1.683
+  },
+  {
+   "w": "way.",
+   "start": 1.724,
+   "end": 1.864
+  },
+  {
+   "w": "Not",
+   "start": 2.505,
+   "end": 2.686
+  },
+  {
+   "w": "a",
+   "start": 2.746,
+   "end": 2.766
+  },
+  {
+   "w": "bad",
+   "start": 2.786,
+   "end": 2.946
+  },
+  {
+   "w": "album",
+   "start": 3.046,
+   "end": 3.287
+  },
+  {
+   "w": "for",
+   "start": 3.367,
+   "end": 3.467
+  },
+  {
+   "w": "one",
+   "start": 3.608,
+   "end": 3.708
+  },
+  {
+   "w": "orbiter",
+   "start": 3.808,
+   "end": 4.109
+  },
+  {
+   "w": "to",
+   "start": 4.169,
+   "end": 4.229
+  },
+  {
+   "w": "fill",
+   "start": 4.269,
+   "end": 4.429
+  },
+  {
+   "w": "in.",
+   "start": 4.53,
+   "end": 4.63
+  }
+ ]
+}

@@ -1,0 +1,614 @@
+{
+ "audio": "take3.mp3",
+ "duration": 39.42,
+ "text": "25 years at Mars and these are some of the last things Mars Odyssey saw. Craters, sand dunes, and Gale Crater, home of the Curiosity rover. On December 7th, the mission ended when its tanks showed it was almost out of fuel. Its heat camera was fixed in place, built to point down at the surface. So engineers eventually found a way to flip the whole spacecraft and face the horizon. From there, scientists could study clouds high in the Martian sky. giant volcanoes like Archaea Mons almost 12 miles high. Even the moon Phobos got snapped that way. Not a bad album for one orbiter to fill in.",
+ "words": [
+  {
+   "w": "25",
+   "start": 0.04,
+   "end": 0.881
+  },
+  {
+   "w": "years",
+   "start": 0.981,
+   "end": 1.281
+  },
+  {
+   "w": "at",
+   "start": 1.381,
+   "end": 1.421
+  },
+  {
+   "w": "Mars",
+   "start": 1.482,
+   "end": 1.822
+  },
+  {
+   "w": "and",
+   "start": 2.042,
+   "end": 2.142
+  },
+  {
+   "w": "these",
+   "start": 2.262,
+   "end": 2.462
+  },
+  {
+   "w": "are",
+   "start": 2.543,
+   "end": 2.603
+  },
+  {
+   "w": "some",
+   "start": 2.603,
+   "end": 2.723
+  },
+  {
+   "w": "of",
+   "start": 2.743,
+   "end": 2.803
+  },
+  {
+   "w": "the",
+   "start": 2.803,
+   "end": 2.923
+  },
+  {
+   "w": "last",
+   "start": 3.003,
+   "end": 3.283
+  },
+  {
+   "w": "things",
+   "start": 3.343,
+   "end": 3.624
+  },
+  {
+   "w": "Mars",
+   "start": 3.664,
+   "end": 3.904
+  },
+  {
+   "w": "Odyssey",
+   "start": 4.024,
+   "end": 4.364
+  },
+  {
+   "w": "saw.",
+   "start": 4.484,
+   "end": 4.745
+  },
+  {
+   "w": "Craters,",
+   "start": 5.465,
+   "end": 6.146
+  },
+  {
+   "w": "sand",
+   "start": 6.507,
+   "end": 6.787
+  },
+  {
+   "w": "dunes,",
+   "start": 6.827,
+   "end": 7.147
+  },
+  {
+   "w": "and",
+   "start": 7.327,
+   "end": 7.447
+  },
+  {
+   "w": "Gale",
+   "start": 7.548,
+   "end": 7.788
+  },
+  {
+   "w": "Crater,",
+   "start": 7.828,
+   "end": 8.128
+  },
+  {
+   "w": "home",
+   "start": 8.328,
+   "end": 8.529
+  },
+  {
+   "w": "of",
+   "start": 8.569,
+   "end": 8.649
+  },
+  {
+   "w": "the",
+   "start": 8.649,
+   "end": 8.769
+  },
+  {
+   "w": "Curiosity",
+   "start": 8.809,
+   "end": 9.43
+  },
+  {
+   "w": "rover.",
+   "start": 9.49,
+   "end": 9.77
+  },
+  {
+   "w": "On",
+   "start": 10.771,
+   "end": 10.811
+  },
+  {
+   "w": "December",
+   "start": 10.851,
+   "end": 11.151
+  },
+  {
+   "w": "7th,",
+   "start": 11.211,
+   "end": 11.512
+  },
+  {
+   "w": "the",
+   "start": 11.612,
+   "end": 11.692
+  },
+  {
+   "w": "mission",
+   "start": 11.732,
+   "end": 11.992
+  },
+  {
+   "w": "ended",
+   "start": 12.352,
+   "end": 12.653
+  },
+  {
+   "w": "when",
+   "start": 12.933,
+   "end": 13.033
+  },
+  {
+   "w": "its",
+   "start": 13.093,
+   "end": 13.193
+  },
+  {
+   "w": "tanks",
+   "start": 13.253,
+   "end": 13.494
+  },
+  {
+   "w": "showed",
+   "start": 13.534,
+   "end": 13.734
+  },
+  {
+   "w": "it",
+   "start": 13.754,
+   "end": 13.794
+  },
+  {
+   "w": "was",
+   "start": 13.814,
+   "end": 13.914
+  },
+  {
+   "w": "almost",
+   "start": 14.014,
+   "end": 14.294
+  },
+  {
+   "w": "out",
+   "start": 14.315,
+   "end": 14.395
+  },
+  {
+   "w": "of",
+   "start": 14.435,
+   "end": 14.475
+  },
+  {
+   "w": "fuel.",
+   "start": 14.535,
+   "end": 14.755
+  },
+  {
+   "w": "Its",
+   "start": 15.576,
+   "end": 15.676
+  },
+  {
+   "w": "heat",
+   "start": 15.736,
+   "end": 15.896
+  },
+  {
+   "w": "camera",
+   "start": 15.956,
+   "end": 16.276
+  },
+  {
+   "w": "was",
+   "start": 16.337,
+   "end": 16.477
+  },
+  {
+   "w": "fixed",
+   "start": 16.537,
+   "end": 16.757
+  },
+  {
+   "w": "in",
+   "start": 16.817,
+   "end": 16.857
+  },
+  {
+   "w": "place,",
+   "start": 16.937,
+   "end": 17.157
+  },
+  {
+   "w": "built",
+   "start": 17.398,
+   "end": 17.578
+  },
+  {
+   "w": "to",
+   "start": 17.678,
+   "end": 17.758
+  },
+  {
+   "w": "point",
+   "start": 17.818,
+   "end": 18.038
+  },
+  {
+   "w": "down",
+   "start": 18.118,
+   "end": 18.379
+  },
+  {
+   "w": "at",
+   "start": 18.439,
+   "end": 18.499
+  },
+  {
+   "w": "the",
+   "start": 18.519,
+   "end": 18.599
+  },
+  {
+   "w": "surface.",
+   "start": 18.659,
+   "end": 19.019
+  },
+  {
+   "w": "So",
+   "start": 19.58,
+   "end": 19.7
+  },
+  {
+   "w": "engineers",
+   "start": 20.06,
+   "end": 20.521
+  },
+  {
+   "w": "eventually",
+   "start": 20.581,
+   "end": 21.121
+  },
+  {
+   "w": "found",
+   "start": 21.141,
+   "end": 21.342
+  },
+  {
+   "w": "a",
+   "start": 21.362,
+   "end": 21.382
+  },
+  {
+   "w": "way",
+   "start": 21.422,
+   "end": 21.522
+  },
+  {
+   "w": "to",
+   "start": 21.562,
+   "end": 21.642
+  },
+  {
+   "w": "flip",
+   "start": 21.702,
+   "end": 21.902
+  },
+  {
+   "w": "the",
+   "start": 21.922,
+   "end": 22.042
+  },
+  {
+   "w": "whole",
+   "start": 22.122,
+   "end": 22.363
+  },
+  {
+   "w": "spacecraft",
+   "start": 22.403,
+   "end": 23.023
+  },
+  {
+   "w": "and",
+   "start": 23.103,
+   "end": 23.183
+  },
+  {
+   "w": "face",
+   "start": 23.244,
+   "end": 23.444
+  },
+  {
+   "w": "the",
+   "start": 23.484,
+   "end": 23.584
+  },
+  {
+   "w": "horizon.",
+   "start": 23.604,
+   "end": 24.064
+  },
+  {
+   "w": "From",
+   "start": 24.765,
+   "end": 24.885
+  },
+  {
+   "w": "there,",
+   "start": 24.965,
+   "end": 25.266
+  },
+  {
+   "w": "scientists",
+   "start": 25.346,
+   "end": 25.786
+  },
+  {
+   "w": "could",
+   "start": 25.786,
+   "end": 25.926
+  },
+  {
+   "w": "study",
+   "start": 25.966,
+   "end": 26.187
+  },
+  {
+   "w": "clouds",
+   "start": 26.327,
+   "end": 26.747
+  },
+  {
+   "w": "high",
+   "start": 26.847,
+   "end": 27.168
+  },
+  {
+   "w": "in",
+   "start": 27.228,
+   "end": 27.268
+  },
+  {
+   "w": "the",
+   "start": 27.288,
+   "end": 27.368
+  },
+  {
+   "w": "Martian",
+   "start": 27.408,
+   "end": 27.728
+  },
+  {
+   "w": "sky.",
+   "start": 27.808,
+   "end": 28.068
+  },
+  {
+   "w": "As",
+   "start": 28.958,
+   "end": 29.018,
+   "src": "gap",
+   "approx": true
+  },
+  {
+   "w": "a",
+   "start": 29.099,
+   "end": 29.149,
+   "src": "gap",
+   "approx": true
+  },
+  {
+   "w": "bonus,",
+   "start": 29.18,
+   "end": 29.543,
+   "src": "gap",
+   "approx": true
+  },
+  {
+   "w": "it",
+   "start": 29.744,
+   "end": 29.794,
+   "src": "gap",
+   "approx": true
+  },
+  {
+   "w": "caught",
+   "start": 29.865,
+   "end": 30.128,
+   "src": "gap",
+   "approx": true
+  },
+  {
+   "w": "giant",
+   "start": 30.231,
+   "end": 30.591
+  },
+  {
+   "w": "volcanoes",
+   "start": 30.631,
+   "end": 31.172
+  },
+  {
+   "w": "like",
+   "start": 31.192,
+   "end": 31.352
+  },
+  {
+   "w": "Archaea",
+   "start": 31.492,
+   "end": 31.832
+  },
+  {
+   "w": "Mons",
+   "start": 31.912,
+   "end": 32.233
+  },
+  {
+   "w": "almost",
+   "start": 32.553,
+   "end": 32.793
+  },
+  {
+   "w": "12",
+   "start": 32.893,
+   "end": 33.254
+  },
+  {
+   "w": "miles",
+   "start": 33.334,
+   "end": 33.694
+  },
+  {
+   "w": "high.",
+   "start": 33.734,
+   "end": 33.994
+  },
+  {
+   "w": "Even",
+   "start": 34.655,
+   "end": 34.795
+  },
+  {
+   "w": "the",
+   "start": 34.795,
+   "end": 34.875
+  },
+  {
+   "w": "moon",
+   "start": 34.895,
+   "end": 35.016
+  },
+  {
+   "w": "Phobos",
+   "start": 35.096,
+   "end": 35.476
+  },
+  {
+   "w": "got",
+   "start": 35.476,
+   "end": 35.636
+  },
+  {
+   "w": "snapped",
+   "start": 35.676,
+   "end": 35.936
+  },
+  {
+   "w": "that",
+   "start": 35.956,
+   "end": 36.077
+  },
+  {
+   "w": "way.",
+   "start": 36.117,
+   "end": 36.237
+  },
+  {
+   "w": "Not",
+   "start": 37.398,
+   "end": 37.558
+  },
+  {
+   "w": "a",
+   "start": 37.638,
+   "end": 37.658
+  },
+  {
+   "w": "bad",
+   "start": 37.678,
+   "end": 37.858
+  },
+  {
+   "w": "album",
+   "start": 37.978,
+   "end": 38.159
+  },
+  {
+   "w": "for",
+   "start": 38.239,
+   "end": 38.339
+  },
+  {
+   "w": "one",
+   "start": 38.459,
+   "end": 38.539
+  },
+  {
+   "w": "orbiter",
+   "start": 38.619,
+   "end": 38.879
+  },
+  {
+   "w": "to",
+   "start": 38.94,
+   "end": 38.98
+  },
+  {
+   "w": "fill",
+   "start": 39.04,
+   "end": 39.2
+  },
+  {
+   "w": "in.",
+   "start": 39.3,
+   "end": 39.34
+  }
+ ],
+ "gaps": [
+  {
+   "from": 9.77,
+   "to": 10.771,
+   "clip": "take3.gap_9.77.mp3",
+   "clip_text": "rover.",
+   "inserted": null,
+   "kind": "pause"
+  },
+  {
+   "from": 28.068,
+   "to": 30.231,
+   "clip": "take3.gap_28.07.mp3",
+   "clip_text": "Sky. As a bonus, it caught giant-",
+   "inserted": "As a bonus, it caught",
+   "kind": "dropped words"
+  },
+  {
+   "from": 36.237,
+   "to": 37.398,
+   "clip": "take3.gap_36.24.mp3",
+   "clip_text": "that way.",
+   "inserted": null,
+   "kind": "pause"
+  }
+ ],
+ "text_script": "25 years at Mars, and these are some of the last things Mars Odyssey saw. Craters, sand dunes, and Gale Crater, home of the Curiosity rover. On Dec. 7 the mission ended, when its tanks showed it was almost out of fuel. Its heat camera was fixed in place, built to point down at the surface. So engineers eventually found a way to flip the whole spacecraft and face the horizon. From there, scientists could study clouds high in the Martian sky. As a bonus, it caught giant volcanoes like Arsia Mons, almost 12 miles high. Even the moon Phobos got snapped that way. Not a bad album for one orbiter to fill in"
+}

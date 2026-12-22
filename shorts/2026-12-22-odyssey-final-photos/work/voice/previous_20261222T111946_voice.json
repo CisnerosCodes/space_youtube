@@ -1,0 +1,376 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "stt_model": "openai/whisper-large-v3",
+ "created": "2026-12-22T11:19:04Z",
+ "seconds": 38.758,
+ "text": "25 years at Mars, and these are some of the last things Mars Odyssey saw. Craters, sand dunes, and Gale Crater, home of the Curiosity rover. On Dec. 7 the mission ended, when its tanks showed it was almost out of fuel. Its heat camera was fixed in place, built to point down at the surface. So engineers eventually found a way to flip the whole spacecraft and face the horizon. From there, scientists could study clouds high in the Martian sky. As a bonus, it caught giant volcanoes like Arsia Mons, almost 12 miles high. Even the moon Phobos got snapped that way. Not a bad album for one orbiter to fill in",
+ "direction": "You are a young, nerdy science creator in your early twenties, a little scrawny, filming a vertical video for your followers. Talk like a popular creator on TikTok or YouTube Shorts, not a narrator: conversational, a grin in your voice, genuinely hyped. Hit the hook hard, take a tiny beat before each reveal, punch the key words (25, last, fuel, fixed, flip, horizon, volcanoes, Phobos), speed up through setup lines and slow down on the payoff. Energy: high. A little more cat: a playful purr on a few r sounds and a small 'mrr'-like rise on the question line. Still natural, never a meow. Warm and quick, slow on \"flip the whole spacecraft\"; the last words stay open and rising with no trailing breath.",
+ "usd": 0.029777,
+ "cost": {
+  "tts_usd": 0.026475,
+  "stt_usd": 0.003302,
+  "total_usd": 0.029777,
+  "estimated": false,
+  "note": "tts cost from /generation (retried while 404); estimated at 0.000227 USD per audio second when it never answered"
+ },
+ "takes_tried": 3,
+ "chosen_take": 1,
+ "verified": false,
+ "diff": {
+  "ok": false,
+  "counts": {
+   "content": 2,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 0,
+   "contraction": 0
+  },
+  "script_tokens": 114,
+  "heard_tokens": 115,
+  "differences": [
+   {
+    "script": "",
+    "heard": "Crazy.",
+    "script_index": null,
+    "heard_index": [
+     15
+    ],
+    "kind": "content"
+   },
+   {
+    "script": "Dec.",
+    "heard": "December",
+    "script_index": [
+     27
+    ],
+    "heard_index": [
+     28
+    ],
+    "kind": "content"
+   }
+  ],
+  "joined": []
+ },
+ "gaps": [
+  {
+   "from": 4.864,
+   "to": 6.305,
+   "clip": "take1.gap_4.86.mp3",
+   "clip_text": "saw. Crazy.",
+   "inserted": "Crazy.",
+   "kind": "dropped words"
+  },
+  {
+   "from": 15.432,
+   "to": 16.513,
+   "clip": "take1.gap_15.43.mp3",
+   "clip_text": "fuel. It's heat.",
+   "inserted": null,
+   "kind": "pause"
+  },
+  {
+   "from": 35.248,
+   "to": 36.328,
+   "clip": "take1.gap_35.25.mp3",
+   "clip_text": "That way.",
+   "inserted": null,
+   "kind": "pause"
+  }
+ ],
+ "takes": [
+  {
+   "take": 1,
+   "file": "work/voice/take1.mp3",
+   "seconds": 38.33,
+   "generation_id": "gen-tts-1797938295-ERGsKAoW7m5rsQ8FXXn7",
+   "stt_usd": 0.001093,
+   "gaps": [
+    {
+     "from": 4.864,
+     "to": 6.305,
+     "clip": "take1.gap_4.86.mp3",
+     "clip_text": "saw. Crazy.",
+     "inserted": "Crazy.",
+     "kind": "dropped words"
+    },
+    {
+     "from": 15.432,
+     "to": 16.513,
+     "clip": "take1.gap_15.43.mp3",
+     "clip_text": "fuel. It's heat.",
+     "inserted": null,
+     "kind": "pause"
+    },
+    {
+     "from": 35.248,
+     "to": 36.328,
+     "clip": "take1.gap_35.25.mp3",
+     "clip_text": "That way.",
+     "inserted": null,
+     "kind": "pause"
+    }
+   ],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 2,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 0,
+     "contraction": 0
+    },
+    "script_tokens": 114,
+    "heard_tokens": 115,
+    "differences": [
+     {
+      "script": "",
+      "heard": "Crazy.",
+      "script_index": null,
+      "heard_index": [
+       15
+      ],
+      "kind": "content"
+     },
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       27
+      ],
+      "heard_index": [
+       28
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": []
+   },
+   "tts_usd": 0.008702,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 2,
+   "file": "work/voice/take2.mp3",
+   "seconds": 38.92,
+   "generation_id": "gen-tts-1797938308-JwxcssaVB1QcoSuoFDFW",
+   "stt_usd": 0.00107,
+   "gaps": [
+    {
+     "from": 27.128,
+     "to": 30.411,
+     "clip": "take2.gap_27.13.mp3",
+     "clip_text": "guy. As a bonus, it caught giant volcanoes. Like, our",
+     "inserted": "guy. As a bonus, it caught giant volcanoes.",
+     "kind": "dropped words"
+    }
+   ],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 2,
+     "spelling": 1,
+     "minor": 0,
+     "joined": 0,
+     "contraction": 0
+    },
+    "script_tokens": 114,
+    "heard_tokens": 115,
+    "differences": [
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       27
+      ],
+      "heard_index": [
+       27
+      ],
+      "kind": "content"
+     },
+     {
+      "script": "",
+      "heard": "guy.",
+      "script_index": null,
+      "heard_index": [
+       82
+      ],
+      "kind": "content"
+     },
+     {
+      "script": "Arsia Mons,",
+      "heard": "Arsium-ons,",
+      "script_index": [
+       90
+      ],
+      "heard_index": [
+       91
+      ],
+      "kind": "spelling"
+     }
+    ],
+    "joined": []
+   },
+   "tts_usd": 0.008828,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 3,
+   "file": "work/voice/take3.mp3",
+   "seconds": 39.42,
+   "generation_id": "gen-tts-1797938321-rDIngQgOYydNPbwxBGgO",
+   "stt_usd": 0.001139,
+   "gaps": [
+    {
+     "from": 9.77,
+     "to": 10.771,
+     "clip": "take3.gap_9.77.mp3",
+     "clip_text": "rover.",
+     "inserted": null,
+     "kind": "pause"
+    },
+    {
+     "from": 28.068,
+     "to": 30.231,
+     "clip": "take3.gap_28.07.mp3",
+     "clip_text": "Sky. As a bonus, it caught giant-",
+     "inserted": "As a bonus, it caught",
+     "kind": "dropped words"
+    },
+    {
+     "from": 36.237,
+     "to": 37.398,
+     "clip": "take3.gap_36.24.mp3",
+     "clip_text": "that way.",
+     "inserted": null,
+     "kind": "pause"
+    }
+   ],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 2,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 0,
+     "contraction": 0
+    },
+    "script_tokens": 114,
+    "heard_tokens": 114,
+    "differences": [
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       27
+      ],
+      "heard_index": [
+       27
+      ],
+      "kind": "content"
+     },
+     {
+      "script": "Arsia",
+      "heard": "Archaea",
+      "script_index": [
+       90
+      ],
+      "heard_index": [
+       90
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": []
+   },
+   "tts_usd": 0.008945,
+   "tts_usd_estimated": false
+  }
+ ],
+ "elapsed_s": 49.8,
+ "splices": [
+  {
+   "when": "2026-12-22T11:19:29Z",
+   "why": "take 1 added a word after the loop line",
+   "text": "Even the moon Phobos got snapped that way. Not a bad album for one orbiter to fill in",
+   "take": "work/splice/take1.wav",
+   "takes": [
+    {
+     "take": 1,
+     "generation_id": "gen-tts-1797938351-gIAxKaDJYyQSRi9m50li",
+     "seconds": 4.73,
+     "diff": {
+      "ok": true,
+      "counts": {
+       "content": 0,
+       "spelling": 0,
+       "minor": 0,
+       "joined": 0,
+       "contraction": 0
+      },
+      "script_tokens": 18,
+      "heard_tokens": 18,
+      "differences": [],
+      "joined": []
+     },
+     "tts_usd": 0.001082,
+     "tts_usd_estimated": false
+    }
+   ],
+   "reused_take": false,
+   "cut_s": 36.065042,
+   "orig_onset_s": 36.232,
+   "take_onset_s": 2.204,
+   "offset_s": 34.028,
+   "take_gain_db": 1.1,
+   "orig_tail_lufs": -15.0,
+   "take_tail_lufs": -16.1,
+   "orig_rms_at_cut_db": -70.6,
+   "take_rms_at_cut_db": -70.9,
+   "max_step_at_cut": 0.000988,
+   "crossfade_ms": 10,
+   "seconds": 38.758,
+   "original": "voice.orig.mp3",
+   "lossless": "work/splice/splice_take1.wav",
+   "usd": 0.002169,
+   "usd_estimated": false,
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 2,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 0,
+     "contraction": 0
+    },
+    "script_tokens": 114,
+    "heard_tokens": 115,
+    "differences": [
+     {
+      "script": "",
+      "heard": "Crazy.",
+      "script_index": null,
+      "heard_index": [
+       15
+      ],
+      "kind": "content"
+     },
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       27
+      ],
+      "heard_index": [
+       28
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": []
+   },
+   "method": "take aligned so its first word of the last sentence lands on the original onset (20 ms RMS); cut at the quietest point of the pause, at a zero crossing, 10 ms raised-cosine crossfade; take gain matches the tail loudness",
+   "elapsed_s": 18.3
+  }
+ ]
+}

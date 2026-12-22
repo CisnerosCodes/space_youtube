@@ -1,0 +1,138 @@
+[
+ {
+  "frame": 159,
+  "fps": 30,
+  "t": 5.3,
+  "type": "scene_move",
+  "note": "hook irises into the dot, last opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 310,
+  "fps": 30,
+  "t": 10.333,
+  "type": "hard_cut",
+  "note": "last leaves up, end arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 330,
+  "fps": 30,
+  "t": 11,
+  "type": "reveal_hit",
+  "note": "end: reveal on \"7\" (punch-in zoom)"
+ },
+ {
+  "frame": 330,
+  "fps": 30,
+  "t": 11,
+  "type": "reveal",
+  "note": "end: swell into the reveal on \"7\""
+ },
+ {
+  "frame": 445,
+  "fps": 30,
+  "t": 14.833,
+  "type": "scene_move",
+  "note": "end irises into the dot, flip opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 456,
+  "fps": 30,
+  "t": 15.2,
+  "type": "cat_in",
+  "note": "the cat enters (pop)"
+ },
+ {
+  "frame": 493,
+  "fps": 30,
+  "t": 16.433,
+  "type": "chip_in",
+  "note": "the cat uses his tool",
+  "sfx": "tick"
+ },
+ {
+  "frame": 588,
+  "fps": 30,
+  "t": 19.6,
+  "type": "cat_chirp",
+  "note": "the cat reacts (what)"
+ },
+ {
+  "frame": 633,
+  "fps": 30,
+  "t": 21.1,
+  "type": "reveal_hit",
+  "note": "flip: reveal on \"flip\" (punch-in zoom)"
+ },
+ {
+  "frame": 633,
+  "fps": 30,
+  "t": 21.1,
+  "type": "reveal",
+  "note": "flip: swell into the reveal on \"flip\""
+ },
+ {
+  "frame": 690,
+  "fps": 30,
+  "t": 23,
+  "type": "impact",
+  "note": "flip: pulse on horizon",
+  "sfx": "tick"
+ },
+ {
+  "frame": 716,
+  "fps": 30,
+  "t": 23.867,
+  "type": "scene_move",
+  "note": "flip irises into the dot, clouds opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 911,
+  "fps": 30,
+  "t": 30.367,
+  "type": "scene_move",
+  "note": "clouds irises into the dot, arsia opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 958,
+  "fps": 30,
+  "t": 31.933,
+  "type": "reveal_hit",
+  "note": "arsia: reveal on \"12\" (punch-in zoom)"
+ },
+ {
+  "frame": 958,
+  "fps": 30,
+  "t": 31.933,
+  "type": "reveal",
+  "note": "arsia: swell into the reveal on \"12\""
+ },
+ {
+  "frame": 997,
+  "fps": 30,
+  "t": 33.233,
+  "type": "hard_cut",
+  "note": "arsia leaves left, phobos arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 1063,
+  "fps": 30,
+  "t": 35.433,
+  "type": "scene_move",
+  "note": "phobos irises into the dot, loop opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 1106,
+  "fps": 30,
+  "t": 36.867,
+  "type": "impact",
+  "note": "loop: the hook line lands again (loop)",
+  "gain_db": -3
+ }
+]

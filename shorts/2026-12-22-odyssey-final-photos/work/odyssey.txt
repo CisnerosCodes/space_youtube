@@ -1,0 +1,69 @@
+URL: https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/
+FETCHED: 2026-12-22T11:15:35Z
+STATUS: 200
+
+2 min read
+NASA Odyssey’s Final Images of Mars Show Cratered Landscape
+Jet Propulsion Laboratory
+Dec 21, 2026
+Article
+These three images were some of the last views of the Martian surface captured by NASA’s 2001 Mars Odyssey orbiter before it entered safe mode on Nov. 6, 2026. The center image shows Mount Sharp at the bottom of the frame and the rim of Gale Crater at the top.
+Credit: NASA/JPL-Caltech/ASU
+For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of fuel.
+The final black-and-white images the spacecraft sent to Earth include several notable features. One shows Mount Sharp and Gale Crater, the home of NASA’s Curiosity Mars rover, though the rover’s location wasn’t captured. Two images reveal cratered landscapes, one of which shows a bright white patch of sand dunes detected by Odyssey’s heat-sensitive camera.
+Called the Thermal Emission Imaging System (THEMIS), that camera could take pictures in both visible and infrared light. The latter provided the first heat-vision views of Mars. Rocks, sand, and dust all emit heat at different rates; this property, known as thermal inertia, provided a way to distinguish between different kinds of materials on the planet’s surface.
+Although the camera was fixed in place and designed to point at the planet’s surface, engineers at NASA’s Jet Propulsion Laboratory in Southern California, which led the mission, and Lockheed Martin, which built and operated the spacecraft, eventually devised a way for Odyssey to flip over so that THEMIS could point straight out at the planet’s horizon.
+Doing this allowed scientists to study the structure of clouds high in the planet’s atmosphere. As a bonus, the new orientation also allowed the mission to capture striking features like Arsia Mons and Olympus Mons, two notable volcanoes. Using the same technique, THEMIS snapped unique glimpses of Phobos, one of Mars’ two moons.
+NASA’s 2001 Mars Odyssey mission, defined by some of its key numbers. Launched April 7, 2001, and arriving at Mars on Oct. 24 of that year, the mission ended Dec. 7, 2026.
+Credit: NASA/JPL-Caltech
+A division of Caltech in Pasadena, California, JPL manages the Mars Odyssey Project for the agency’s Science Mission Directorate at NASA Headquarters in Washington. THEMIS was built and operated by Arizona State University in Tempe.
+For more information on NASA’s Odyssey mission, visit:
+https://science.nasa.gov/mission/odyssey
+-end-
+Media Contacts
+Andrew Good
+Jet Propulsion Laboratory, Pasadena, Calif.
+818-393-2433
+andrew.c.good@jpl.nasa.gov
+Karen Fox / Molly Wasser
+Headquarters, Washington
+240-285-5155 / 240-419-1732
+karen.c.fox@nasa.gov / molly.l.wasser@nasa.gov
+2026-099
+Share
+Details
+Last Updated
+Related Terms
+Mars Odyssey
+Mars
+Mars Exploration Program
+Explore More
+5 min read
+NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon
+Article 2 weeks ago
+NASA’s Mars Rovers Close Out Year of Records, New Science
+6 min read
+NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae
+See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope.…
+Keep Exploring
+Discover More Topics From NASA
+Mars 2020: Perseverance Rover
+NASA’s Mars Perseverance rover seeks signs of ancient life and collects samples of rock and regolith for possible Earth return.
+Mars Science Laboratory: Curiosity Rover
+Part of NASA’s Mars Science Laboratory mission, at the time of launch, Curiosity was the largest and most capable rover…
+Mars is the fourth planet from the Sun, and the seventh largest. It’s the only planet we know of inhabited…
+SkyFall
+NASA’s SkyFall mission to Mars, building on the success of the Ingenuity helicopter, will send a trio of aircraft to…
+
+IMAGES:
+https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg | og:image
+https://www.nasa.gov/wp-content/uploads/2023/12/nasainsigniargb150px.png | Default profile image for Jet Propulsion Laboratory
+https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048 | Three tilted, grayscale strips of Martian terrain from Mars Odyssey sit side by side against a black background, separated by narrow dark gaps. The left strip s
+https://www.nasa.gov/wp-content/uploads/2026/12/e1-pia26845-nasas-odyssey-mission-by-the-numbers.jpg?w=2048 | A NASA infographic shows the Mars Odyssey Orbiter hovering above Mars, surrounded by stats including 25 years in orbit, 110,816 orbits, 20.07 terabits of data r
+https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26821-clipper-ethemis-16x9-1.jpg?w=300 | 
+https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg?w=300 | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/beta-carinae/Roman-Beta-Carina-Thumb.jpg | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2024/07/pia26344-figa-2500x.jpg | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2024/03/pia24173-crop.jpg | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/resources/detail_files/7/7668_Mars-viking-2-orbiter-global-view-partial-valles-marinares-PIA04304-full2.jpg | 
+https://assets.science.nasa.gov/dynamicimage/assets/science/missions/skyfall/SkyFall_helicopter_trio_cropped_-with-antennas-PIA26760.jpg | 

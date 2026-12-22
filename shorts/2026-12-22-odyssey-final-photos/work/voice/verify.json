@@ -1,0 +1,67 @@
+{
+ "audio": "shorts/2026-12-22-odyssey-final-photos/voice.mp3",
+ "checked": "2026-12-22T11:20:24Z",
+ "stt_usd": 0.00111,
+ "gaps": [
+  {
+   "from": 4.865,
+   "to": 6.306,
+   "clip": "verify.gap_4.87.mp3",
+   "clip_text": "saw. Crazy.",
+   "inserted": "Crazy.",
+   "kind": "dropped words"
+  },
+  {
+   "from": 15.435,
+   "to": 16.516,
+   "clip": "verify.gap_15.44.mp3",
+   "clip_text": "fuel. It's heat.",
+   "inserted": null,
+   "kind": "pause"
+  },
+  {
+   "from": 35.234,
+   "to": 36.556,
+   "clip": "verify.gap_35.23.mp3",
+   "clip_text": "That way.",
+   "inserted": null,
+   "kind": "pause"
+  }
+ ],
+ "diff": {
+  "ok": false,
+  "counts": {
+   "content": 1,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 1,
+   "contraction": 0
+  },
+  "script_tokens": 114,
+  "heard_tokens": 115,
+  "differences": [
+   {
+    "script": "",
+    "heard": "Crazy.",
+    "script_index": null,
+    "heard_index": [
+     15
+    ],
+    "kind": "content"
+   }
+  ],
+  "joined": [
+   {
+    "script": "Dec.",
+    "heard": "December",
+    "script_index": [
+     27
+    ],
+    "heard_index": [
+     28
+    ],
+    "kind": "joined"
+   }
+  ]
+ }
+}

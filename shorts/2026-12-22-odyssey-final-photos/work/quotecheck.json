@@ -1,0 +1,122 @@
+[
+ {
+  "line": "1",
+  "claim": "Odyssey was at Mars for 25 years",
+  "quote": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped",
+  "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "1",
+  "claim": "These are some of the last views",
+  "quote": "These three images were some of the last views of the Martian surface captured by NASA’s 2001 Mars Odyssey orbiter before it entered safe mode on Nov. 6, 2026.",
+  "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "Gale Crater, home of Curiosity",
+  "quote": "One shows Mount Sharp and Gale Crater, the home of NASA’s Curiosity Mars rover",
+  "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "Craters and sand dunes",
+  "quote": "Two images reveal cratered landscapes, one of which shows a bright white patch of sand dunes",
+  "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Mission ended Dec. 7, almost out of fuel",
+  "quote": "Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of fuel.",
+  "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "Heat camera fixed, designed to point down",
+  "quote": "Although the camera was fixed in place and designed to point at the planet’s surface",
+  "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "5",
+  "claim": "Engineers found a way to flip it toward the horizon",
+  "quote": "eventually devised a way for Odyssey to flip over so that THEMIS could point straight out at the planet’s horizon.",
+  "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Study of high clouds",
+  "quote": "Doing this allowed scientists to study the structure of clouds high in the planet’s atmosphere.",
+  "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "7",
+  "claim": "Bonus: volcanoes such as Arsia Mons",
+  "quote": "the new orientation also allowed the mission to capture striking features like Arsia Mons and Olympus Mons, two notable volcanoes.",
+  "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "7",
+  "claim": "Arsia Mons is almost 12 miles high",
+  "quote": "almost 12 miles (20 kilometers) high",
+  "url": "https://images-api.nasa.gov/search?nasa_id=PIA26557",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "8",
+  "claim": "Phobos snapped the same way",
+  "quote": "Using the same technique, THEMIS snapped unique glimpses of Phobos",
+  "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Triptych of the final images; credit NASA/JPL-Caltech/ASU",
+  "quote": "Credit: NASA/JPL-Caltech/ASU",
+  "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Arsia Mons seen on the limb; credit NASA/JPL-Caltech/ASU",
+  "quote": "to capture this view of Arsia Mons, an ancient volcano",
+  "url": "https://images-api.nasa.gov/search?nasa_id=PIA26557",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Phobos in heat colors; credit NASA/JPL-Caltech/ASU/SSI",
+  "quote": "this rainbow-colored image shows the Martian moon Phobos",
+  "url": "https://images-api.nasa.gov/search?nasa_id=PIA23204",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Odyssey being prepared before launch; credit NASA",
+  "quote": "prepares the Mars Odyssey Orbiter (center) for its move to the third stage",
+  "url": "https://images-api.nasa.gov/search?nasa_id=KSC01pp0600",
+  "match": true,
+  "page_file": "source4.txt"
+ }
+]
