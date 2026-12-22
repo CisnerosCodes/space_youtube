@@ -24,13 +24,19 @@ The owner has moved on to another channel, left Downlink Cat with Claude to impr
 - Not loosened by this: the news bar, the truth rules, the fact-check gate and the inauthentic-content rules.
 - The owner gets the test report on Dec 28, then one short report every Monday.
 
+### What the retention data says (first read Dec 22, 2026)
+This repository is public and YouTube shows these numbers only to the channel owner, so only the conclusions are here. Run `python3 pipeline/retention.py` for the numbers; its table is gitignored. Never commit them or put them in a pull request.
+- **The swipe goes with reach.** Shorts that fewer people swipe away at the start get more views; the Shorts above 1,000 views do clearly better on this than the rest. It is a pattern, not proof of cause. Retention at 15 seconds and average percentage viewed show almost no link with views.
+- **The December format holds viewers better than the one before it, and still reaches fewer.** So weaker retention does not explain the fall in views; the topic and the first second are the likelier causes.
+- **The cliff is seconds 5 to 10**, right after the hook.
+- Almost all views come from the Shorts feed, and very few viewers subscribe.
+
 ### Plan from Dec 29 (after the test is read; nothing here applies before then)
-Change one thing at a time and judge each by views at 48 hours and subscribers gained.
-1. **Bigger stories.** On Dec 22, five Shorts held 40% of all views: four on major missions (Artemis II, MMX, Europa Clipper twice) and "What happens if you fall into Jupiter". Prefer a mission or object people already know, or a "What happens if" premise.
-2. **A reason to subscribe.** 20 subscribers from 15,715 views on Dec 22. Test one short, specific line that says what following brings.
-3. **Skip weak days.** Median Short: 427 views (Nov 11 to 28), 176 (Dec 1 to 14, read Dec 22). No upload is better than a weak one.
-4. **Openings that move.** The picture should visibly change within the first 2 seconds.
-5. Retention decides the order after that, once the YouTube Analytics API is on (Owner steps, 1).
+Change one thing at a time. Judge each by views at 48 hours, the "stayed" share and subscribers gained.
+1. **A first second that stops the swipe, on a story people already know.** On Dec 22, five Shorts held 40% of all views: four on major missions (Artemis II, MMX, Europa Clipper twice) and "What happens if you fall into Jupiter". Prefer that kind of subject, with a picture that visibly moves in the first second. Target: a "stayed" share at the level of the Shorts above 1,000 views.
+2. **Fix seconds 5 to 10.** The second beat gives a new surprise or image, not background. Target: 70% still watching at 15 seconds.
+3. **A reason to subscribe.** Test one short, specific line that says what following brings. This replaces rhythm rule 8's ban on "follow for more" only for that test.
+4. **Skip weak days.** Median Short: 427 views (Nov 11 to 28), 176 (Dec 1 to 14, read Dec 22). No upload is better than a weak one.
 
 ## Identity
 - Name: Downlink Cat (renamed from Signal Delay on Oct 16, 2026). Handle: @downlinkcat (fallback @downlinkcathq if taken). Channel ID: UC30o4V9vQ6ReBOpbCY2_7lg (created Oct 14, 2026).
@@ -143,12 +149,12 @@ Most rules in that file could not be read on their primary pages from the cloud 
 |---|---|---|---|
 | Median views per Short | above 1,000 | 423 | `python3 pipeline/channel_sync.py` |
 | Subscribers per 1,000 views | above 3 | 1.7 | `python3 pipeline/channel_sync.py` |
-| Retention at 15 seconds | above 70% | not readable yet | Studio, the audience retention curve of each Short; the YouTube Analytics API is disabled in project 717931832477 and returns 403 |
+| Retention at 15 seconds | above 70% | missed (read Dec 22; the number is not public) | `python3 pipeline/retention.py` |
 
-If any target is missed, change the format before adding volume. Two of three are missed; the format changes of Nov 30 (explainers, the loop, the classic look, the repeat gates) are that change.
+If any target is missed, change the format before adding volume. All three are missed (retention first read on Dec 22); the format changes of Nov 30 (explainers, the loop, the classic look, the repeat gates) are that change.
 
 ## Owner steps (only the owner can do these)
-1. Enable the YouTube Analytics API in Google Cloud project 717931832477 (Cloud console, signed in as latentdrives, which requires MFA). Retention is the third review metric.
+1. Done on Dec 22, 2026: the YouTube Analytics API is on in project 717931832477 and answers with the channel token.
 2. Phone-verify the channel in Studio and check Settings, Channel, Feature eligibility. This unlocks custom thumbnails and videos over 15 minutes, and the Related video link is reported to depend on advanced features.
 3. Change the channel description to "Space news and space explained."
 4. Done another way on Dec 22, 2026: the daily run now fires into a session that has `CisnerosCodes/space_youtube` attached and can push to `daily-runs` (`pipeline/SCHEDULED_TASK.md`). The Short folders and costs of the runs from Nov 12 to Dec 21 were lost with their containers, apart from what the channel itself records.

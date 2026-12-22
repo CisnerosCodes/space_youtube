@@ -206,9 +206,18 @@ def test_correction_test():
     assert rules.same_day_rules([longf], when) and not rules.same_day_rules([prev], when)
 
 
+def test_retention_maths():
+    import retention
+    curve = [[0.1, 1.2], [0.25, 0.8], [0.5, 0.6], [1.0, 0.2]]
+    assert retention.at_second(curve, 40, 10) == 0.8 and retention.at_second(curve, 40, 39) == 0.2
+    assert retention.at_second([], 40, 10) is None
+    assert retention.stayed(200, 90) == 0.45 and retention.stayed(0, 0) is None
+    assert retention.median([None, 1, 3]) == 2 and retention.median([None]) is None
+
+
 if __name__ == "__main__":
     accepted, blocked = test_replay()
-    test_titles(); test_follow_up(); test_rotation_and_fourth_wall(); test_record_tags(); test_long_form_takes_no_short_slot(); test_correction_test()
+    test_titles(); test_follow_up(); test_rotation_and_fourth_wall(); test_record_tags(); test_long_form_takes_no_short_slot(); test_correction_test(); test_retention_maths()
     print(f"replay: {len(accepted)} of {len(HISTORY)} Shorts would have gone out; {len(blocked)} blocked:")
     for i, fails in blocked.items():
         print(f"  {HISTORY[i][0][:10]}  {HISTORY[i][2]}\n      {fails[0][:170]}")
