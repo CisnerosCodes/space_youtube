@@ -15,6 +15,8 @@ YT_REFRESH_TOKEN; nothing is printed from them):
   2. playlistItems.list for every upload; videos.list for title, tags, publish time, schedule, privacy,
      duration, views and likes;
   3. writes pipeline/log/channel_state.json: the snapshot the gates read (fetched time, totals, every video);
+  3b. appends one line to pipeline/log/views.jsonl (pipeline/views.py): every public video's views and the channel
+     totals, so views at 48 hours and 7 days can be read later (the Analytics API is disabled);
   4. appends to pipeline/log/published.jsonl one line for every video the log does not have (marked
      "source": "channel_sync"). The series comes from the video's tags when one of the series names is a tag;
      the story key, hook type, cat opening pose, bed and aside flag come from the record tags that
@@ -91,7 +93,7 @@ def series_from_tags(tags):
 
 def record_from_tags(tags):
     """The rotation record that pipeline/youtube_upload.py wrote into the video's tags (dc-key-..., dc-hook-...)."""
-    rec = {"story_key": None, "hook_type": None, "cat_opening": None, "bed": None, "fourth_wall": None}
+    rec = {"story_key": None, "hook_type": None, "cat_opening": None, "bed": None, "fourth_wall": None, "peg": None}
     seen = False
     for t in tags or []:
         if not t.startswith("dc-"):
@@ -107,6 +109,8 @@ def record_from_tags(tags):
             rec["bed"] = t[7:]
         elif t == "dc-aside":
             rec["fourth_wall"] = True
+        elif t.startswith("dc-peg-"):
+            rec["peg"] = t[7:]
     if seen and rec["fourth_wall"] is None:
         rec["fourth_wall"] = False   # uploaded with record tags and no aside tag: it had no aside
     return rec
@@ -150,6 +154,11 @@ def sync(append=True):
     state = fetch(access_token())
     STATE.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(state, indent=1, ensure_ascii=False) + "\n")
+    try:   # the correction test's views log (pipeline/views.py): every channel read is a snapshot
+        import views
+        views.append_snapshot(state)
+    except Exception as e:  # never let the log stop a run
+        print(f"warning: views snapshot not written ({e})", file=sys.stderr)
     return state, (append_missing(state) if append else [])
 
 
