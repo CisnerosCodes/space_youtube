@@ -1,0 +1,822 @@
+{
+ "generated": "2026-12-23",
+ "aligner": "pipeline/engine/align_captions.mjs",
+ "script": "script.md",
+ "timing": "voice.words.json",
+ "audio": "voice.mp3",
+ "audioPath": "voice.mp3",
+ "duration": 37.488,
+ "transcriptDuration": 37.43,
+ "words": [
+  {
+   "i": 0,
+   "text": "What",
+   "start": 0,
+   "end": 0.12,
+   "matched": true,
+   "src": 0
+  },
+  {
+   "i": 1,
+   "text": "happens",
+   "start": 0.12,
+   "end": 0.62,
+   "matched": true,
+   "src": 1
+  },
+  {
+   "i": 2,
+   "text": "when",
+   "start": 0.62,
+   "end": 0.88,
+   "matched": true,
+   "src": 2
+  },
+  {
+   "i": 3,
+   "text": "the",
+   "start": 0.88,
+   "end": 0.98,
+   "matched": true,
+   "src": 3
+  },
+  {
+   "i": 4,
+   "text": "space",
+   "start": 0.98,
+   "end": 1.2,
+   "matched": true,
+   "src": 4
+  },
+  {
+   "i": 5,
+   "text": "station",
+   "start": 1.2,
+   "end": 1.46,
+   "matched": true,
+   "src": 5
+  },
+  {
+   "i": 6,
+   "text": "loses",
+   "start": 1.46,
+   "end": 1.78,
+   "matched": true,
+   "src": 6
+  },
+  {
+   "i": 7,
+   "text": "one",
+   "start": 1.78,
+   "end": 2.04,
+   "matched": true,
+   "src": 7
+  },
+  {
+   "i": 8,
+   "text": "of",
+   "start": 2.04,
+   "end": 2.16,
+   "matched": true,
+   "src": 8
+  },
+  {
+   "i": 9,
+   "text": "its",
+   "start": 2.16,
+   "end": 2.3,
+   "matched": true,
+   "src": 9
+  },
+  {
+   "i": 10,
+   "text": "two",
+   "start": 2.3,
+   "end": 2.56,
+   "matched": true,
+   "src": 10
+  },
+  {
+   "i": 11,
+   "text": "cooling",
+   "start": 2.56,
+   "end": 3.32,
+   "matched": true,
+   "src": 11
+  },
+  {
+   "i": 12,
+   "text": "loops?",
+   "start": 3.32,
+   "end": 3.78,
+   "matched": true,
+   "src": 12
+  },
+  {
+   "i": 13,
+   "text": "On",
+   "start": 4.09,
+   "end": 4.42,
+   "matched": true,
+   "src": 13
+  },
+  {
+   "i": 14,
+   "text": "Monday,",
+   "start": 4.42,
+   "end": 4.78,
+   "matched": true,
+   "src": 14
+  },
+  {
+   "i": 15,
+   "text": "Dec.",
+   "start": 4.78,
+   "end": 4.94,
+   "matched": true,
+   "src": 15
+  },
+  {
+   "i": 16,
+   "text": "21,",
+   "start": 4.94,
+   "end": 5.66,
+   "matched": true,
+   "src": 16
+  },
+  {
+   "i": 17,
+   "text": "Loop",
+   "start": 5.66,
+   "end": 5.92,
+   "matched": true,
+   "src": 17,
+   "keep_with_next": true
+  },
+  {
+   "i": 18,
+   "text": "B",
+   "start": 5.92,
+   "end": 6.08,
+   "matched": true,
+   "src": 18
+  },
+  {
+   "i": 19,
+   "text": "shut",
+   "start": 6.08,
+   "end": 6.38,
+   "matched": true,
+   "src": 19
+  },
+  {
+   "i": 20,
+   "text": "down",
+   "start": 6.38,
+   "end": 6.62,
+   "matched": true,
+   "src": 20
+  },
+  {
+   "i": 21,
+   "text": "unexpectedly,",
+   "start": 6.62,
+   "end": 7.14,
+   "matched": true,
+   "src": 21
+  },
+  {
+   "i": 22,
+   "text": "and",
+   "start": 7.14,
+   "end": 8.16,
+   "matched": true,
+   "src": 22
+  },
+  {
+   "i": 23,
+   "text": "restarting",
+   "start": 8.16,
+   "end": 8.86,
+   "matched": true,
+   "src": 23
+  },
+  {
+   "i": 24,
+   "text": "its",
+   "start": 8.86,
+   "end": 8.96,
+   "matched": true,
+   "src": 24
+  },
+  {
+   "i": 25,
+   "text": "pump",
+   "start": 8.96,
+   "end": 9.22,
+   "matched": true,
+   "src": 25
+  },
+  {
+   "i": 26,
+   "text": "failed.",
+   "start": 9.22,
+   "end": 9.88,
+   "matched": true,
+   "src": 26
+  },
+  {
+   "i": 27,
+   "text": "These",
+   "start": 10.12,
+   "end": 10.432,
+   "matched": true,
+   "src": 27
+  },
+  {
+   "i": 28,
+   "text": "loops",
+   "start": 10.432,
+   "end": 10.652,
+   "matched": true,
+   "src": 28
+  },
+  {
+   "i": 29,
+   "text": "circulate",
+   "start": 10.652,
+   "end": 11.232,
+   "matched": true,
+   "src": 29
+  },
+  {
+   "i": 30,
+   "text": "ammonia",
+   "start": 11.232,
+   "end": 11.512,
+   "matched": true,
+   "src": 30
+  },
+  {
+   "i": 31,
+   "text": "outside",
+   "start": 11.512,
+   "end": 12.152,
+   "matched": true,
+   "src": 31
+  },
+  {
+   "i": 32,
+   "text": "the",
+   "start": 12.152,
+   "end": 12.452,
+   "matched": true,
+   "src": 32
+  },
+  {
+   "i": 33,
+   "text": "station",
+   "start": 12.452,
+   "end": 12.712,
+   "matched": true,
+   "src": 33
+  },
+  {
+   "i": 34,
+   "text": "to",
+   "start": 12.712,
+   "end": 13.012,
+   "matched": true,
+   "src": 34
+  },
+  {
+   "i": 35,
+   "text": "keep",
+   "start": 13.012,
+   "end": 13.232,
+   "matched": true,
+   "src": 35
+  },
+  {
+   "i": 36,
+   "text": "equipment",
+   "start": 13.232,
+   "end": 13.612,
+   "matched": true,
+   "src": 36
+  },
+  {
+   "i": 37,
+   "text": "cool.",
+   "start": 13.612,
+   "end": 14.072,
+   "matched": true,
+   "src": 37
+  },
+  {
+   "i": 38,
+   "text": "Right",
+   "start": 14.072,
+   "end": 14.692,
+   "matched": true,
+   "src": 38
+  },
+  {
+   "i": 39,
+   "text": "now",
+   "start": 14.692,
+   "end": 14.872,
+   "matched": true,
+   "src": 39
+  },
+  {
+   "i": 40,
+   "text": "the",
+   "start": 14.872,
+   "end": 15.012,
+   "matched": true,
+   "src": 40
+  },
+  {
+   "i": 41,
+   "text": "crew",
+   "start": 15.012,
+   "end": 15.172,
+   "matched": true,
+   "src": 41
+  },
+  {
+   "i": 42,
+   "text": "is",
+   "start": 15.172,
+   "end": 15.312,
+   "matched": true,
+   "src": 42
+  },
+  {
+   "i": 43,
+   "text": "safe",
+   "start": 15.312,
+   "end": 15.552,
+   "matched": true,
+   "src": 43
+  },
+  {
+   "i": 44,
+   "text": "on",
+   "start": 15.552,
+   "end": 15.712,
+   "matched": true,
+   "src": 44
+  },
+  {
+   "i": 45,
+   "text": "Loop",
+   "start": 15.712,
+   "end": 15.912,
+   "matched": true,
+   "src": 45,
+   "keep_with_next": true
+  },
+  {
+   "i": 46,
+   "text": "A,",
+   "start": 15.912,
+   "end": 16.212,
+   "matched": true,
+   "src": 46
+  },
+  {
+   "i": 47,
+   "text": "with",
+   "start": 16.212,
+   "end": 16.632,
+   "matched": true,
+   "src": 47
+  },
+  {
+   "i": 48,
+   "text": "nonessential",
+   "start": 16.632,
+   "end": 17.212,
+   "matched": true,
+   "src": 48
+  },
+  {
+   "i": 49,
+   "text": "equipment",
+   "start": 17.212,
+   "end": 17.532,
+   "matched": true,
+   "src": 49
+  },
+  {
+   "i": 50,
+   "text": "powered",
+   "start": 17.532,
+   "end": 17.932,
+   "matched": true,
+   "src": 50
+  },
+  {
+   "i": 51,
+   "text": "down.",
+   "start": 17.932,
+   "end": 18.412,
+   "matched": true,
+   "src": 51
+  },
+  {
+   "i": 52,
+   "text": "Fixing",
+   "start": 18.572,
+   "end": 19.148,
+   "matched": true,
+   "src": 52
+  },
+  {
+   "i": 53,
+   "text": "it",
+   "start": 19.148,
+   "end": 19.208,
+   "matched": true,
+   "src": 53
+  },
+  {
+   "i": 54,
+   "text": "means",
+   "start": 19.208,
+   "end": 19.488,
+   "matched": true,
+   "src": 54
+  },
+  {
+   "i": 55,
+   "text": "astronauts",
+   "start": 19.488,
+   "end": 20.048,
+   "matched": true,
+   "src": 55
+  },
+  {
+   "i": 56,
+   "text": "swapping",
+   "start": 20.048,
+   "end": 20.608,
+   "matched": true,
+   "src": 56
+  },
+  {
+   "i": 57,
+   "text": "the",
+   "start": 20.608,
+   "end": 20.788,
+   "matched": true,
+   "src": 57
+  },
+  {
+   "i": 58,
+   "text": "faulty",
+   "start": 20.788,
+   "end": 21.048,
+   "matched": true,
+   "src": 58
+  },
+  {
+   "i": 59,
+   "text": "pump",
+   "start": 21.048,
+   "end": 21.268,
+   "matched": true,
+   "src": 59
+  },
+  {
+   "i": 60,
+   "text": "by",
+   "start": 21.268,
+   "end": 21.688,
+   "matched": true,
+   "src": 60
+  },
+  {
+   "i": 61,
+   "text": "hand,",
+   "start": 21.688,
+   "end": 22.388,
+   "matched": true,
+   "src": 61
+  },
+  {
+   "i": 62,
+   "text": "outside.",
+   "start": 22.388,
+   "end": 23.228,
+   "matched": true,
+   "src": 62
+  },
+  {
+   "i": 63,
+   "text": "The",
+   "start": 23.988,
+   "end": 24.468,
+   "matched": true,
+   "src": 63
+  },
+  {
+   "i": 64,
+   "text": "first",
+   "start": 24.468,
+   "end": 24.708,
+   "matched": true,
+   "src": 64
+  },
+  {
+   "i": 65,
+   "text": "spacewalk",
+   "start": 24.708,
+   "end": 25.108,
+   "matched": true,
+   "src": 65
+  },
+  {
+   "i": 66,
+   "text": "is",
+   "start": 25.108,
+   "end": 25.288,
+   "matched": true,
+   "src": 66
+  },
+  {
+   "i": 67,
+   "text": "scheduled",
+   "start": 25.288,
+   "end": 25.528,
+   "matched": true,
+   "src": 67
+  },
+  {
+   "i": 68,
+   "text": "to",
+   "start": 25.528,
+   "end": 25.688,
+   "matched": true,
+   "src": 68
+  },
+  {
+   "i": 69,
+   "text": "begin",
+   "start": 25.688,
+   "end": 25.868,
+   "matched": true,
+   "src": 69
+  },
+  {
+   "i": 70,
+   "text": "at",
+   "start": 25.868,
+   "end": 26.128,
+   "matched": true,
+   "src": 70
+  },
+  {
+   "i": 71,
+   "text": "7:30",
+   "start": 26.128,
+   "end": 26.728,
+   "matched": true,
+   "src": 71
+  },
+  {
+   "i": 72,
+   "text": "a.m.",
+   "start": 26.728,
+   "end": 27.088,
+   "matched": true,
+   "src": 72,
+   "phrase": "a .m."
+  },
+  {
+   "i": 73,
+   "text": "EST",
+   "start": 27.088,
+   "end": 27.308,
+   "matched": true,
+   "src": 74
+  },
+  {
+   "i": 74,
+   "text": "on",
+   "start": 27.308,
+   "end": 27.588,
+   "matched": true,
+   "src": 75
+  },
+  {
+   "i": 75,
+   "text": "Thursday,",
+   "start": 27.588,
+   "end": 28.048,
+   "matched": true,
+   "src": 76
+  },
+  {
+   "i": 76,
+   "text": "Dec.",
+   "start": 28.048,
+   "end": 28.248,
+   "matched": true,
+   "src": 77
+  },
+  {
+   "i": 77,
+   "text": "24.",
+   "start": 28.248,
+   "end": 28.728,
+   "matched": true,
+   "src": 78
+  },
+  {
+   "i": 78,
+   "text": "A",
+   "start": 29.228,
+   "end": 29.408,
+   "matched": true,
+   "src": 79
+  },
+  {
+   "i": 79,
+   "text": "second",
+   "start": 29.408,
+   "end": 29.708,
+   "matched": true,
+   "src": 80
+  },
+  {
+   "i": 80,
+   "text": "one,",
+   "start": 29.708,
+   "end": 29.948,
+   "matched": true,
+   "src": 81
+  },
+  {
+   "i": 81,
+   "text": "on",
+   "start": 29.948,
+   "end": 30.248,
+   "matched": true,
+   "src": 82
+  },
+  {
+   "i": 82,
+   "text": "Dec.",
+   "start": 30.248,
+   "end": 30.588,
+   "matched": true,
+   "src": 83
+  },
+  {
+   "i": 83,
+   "text": "26,",
+   "start": 30.588,
+   "end": 31.268,
+   "matched": true,
+   "src": 84
+  },
+  {
+   "i": 84,
+   "text": "will",
+   "start": 31.268,
+   "end": 31.408,
+   "matched": true,
+   "src": 85
+  },
+  {
+   "i": 85,
+   "text": "install",
+   "start": 31.408,
+   "end": 31.808,
+   "matched": true,
+   "src": 86
+  },
+  {
+   "i": 86,
+   "text": "the",
+   "start": 31.808,
+   "end": 32.008,
+   "matched": true,
+   "src": 87
+  },
+  {
+   "i": 87,
+   "text": "spare",
+   "start": 32.008,
+   "end": 32.208,
+   "matched": true,
+   "src": 88
+  },
+  {
+   "i": 88,
+   "text": "pump",
+   "start": 32.208,
+   "end": 32.448,
+   "matched": true,
+   "src": 89
+  },
+  {
+   "i": 89,
+   "text": "module.",
+   "start": 32.448,
+   "end": 32.988,
+   "matched": true,
+   "src": 90
+  },
+  {
+   "i": 90,
+   "text": "Bolts,",
+   "start": 33.228,
+   "end": 34.048,
+   "matched": true,
+   "src": 91
+  },
+  {
+   "i": 91,
+   "text": "connectors,",
+   "start": 34.048,
+   "end": 34.448,
+   "matched": true,
+   "src": 92
+  },
+  {
+   "i": 92,
+   "text": "and",
+   "start": 34.448,
+   "end": 34.948,
+   "matched": true,
+   "src": 93
+  },
+  {
+   "i": 93,
+   "text": "a",
+   "start": 34.948,
+   "end": 35.068,
+   "matched": true,
+   "src": 94
+  },
+  {
+   "i": 94,
+   "text": "spare",
+   "start": 35.068,
+   "end": 35.228,
+   "matched": true,
+   "src": 95
+  },
+  {
+   "i": 95,
+   "text": "already",
+   "start": 35.228,
+   "end": 35.628,
+   "matched": true,
+   "src": 96
+  },
+  {
+   "i": 96,
+   "text": "up",
+   "start": 35.628,
+   "end": 36.108,
+   "matched": true,
+   "src": 97
+  },
+  {
+   "i": 97,
+   "text": "there:",
+   "start": 36.108,
+   "end": 36.468,
+   "matched": true,
+   "src": 98
+  },
+  {
+   "i": 98,
+   "text": "that",
+   "start": 36.788,
+   "end": 36.928,
+   "matched": true,
+   "src": 99
+  },
+  {
+   "i": 99,
+   "text": "is",
+   "start": 36.928,
+   "end": 37.308,
+   "matched": true,
+   "src": 100
+  }
+ ],
+ "names": [
+  "Loop B",
+  "Loop A"
+ ],
+ "interpolated": [],
+ "substituted": [],
+ "warnings": []
+}

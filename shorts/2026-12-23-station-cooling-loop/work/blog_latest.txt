@@ -1,0 +1,47 @@
+URL: https://www.nasa.gov/blogs/spacestation/
+FETCHED: 2026-12-23T11:29:15Z
+STATUS: 200
+
+December 21, 2026 7:40PM
+NASA Troubleshooting Space Station Thermal System Issue
+NASA ground teams are assessing an issue with one of the International Space Station’s two external cooling loops, which help regulate temperatures to keep station systems operating. At approximately 8:30 a.m. CST Monday, the affected loop, known as cooling Loop B, unexpectedly shut down. The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally.
+Read Full Post
+December 21, 2026 7:11AM
+Crew Redocks Dragon Spacecraft to Different Station Port
+At 7:08 a.m. EST, NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov relocated their SpaceX Dragon spacecraft to the space-facing port of the International Space Station's Harmony module.
+December 21, 2026 6:23AM
+Dragon Spacecraft Undocks from Station to Switch Ports
+The SpaceX Dragon spacecraft carrying NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov undocked at 6:20 a.m. EST from the forward-facing port of the International Space Station's Harmony module.
+December 21, 2026 6:03AM
+Crew Boards Dragon for Station Port Relocation
+NASA is streaming the relocation of the agency’s SpaceX Crew-13 Dragon spacecraft from the forward port of the International Space Station’s Harmony module to its space-facing port.
+December 18, 2026 2:15PM
+Biotech, Spacesuits, and Dragon Preps Wrap Up Workweek
+Expedition 75 wrapped up their week completing biotechnology to synthesize proteins, image living kidney cells, and test radiation-exposed medicine. The orbital residents are also preparing for next week’s spaceship relocation and continuing to configure spacesuits aboard the International Space Station.
+December 17, 2026 6:24PM
+Advanced Space Biology, Spacesuit Duties Keep Station Crew Busy
+Stem cell research and DNA sequencing took precedence aboard the International Space Station on Thursday to protect health on Earth and in space. The Expedition 75 crew members filled the rest of their shift servicing a variety of scientific hardware and configuring spacewalking gear.
+December 17, 2026 12:23PM
+NASA, Boeing Programs Evaluate Starliner Readiness During Review for Starliner-1
+NASA’s Low Earth Orbit Program and Boeing began the first portion of flight readiness reviews on Dec. 16 for the Starliner-1 mission. Launch of Boeing’s Starliner on an engineering evaluation mission is now targeting no earlier than 2:35 p.m. EST Tuesday, Jan. 19, on a United Launch Alliance (ULA) Atlas V rocket from Space Launch Complex-41 […]
+December 16, 2026 2:46PM
+X-ray Telescope Ends Operations, Crew Works Science and Spacesuits
+An X-ray observatory has completed operations and the Expedition 75 crew is busy studying space biology midweek aboard the International Space Station. The orbital residents also configured spacewalking gear, inspected SpaceX Dragon flight suits, and conducted a fitness test.
+December 15, 2026 3:53PM
+Cosmic Particle Detector, Spacesuits Keep Station Crew Focused
+A cosmic particle detector installed on the International Space Station and spacesuit maintenance were the focus for the Expedition 75 crew on Tuesday. The orbital residents also treated muscle cell samples and set up lightning imaging hardware. NASA flight engineers Jessica Watkins and Luke Delaney studied tools related to the Alpha-Magnetic Spectrometer-2 (AMS-02) which has […]
+December 14, 2026 6:09PM
+Biotechnology, Spacewalk Gear Start the Week for Expedition 75
+Expedition 75 began the week continuing a busy slate of biotechnology research and configuring a variety of NASA and Roscosmos spacewalking hardware. The orbital residents also kept up the maintenance of scientific equipment and life support systems aboard the International Space Station.
+
+IMAGES:
+https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg?w=900 | This mosaic depicts the International Space Station pictured from the SpaceX Crew Dragon Endeavour during a fly around of the orbiting lab that took place follo
+https://www.nasa.gov/wp-content/uploads/2023/05/iss-12-21-26.png?w=900 | Dec. 21, 2026: International Space Station Configuration. Six spaceships are parked at the space station including Northrop Grumman's Cygnus XL, SpaceX Crew-13 
+https://www.nasa.gov/wp-content/uploads/2024/05/iss071e052067.jpg?w=900 | The SpaceX Dragon Endeavour spacecraft's navigation lights and engine plume during an engine firing illuminate the darkness of space as it backs away from the I
+https://images-assets.nasa.gov/image/jsc2026e040446/jsc2026e040446~large.jpg?w=900&h=900&fit=clip&crop=faces%2Cfocalpoint | The SpaceX Crew-13 members are pictured in their pressure suits seated inside a mockup Dragon spacecraft during a preflight training session at the company's he
+https://images-assets.nasa.gov/image/iss075e0245735/iss075e0245735~large.jpg?w=900&h=900&fit=clip&crop=faces%2Cfocalpoint | iss075e0245735 (Oct.. 10, 2026) --- A red and green aurora australis arcs across the Earth in this photograph from the International Space Station as it soared 
+https://images-assets.nasa.gov/image/iss075e0302064/iss075e0302064~large.jpg?w=900&h=900&fit=clip&crop=faces%2Cfocalpoint | NASA astronaut and Expedition 75 flight engineer Jessica Watkins adjusts a spacesuit's arms, legs, waist, and boots, and ensures its components are securely att
+https://www.nasa.gov/wp-content/uploads/2026/09/starliner.jpg?w=900 | 
+https://images-assets.nasa.gov/image/iss072e487911/iss072e487911~large.jpg?w=900&h=900&fit=clip&crop=faces%2Cfocalpoint | The NICER X-ray telescope is reflected on NASA astronaut and Expedition 72 Flight Engineer Nick Hague's spacesuit helmet visor in this high-flying "space-selfie
+https://www.nasa.gov/wp-content/uploads/2026/12/blog-iss075e0302068.jpg?w=900 | NASA astronaut and Expedition 75 flight engineer Luke Delaney adjusts a spacesuit's arms, legs, waist, and boots, and ensures its components are securely attach
+https://images-assets.nasa.gov/image/jsc2026e037778/jsc2026e037778~large.jpg?w=900&h=900&fit=clip&crop=faces%2Cfocalpoint | NASA astronaut Jessica Watkins assists NASA astronaut Luke Delaney as he practices suiting up in a spacesuit in an International Space Station airlock simulator

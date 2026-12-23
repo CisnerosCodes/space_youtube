@@ -1,0 +1,478 @@
+{
+ "built": "2026-12-23T11:26:27.164Z",
+ "shortDir": "shorts/2026-12-23-station-cooling-loop",
+ "style": "classic",
+ "format": "short",
+ "size": [
+  1080,
+  1920
+ ],
+ "ending": "loop",
+ "series": "HOW DOES THAT WORK",
+ "seriesColor": "#F5B83D",
+ "bed": "bedA_pluck",
+ "frames": 1125,
+ "seconds": 37.5,
+ "buildSeconds": 18.1,
+ "hook": {
+  "type": "question",
+  "text": "Space station cooling failed. Now what?",
+  "lines": [
+   "SPACE STATION",
+   "COOLING FAILED.",
+   "*NOW WHAT?*"
+  ]
+ },
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 591,
+  "photoMisses": 0,
+  "sourceFrames": 534,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
+ "loop": {
+  "similarity": 0.9773,
+  "firstFrame": 0,
+  "lastFrame": 1124,
+  "threshold": 0.97,
+  "meanAbsDiff": 1.836,
+  "stepBefore": 1.839,
+  "stepAcross": 1.836,
+  "stepAfter": 1.603,
+  "firstPng": "out/loop_first.png",
+  "lastPng": "out/loop_last.png",
+  "captions": "hidden for the comparison",
+  "pngSize": "540 x 960 (half size)",
+  "continuous": true,
+  "ok": true
+ },
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.681,
+  "pictureHoldMaxS": 0.27,
+  "pictureHoldAtFrame": 988,
+  "pictureHoldLimitS": 3,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 3.896,
+  "reveals": [
+   {
+    "beat": "shutdown",
+    "frame": 277,
+    "word": "failed."
+   },
+   {
+    "beat": "fix",
+    "frame": 651,
+    "word": "hand,"
+   },
+   {
+    "beat": "first",
+    "frame": 784,
+    "word": "7:30"
+   }
+  ],
+  "lastWordEndS": 37.3,
+  "tailS": 0.2,
+  "beats120": 75,
+  "onBeatGrid": true
+ },
+ "next": [
+  {
+   "beat": "first",
+   "text": "SPACEWALK",
+   "date": "THU 24 DEC"
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "id": "hook",
+   "type": "hook",
+   "word": 0,
+   "T0": 0,
+   "T1": 116,
+   "end": 128,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "shutdown",
+   "type": "diagram",
+   "word": 123,
+   "T0": 116,
+   "T1": 416,
+   "end": 428,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 277
+  },
+  {
+   "i": 2,
+   "id": "safe",
+   "type": "diagram",
+   "word": 422,
+   "T0": 416,
+   "T1": 550,
+   "end": 562,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 3,
+   "id": "fix",
+   "type": "photo",
+   "word": 557,
+   "T0": 550,
+   "T1": 714,
+   "end": 726,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 651
+  },
+  {
+   "i": 4,
+   "id": "first",
+   "type": "photo",
+   "word": 720,
+   "T0": 714,
+   "T1": 870,
+   "end": 882,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 784
+  },
+  {
+   "i": 5,
+   "id": "second",
+   "type": "photo",
+   "word": 877,
+   "T0": 870,
+   "T1": 936,
+   "end": 948,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 6,
+   "id": "swap",
+   "type": "diagram",
+   "word": 942,
+   "T0": 936,
+   "T1": 1044,
+   "end": 1058,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 7,
+   "id": "loop",
+   "type": "loop",
+   "word": 1052,
+   "T0": 1044,
+   "T1": 1125,
+   "end": 1125,
+   "transition": {
+    "type": "iris",
+    "frames": 14,
+    "N": 14
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 0,
+   "f1": 19,
+   "aside": false,
+   "text": "What happens"
+  },
+  {
+   "f0": 19,
+   "f1": 53,
+   "aside": false,
+   "text": "when the space / station loses"
+  },
+  {
+   "f0": 53,
+   "f1": 123,
+   "aside": false,
+   "text": "one of its two / cooling loops?"
+  },
+  {
+   "f0": 123,
+   "f1": 148,
+   "aside": false,
+   "text": "On Monday, Dec."
+  },
+  {
+   "f0": 148,
+   "f1": 182,
+   "aside": false,
+   "text": "21, Loop B"
+  },
+  {
+   "f0": 182,
+   "f1": 214,
+   "aside": false,
+   "text": "shut down / unexpectedly,"
+  },
+  {
+   "f0": 214,
+   "f1": 304,
+   "aside": false,
+   "text": "and restarting / its pump failed."
+  },
+  {
+   "f0": 304,
+   "f1": 320,
+   "aside": false,
+   "text": "These loops"
+  },
+  {
+   "f0": 320,
+   "f1": 365,
+   "aside": false,
+   "text": "circulate / ammonia outside"
+  },
+  {
+   "f0": 365,
+   "f1": 422,
+   "aside": false,
+   "text": "the station to keep / equipment cool."
+  },
+  {
+   "f0": 422,
+   "f1": 467,
+   "aside": false,
+   "text": "Right now / the crew is safe"
+  },
+  {
+   "f0": 467,
+   "f1": 516,
+   "aside": false,
+   "text": "on Loop A, / with nonessential"
+  },
+  {
+   "f0": 516,
+   "f1": 557,
+   "aside": false,
+   "text": "equipment / powered down."
+  },
+  {
+   "f0": 557,
+   "f1": 576,
+   "aside": false,
+   "text": "Fixing it"
+  },
+  {
+   "f0": 576,
+   "f1": 624,
+   "aside": false,
+   "text": "means astronauts / swapping the"
+  },
+  {
+   "f0": 624,
+   "f1": 720,
+   "aside": false,
+   "text": "faulty pump / by hand, outside."
+  },
+  {
+   "f0": 720,
+   "f1": 759,
+   "aside": false,
+   "text": "The first / spacewalk is"
+  },
+  {
+   "f0": 759,
+   "f1": 813,
+   "aside": false,
+   "text": "scheduled to / begin at 7:30 a.m."
+  },
+  {
+   "f0": 813,
+   "f1": 847,
+   "aside": false,
+   "text": "EST on Thursday, / Dec."
+  },
+  {
+   "f0": 847,
+   "f1": 877,
+   "aside": false,
+   "text": "24."
+  },
+  {
+   "f0": 877,
+   "f1": 918,
+   "aside": false,
+   "text": "A second one, / on Dec."
+  },
+  {
+   "f0": 918,
+   "f1": 954,
+   "aside": false,
+   "text": "26, will install"
+  },
+  {
+   "f0": 954,
+   "f1": 997,
+   "aside": false,
+   "text": "the spare / pump module."
+  },
+  {
+   "f0": 997,
+   "f1": 1033,
+   "aside": false,
+   "text": "Bolts, connectors,"
+  },
+  {
+   "f0": 1033,
+   "f1": 1104,
+   "aside": false,
+   "text": "and a spare / already up there:"
+  },
+  {
+   "f0": 1104,
+   "f1": 1125,
+   "aside": false,
+   "text": "that is"
+  }
+ ],
+ "cues": 18,
+ "cat": {
+  "opening": "jet",
+  "share": 0.381,
+  "framesOn": 429,
+  "windows": [
+   [
+    0,
+    113
+   ],
+   [
+    214,
+    317
+   ],
+   [
+    447,
+    551
+   ],
+   [
+    947,
+    1046
+   ],
+   [
+    1119,
+    1124
+   ]
+  ],
+  "moves": [
+   "open jet",
+   "point",
+   "what",
+   "exit zip",
+   "enter pop",
+   "hold wrench",
+   "use",
+   "shrug",
+   "enter float",
+   "thumbs",
+   "enter skid",
+   "nod"
+  ],
+  "tools": [
+   "wrench"
+  ],
+  "customTools": [],
+  "savedToLibrary": [],
+  "cutins": [],
+  "loopFrom": 1119,
+  "hits": 91,
+  "hardHits": 0,
+  "exemptHits": 91
+ },
+ "problems": [],
+ "notes": [
+  "beat shutdown: more than 40% of the band y 640 to 1150 is empty (no picture, no line art, no cat) on frames 246 (fill the frame: a larger lens, a lower diagram, the cat)",
+  "beat safe: more than 40% of the band y 640 to 1150 is empty (no picture, no line art, no cat) on frames 446 (fill the frame: a larger lens, a lower diagram, the cat)"
+ ],
+ "warnings": [
+  "beats[1] (id 'shutdown'): runs 10.0 s; give it inner moves (camera keys, marks, a count) so the picture changes at least every 1.5 s"
+ ],
+ "qaFrames": [
+  0,
+  58,
+  115,
+  116,
+  123,
+  128,
+  270,
+  277,
+  280,
+  415,
+  416,
+  422,
+  428,
+  486,
+  549,
+  550,
+  557,
+  562,
+  636,
+  651,
+  654,
+  713,
+  714,
+  720,
+  726,
+  784,
+  787,
+  795,
+  869,
+  870,
+  877,
+  882,
+  907,
+  935,
+  936,
+  942,
+  948,
+  993,
+  1043,
+  1044,
+  1052,
+  1058,
+  1089,
+  1124
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "title": "Space Station Loses a Cooling Loop: Spacewalk Dec. 24",
+ "title_hook": "date",
+ "peg": "news",
+ "peg_event": {
+  "what": "First U.S. spacewalk to replace the failed cooling pump on the space station",
+  "date": "2026-12-24",
+  "source": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+ },
+ "description": "On Dec. 21, one of the International Space Station's two external cooling loops shut down unexpectedly. The crew is safe and the second loop is operating normally. NASA's first spacewalk to replace the faulty pump is scheduled for Thursday, Dec. 24, at 7:30 a.m. EST, with a second on Dec. 26.\n\nSources:\nhttps://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/\nhttps://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/\nhttps://www.nasa.gov/missions/station/space-station-crew-removes-ammonia-pump-next-spacewalk-set-for-tuesday/\n\nCredits:\nSpace station, spacewalk, spacesuit and 2013 pump photos: NASA\n\nNarration: AI voice. Music: AI-generated (Google Lyria). Mascot: original animation.",
+ "tags": [
+  "How Does That Work",
+  "space station",
+  "ISS",
+  "spacewalk",
+  "NASA",
+  "cooling loop",
+  "ammonia",
+  "astronauts",
+  "space news",
+  "Downlink Cat"
+ ],
+ "series": "How Does That Work",
+ "show": "Space Explained",
+ "story_key": "space-station:cooling-loop-failure",
+ "subjects": [
+  "Space Station",
+  "International Space Station"
+ ],
+ "hook_type": "question",
+ "fourth_wall": false,
+ "tone": "normal",
+ "ai_disclosure": true,
+ "related_long_form": null,
+ "made_for_kids": false
+}

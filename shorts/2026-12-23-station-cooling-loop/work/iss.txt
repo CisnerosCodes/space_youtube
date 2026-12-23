@@ -1,0 +1,21 @@
+URL: https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/
+FETCHED: 2026-12-23T11:15:18Z
+STATUS: 200
+
+NASA Troubleshooting Space Station Thermal System Issue
+This International Space Station is pictured from the SpaceX Dragon during a flyaround after undocking on Nov. 8, 2021.
+NASA
+NASA ground teams are assessing an issue with one of the International Space Station’s two external cooling loops, which help regulate temperatures to keep station systems operating. At approximately 8:30 a.m. CST Monday, the affected loop, known as cooling Loop B, unexpectedly shut down. The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally.
+Ground teams followed standard procedures by powering down nonessential equipment, primarily in the Harmony, Columbus, and Kibo modules, as a precaution to reduce cooling demands. As equipment was powered down, teams prioritized life support, critical electrical systems, and science hardware, including freezers preserving research samples. The crew also reconfigured jumper cables to shift additional cooling loads to the operating loop.
+Troubleshooting efforts to restart the pump for the affected cooling loop were unsuccessful. Flight controllers and engineering teams are continuing to review system data and evaluate the pump module on the station’s port-side truss that runs cooling Loop B to determine the next steps.
+NASA is assessing upcoming operations and options for addressing the affected hardware, including possible spacewalks to replace the faulty pump with a spare already at the space station. The agency will share additional information as plans are developed.
+Learn more about station activities by following the space station blog, @space_station on X, as well as the ISS Facebook and ISS Instagram accounts.
+Get the latest from NASA delivered every week. Subscribe here.
+Mark A. Garcia
+December 21, 2026 7:40PM
+Categories
+
+IMAGES:
+https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg | og:image
+https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg?w=2048 | This mosaic depicts the International Space Station pictured from the SpaceX Crew Dragon Endeavour during a fly around of the orbiting lab that took place follo
+https://secure.gravatar.com/avatar/953024efdc924c6f64f63936007555957934d147d0248bbbc9670e69e388705a?s=300&d=blank&r=g | 

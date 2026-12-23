@@ -1,0 +1,380 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "stt_model": "openai/whisper-large-v3",
+ "created": "2026-12-23T11:19:02Z",
+ "seconds": 37.43,
+ "text": "What happens when the space station loses one of its two cooling loops? On Monday, Dec. 21, Loop B shut down unexpectedly, and restarting its pump failed. These loops circulate ammonia outside the station to keep equipment cool. Right now the crew is safe on Loop A, with nonessential equipment powered down. Fixing it means astronauts swapping the faulty pump by hand, outside. The first spacewalk is scheduled to begin at 7:30 a.m. EST on Thursday, Dec. 24. A second one, on Dec. 26, will install the spare pump module. Bolts, connectors, and a spare already up there: that is",
+ "direction": "You are a young, nerdy science creator in your early twenties, a little scrawny, filming a vertical video for your followers. Talk like a popular creator on TikTok or YouTube Shorts, not a narrator: conversational, a grin in your voice, genuinely hyped. Hit the hook hard, take a tiny beat before each reveal, punch the key words (two, failed, ammonia, safe, hand, spacewalk, spare), speed up through setup lines and slow down on the payoff. Energy: high. A little more cat: a playful purr on a few r sounds and a small 'mrr'-like rise on the question line. Still natural, never a meow. Clear and quick, calm, never alarmed; slow on \"by hand, outside\"; the last words stay open and rising with no trailing breath.",
+ "usd": 0.026904,
+ "cost": {
+  "tts_usd": 0.026044,
+  "stt_usd": 0.00086,
+  "total_usd": 0.026904,
+  "estimated": false,
+  "note": "tts cost from /generation (retried while 404); estimated at 0.000227 USD per audio second when it never answered"
+ },
+ "takes_tried": 3,
+ "chosen_take": 1,
+ "verified": true,
+ "diff": {
+  "ok": false,
+  "counts": {
+   "content": 1,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 4,
+   "contraction": 0
+  },
+  "script_tokens": 100,
+  "heard_tokens": 102,
+  "differences": [
+   {
+    "script": "7:30 a.m. EST",
+    "heard": "7 .30 a .m. Eastern",
+    "script_index": [
+     71
+    ],
+    "heard_index": [
+     72
+    ],
+    "kind": "content"
+   }
+  ],
+  "joined": [
+   {
+    "script": "Dec.",
+    "heard": "December",
+    "script_index": [
+     15
+    ],
+    "heard_index": [
+     15
+    ],
+    "kind": "joined"
+   },
+   {
+    "script": "nonessential",
+    "heard": "non -essential",
+    "script_index": [
+     48
+    ],
+    "heard_index": [
+     48
+    ],
+    "kind": "joined"
+   },
+   {
+    "script": "Dec.",
+    "heard": "December",
+    "script_index": [
+     76
+    ],
+    "heard_index": [
+     79
+    ],
+    "kind": "joined"
+   },
+   {
+    "script": "Dec.",
+    "heard": "December",
+    "script_index": [
+     82
+    ],
+    "heard_index": [
+     85
+    ],
+    "kind": "joined"
+   }
+  ]
+ },
+ "gaps": [],
+ "takes": [
+  {
+   "take": 1,
+   "file": "work/voice/take1.mp3",
+   "seconds": 38.04,
+   "generation_id": "gen-tts-1798024695-O5ivSEzud7JfhmhsaZXG",
+   "stt_usd": 0.000285,
+   "gaps": [],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 1,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 4,
+     "contraction": 0
+    },
+    "script_tokens": 100,
+    "heard_tokens": 102,
+    "differences": [
+     {
+      "script": "7:30 a.m. EST",
+      "heard": "7 .30 a .m. Eastern",
+      "script_index": [
+       71
+      ],
+      "heard_index": [
+       72
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": [
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       15
+      ],
+      "heard_index": [
+       15
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "nonessential",
+      "heard": "non -essential",
+      "script_index": [
+       48
+      ],
+      "heard_index": [
+       48
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       76
+      ],
+      "heard_index": [
+       79
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       82
+      ],
+      "heard_index": [
+       85
+      ],
+      "kind": "joined"
+     }
+    ]
+   },
+   "tts_usd": 0.0086275,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 2,
+   "file": "work/voice/take2.mp3",
+   "seconds": 40.57,
+   "generation_id": "gen-tts-1798024709-0eETQx2qDRBE3GA72K2c",
+   "stt_usd": 0.000304,
+   "gaps": [],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 2,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 4,
+     "contraction": 0
+    },
+    "script_tokens": 100,
+    "heard_tokens": 102,
+    "differences": [
+     {
+      "script": "crew is",
+      "heard": "crew's",
+      "script_index": [
+       41
+      ],
+      "heard_index": [
+       41
+      ],
+      "kind": "content"
+     },
+     {
+      "script": "7:30 a.m. EST",
+      "heard": "7 .30 a .m. Eastern Time",
+      "script_index": [
+       71
+      ],
+      "heard_index": [
+       71
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": [
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       15
+      ],
+      "heard_index": [
+       15
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "nonessential",
+      "heard": "non -essential",
+      "script_index": [
+       48
+      ],
+      "heard_index": [
+       47
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       76
+      ],
+      "heard_index": [
+       79
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       82
+      ],
+      "heard_index": [
+       85
+      ],
+      "kind": "joined"
+     }
+    ]
+   },
+   "tts_usd": 0.0092035,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 3,
+   "file": "work/voice/take3.mp3",
+   "seconds": 36.17,
+   "generation_id": "gen-tts-1798024722-dm6Idxcxw43GtsN8dRFU",
+   "stt_usd": 0.000271,
+   "gaps": [],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 2,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 4,
+     "contraction": 0
+    },
+    "script_tokens": 100,
+    "heard_tokens": 103,
+    "differences": [
+     {
+      "script": "7:30 a.m.",
+      "heard": "7 .30 a .m.",
+      "script_index": [
+       71
+      ],
+      "heard_index": [
+       72
+      ],
+      "kind": "content"
+     },
+     {
+      "script": "",
+      "heard": "wild.",
+      "script_index": null,
+      "heard_index": [
+       103
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": [
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       15
+      ],
+      "heard_index": [
+       15
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "nonessential",
+      "heard": "non -essential",
+      "script_index": [
+       48
+      ],
+      "heard_index": [
+       48
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       76
+      ],
+      "heard_index": [
+       79
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       82
+      ],
+      "heard_index": [
+       85
+      ],
+      "kind": "joined"
+     }
+    ]
+   },
+   "tts_usd": 0.0082135,
+   "tts_usd_estimated": false
+  }
+ ],
+ "elapsed_s": 47.1,
+ "aliases": {
+  "Dec": "December",
+  "730a.mest": "7.3ameastern"
+ },
+ "promoted": "Take 1 has every word. EST was read as Eastern and Whisper wrote 7:30 a.m. as 7.30 a.m.; same words.",
+ "tightened": {
+  "seconds_before": 38.04,
+  "seconds_after": 37.43,
+  "removed_s": 0.59,
+  "max_pause": 0.34,
+  "keep": 0.26,
+  "cuts": [
+   [
+    10.24,
+    10.508
+   ],
+   [
+    18.872,
+    19.196
+   ]
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+[
+ {
+  "frame": 0,
+  "fps": 30,
+  "t": 0,
+  "type": "impact",
+  "note": "second: a ring marks the subject",
+  "sfx": "tick"
+ },
+ {
+  "frame": 73,
+  "fps": 30,
+  "t": 2.433,
+  "type": "cat_chirp",
+  "note": "the cat reacts (what)"
+ },
+ {
+  "frame": 118,
+  "fps": 30,
+  "t": 3.933,
+  "type": "scene_move",
+  "note": "hook irises into the dot, shutdown opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 220,
+  "fps": 30,
+  "t": 7.333,
+  "type": "cat_in",
+  "note": "the cat enters (pop)"
+ },
+ {
+  "frame": 277,
+  "fps": 30,
+  "t": 9.233,
+  "type": "reveal_hit",
+  "note": "shutdown: reveal on \"failed.\" (punch-in zoom)"
+ },
+ {
+  "frame": 277,
+  "fps": 30,
+  "t": 9.233,
+  "type": "reveal",
+  "note": "shutdown: swell into the reveal on \"failed.\""
+ },
+ {
+  "frame": 416,
+  "fps": 30,
+  "t": 13.867,
+  "type": "hard_cut",
+  "note": "shutdown leaves left, safe arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 552,
+  "fps": 30,
+  "t": 18.4,
+  "type": "scene_move",
+  "note": "safe irises into the dot, fix opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 651,
+  "fps": 30,
+  "t": 21.7,
+  "type": "reveal_hit",
+  "note": "fix: reveal on \"hand,\" (punch-in zoom)"
+ },
+ {
+  "frame": 651,
+  "fps": 30,
+  "t": 21.7,
+  "type": "reveal",
+  "note": "fix: swell into the reveal on \"hand,\""
+ },
+ {
+  "frame": 714,
+  "fps": 30,
+  "t": 23.8,
+  "type": "hard_cut",
+  "note": "fix leaves up, first arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 784,
+  "fps": 30,
+  "t": 26.133,
+  "type": "reveal_hit",
+  "note": "first: reveal on \"7:30\" (punch-in zoom)"
+ },
+ {
+  "frame": 784,
+  "fps": 30,
+  "t": 26.133,
+  "type": "reveal",
+  "note": "first: swell into the reveal on \"7:30\""
+ },
+ {
+  "frame": 828,
+  "fps": 30,
+  "t": 27.6,
+  "type": "chip_in",
+  "note": "the next dated event appears"
+ },
+ {
+  "frame": 872,
+  "fps": 30,
+  "t": 29.067,
+  "type": "scene_move",
+  "note": "first irises into the dot, second opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 936,
+  "fps": 30,
+  "t": 31.2,
+  "type": "hard_cut",
+  "note": "second leaves left, swap arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 1046,
+  "fps": 30,
+  "t": 34.867,
+  "type": "scene_move",
+  "note": "swap irises into the dot, loop opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 1083,
+  "fps": 30,
+  "t": 36.1,
+  "type": "impact",
+  "note": "loop: the hook line lands again (loop)",
+  "gain_db": -3
+ }
+]

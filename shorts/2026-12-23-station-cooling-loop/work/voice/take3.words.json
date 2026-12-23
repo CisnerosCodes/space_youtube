@@ -1,0 +1,528 @@
+{
+ "audio": "take3.mp3",
+ "duration": 36.17,
+ "text": "What happens when the space station loses one of its two cooling loops?  On Monday, December 21st, Loop B shut down unexpectedly and restarting its pump failed.  These loops circulate ammonia outside the station to keep equipment cool.  Right now, the crew is safe on Loop A with non-essential equipment powered down.  Fixing it means astronauts swapping the faulty pump by hand, outside.  The first spacewalk is scheduled to begin at 7.30 a.m. EST on Thursday, December 24th.  A second one on December 26th will install the spare pump module.  Bolts, connectors, and a spare already up there.  That is wild.",
+ "words": [
+  {
+   "w": "What",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "w": "happens",
+   "start": 0.08,
+   "end": 0.46
+  },
+  {
+   "w": "when",
+   "start": 0.46,
+   "end": 0.66
+  },
+  {
+   "w": "the",
+   "start": 0.66,
+   "end": 0.76
+  },
+  {
+   "w": "space",
+   "start": 0.76,
+   "end": 0.98
+  },
+  {
+   "w": "station",
+   "start": 0.98,
+   "end": 1.3
+  },
+  {
+   "w": "loses",
+   "start": 1.3,
+   "end": 1.66
+  },
+  {
+   "w": "one",
+   "start": 1.66,
+   "end": 1.94
+  },
+  {
+   "w": "of",
+   "start": 1.94,
+   "end": 2.06
+  },
+  {
+   "w": "its",
+   "start": 2.06,
+   "end": 2.22
+  },
+  {
+   "w": "two",
+   "start": 2.22,
+   "end": 2.5
+  },
+  {
+   "w": "cooling",
+   "start": 2.5,
+   "end": 3.04
+  },
+  {
+   "w": "loops?",
+   "start": 3.04,
+   "end": 3.46
+  },
+  {
+   "w": "On",
+   "start": 3.81,
+   "end": 3.97
+  },
+  {
+   "w": "Monday,",
+   "start": 3.97,
+   "end": 4.35
+  },
+  {
+   "w": "December",
+   "start": 4.35,
+   "end": 4.55
+  },
+  {
+   "w": "21st,",
+   "start": 4.55,
+   "end": 5.31
+  },
+  {
+   "w": "Loop",
+   "start": 5.31,
+   "end": 5.59
+  },
+  {
+   "w": "B",
+   "start": 5.59,
+   "end": 5.77
+  },
+  {
+   "w": "shut",
+   "start": 5.77,
+   "end": 6.11
+  },
+  {
+   "w": "down",
+   "start": 6.11,
+   "end": 6.33
+  },
+  {
+   "w": "unexpectedly",
+   "start": 6.33,
+   "end": 6.81
+  },
+  {
+   "w": "and",
+   "start": 6.81,
+   "end": 7.51
+  },
+  {
+   "w": "restarting",
+   "start": 7.51,
+   "end": 8.09
+  },
+  {
+   "w": "its",
+   "start": 8.09,
+   "end": 8.19
+  },
+  {
+   "w": "pump",
+   "start": 8.19,
+   "end": 8.41
+  },
+  {
+   "w": "failed.",
+   "start": 8.41,
+   "end": 9.03
+  },
+  {
+   "w": "These",
+   "start": 9.09,
+   "end": 9.59
+  },
+  {
+   "w": "loops",
+   "start": 9.59,
+   "end": 9.81
+  },
+  {
+   "w": "circulate",
+   "start": 9.81,
+   "end": 10.33
+  },
+  {
+   "w": "ammonia",
+   "start": 10.33,
+   "end": 10.59
+  },
+  {
+   "w": "outside",
+   "start": 10.59,
+   "end": 11.09
+  },
+  {
+   "w": "the",
+   "start": 11.09,
+   "end": 11.41
+  },
+  {
+   "w": "station",
+   "start": 11.41,
+   "end": 11.69
+  },
+  {
+   "w": "to",
+   "start": 11.69,
+   "end": 11.87
+  },
+  {
+   "w": "keep",
+   "start": 11.87,
+   "end": 12.03
+  },
+  {
+   "w": "equipment",
+   "start": 12.03,
+   "end": 12.35
+  },
+  {
+   "w": "cool.",
+   "start": 12.35,
+   "end": 12.73
+  },
+  {
+   "w": "Right",
+   "start": 13.05,
+   "end": 13.23
+  },
+  {
+   "w": "now,",
+   "start": 13.23,
+   "end": 13.45
+  },
+  {
+   "w": "the",
+   "start": 13.45,
+   "end": 13.57
+  },
+  {
+   "w": "crew",
+   "start": 13.57,
+   "end": 13.79
+  },
+  {
+   "w": "is",
+   "start": 13.79,
+   "end": 13.91
+  },
+  {
+   "w": "safe",
+   "start": 13.91,
+   "end": 14.23
+  },
+  {
+   "w": "on",
+   "start": 14.23,
+   "end": 14.41
+  },
+  {
+   "w": "Loop",
+   "start": 14.41,
+   "end": 14.59
+  },
+  {
+   "w": "A",
+   "start": 14.59,
+   "end": 14.85
+  },
+  {
+   "w": "with",
+   "start": 14.85,
+   "end": 15.15
+  },
+  {
+   "w": "non",
+   "start": 15.15,
+   "end": 15.41
+  },
+  {
+   "w": "-essential",
+   "start": 15.41,
+   "end": 15.67
+  },
+  {
+   "w": "equipment",
+   "start": 15.67,
+   "end": 15.97
+  },
+  {
+   "w": "powered",
+   "start": 15.97,
+   "end": 16.35
+  },
+  {
+   "w": "down.",
+   "start": 16.35,
+   "end": 16.87
+  },
+  {
+   "w": "Fixing",
+   "start": 17.31,
+   "end": 17.69
+  },
+  {
+   "w": "it",
+   "start": 17.69,
+   "end": 17.75
+  },
+  {
+   "w": "means",
+   "start": 17.75,
+   "end": 17.97
+  },
+  {
+   "w": "astronauts",
+   "start": 17.97,
+   "end": 18.55
+  },
+  {
+   "w": "swapping",
+   "start": 18.55,
+   "end": 19.15
+  },
+  {
+   "w": "the",
+   "start": 19.15,
+   "end": 19.33
+  },
+  {
+   "w": "faulty",
+   "start": 19.33,
+   "end": 19.61
+  },
+  {
+   "w": "pump",
+   "start": 19.61,
+   "end": 19.85
+  },
+  {
+   "w": "by",
+   "start": 19.85,
+   "end": 20.23
+  },
+  {
+   "w": "hand,",
+   "start": 20.23,
+   "end": 20.73
+  },
+  {
+   "w": "outside.",
+   "start": 20.73,
+   "end": 21.49
+  },
+  {
+   "w": "The",
+   "start": 22.17,
+   "end": 22.65
+  },
+  {
+   "w": "first",
+   "start": 22.65,
+   "end": 22.85
+  },
+  {
+   "w": "spacewalk",
+   "start": 22.85,
+   "end": 23.29
+  },
+  {
+   "w": "is",
+   "start": 23.29,
+   "end": 23.49
+  },
+  {
+   "w": "scheduled",
+   "start": 23.49,
+   "end": 23.73
+  },
+  {
+   "w": "to",
+   "start": 23.73,
+   "end": 23.87
+  },
+  {
+   "w": "begin",
+   "start": 23.87,
+   "end": 24.05
+  },
+  {
+   "w": "at",
+   "start": 24.05,
+   "end": 24.25
+  },
+  {
+   "w": "7",
+   "start": 24.25,
+   "end": 24.51
+  },
+  {
+   "w": ".30",
+   "start": 24.51,
+   "end": 24.77
+  },
+  {
+   "w": "a",
+   "start": 24.77,
+   "end": 24.93
+  },
+  {
+   "w": ".m.",
+   "start": 24.93,
+   "end": 25.15
+  },
+  {
+   "w": "EST",
+   "start": 25.15,
+   "end": 25.39
+  },
+  {
+   "w": "on",
+   "start": 25.39,
+   "end": 25.77
+  },
+  {
+   "w": "Thursday,",
+   "start": 25.77,
+   "end": 26.31
+  },
+  {
+   "w": "December",
+   "start": 26.31,
+   "end": 26.53
+  },
+  {
+   "w": "24th.",
+   "start": 26.53,
+   "end": 27.01
+  },
+  {
+   "w": "A",
+   "start": 27.27,
+   "end": 27.73
+  },
+  {
+   "w": "second",
+   "start": 27.73,
+   "end": 27.99
+  },
+  {
+   "w": "one",
+   "start": 27.99,
+   "end": 28.15
+  },
+  {
+   "w": "on",
+   "start": 28.15,
+   "end": 28.35
+  },
+  {
+   "w": "December",
+   "start": 28.35,
+   "end": 28.55
+  },
+  {
+   "w": "26th",
+   "start": 28.55,
+   "end": 29.13
+  },
+  {
+   "w": "will",
+   "start": 29.13,
+   "end": 29.23
+  },
+  {
+   "w": "install",
+   "start": 29.23,
+   "end": 29.59
+  },
+  {
+   "w": "the",
+   "start": 29.59,
+   "end": 29.77
+  },
+  {
+   "w": "spare",
+   "start": 29.77,
+   "end": 29.95
+  },
+  {
+   "w": "pump",
+   "start": 29.95,
+   "end": 30.17
+  },
+  {
+   "w": "module.",
+   "start": 30.17,
+   "end": 30.59
+  },
+  {
+   "w": "Bolts,",
+   "start": 30.87,
+   "end": 31.61
+  },
+  {
+   "w": "connectors,",
+   "start": 31.61,
+   "end": 32.31
+  },
+  {
+   "w": "and",
+   "start": 32.31,
+   "end": 32.73
+  },
+  {
+   "w": "a",
+   "start": 32.73,
+   "end": 32.85
+  },
+  {
+   "w": "spare",
+   "start": 32.85,
+   "end": 33.09
+  },
+  {
+   "w": "already",
+   "start": 33.09,
+   "end": 33.43
+  },
+  {
+   "w": "up",
+   "start": 33.43,
+   "end": 33.77
+  },
+  {
+   "w": "there.",
+   "start": 33.77,
+   "end": 34.09
+  },
+  {
+   "w": "That",
+   "start": 34.38,
+   "end": 34.52
+  },
+  {
+   "w": "is",
+   "start": 34.52,
+   "end": 34.84
+  },
+  {
+   "w": "wild.",
+   "start": 34.84,
+   "end": 35.48
+  }
+ ],
+ "text_script": "What happens when the space station loses one of its two cooling loops? On Monday, Dec. 21, Loop B shut down unexpectedly, and restarting its pump failed. These loops circulate ammonia outside the station to keep equipment cool. Right now the crew is safe on Loop A, with nonessential equipment powered down. Fixing it means astronauts swapping the faulty pump by hand, outside. The first spacewalk is scheduled to begin at 7:30 a.m. EST on Thursday, Dec. 24. A second one, on Dec. 26, will install the spare pump module. Bolts, connectors, and a spare already up there: that is"
+}

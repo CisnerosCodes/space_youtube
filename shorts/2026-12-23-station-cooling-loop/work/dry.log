@@ -1,0 +1,64 @@
+{
+  "checked": "2026-12-23T11:29:15Z",
+  "publish_at": "2026-12-23T17:00:00Z",
+  "passed": true,
+  "fails": [],
+  "info": {
+    "channel_videos": 43,
+    "log_lines_repaired": 0,
+    "channel_read": "2026-12-23T11:29:16Z",
+    "style": "classic",
+    "ending": "loop",
+    "show_mix_7d": {
+      "Space Explained": 3,
+      "Space News": 4
+    },
+    "loop": {
+      "first_last_similarity": 0.9922,
+      "first_last_histogram": 0.992,
+      "head_silence_s": 0.0,
+      "tail_silence_s": 0.0
+    },
+    "longest_static_hold_s": 1.0,
+    "lufs": -14.1,
+    "true_peak": -2.2,
+    "video": "1080x1920, 37.5 s",
+    "quotes": "quotecheck exit 0"
+  },
+  "dry_run": true
+}
+{
+  "snippet": {
+    "title": "Space Station Loses a Cooling Loop: Spacewalk Dec. 24",
+    "description": "On Dec. 21, one of the International Space Station's two external cooling loops shut down unexpectedly. The crew is safe and the second loop is operating normally. NASA's first spacewalk to replace the faulty pump is scheduled for Thursday, Dec. 24, at 7:30 a.m. EST, with a second on Dec. 26.\n\nSources:\nhttps://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/\nhttps://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/\nhttps://www.nasa.gov/missions/station/space-station-crew-removes-ammonia-pump-next-spacewalk-set-for-tuesday/\n\nCredits:\nSpace station, spacewalk, spacesuit and 2013 pump photos: NASA\n\nNarration: AI voice. Music: AI-generated (Google Lyria). Mascot: original animation.",
+    "tags": [
+      "How Does That Work",
+      "space station",
+      "ISS",
+      "spacewalk",
+      "NASA",
+      "cooling loop",
+      "ammonia",
+      "astronauts",
+      "space news",
+      "Downlink Cat",
+      "dc-key-space-station--cooling-loop-failure",
+      "dc-hook-question",
+      "dc-pose-jet",
+      "dc-bed-bedA_pluck",
+      "dc-peg-news"
+    ],
+    "categoryId": "28",
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+  },
+  "status": {
+    "privacyStatus": "private",
+    "publishAt": "2026-12-23T17:00:00Z",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "embeddable": true,
+    "license": "youtube"
+  }
+}
+video: /home/user/space_youtube/shorts/2026-12-23-station-cooling-loop/out/final.mp4 (32.4 MB)
