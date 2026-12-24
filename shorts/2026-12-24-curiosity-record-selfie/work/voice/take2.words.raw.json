@@ -1,0 +1,557 @@
+{
+ "audio": "take2.mp3",
+ "duration": 36.51,
+ "text": "Curiosity just clocked 5,112 Martian days, a new record for a mission on the surface of Mars.  The old mark belonged to the Opportunity rover, and it fell by a single day.  Before the big moment, Curiosity took a selfie, its first in five years.  Picture a selfie stick seven feet long, a robotic arm moving for each of the initial 57 images.  Then it was all stitched together on Earth.  Two years after landing in 2012, this rover started climbing Mount Sharp, and it is still  out there.  Here is the wild part.  Opportunity was designed to last just 90 Martian days, yet its record stood until 1450.",
+ "words": [
+  {
+   "w": "Curiosity",
+   "start": 0,
+   "end": 0.4
+  },
+  {
+   "w": "just",
+   "start": 0.4,
+   "end": 0.8
+  },
+  {
+   "w": "clocked",
+   "start": 0.8,
+   "end": 1.26
+  },
+  {
+   "w": "5",
+   "start": 1.26,
+   "end": 1.42
+  },
+  {
+   "w": ",112",
+   "start": 1.42,
+   "end": 2.66
+  },
+  {
+   "w": "Martian",
+   "start": 2.66,
+   "end": 3.48
+  },
+  {
+   "w": "days,",
+   "start": 3.48,
+   "end": 3.96
+  },
+  {
+   "w": "a",
+   "start": 3.96,
+   "end": 4.38
+  },
+  {
+   "w": "new",
+   "start": 4.38,
+   "end": 4.64
+  },
+  {
+   "w": "record",
+   "start": 4.64,
+   "end": 4.98
+  },
+  {
+   "w": "for",
+   "start": 4.98,
+   "end": 5.24
+  },
+  {
+   "w": "a",
+   "start": 5.24,
+   "end": 5.32
+  },
+  {
+   "w": "mission",
+   "start": 5.32,
+   "end": 5.56
+  },
+  {
+   "w": "on",
+   "start": 5.56,
+   "end": 5.78
+  },
+  {
+   "w": "the",
+   "start": 5.78,
+   "end": 5.86
+  },
+  {
+   "w": "surface",
+   "start": 5.86,
+   "end": 6.18
+  },
+  {
+   "w": "of",
+   "start": 6.18,
+   "end": 6.52
+  },
+  {
+   "w": "Mars.",
+   "start": 6.52,
+   "end": 7.02
+  },
+  {
+   "w": "The",
+   "start": 7.02,
+   "end": 7.44
+  },
+  {
+   "w": "old",
+   "start": 7.44,
+   "end": 7.64
+  },
+  {
+   "w": "mark",
+   "start": 7.64,
+   "end": 7.86
+  },
+  {
+   "w": "belonged",
+   "start": 7.86,
+   "end": 8.1
+  },
+  {
+   "w": "to",
+   "start": 8.1,
+   "end": 8.36
+  },
+  {
+   "w": "the",
+   "start": 8.36,
+   "end": 8.44
+  },
+  {
+   "w": "Opportunity",
+   "start": 8.44,
+   "end": 9
+  },
+  {
+   "w": "rover,",
+   "start": 9,
+   "end": 9.34
+  },
+  {
+   "w": "and",
+   "start": 9.34,
+   "end": 9.64
+  },
+  {
+   "w": "it",
+   "start": 9.64,
+   "end": 9.76
+  },
+  {
+   "w": "fell",
+   "start": 9.76,
+   "end": 10.04
+  },
+  {
+   "w": "by",
+   "start": 10.04,
+   "end": 10.26
+  },
+  {
+   "w": "a",
+   "start": 10.26,
+   "end": 10.4
+  },
+  {
+   "w": "single",
+   "start": 10.4,
+   "end": 10.8
+  },
+  {
+   "w": "day.",
+   "start": 10.8,
+   "end": 11.32
+  },
+  {
+   "w": "Before",
+   "start": 11.5,
+   "end": 12.08
+  },
+  {
+   "w": "the",
+   "start": 12.08,
+   "end": 12.3
+  },
+  {
+   "w": "big",
+   "start": 12.3,
+   "end": 12.42
+  },
+  {
+   "w": "moment,",
+   "start": 12.42,
+   "end": 12.84
+  },
+  {
+   "w": "Curiosity",
+   "start": 12.84,
+   "end": 13.08
+  },
+  {
+   "w": "took",
+   "start": 13.08,
+   "end": 13.54
+  },
+  {
+   "w": "a",
+   "start": 13.54,
+   "end": 13.7
+  },
+  {
+   "w": "selfie,",
+   "start": 13.7,
+   "end": 14.22
+  },
+  {
+   "w": "its",
+   "start": 14.22,
+   "end": 14.66
+  },
+  {
+   "w": "first",
+   "start": 14.66,
+   "end": 14.92
+  },
+  {
+   "w": "in",
+   "start": 14.92,
+   "end": 15.12
+  },
+  {
+   "w": "five",
+   "start": 15.12,
+   "end": 15.32
+  },
+  {
+   "w": "years.",
+   "start": 15.32,
+   "end": 15.84
+  },
+  {
+   "w": "Picture",
+   "start": 15.86,
+   "end": 16.46
+  },
+  {
+   "w": "a",
+   "start": 16.46,
+   "end": 16.6
+  },
+  {
+   "w": "selfie",
+   "start": 16.6,
+   "end": 16.82
+  },
+  {
+   "w": "stick",
+   "start": 16.82,
+   "end": 17.02
+  },
+  {
+   "w": "seven",
+   "start": 17.02,
+   "end": 17.4
+  },
+  {
+   "w": "feet",
+   "start": 17.4,
+   "end": 17.74
+  },
+  {
+   "w": "long,",
+   "start": 17.74,
+   "end": 18.14
+  },
+  {
+   "w": "a",
+   "start": 18.14,
+   "end": 18.26
+  },
+  {
+   "w": "robotic",
+   "start": 18.26,
+   "end": 18.64
+  },
+  {
+   "w": "arm",
+   "start": 18.64,
+   "end": 18.96
+  },
+  {
+   "w": "moving",
+   "start": 18.96,
+   "end": 19.28
+  },
+  {
+   "w": "for",
+   "start": 19.28,
+   "end": 19.54
+  },
+  {
+   "w": "each",
+   "start": 19.54,
+   "end": 19.76
+  },
+  {
+   "w": "of",
+   "start": 19.76,
+   "end": 19.94
+  },
+  {
+   "w": "the",
+   "start": 19.94,
+   "end": 20.02
+  },
+  {
+   "w": "initial",
+   "start": 20.02,
+   "end": 20.24
+  },
+  {
+   "w": "57",
+   "start": 20.24,
+   "end": 20.78
+  },
+  {
+   "w": "images.",
+   "start": 20.78,
+   "end": 21.36
+  },
+  {
+   "w": "Then",
+   "start": 21.62,
+   "end": 22.04
+  },
+  {
+   "w": "it",
+   "start": 22.04,
+   "end": 22.2
+  },
+  {
+   "w": "was",
+   "start": 22.2,
+   "end": 22.3
+  },
+  {
+   "w": "all",
+   "start": 22.3,
+   "end": 22.48
+  },
+  {
+   "w": "stitched",
+   "start": 22.48,
+   "end": 22.74
+  },
+  {
+   "w": "together",
+   "start": 22.74,
+   "end": 23.04
+  },
+  {
+   "w": "on",
+   "start": 23.04,
+   "end": 23.24
+  },
+  {
+   "w": "Earth.",
+   "start": 23.24,
+   "end": 23.6
+  },
+  {
+   "w": "Two",
+   "start": 24.09,
+   "end": 24.29
+  },
+  {
+   "w": "years",
+   "start": 24.29,
+   "end": 24.51
+  },
+  {
+   "w": "after",
+   "start": 24.51,
+   "end": 24.79
+  },
+  {
+   "w": "landing",
+   "start": 24.79,
+   "end": 25.05
+  },
+  {
+   "w": "in",
+   "start": 25.05,
+   "end": 25.21
+  },
+  {
+   "w": "2012,",
+   "start": 25.21,
+   "end": 25.79
+  },
+  {
+   "w": "this",
+   "start": 25.79,
+   "end": 26.13
+  },
+  {
+   "w": "rover",
+   "start": 26.13,
+   "end": 26.35
+  },
+  {
+   "w": "started",
+   "start": 26.35,
+   "end": 26.61
+  },
+  {
+   "w": "climbing",
+   "start": 26.61,
+   "end": 26.97
+  },
+  {
+   "w": "Mount",
+   "start": 26.97,
+   "end": 27.35
+  },
+  {
+   "w": "Sharp,",
+   "start": 27.35,
+   "end": 27.79
+  },
+  {
+   "w": "and",
+   "start": 27.79,
+   "end": 27.95
+  },
+  {
+   "w": "it",
+   "start": 27.95,
+   "end": 28.05
+  },
+  {
+   "w": "is",
+   "start": 28.05,
+   "end": 28.25
+  },
+  {
+   "w": "still",
+   "start": 28.25,
+   "end": 28.55
+  },
+  {
+   "w": "out",
+   "start": 28.55,
+   "end": 28.85
+  },
+  {
+   "w": "there.",
+   "start": 28.85,
+   "end": 29.23
+  },
+  {
+   "w": "Here",
+   "start": 29.23,
+   "end": 29.93
+  },
+  {
+   "w": "is",
+   "start": 29.93,
+   "end": 30.15
+  },
+  {
+   "w": "the",
+   "start": 30.15,
+   "end": 30.29
+  },
+  {
+   "w": "wild",
+   "start": 30.29,
+   "end": 30.71
+  },
+  {
+   "w": "part.",
+   "start": 30.71,
+   "end": 31.15
+  },
+  {
+   "w": "Opportunity",
+   "start": 31.47,
+   "end": 32.11
+  },
+  {
+   "w": "was",
+   "start": 32.11,
+   "end": 32.25
+  },
+  {
+   "w": "designed",
+   "start": 32.25,
+   "end": 32.49
+  },
+  {
+   "w": "to",
+   "start": 32.49,
+   "end": 32.67
+  },
+  {
+   "w": "last",
+   "start": 32.67,
+   "end": 32.85
+  },
+  {
+   "w": "just",
+   "start": 32.85,
+   "end": 33.11
+  },
+  {
+   "w": "90",
+   "start": 33.11,
+   "end": 33.61
+  },
+  {
+   "w": "Martian",
+   "start": 33.61,
+   "end": 34.07
+  },
+  {
+   "w": "days,",
+   "start": 34.07,
+   "end": 34.43
+  },
+  {
+   "w": "yet",
+   "start": 34.43,
+   "end": 35.01
+  },
+  {
+   "w": "its",
+   "start": 35.01,
+   "end": 35.15
+  },
+  {
+   "w": "record",
+   "start": 35.15,
+   "end": 35.43
+  },
+  {
+   "w": "stood",
+   "start": 35.43,
+   "end": 35.67
+  },
+  {
+   "w": "until",
+   "start": 35.67,
+   "end": 36.13
+  },
+  {
+   "w": "1450.",
+   "start": 36.13,
+   "end": 36.49
+  }
+ ]
+}

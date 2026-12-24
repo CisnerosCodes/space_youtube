@@ -1,0 +1,35 @@
+{
+ "title": "Curiosity Sets a Mars Record at 5,112 Martian Days",
+ "title_hook": "number",
+ "peg": "news",
+ "peg_event": {
+  "what": "Curiosity became the longest-operating mission on the Martian surface",
+  "date": "2026-12-23",
+  "source": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+ },
+ "description": "On Dec. 23, NASA's Curiosity rover became the longest-operating mission on the Martian surface, at 5,112 Martian days, one more than the Opportunity rover. It took a selfie ahead of the milestone, its first in five years.\n\nSources:\nhttps://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/\nhttps://science.nasa.gov/mission/mer-opportunity/\n\nCredits:\nNew selfie: NASA/JPL-Caltech/MSSS\n2012 selfie: NASA/JPL-Caltech/Malin Space Science Systems\nOpportunity, 2014: NASA/JPL-Caltech/Cornell Univ./Arizona State Univ.\nMount Sharp, 2012: NASA/JPL-Caltech/MSSS\n\nNarration: AI voice. Music: AI-generated (Google Lyria). Mascot: original animation.",
+ "tags": [
+  "By the Numbers",
+  "Curiosity",
+  "Mars",
+  "NASA",
+  "Mars rover",
+  "Opportunity",
+  "selfie",
+  "Gale Crater",
+  "space news",
+  "Downlink Cat"
+ ],
+ "series": "By the Numbers",
+ "show": "Space Explained",
+ "story_key": "curiosity:longest-surface-mission",
+ "subjects": [
+  "Curiosity"
+ ],
+ "hook_type": "number",
+ "fourth_wall": false,
+ "tone": "normal",
+ "ai_disclosure": true,
+ "related_long_form": null,
+ "made_for_kids": false
+}

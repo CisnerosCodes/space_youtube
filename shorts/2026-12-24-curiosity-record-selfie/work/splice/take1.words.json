@@ -1,0 +1,108 @@
+{
+ "audio": "take1.mp3",
+ "duration": 7.68,
+ "text": "Here is the wild part.  Opportunity was designed to last just 90 Martian days, yet its record stood until 1080.",
+ "words": [
+  {
+   "w": "Here",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "w": "is",
+   "start": 0.24,
+   "end": 0.5
+  },
+  {
+   "w": "the",
+   "start": 0.5,
+   "end": 0.66
+  },
+  {
+   "w": "wild",
+   "start": 0.66,
+   "end": 1.12
+  },
+  {
+   "w": "part.",
+   "start": 1.12,
+   "end": 1.64
+  },
+  {
+   "w": "Opportunity",
+   "start": 1.8,
+   "end": 2.64
+  },
+  {
+   "w": "was",
+   "start": 2.64,
+   "end": 2.78
+  },
+  {
+   "w": "designed",
+   "start": 2.78,
+   "end": 3.1
+  },
+  {
+   "w": "to",
+   "start": 3.1,
+   "end": 3.3
+  },
+  {
+   "w": "last",
+   "start": 3.3,
+   "end": 3.54
+  },
+  {
+   "w": "just",
+   "start": 3.54,
+   "end": 3.82
+  },
+  {
+   "w": "90",
+   "start": 3.82,
+   "end": 4.32
+  },
+  {
+   "w": "Martian",
+   "start": 4.32,
+   "end": 5.02
+  },
+  {
+   "w": "days,",
+   "start": 5.02,
+   "end": 5.54
+  },
+  {
+   "w": "yet",
+   "start": 5.54,
+   "end": 5.96
+  },
+  {
+   "w": "its",
+   "start": 5.96,
+   "end": 6.26
+  },
+  {
+   "w": "record",
+   "start": 6.26,
+   "end": 6.56
+  },
+  {
+   "w": "stood",
+   "start": 6.56,
+   "end": 6.8
+  },
+  {
+   "w": "until",
+   "start": 6.8,
+   "end": 7.3
+  },
+  {
+   "w": "1080.",
+   "start": 7.3,
+   "end": 7.66
+  }
+ ],
+ "text_script": "Here is the wild part. Opportunity was designed to last just 90 Martian days, yet its record stood until"
+}

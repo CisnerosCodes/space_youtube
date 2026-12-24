@@ -1,0 +1,133 @@
+[
+ {
+  "frame": 149,
+  "fps": 30,
+  "t": 4.967,
+  "type": "cat_chirp",
+  "note": "the cat reacts (thumbs)"
+ },
+ {
+  "frame": 322,
+  "fps": 30,
+  "t": 10.733,
+  "type": "reveal_hit",
+  "note": "old: reveal on \"single\" (punch-in zoom)"
+ },
+ {
+  "frame": 322,
+  "fps": 30,
+  "t": 10.733,
+  "type": "reveal",
+  "note": "old: swell into the reveal on \"single\""
+ },
+ {
+  "frame": 368,
+  "fps": 30,
+  "t": 12.267,
+  "type": "hard_cut",
+  "note": "old leaves left, selfie arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 489,
+  "fps": 30,
+  "t": 16.3,
+  "type": "cat_in",
+  "note": "the cat enters (pop)"
+ },
+ {
+  "frame": 538,
+  "fps": 30,
+  "t": 17.933,
+  "type": "reveal_hit",
+  "note": "arm: reveal on \"7\" (punch-in zoom)"
+ },
+ {
+  "frame": 538,
+  "fps": 30,
+  "t": 17.933,
+  "type": "reveal",
+  "note": "arm: swell into the reveal on \"7\""
+ },
+ {
+  "frame": 623,
+  "fps": 30,
+  "t": 20.767,
+  "type": "hard_cut",
+  "note": "arm leaves up, frames arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 666,
+  "fps": 30,
+  "t": 22.2,
+  "type": "reveal_hit",
+  "note": "frames: reveal on \"57\" (punch-in zoom)"
+ },
+ {
+  "frame": 666,
+  "fps": 30,
+  "t": 22.2,
+  "type": "reveal",
+  "note": "frames: swell into the reveal on \"57\""
+ },
+ {
+  "frame": 801,
+  "fps": 30,
+  "t": 26.7,
+  "type": "hard_cut",
+  "note": "stitched leaves left, landing arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 850,
+  "fps": 30,
+  "t": 28.333,
+  "type": "number_slam",
+  "note": "landing: 2012 slams in"
+ },
+ {
+  "frame": 889,
+  "fps": 30,
+  "t": 29.633,
+  "type": "reveal_hit",
+  "note": "climb: reveal on \"climbing\" (punch-in zoom)"
+ },
+ {
+  "frame": 889,
+  "fps": 30,
+  "t": 29.633,
+  "type": "reveal",
+  "note": "climb: swell into the reveal on \"climbing\""
+ },
+ {
+  "frame": 1092,
+  "fps": 30,
+  "t": 36.4,
+  "type": "reveal_hit",
+  "note": "wild: reveal on \"90\" (punch-in zoom)"
+ },
+ {
+  "frame": 1092,
+  "fps": 30,
+  "t": 36.4,
+  "type": "reveal",
+  "note": "wild: swell into the reveal on \"90\""
+ },
+ {
+  "frame": 1127,
+  "fps": 30,
+  "t": 37.567,
+  "type": "cutin",
+  "note": "the reaction cut-in (jawdrop, 0.70 s)",
+  "sfx": "pop"
+ },
+ {
+  "frame": 1184,
+  "fps": 30,
+  "t": 39.467,
+  "type": "impact",
+  "note": "loop: the hook line lands again (loop)",
+  "gain_db": -3
+ }
+]

@@ -1,0 +1,134 @@
+{
+ "when": "2026-12-24T11:19:12Z",
+ "why": "the voice added words after the unfinished loop line",
+ "text": "Here is the wild part. Opportunity was designed to last just 90 Martian days, yet its record stood until",
+ "take": "work/splice/take3.wav",
+ "takes": [
+  {
+   "take": 1,
+   "generation_id": "gen-tts-1798111126-gBEs0vS5ScKiJRRUMJb5",
+   "seconds": 7.68,
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 1,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 0,
+     "contraction": 0
+    },
+    "script_tokens": 19,
+    "heard_tokens": 20,
+    "differences": [
+     {
+      "script": "",
+      "heard": "1080.",
+      "script_index": null,
+      "heard_index": [
+       19
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": []
+   },
+   "tts_usd": 0.00174,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 2,
+   "generation_id": "gen-tts-1798111131-j3OxLWXid7fDHCsBfmci",
+   "seconds": 7.49,
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 1,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 0,
+     "contraction": 0
+    },
+    "script_tokens": 19,
+    "heard_tokens": 20,
+    "differences": [
+     {
+      "script": "",
+      "heard": "today.",
+      "script_index": null,
+      "heard_index": [
+       19
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": []
+   },
+   "tts_usd": 0.001704,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 3,
+   "generation_id": "gen-tts-1798111136-vu46g1lLmvdvKCcXczSH",
+   "seconds": 7.77,
+   "diff": {
+    "ok": true,
+    "counts": {
+     "content": 0,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 0,
+     "contraction": 0
+    },
+    "script_tokens": 19,
+    "heard_tokens": 19,
+    "differences": [],
+    "joined": []
+   },
+   "tts_usd": 0.001767,
+   "tts_usd_estimated": false
+  }
+ ],
+ "reused_take": false,
+ "cut_s": 35.496708,
+ "orig_onset_s": 35.525,
+ "take_onset_s": 2.09,
+ "offset_s": 33.435,
+ "take_gain_db": -1.6,
+ "orig_tail_lufs": -20.2,
+ "take_tail_lufs": -18.6,
+ "orig_rms_at_cut_db": -71.0,
+ "take_rms_at_cut_db": -61.9,
+ "max_step_at_cut": 0.00825,
+ "crossfade_ms": 10,
+ "seconds": 41.205,
+ "original": "voice.orig.mp3",
+ "lossless": "work/splice/splice_take3.wav",
+ "usd": 0.005692,
+ "usd_estimated": false,
+ "diff": {
+  "ok": false,
+  "counts": {
+   "content": 1,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 0,
+   "contraction": 0
+  },
+  "script_tokens": 108,
+  "heard_tokens": 107,
+  "differences": [
+   {
+    "script": "Opportunity",
+    "heard": "",
+    "script_index": [
+     94
+    ],
+    "heard_index": null,
+    "kind": "content"
+   }
+  ],
+  "joined": []
+ },
+ "method": "take aligned so its first word of the last sentence lands on the original onset (20 ms RMS); cut at the quietest point of the pause, at a zero crossing, 10 ms raised-cosine crossfade; take gain matches the tail loudness",
+ "elapsed_s": 26.8
+}

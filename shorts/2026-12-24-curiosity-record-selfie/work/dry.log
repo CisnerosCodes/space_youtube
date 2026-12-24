@@ -1,0 +1,64 @@
+{
+  "checked": "2026-12-24T11:37:26Z",
+  "publish_at": "2026-12-24T17:00:00Z",
+  "passed": true,
+  "fails": [],
+  "info": {
+    "channel_videos": 44,
+    "log_lines_repaired": 0,
+    "channel_read": "2026-12-24T11:37:27Z",
+    "style": "classic",
+    "ending": "loop",
+    "show_mix_7d": {
+      "Space Explained": 4,
+      "Space News": 3
+    },
+    "loop": {
+      "first_last_similarity": 0.9962,
+      "first_last_histogram": 0.9909,
+      "head_silence_s": 0.0,
+      "tail_silence_s": 0.0
+    },
+    "longest_static_hold_s": 2.0,
+    "lufs": -13.9,
+    "true_peak": -2.1,
+    "video": "1080x1920, 40.5 s",
+    "quotes": "quotecheck exit 0"
+  },
+  "dry_run": true
+}
+{
+  "snippet": {
+    "title": "Curiosity Sets a Mars Record at 5,112 Martian Days",
+    "description": "On Dec. 23, NASA's Curiosity rover became the longest-operating mission on the Martian surface, at 5,112 Martian days, one more than the Opportunity rover. It took a selfie ahead of the milestone, its first in five years.\n\nSources:\nhttps://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/\nhttps://science.nasa.gov/mission/mer-opportunity/\n\nCredits:\nNew selfie: NASA/JPL-Caltech/MSSS\n2012 selfie: NASA/JPL-Caltech/Malin Space Science Systems\nOpportunity, 2014: NASA/JPL-Caltech/Cornell Univ./Arizona State Univ.\nMount Sharp, 2012: NASA/JPL-Caltech/MSSS\n\nNarration: AI voice. Music: AI-generated (Google Lyria). Mascot: original animation.",
+    "tags": [
+      "By the Numbers",
+      "Curiosity",
+      "Mars",
+      "NASA",
+      "Mars rover",
+      "Opportunity",
+      "selfie",
+      "Gale Crater",
+      "space news",
+      "Downlink Cat",
+      "dc-key-curiosity--longest-surface-mission",
+      "dc-hook-number",
+      "dc-pose-stride",
+      "dc-bed-bedC_chip",
+      "dc-peg-news"
+    ],
+    "categoryId": "28",
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+  },
+  "status": {
+    "privacyStatus": "private",
+    "publishAt": "2026-12-24T17:00:00Z",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "embeddable": true,
+    "license": "youtube"
+  }
+}
+video: /home/user/space_youtube/shorts/2026-12-24-curiosity-record-selfie/out/final.mp4 (81.2 MB)

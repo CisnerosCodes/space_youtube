@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-23T11:29:33Z",
+ "fetched": "2026-12-24T11:37:41Z",
  "channel_id": "UC30o4V9vQ6ReBOpbCY2_7lg",
  "title": "Downlink Cat",
  "subscribers": 22,
- "views": 17008,
- "video_count": 43,
+ "views": 18009,
+ "video_count": 44,
  "videos": [
   {
    "video_id": "RnfeV1Nu2hU",
@@ -878,7 +878,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 600,
-   "views": 247,
+   "views": 250,
    "likes": 3,
    "comments": 0,
    "series": null
@@ -1135,7 +1135,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 41,
-   "views": 425,
+   "views": 442,
    "likes": 5,
    "comments": 0,
    "series": "Launch Day"
@@ -1164,10 +1164,39 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 39,
-   "views": 1324,
-   "likes": 14,
+   "views": 1628,
+   "likes": 15,
    "comments": 0,
    "series": "Space History"
+  },
+  {
+   "video_id": "wRlqNxAVgHs",
+   "title": "Space Station Loses a Cooling Loop: Spacewalk Dec. 24",
+   "tags": [
+    "Downlink Cat",
+    "How Does That Work",
+    "ISS",
+    "NASA",
+    "ammonia",
+    "astronauts",
+    "cooling loop",
+    "dc-bed-bedA_pluck",
+    "dc-hook-question",
+    "dc-key-space-station--cooling-loop-failure",
+    "dc-peg-news",
+    "dc-pose-jet",
+    "space news",
+    "space station",
+    "spacewalk"
+   ],
+   "publish_at": "2026-12-23T17:00:23Z",
+   "privacy": "public",
+   "scheduled": false,
+   "seconds": 38,
+   "views": 962,
+   "likes": 9,
+   "comments": 3,
+   "series": "How Does That Work"
   }
  ]
 }

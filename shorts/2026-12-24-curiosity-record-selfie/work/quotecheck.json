@@ -1,0 +1,130 @@
+[
+ {
+  "line": "1",
+  "claim": "Record for a mission on the Martian surface",
+  "quote": "broke the record for the longest-operating mission on the Martian surface",
+  "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "1",
+  "claim": "5,112 Martian days",
+  "quote": "the rover has operated for 5,112 Martian days, or sols",
+  "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "Passed Opportunity by one day",
+  "quote": "which is one more day than NASA’s Opportunity rover operated on Mars.",
+  "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Selfie taken in anticipation",
+  "quote": "it took a selfie in anticipation of the milestone",
+  "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "First selfie in five years",
+  "quote": "It’s been five years since the rover has taken a selfie.",
+  "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "7-foot arm",
+  "quote": "7-foot-long (2.5-meter-long) robotic arm",
+  "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "Initial 57 images, each with an arm movement",
+  "quote": "The new selfie consists of an initial 57 images — each requiring an arm movement",
+  "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "5",
+  "claim": "Stitched together on Earth",
+  "quote": "captured on Dec. 11 by MAHLI and stitched together on Earth",
+  "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Landed in 2012",
+  "quote": "Since landing in Gale Crater in 2012",
+  "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Began climbing Mount Sharp two years after landing",
+  "quote": "Two years after landing, Curiosity began ascending the foothills of Mount Sharp",
+  "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Still operating and collecting data",
+  "quote": "it is still collecting valuable science data",
+  "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "8",
+  "claim": "Opportunity designed for 90 Martian days",
+  "quote": "Designed to last just 90 Martian days",
+  "url": "https://science.nasa.gov/mission/mer-opportunity/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The new selfie; credit NASA/JPL-Caltech/MSSS",
+  "quote": "Credit: NASA/JPL-Caltech/MSSS",
+  "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Curiosity selfie from 2012; credit NASA/JPL-Caltech/Malin Space Science Systems",
+  "quote": "stitched together to create a full-color self-portrait",
+  "url": "https://images-api.nasa.gov/search?nasa_id=PIA16239",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Opportunity self-portrait from 2014; credit NASA/JPL-Caltech/Cornell Univ./Arizona State Univ.",
+  "quote": "A self-portrait of NASA Mars Exploration Rover Opportunity",
+  "url": "https://images-api.nasa.gov/search?nasa_id=PIA18079",
+  "match": true,
+  "page_file": "source4.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Mount Sharp seen from the landing site, 2012; credit NASA/JPL-Caltech/MSSS",
+  "quote": "Mount Sharp",
+  "url": "https://images-api.nasa.gov/search?nasa_id=PIA16101",
+  "match": true,
+  "page_file": "source5.txt"
+ }
+]

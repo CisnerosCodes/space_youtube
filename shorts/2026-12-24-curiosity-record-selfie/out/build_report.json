@@ -1,0 +1,532 @@
+{
+ "built": "2026-12-24T11:33:54.627Z",
+ "shortDir": "shorts/2026-12-24-curiosity-record-selfie",
+ "style": "classic",
+ "format": "short",
+ "size": [
+  1080,
+  1920
+ ],
+ "ending": "loop",
+ "series": "BY THE NUMBERS",
+ "seriesColor": "#B6E04C",
+ "bed": "bedC_chip",
+ "frames": 1215,
+ "seconds": 40.5,
+ "buildSeconds": 20.8,
+ "hook": {
+  "type": "number",
+  "text": "Curiosity: 5,112 Martian days on Mars",
+  "lines": [
+   "CURIOSITY: *5,112*",
+   "MARTIAN DAYS ON MARS"
+  ]
+ },
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 1083,
+  "photoMisses": 0,
+  "sourceFrames": 111,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0,
+  "cutinFrames": 21,
+  "cutinMisses": 0
+ },
+ "loop": {
+  "similarity": 0.9896,
+  "firstFrame": 0,
+  "lastFrame": 1214,
+  "threshold": 0.97,
+  "meanAbsDiff": 0.999,
+  "stepBefore": 0.885,
+  "stepAcross": 0.999,
+  "stepAfter": 0.818,
+  "firstPng": "out/loop_first.png",
+  "lastPng": "out/loop_last.png",
+  "captions": "hidden for the comparison",
+  "pngSize": "540 x 960 (half size)",
+  "continuous": true,
+  "ok": true
+ },
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.376,
+  "pictureHoldMaxS": 0.67,
+  "pictureHoldAtFrame": 1127,
+  "pictureHoldLimitS": 3,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 6.255,
+  "reveals": [
+   {
+    "beat": "old",
+    "frame": 322,
+    "word": "single"
+   },
+   {
+    "beat": "arm",
+    "frame": 538,
+    "word": "7"
+   },
+   {
+    "beat": "frames",
+    "frame": 666,
+    "word": "57"
+   },
+   {
+    "beat": "climb",
+    "frame": 889,
+    "word": "climbing"
+   },
+   {
+    "beat": "wild",
+    "frame": 1092,
+    "word": "90"
+   }
+  ],
+  "lastWordEndS": 40.133,
+  "tailS": 0.367,
+  "beats120": 81,
+  "onBeatGrid": true
+ },
+ "next": [],
+ "beats": [
+  {
+   "i": 0,
+   "id": "hook",
+   "type": "hook",
+   "word": 0,
+   "T0": 0,
+   "T1": 208,
+   "end": 220,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "old",
+   "type": "photo",
+   "word": 215,
+   "T0": 208,
+   "T1": 368,
+   "end": 380,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 322
+  },
+  {
+   "i": 2,
+   "id": "selfie",
+   "type": "photo",
+   "word": 374,
+   "T0": 368,
+   "T1": 486,
+   "end": 498,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 3,
+   "id": "arm",
+   "type": "photo",
+   "word": 493,
+   "T0": 486,
+   "T1": 623,
+   "end": 635,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 538
+  },
+  {
+   "i": 4,
+   "id": "frames",
+   "type": "diagram",
+   "word": 629,
+   "T0": 623,
+   "T1": 741,
+   "end": 753,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 666
+  },
+  {
+   "i": 5,
+   "id": "stitched",
+   "type": "photo",
+   "word": 748,
+   "T0": 741,
+   "T1": 801,
+   "end": 813,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 6,
+   "id": "landing",
+   "type": "photo",
+   "word": 807,
+   "T0": 801,
+   "T1": 883,
+   "end": 895,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 7,
+   "id": "climb",
+   "type": "photo",
+   "word": 889,
+   "T0": 883,
+   "T1": 981,
+   "end": 993,
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 889
+  },
+  {
+   "i": 8,
+   "id": "wild",
+   "type": "photo",
+   "word": 988,
+   "T0": 981,
+   "T1": 1157,
+   "end": 1171,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 1092
+  },
+  {
+   "i": 9,
+   "id": "loop",
+   "type": "loop",
+   "word": 1165,
+   "T0": 1157,
+   "T1": 1215,
+   "end": 1215,
+   "transition": {
+    "type": "iris",
+    "frames": 14,
+    "N": 14
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 0,
+   "f1": 28,
+   "aside": false,
+   "text": "Curiosity just"
+  },
+  {
+   "f0": 28,
+   "f1": 132,
+   "aside": false,
+   "text": "clocked 5,112 / Martian days,"
+  },
+  {
+   "f0": 132,
+   "f1": 167,
+   "aside": false,
+   "text": "a new record / for a mission"
+  },
+  {
+   "f0": 167,
+   "f1": 215,
+   "aside": false,
+   "text": "on the surface / of Mars."
+  },
+  {
+   "f0": 215,
+   "f1": 244,
+   "aside": false,
+   "text": "The old mark"
+  },
+  {
+   "f0": 244,
+   "f1": 290,
+   "aside": false,
+   "text": "belonged to the / Opportunity rover,"
+  },
+  {
+   "f0": 290,
+   "f1": 374,
+   "aside": false,
+   "text": "and it fell / by a single day."
+  },
+  {
+   "f0": 374,
+   "f1": 390,
+   "aside": false,
+   "text": "Before the big"
+  },
+  {
+   "f0": 390,
+   "f1": 436,
+   "aside": false,
+   "text": "moment, Curiosity / took a selfie,"
+  },
+  {
+   "f0": 436,
+   "f1": 493,
+   "aside": false,
+   "text": "its first / in five years."
+  },
+  {
+   "f0": 493,
+   "f1": 591,
+   "aside": false,
+   "text": "Picture a selfie / stick 7 feet long,"
+  },
+  {
+   "f0": 591,
+   "f1": 645,
+   "aside": false,
+   "text": "a robotic arm / moving for each"
+  },
+  {
+   "f0": 645,
+   "f1": 711,
+   "aside": false,
+   "text": "of the initial / 57 images."
+  },
+  {
+   "f0": 711,
+   "f1": 748,
+   "aside": false,
+   "text": "Then it was all"
+  },
+  {
+   "f0": 748,
+   "f1": 807,
+   "aside": false,
+   "text": "stitched together / on Earth."
+  },
+  {
+   "f0": 807,
+   "f1": 834,
+   "aside": false,
+   "text": "Two years after"
+  },
+  {
+   "f0": 834,
+   "f1": 882,
+   "aside": false,
+   "text": "landing in 2012, / this rover"
+  },
+  {
+   "f0": 882,
+   "f1": 931,
+   "aside": false,
+   "text": "started climbing / Mount Sharp,"
+  },
+  {
+   "f0": 931,
+   "f1": 988,
+   "aside": false,
+   "text": "and it is still / out there."
+  },
+  {
+   "f0": 988,
+   "f1": 1039,
+   "aside": false,
+   "text": "Here is the / wild part."
+  },
+  {
+   "f0": 1039,
+   "f1": 1083,
+   "aside": false,
+   "text": "Opportunity was / designed to last"
+  },
+  {
+   "f0": 1083,
+   "f1": 1142,
+   "aside": false,
+   "text": "just 90 / Martian days,"
+  },
+  {
+   "f0": 1142,
+   "f1": 1215,
+   "aside": false,
+   "text": "yet its record / stood until"
+  }
+ ],
+ "cues": 18,
+ "cat": {
+  "opening": "stride",
+  "share": 0.579,
+  "framesOn": 703,
+  "windows": [
+   [
+    0,
+    175
+   ],
+   [
+    483,
+    752
+   ],
+   [
+    872,
+    872
+   ],
+   [
+    874,
+    969
+   ],
+   [
+    1008,
+    1120
+   ],
+   [
+    1189,
+    1214
+   ]
+  ],
+  "moves": [
+   "open stride",
+   "point",
+   "thumbs",
+   "exit zip",
+   "enter pop",
+   "hold selfie_stick",
+   "use",
+   "nod",
+   "bounce",
+   "exit jet",
+   "enter skid",
+   "wave",
+   "what",
+   "gasp"
+  ],
+  "tools": [
+   "selfie_stick"
+  ],
+  "customTools": [
+   "selfie_stick"
+  ],
+  "savedToLibrary": [],
+  "cutins": [
+   {
+    "frame": 1127,
+    "face": "jawdrop",
+    "seconds": 0.7,
+    "end": 1148,
+    "take": 1139,
+    "ground": "amber",
+    "beat": "wild",
+    "scale": 1.9,
+    "mouthReach": 198.7
+   }
+  ],
+  "loopFrom": 1189,
+  "hits": 197,
+  "hardHits": 0,
+  "exemptHits": 166
+ },
+ "problems": [],
+ "notes": [
+  "cat leaves the safe zone on 31 frames outside entrances and exits: 689, 693-700, 704-710, 715-718, 720-723, 1080-1081, 1100-1103, 1106"
+ ],
+ "warnings": [],
+ "qaFrames": [
+  0,
+  104,
+  207,
+  208,
+  215,
+  220,
+  292,
+  322,
+  325,
+  367,
+  368,
+  374,
+  380,
+  430,
+  485,
+  486,
+  493,
+  498,
+  538,
+  541,
+  558,
+  622,
+  623,
+  629,
+  635,
+  666,
+  669,
+  685,
+  740,
+  741,
+  748,
+  753,
+  775,
+  800,
+  801,
+  807,
+  813,
+  845,
+  882,
+  883,
+  889,
+  892,
+  895,
+  935,
+  980,
+  981,
+  988,
+  993,
+  1073,
+  1092,
+  1095,
+  1126,
+  1127,
+  1129,
+  1141,
+  1147,
+  1148,
+  1156,
+  1157,
+  1165,
+  1171,
+  1190,
+  1214
+ ]
+}

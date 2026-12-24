@@ -1,0 +1,553 @@
+{
+ "audio": "voice.mp3",
+ "duration": 40.32,
+ "text": "Curiosity just clocked 5,112 Martian days, a new record for a mission on the surface of Mars.  The old mark belonged to the Opportunity rover, and it fell by a single day.  Before the big moment, Curiosity took a selfie, its first in five years.  Picture a selfie stick seven feet long, a robotic arm moving for each of the initial 57 images.  Then it was all stitched together on Earth.  Two years after landing in 2012, this rover started climbing Mount Sharp, and it is still out there.  Here is the wild part.  Opportunity was designed to last just 90 Martian days, yet its record stood until...",
+ "words": [
+  {
+   "w": "Curiosity",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "w": "just",
+   "start": 0.46,
+   "end": 0.92
+  },
+  {
+   "w": "clocked",
+   "start": 0.92,
+   "end": 1.44
+  },
+  {
+   "w": "5",
+   "start": 1.44,
+   "end": 1.64
+  },
+  {
+   "w": ",112",
+   "start": 1.64,
+   "end": 3.34
+  },
+  {
+   "w": "Martian",
+   "start": 3.34,
+   "end": 4.0
+  },
+  {
+   "w": "days,",
+   "start": 4.0,
+   "end": 4.4
+  },
+  {
+   "w": "a",
+   "start": 4.4,
+   "end": 4.7
+  },
+  {
+   "w": "new",
+   "start": 4.7,
+   "end": 4.84
+  },
+  {
+   "w": "record",
+   "start": 4.84,
+   "end": 5.06
+  },
+  {
+   "w": "for",
+   "start": 5.06,
+   "end": 5.3
+  },
+  {
+   "w": "a",
+   "start": 5.3,
+   "end": 5.4
+  },
+  {
+   "w": "mission",
+   "start": 5.4,
+   "end": 5.56
+  },
+  {
+   "w": "on",
+   "start": 5.56,
+   "end": 5.88
+  },
+  {
+   "w": "the",
+   "start": 5.88,
+   "end": 5.94
+  },
+  {
+   "w": "surface",
+   "start": 5.94,
+   "end": 6.3
+  },
+  {
+   "w": "of",
+   "start": 6.3,
+   "end": 6.64
+  },
+  {
+   "w": "Mars.",
+   "start": 6.64,
+   "end": 7.18
+  },
+  {
+   "w": "The",
+   "start": 7.18,
+   "end": 7.7
+  },
+  {
+   "w": "old",
+   "start": 7.7,
+   "end": 7.9
+  },
+  {
+   "w": "mark",
+   "start": 7.9,
+   "end": 8.12
+  },
+  {
+   "w": "belonged",
+   "start": 8.12,
+   "end": 8.4
+  },
+  {
+   "w": "to",
+   "start": 8.4,
+   "end": 8.7
+  },
+  {
+   "w": "the",
+   "start": 8.7,
+   "end": 8.76
+  },
+  {
+   "w": "Opportunity",
+   "start": 8.76,
+   "end": 9.36
+  },
+  {
+   "w": "rover,",
+   "start": 9.36,
+   "end": 9.68
+  },
+  {
+   "w": "and",
+   "start": 9.68,
+   "end": 9.92
+  },
+  {
+   "w": "it",
+   "start": 9.92,
+   "end": 10.02
+  },
+  {
+   "w": "fell",
+   "start": 10.02,
+   "end": 10.32
+  },
+  {
+   "w": "by",
+   "start": 10.32,
+   "end": 10.54
+  },
+  {
+   "w": "a",
+   "start": 10.54,
+   "end": 10.72
+  },
+  {
+   "w": "single",
+   "start": 10.72,
+   "end": 11.22
+  },
+  {
+   "w": "day.",
+   "start": 11.22,
+   "end": 11.78
+  },
+  {
+   "w": "Before",
+   "start": 12.472,
+   "end": 12.692
+  },
+  {
+   "w": "the",
+   "start": 12.692,
+   "end": 12.872
+  },
+  {
+   "w": "big",
+   "start": 12.872,
+   "end": 13.012
+  },
+  {
+   "w": "moment,",
+   "start": 13.012,
+   "end": 13.372
+  },
+  {
+   "w": "Curiosity",
+   "start": 13.372,
+   "end": 13.652
+  },
+  {
+   "w": "took",
+   "start": 13.652,
+   "end": 14.032
+  },
+  {
+   "w": "a",
+   "start": 14.032,
+   "end": 14.132
+  },
+  {
+   "w": "selfie,",
+   "start": 14.132,
+   "end": 14.532
+  },
+  {
+   "w": "its",
+   "start": 14.532,
+   "end": 14.892
+  },
+  {
+   "w": "first",
+   "start": 14.892,
+   "end": 15.172
+  },
+  {
+   "w": "in",
+   "start": 15.172,
+   "end": 15.412
+  },
+  {
+   "w": "five",
+   "start": 15.412,
+   "end": 15.632
+  },
+  {
+   "w": "years.",
+   "start": 15.632,
+   "end": 16.192
+  },
+  {
+   "w": "Picture",
+   "start": 16.432,
+   "end": 17.032
+  },
+  {
+   "w": "a",
+   "start": 17.032,
+   "end": 17.272
+  },
+  {
+   "w": "selfie",
+   "start": 17.272,
+   "end": 17.652
+  },
+  {
+   "w": "stick",
+   "start": 17.652,
+   "end": 17.932
+  },
+  {
+   "w": "seven",
+   "start": 17.932,
+   "end": 18.492
+  },
+  {
+   "w": "feet",
+   "start": 18.492,
+   "end": 19.052
+  },
+  {
+   "w": "long,",
+   "start": 19.052,
+   "end": 19.692
+  },
+  {
+   "w": "a",
+   "start": 19.692,
+   "end": 19.952
+  },
+  {
+   "w": "robotic",
+   "start": 19.952,
+   "end": 20.412
+  },
+  {
+   "w": "arm",
+   "start": 20.412,
+   "end": 20.712
+  },
+  {
+   "w": "moving",
+   "start": 20.712,
+   "end": 20.972
+  },
+  {
+   "w": "for",
+   "start": 20.972,
+   "end": 21.272
+  },
+  {
+   "w": "each",
+   "start": 21.272,
+   "end": 21.512
+  },
+  {
+   "w": "of",
+   "start": 21.512,
+   "end": 21.672
+  },
+  {
+   "w": "the",
+   "start": 21.672,
+   "end": 21.772
+  },
+  {
+   "w": "initial",
+   "start": 21.772,
+   "end": 22.192
+  },
+  {
+   "w": "57",
+   "start": 22.192,
+   "end": 22.752
+  },
+  {
+   "w": "images.",
+   "start": 22.752,
+   "end": 23.432
+  },
+  {
+   "w": "Then",
+   "start": 23.712,
+   "end": 24.232
+  },
+  {
+   "w": "it",
+   "start": 24.232,
+   "end": 24.492
+  },
+  {
+   "w": "was",
+   "start": 24.492,
+   "end": 24.672
+  },
+  {
+   "w": "all",
+   "start": 24.672,
+   "end": 24.932
+  },
+  {
+   "w": "stitched",
+   "start": 24.932,
+   "end": 25.512
+  },
+  {
+   "w": "together",
+   "start": 25.512,
+   "end": 25.872
+  },
+  {
+   "w": "on",
+   "start": 25.872,
+   "end": 26.132
+  },
+  {
+   "w": "Earth.",
+   "start": 26.132,
+   "end": 26.532
+  },
+  {
+   "w": "Two",
+   "start": 26.901,
+   "end": 27.121
+  },
+  {
+   "w": "years",
+   "start": 27.121,
+   "end": 27.401
+  },
+  {
+   "w": "after",
+   "start": 27.401,
+   "end": 27.801
+  },
+  {
+   "w": "landing",
+   "start": 27.801,
+   "end": 28.161
+  },
+  {
+   "w": "in",
+   "start": 28.161,
+   "end": 28.321
+  },
+  {
+   "w": "2012,",
+   "start": 28.321,
+   "end": 29.001
+  },
+  {
+   "w": "this",
+   "start": 29.001,
+   "end": 29.201
+  },
+  {
+   "w": "rover",
+   "start": 29.201,
+   "end": 29.401
+  },
+  {
+   "w": "started",
+   "start": 29.401,
+   "end": 29.621
+  },
+  {
+   "w": "climbing",
+   "start": 29.621,
+   "end": 30.001
+  },
+  {
+   "w": "Mount",
+   "start": 30.001,
+   "end": 30.481
+  },
+  {
+   "w": "Sharp,",
+   "start": 30.481,
+   "end": 31.021
+  },
+  {
+   "w": "and",
+   "start": 31.021,
+   "end": 31.261
+  },
+  {
+   "w": "it",
+   "start": 31.261,
+   "end": 31.341
+  },
+  {
+   "w": "is",
+   "start": 31.341,
+   "end": 31.561
+  },
+  {
+   "w": "still",
+   "start": 31.561,
+   "end": 31.861
+  },
+  {
+   "w": "out",
+   "start": 31.861,
+   "end": 32.201
+  },
+  {
+   "w": "there.",
+   "start": 32.201,
+   "end": 32.621
+  },
+  {
+   "w": "Here",
+   "start": 32.921,
+   "end": 33.255
+  },
+  {
+   "w": "is",
+   "start": 33.255,
+   "end": 33.455
+  },
+  {
+   "w": "the",
+   "start": 33.455,
+   "end": 33.615
+  },
+  {
+   "w": "wild",
+   "start": 33.615,
+   "end": 34.035
+  },
+  {
+   "w": "part.",
+   "start": 34.035,
+   "end": 34.618
+  },
+  {
+   "w": "Opportunity",
+   "start": 34.618,
+   "end": 35.251
+  },
+  {
+   "w": "was",
+   "start": 35.251,
+   "end": 35.371
+  },
+  {
+   "w": "designed",
+   "start": 35.371,
+   "end": 35.651
+  },
+  {
+   "w": "to",
+   "start": 35.651,
+   "end": 35.871
+  },
+  {
+   "w": "last",
+   "start": 35.871,
+   "end": 36.111
+  },
+  {
+   "w": "just",
+   "start": 36.111,
+   "end": 36.391
+  },
+  {
+   "w": "90",
+   "start": 36.391,
+   "end": 36.891
+  },
+  {
+   "w": "Martian",
+   "start": 36.891,
+   "end": 37.571
+  },
+  {
+   "w": "days,",
+   "start": 37.571,
+   "end": 38.051
+  },
+  {
+   "w": "yet",
+   "start": 38.051,
+   "end": 38.471
+  },
+  {
+   "w": "its",
+   "start": 38.471,
+   "end": 38.831
+  },
+  {
+   "w": "record",
+   "start": 38.831,
+   "end": 39.171
+  },
+  {
+   "w": "stood",
+   "start": 39.171,
+   "end": 39.451
+  },
+  {
+   "w": "until...",
+   "start": 39.451,
+   "end": 40.131
+  }
+ ],
+ "text_script": "Curiosity just clocked 5,112 Martian days, a new record for a mission on the surface of Mars. The old mark belonged to the Opportunity rover, and it fell by a single day. Before the big moment, Curiosity took a selfie, its first in five years. Picture a selfie stick 7 feet long, a robotic arm moving for each of the initial 57 images. Then it was all stitched together on Earth. Two years after landing in 2012, this rover started climbing Mount Sharp, and it is still out there. Here is the wild part. Opportunity was designed to last just 90 Martian days, yet its record stood until"
+}

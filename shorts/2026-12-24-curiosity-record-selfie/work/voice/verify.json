@@ -1,0 +1,20 @@
+{
+ "audio": "shorts/2026-12-24-curiosity-record-selfie/voice.mp3",
+ "checked": "2026-12-24T11:19:34Z",
+ "stt_usd": 0.000309,
+ "gaps": [],
+ "diff": {
+  "ok": true,
+  "counts": {
+   "content": 0,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 0,
+   "contraction": 0
+  },
+  "script_tokens": 108,
+  "heard_tokens": 108,
+  "differences": [],
+  "joined": []
+ }
+}

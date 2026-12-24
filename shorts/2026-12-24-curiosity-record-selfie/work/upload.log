@@ -1,0 +1,36 @@
+{
+  "checked": "2026-12-24T11:37:41Z",
+  "publish_at": "2026-12-24T17:00:00Z",
+  "passed": true,
+  "fails": [],
+  "info": {
+    "channel_videos": 44,
+    "log_lines_repaired": 0,
+    "channel_read": "2026-12-24T11:37:41Z",
+    "style": "classic",
+    "ending": "loop",
+    "show_mix_7d": {
+      "Space Explained": 4,
+      "Space News": 3
+    },
+    "loop": {
+      "first_last_similarity": 0.9962,
+      "first_last_histogram": 0.9909,
+      "head_silence_s": 0.0,
+      "tail_silence_s": 0.0
+    },
+    "longest_static_hold_s": 2.0,
+    "lufs": -13.9,
+    "true_peak": -2.1,
+    "video": "1080x1920, 40.5 s",
+    "quotes": "quotecheck exit 0"
+  },
+  "dry_run": false
+}
+{
+  "video_id": "LvATGPRClGA",
+  "url": "https://youtube.com/shorts/LvATGPRClGA",
+  "publish_at": "2026-12-24T17:00:00Z",
+  "uploaded_at": "2026-12-24T11:37:47+00:00",
+  "privacy": "private"
+}
