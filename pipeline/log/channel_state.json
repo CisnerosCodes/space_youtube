@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-23T17:10:55Z",
+ "fetched": "2026-12-24T17:10:54Z",
  "channel_id": "UC30o4V9vQ6ReBOpbCY2_7lg",
  "title": "Downlink Cat",
  "subscribers": 22,
- "views": 17304,
- "video_count": 44,
+ "views": 18551,
+ "video_count": 45,
  "videos": [
   {
    "video_id": "RnfeV1Nu2hU",
@@ -878,7 +878,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 600,
-   "views": 248,
+   "views": 250,
    "likes": 3,
    "comments": 0,
    "series": null
@@ -1135,7 +1135,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 41,
-   "views": 438,
+   "views": 443,
    "likes": 5,
    "comments": 0,
    "series": "Launch Day"
@@ -1164,8 +1164,8 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 39,
-   "views": 1447,
-   "likes": 14,
+   "views": 1644,
+   "likes": 16,
    "comments": 0,
    "series": "Space History"
   },
@@ -1193,10 +1193,39 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 38,
-   "views": 2,
+   "views": 964,
+   "likes": 9,
+   "comments": 3,
+   "series": "How Does That Work"
+  },
+  {
+   "video_id": "LvATGPRClGA",
+   "title": "Curiosity Sets a Mars Record at 5,112 Martian Days",
+   "tags": [
+    "By the Numbers",
+    "Curiosity",
+    "Downlink Cat",
+    "Gale Crater",
+    "Mars",
+    "Mars rover",
+    "NASA",
+    "Opportunity",
+    "dc-bed-bedC_chip",
+    "dc-hook-number",
+    "dc-key-curiosity--longest-surface-mission",
+    "dc-peg-news",
+    "dc-pose-stride",
+    "selfie",
+    "space news"
+   ],
+   "publish_at": "2026-12-24T17:00:08Z",
+   "privacy": "public",
+   "scheduled": false,
+   "seconds": 41,
+   "views": 0,
    "likes": 0,
    "comments": 0,
-   "series": "How Does That Work"
+   "series": "By the Numbers"
   }
  ]
 }
