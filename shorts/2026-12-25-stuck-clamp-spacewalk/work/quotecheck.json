@@ -1,0 +1,114 @@
+[
+ {
+  "line": "1",
+  "claim": "A stuck clamp got in the way on the Christmas Eve spacewalk",
+  "quote": "the crew ran into some difficulty with a stuck spool positioning device, which is a clamp needed to be removed",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "1",
+  "claim": "The spacewalk was on Christmas Eve",
+  "quote": "to conclude a Christmas Eve spacewalk.",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "Spacewalk length was 6 hours, 20 minutes",
+  "quote": "During the 6-hour, 20-minute spacewalk",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "The job is replacing a failed cooling pump",
+  "quote": "the crew will work to replace a faulty pump on the station’s truss with a spare already at the space station.",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Two of four fluid lines were removed",
+  "quote": "successfully removed two of four quick disconnect fluid lines from the failed pump module",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "The snag is a spool positioning device",
+  "quote": "stuck spool positioning device",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "5",
+  "claim": "Three of five electrical connectors disconnected, bolts loosened, grapple bar moved",
+  "quote": "the crew disconnected three of five electrical connectors on the failed pump module, loosened bolts on both the failed and spare pump modules, and moved an adjustable grapple bar",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Engineers are developing new procedures for the stuck line",
+  "quote": "Engineers on the ground currently are developing procedures to remove the stuck fluid line.",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "7",
+  "claim": "Next spacewalk no earlier than Sunday, Dec. 27",
+  "quote": "no earlier than Sunday, Dec. 27",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "8",
+  "claim": "The spare pump goes in only after the failed one is out",
+  "quote": "The last two quick disconnects are required to be removed to allow the failed unit to be replaced by the spare.",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Anil Menon on the Christmas Eve spacewalk; credit NASA",
+  "quote": "NASA astronaut Anil Menon grasps a handrail on the International Space Station as he translates back to the Quest airlock",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The whole station; credit NASA",
+  "quote": "This mosaic depicts the International Space Station pictured from the SpaceX Crew Dragon Endeavour",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Menon on a spacewalk on Aug. 6, 2026; credit NASA",
+  "quote": "NASA astronaut and Expedition 75 flight engineer Anil Menon conducts a spacewalk on Aug. 6, 2026",
+  "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "A spacesuit in the Quest airlock; credit NASA",
+  "quote": "A spacesuit configured for an upcoming spacewalk is pictured inside the International Space Station",
+  "url": "https://images-api.nasa.gov/search?nasa_id=iss075e0250272",
+  "match": true,
+  "page_file": "source4.txt"
+ }
+]

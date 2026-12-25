@@ -1,0 +1,713 @@
+{
+ "maxAbsDiffFrames": 0.5,
+ "outsideTwoFrames": [],
+ "rows": [
+  {
+   "i": 0,
+   "text": "And",
+   "spokenFrame": 1.2,
+   "shownFrame": 1,
+   "diff": -0.2
+  },
+  {
+   "i": 1,
+   "text": "that",
+   "spokenFrame": 8.4,
+   "shownFrame": 8,
+   "diff": -0.4
+  },
+  {
+   "i": 2,
+   "text": "is",
+   "spokenFrame": 20.4,
+   "shownFrame": 20,
+   "diff": -0.4
+  },
+  {
+   "i": 3,
+   "text": "how",
+   "spokenFrame": 24,
+   "shownFrame": 24,
+   "diff": 0
+  },
+  {
+   "i": 4,
+   "text": "one",
+   "spokenFrame": 39.6,
+   "shownFrame": 40,
+   "diff": 0.4
+  },
+  {
+   "i": 5,
+   "text": "stuck",
+   "spokenFrame": 49.8,
+   "shownFrame": 50,
+   "diff": 0.2
+  },
+  {
+   "i": 6,
+   "text": "clamp",
+   "spokenFrame": 60.7,
+   "shownFrame": 61,
+   "diff": 0.3
+  },
+  {
+   "i": 7,
+   "text": "stalled",
+   "spokenFrame": 70.9,
+   "shownFrame": 71,
+   "diff": 0.1
+  },
+  {
+   "i": 8,
+   "text": "the",
+   "spokenFrame": 80.5,
+   "shownFrame": 80,
+   "diff": -0.5
+  },
+  {
+   "i": 9,
+   "text": "space",
+   "spokenFrame": 83.5,
+   "shownFrame": 83,
+   "diff": -0.5
+  },
+  {
+   "i": 10,
+   "text": "station",
+   "spokenFrame": 91.3,
+   "shownFrame": 91,
+   "diff": -0.3
+  },
+  {
+   "i": 11,
+   "text": "repair",
+   "spokenFrame": 101.5,
+   "shownFrame": 101,
+   "diff": -0.5
+  },
+  {
+   "i": 12,
+   "text": "on",
+   "spokenFrame": 113.5,
+   "shownFrame": 113,
+   "diff": -0.5
+  },
+  {
+   "i": 13,
+   "text": "Christmas",
+   "spokenFrame": 120.7,
+   "shownFrame": 121,
+   "diff": 0.3
+  },
+  {
+   "i": 14,
+   "text": "Eve.",
+   "spokenFrame": 139.9,
+   "shownFrame": 140,
+   "diff": 0.1
+  },
+  {
+   "i": 15,
+   "text": "Menon",
+   "spokenFrame": 167.6,
+   "shownFrame": 168,
+   "diff": 0.4
+  },
+  {
+   "i": 16,
+   "text": "and",
+   "spokenFrame": 177.8,
+   "shownFrame": 178,
+   "diff": 0.3
+  },
+  {
+   "i": 17,
+   "text": "Kutryk",
+   "spokenFrame": 181.3,
+   "shownFrame": 181,
+   "diff": -0.3
+  },
+  {
+   "i": 18,
+   "text": "spent",
+   "spokenFrame": 193.9,
+   "shownFrame": 194,
+   "diff": 0.1
+  },
+  {
+   "i": 19,
+   "text": "6",
+   "spokenFrame": 206.6,
+   "shownFrame": 207,
+   "diff": 0.4
+  },
+  {
+   "i": 20,
+   "text": "hours",
+   "spokenFrame": 217.4,
+   "shownFrame": 217,
+   "diff": -0.4
+  },
+  {
+   "i": 21,
+   "text": "and",
+   "spokenFrame": 230,
+   "shownFrame": 230,
+   "diff": 0
+  },
+  {
+   "i": 22,
+   "text": "20",
+   "spokenFrame": 234.2,
+   "shownFrame": 234,
+   "diff": -0.2
+  },
+  {
+   "i": 23,
+   "text": "minutes",
+   "spokenFrame": 243.2,
+   "shownFrame": 243,
+   "diff": -0.2
+  },
+  {
+   "i": 24,
+   "text": "outside,",
+   "spokenFrame": 251.6,
+   "shownFrame": 252,
+   "diff": 0.4
+  },
+  {
+   "i": 25,
+   "text": "working",
+   "spokenFrame": 272,
+   "shownFrame": 272,
+   "diff": 0
+  },
+  {
+   "i": 26,
+   "text": "to",
+   "spokenFrame": 281,
+   "shownFrame": 281,
+   "diff": 0
+  },
+  {
+   "i": 27,
+   "text": "swap",
+   "spokenFrame": 284,
+   "shownFrame": 284,
+   "diff": 0
+  },
+  {
+   "i": 28,
+   "text": "a",
+   "spokenFrame": 294.8,
+   "shownFrame": 295,
+   "diff": 0.2
+  },
+  {
+   "i": 29,
+   "text": "failed",
+   "spokenFrame": 300.8,
+   "shownFrame": 301,
+   "diff": 0.2
+  },
+  {
+   "i": 30,
+   "text": "cooling",
+   "spokenFrame": 317.1,
+   "shownFrame": 317,
+   "diff": -0.1
+  },
+  {
+   "i": 31,
+   "text": "pump.",
+   "spokenFrame": 328.5,
+   "shownFrame": 328,
+   "diff": -0.5
+  },
+  {
+   "i": 32,
+   "text": "Two",
+   "spokenFrame": 353.1,
+   "shownFrame": 353,
+   "diff": -0.1
+  },
+  {
+   "i": 33,
+   "text": "of",
+   "spokenFrame": 359.7,
+   "shownFrame": 360,
+   "diff": 0.3
+  },
+  {
+   "i": 34,
+   "text": "four",
+   "spokenFrame": 367.5,
+   "shownFrame": 368,
+   "diff": 0.5
+  },
+  {
+   "i": 35,
+   "text": "fluid",
+   "spokenFrame": 375.3,
+   "shownFrame": 375,
+   "diff": -0.3
+  },
+  {
+   "i": 36,
+   "text": "lines",
+   "spokenFrame": 384.9,
+   "shownFrame": 385,
+   "diff": 0.1
+  },
+  {
+   "i": 37,
+   "text": "came",
+   "spokenFrame": 395.7,
+   "shownFrame": 396,
+   "diff": 0.3
+  },
+  {
+   "i": 38,
+   "text": "off.",
+   "spokenFrame": 404.1,
+   "shownFrame": 404,
+   "diff": -0.1
+  },
+  {
+   "i": 39,
+   "text": "Then",
+   "spokenFrame": 430,
+   "shownFrame": 430,
+   "diff": 0
+  },
+  {
+   "i": 40,
+   "text": "came",
+   "spokenFrame": 451,
+   "shownFrame": 451,
+   "diff": 0
+  },
+  {
+   "i": 41,
+   "text": "the",
+   "spokenFrame": 460.6,
+   "shownFrame": 461,
+   "diff": 0.4
+  },
+  {
+   "i": 42,
+   "text": "snag:",
+   "spokenFrame": 463.6,
+   "shownFrame": 464,
+   "diff": 0.4
+  },
+  {
+   "i": 43,
+   "text": "a",
+   "spokenFrame": 493.6,
+   "shownFrame": 494,
+   "diff": 0.4
+  },
+  {
+   "i": 44,
+   "text": "stuck",
+   "spokenFrame": 497.8,
+   "shownFrame": 498,
+   "diff": 0.2
+  },
+  {
+   "i": 45,
+   "text": "clamp,",
+   "spokenFrame": 512.2,
+   "shownFrame": 512,
+   "diff": -0.2
+  },
+  {
+   "i": 46,
+   "text": "called",
+   "spokenFrame": 524.2,
+   "shownFrame": 524,
+   "diff": -0.2
+  },
+  {
+   "i": 47,
+   "text": "a",
+   "spokenFrame": 532,
+   "shownFrame": 532,
+   "diff": 0
+  },
+  {
+   "i": 48,
+   "text": "spool",
+   "spokenFrame": 538.6,
+   "shownFrame": 539,
+   "diff": 0.4
+  },
+  {
+   "i": 49,
+   "text": "positioning",
+   "spokenFrame": 550.6,
+   "shownFrame": 551,
+   "diff": 0.4
+  },
+  {
+   "i": 50,
+   "text": "device.",
+   "spokenFrame": 565.6,
+   "shownFrame": 566,
+   "diff": 0.4
+  },
+  {
+   "i": 51,
+   "text": "So",
+   "spokenFrame": 590.9,
+   "shownFrame": 591,
+   "diff": 0.1
+  },
+  {
+   "i": 52,
+   "text": "they",
+   "spokenFrame": 595.1,
+   "shownFrame": 595,
+   "diff": -0.1
+  },
+  {
+   "i": 53,
+   "text": "switched",
+   "spokenFrame": 604.1,
+   "shownFrame": 604,
+   "diff": -0.1
+  },
+  {
+   "i": 54,
+   "text": "jobs,",
+   "spokenFrame": 612.5,
+   "shownFrame": 612,
+   "diff": -0.5
+  },
+  {
+   "i": 55,
+   "text": "unplugged",
+   "spokenFrame": 635.9,
+   "shownFrame": 636,
+   "diff": 0.1
+  },
+  {
+   "i": 56,
+   "text": "three",
+   "spokenFrame": 649.1,
+   "shownFrame": 649,
+   "diff": -0.1
+  },
+  {
+   "i": 57,
+   "text": "of",
+   "spokenFrame": 661.7,
+   "shownFrame": 662,
+   "diff": 0.3
+  },
+  {
+   "i": 58,
+   "text": "five",
+   "spokenFrame": 665.3,
+   "shownFrame": 665,
+   "diff": -0.3
+  },
+  {
+   "i": 59,
+   "text": "electrical",
+   "spokenFrame": 672.5,
+   "shownFrame": 673,
+   "diff": 0.5
+  },
+  {
+   "i": 60,
+   "text": "connectors,",
+   "spokenFrame": 686.3,
+   "shownFrame": 686,
+   "diff": -0.3
+  },
+  {
+   "i": 61,
+   "text": "loosened",
+   "spokenFrame": 705.6,
+   "shownFrame": 706,
+   "diff": 0.4
+  },
+  {
+   "i": 62,
+   "text": "bolts,",
+   "spokenFrame": 717.6,
+   "shownFrame": 718,
+   "diff": 0.4
+  },
+  {
+   "i": 63,
+   "text": "and",
+   "spokenFrame": 729.6,
+   "shownFrame": 730,
+   "diff": 0.4
+  },
+  {
+   "i": 64,
+   "text": "moved",
+   "spokenFrame": 734.4,
+   "shownFrame": 734,
+   "diff": -0.4
+  },
+  {
+   "i": 65,
+   "text": "a",
+   "spokenFrame": 745.2,
+   "shownFrame": 745,
+   "diff": -0.2
+  },
+  {
+   "i": 66,
+   "text": "grapple",
+   "spokenFrame": 748.2,
+   "shownFrame": 748,
+   "diff": -0.2
+  },
+  {
+   "i": 67,
+   "text": "bar.",
+   "spokenFrame": 761.4,
+   "shownFrame": 761,
+   "diff": -0.4
+  },
+  {
+   "i": 68,
+   "text": "Engineers",
+   "spokenFrame": 788.2,
+   "shownFrame": 788,
+   "diff": -0.2
+  },
+  {
+   "i": 69,
+   "text": "on",
+   "spokenFrame": 799.1,
+   "shownFrame": 799,
+   "diff": -0.1
+  },
+  {
+   "i": 70,
+   "text": "the",
+   "spokenFrame": 801.5,
+   "shownFrame": 801,
+   "diff": -0.5
+  },
+  {
+   "i": 71,
+   "text": "ground",
+   "spokenFrame": 804.5,
+   "shownFrame": 804,
+   "diff": -0.5
+  },
+  {
+   "i": 72,
+   "text": "are",
+   "spokenFrame": 812.8,
+   "shownFrame": 813,
+   "diff": 0.2
+  },
+  {
+   "i": 73,
+   "text": "now",
+   "spokenFrame": 815.9,
+   "shownFrame": 816,
+   "diff": 0.1
+  },
+  {
+   "i": 74,
+   "text": "developing",
+   "spokenFrame": 820.1,
+   "shownFrame": 820,
+   "diff": -0.1
+  },
+  {
+   "i": 75,
+   "text": "new",
+   "spokenFrame": 835.7,
+   "shownFrame": 836,
+   "diff": 0.3
+  },
+  {
+   "i": 76,
+   "text": "procedures",
+   "spokenFrame": 841.7,
+   "shownFrame": 842,
+   "diff": 0.3
+  },
+  {
+   "i": 77,
+   "text": "for",
+   "spokenFrame": 859.1,
+   "shownFrame": 859,
+   "diff": -0.1
+  },
+  {
+   "i": 78,
+   "text": "that",
+   "spokenFrame": 863.3,
+   "shownFrame": 863,
+   "diff": -0.3
+  },
+  {
+   "i": 79,
+   "text": "stuck",
+   "spokenFrame": 869.3,
+   "shownFrame": 869,
+   "diff": -0.3
+  },
+  {
+   "i": 80,
+   "text": "line.",
+   "spokenFrame": 877.1,
+   "shownFrame": 877,
+   "diff": -0.1
+  },
+  {
+   "i": 81,
+   "text": "Next",
+   "spokenFrame": 904.1,
+   "shownFrame": 904,
+   "diff": -0.1
+  },
+  {
+   "i": 82,
+   "text": "try",
+   "spokenFrame": 910.7,
+   "shownFrame": 911,
+   "diff": 0.3
+  },
+  {
+   "i": 83,
+   "text": "is",
+   "spokenFrame": 919.1,
+   "shownFrame": 919,
+   "diff": -0.1
+  },
+  {
+   "i": 84,
+   "text": "no",
+   "spokenFrame": 929.3,
+   "shownFrame": 929,
+   "diff": -0.3
+  },
+  {
+   "i": 85,
+   "text": "earlier",
+   "spokenFrame": 937.1,
+   "shownFrame": 937,
+   "diff": -0.1
+  },
+  {
+   "i": 86,
+   "text": "than",
+   "spokenFrame": 951,
+   "shownFrame": 951,
+   "diff": 0
+  },
+  {
+   "i": 87,
+   "text": "Sunday,",
+   "spokenFrame": 959.4,
+   "shownFrame": 959,
+   "diff": -0.4
+  },
+  {
+   "i": 88,
+   "text": "Dec.",
+   "spokenFrame": 973.2,
+   "shownFrame": 973,
+   "diff": -0.2
+  },
+  {
+   "i": 89,
+   "text": "27.",
+   "spokenFrame": 984,
+   "shownFrame": 984,
+   "diff": 0
+  },
+  {
+   "i": 90,
+   "text": "Until",
+   "spokenFrame": 1015.1,
+   "shownFrame": 1015,
+   "diff": -0.1
+  },
+  {
+   "i": 91,
+   "text": "that",
+   "spokenFrame": 1023.5,
+   "shownFrame": 1024,
+   "diff": 0.5
+  },
+  {
+   "i": 92,
+   "text": "clamp",
+   "spokenFrame": 1028.3,
+   "shownFrame": 1028,
+   "diff": -0.3
+  },
+  {
+   "i": 93,
+   "text": "comes",
+   "spokenFrame": 1035.5,
+   "shownFrame": 1036,
+   "diff": 0.5
+  },
+  {
+   "i": 94,
+   "text": "off,",
+   "spokenFrame": 1044.5,
+   "shownFrame": 1045,
+   "diff": 0.5
+  },
+  {
+   "i": 95,
+   "text": "the",
+   "spokenFrame": 1059.6,
+   "shownFrame": 1060,
+   "diff": 0.4
+  },
+  {
+   "i": 96,
+   "text": "spare",
+   "spokenFrame": 1066.2,
+   "shownFrame": 1066,
+   "diff": -0.2
+  },
+  {
+   "i": 97,
+   "text": "pump",
+   "spokenFrame": 1076.4,
+   "shownFrame": 1076,
+   "diff": -0.4
+  },
+  {
+   "i": 98,
+   "text": "has",
+   "spokenFrame": 1088.4,
+   "shownFrame": 1088,
+   "diff": -0.4
+  },
+  {
+   "i": 99,
+   "text": "to",
+   "spokenFrame": 1095.6,
+   "shownFrame": 1096,
+   "diff": 0.4
+  },
+  {
+   "i": 100,
+   "text": "wait,",
+   "spokenFrame": 1099.2,
+   "shownFrame": 1099,
+   "diff": -0.2
+  }
+ ]
+}

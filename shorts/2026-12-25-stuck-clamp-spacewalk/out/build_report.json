@@ -1,0 +1,504 @@
+{
+ "built": "2026-12-25T11:22:39.527Z",
+ "shortDir": "shorts/2026-12-25-stuck-clamp-spacewalk",
+ "style": "classic",
+ "format": "short",
+ "size": [
+  1080,
+  1920
+ ],
+ "ending": "loop",
+ "series": "HOW DOES THAT WORK",
+ "seriesColor": "#F5B83D",
+ "bed": "bedB_lofi",
+ "frames": 1110,
+ "seconds": 37,
+ "buildSeconds": 10.6,
+ "hook": {
+  "type": "midthought",
+  "text": "One clamp stalled the space station repair",
+  "lines": [
+   "*ONE CLAMP*",
+   "STALLED THE SPACE",
+   "STATION REPAIR"
+  ]
+ },
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 614,
+  "photoMisses": 0,
+  "sourceFrames": 496,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
+ "loop": {
+  "similarity": 0.9859,
+  "firstFrame": 0,
+  "lastFrame": 1109,
+  "threshold": 0.97,
+  "meanAbsDiff": 1.331,
+  "stepBefore": 1.397,
+  "stepAcross": 1.331,
+  "stepAfter": 1.391,
+  "firstPng": "out/loop_first.png",
+  "lastPng": "out/loop_last.png",
+  "captions": "hidden for the comparison",
+  "pngSize": "540 x 960 (half size)",
+  "continuous": true,
+  "ok": true
+ },
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.188,
+  "pictureHoldMaxS": 0.5,
+  "pictureHoldAtFrame": 436,
+  "pictureHoldLimitS": 3,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 4.897,
+  "reveals": [
+   {
+    "beat": "snag",
+    "frame": 464,
+    "word": "snag:"
+   },
+   {
+    "beat": "next",
+    "frame": 984,
+    "word": "27."
+   }
+  ],
+  "lastWordEndS": 36.767,
+  "tailS": 0.233,
+  "beats120": 74,
+  "onBeatGrid": true
+ },
+ "next": [
+  {
+   "beat": "next",
+   "text": "SPACEWALK",
+   "date": "SUN 27 DEC"
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "id": "hook",
+   "type": "hook",
+   "word": 1,
+   "T0": 0,
+   "T1": 161,
+   "end": 173,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "crew",
+   "type": "photo",
+   "word": 168,
+   "T0": 161,
+   "T1": 266,
+   "end": 278,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 2,
+   "id": "pump",
+   "type": "photo",
+   "word": 272,
+   "T0": 266,
+   "T1": 346,
+   "end": 358,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 3,
+   "id": "lines",
+   "type": "diagram",
+   "word": 353,
+   "T0": 346,
+   "T1": 424,
+   "end": 436,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 4,
+   "id": "snag",
+   "type": "diagram",
+   "word": 430,
+   "T0": 424,
+   "T1": 584,
+   "end": 596,
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 464
+  },
+  {
+   "i": 5,
+   "id": "jobs",
+   "type": "photo",
+   "word": 591,
+   "T0": 584,
+   "T1": 630,
+   "end": 642,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 6,
+   "id": "plugs",
+   "type": "diagram",
+   "word": 636,
+   "T0": 630,
+   "T1": 700,
+   "end": 712,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 7,
+   "id": "bolts",
+   "type": "diagram",
+   "word": 706,
+   "T0": 700,
+   "T1": 782,
+   "end": 794,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 8,
+   "id": "ground",
+   "type": "diagram",
+   "word": 788,
+   "T0": 782,
+   "T1": 897,
+   "end": 909,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 9,
+   "id": "next",
+   "type": "photo",
+   "word": 904,
+   "T0": 897,
+   "T1": 1007,
+   "end": 1021,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 984
+  },
+  {
+   "i": 10,
+   "id": "loop",
+   "type": "loop",
+   "word": 1015,
+   "T0": 1007,
+   "T1": 1110,
+   "end": 1110,
+   "transition": {
+    "type": "iris",
+    "frames": 14,
+    "N": 14
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 1,
+   "f1": 40,
+   "aside": false,
+   "text": "And that is how"
+  },
+  {
+   "f0": 40,
+   "f1": 91,
+   "aside": false,
+   "text": "one stuck clamp / stalled the space"
+  },
+  {
+   "f0": 91,
+   "f1": 168,
+   "aside": false,
+   "text": "station repair / on Christmas Eve."
+  },
+  {
+   "f0": 168,
+   "f1": 230,
+   "aside": false,
+   "text": "Menon and Kutryk / spent 6 hours"
+  },
+  {
+   "f0": 230,
+   "f1": 281,
+   "aside": false,
+   "text": "and 20 minutes / outside, working"
+  },
+  {
+   "f0": 281,
+   "f1": 353,
+   "aside": false,
+   "text": "to swap a failed / cooling pump."
+  },
+  {
+   "f0": 353,
+   "f1": 430,
+   "aside": false,
+   "text": "Two of four fluid / lines came off."
+  },
+  {
+   "f0": 430,
+   "f1": 494,
+   "aside": false,
+   "text": "Then came / the snag:"
+  },
+  {
+   "f0": 494,
+   "f1": 539,
+   "aside": false,
+   "text": "a stuck clamp, / called a"
+  },
+  {
+   "f0": 539,
+   "f1": 591,
+   "aside": false,
+   "text": "spool positioning / device."
+  },
+  {
+   "f0": 591,
+   "f1": 636,
+   "aside": false,
+   "text": "So they / switched jobs,"
+  },
+  {
+   "f0": 636,
+   "f1": 686,
+   "aside": false,
+   "text": "unplugged three / of five electrical"
+  },
+  {
+   "f0": 686,
+   "f1": 730,
+   "aside": false,
+   "text": "connectors, / loosened bolts,"
+  },
+  {
+   "f0": 730,
+   "f1": 788,
+   "aside": false,
+   "text": "and moved / a grapple bar."
+  },
+  {
+   "f0": 788,
+   "f1": 801,
+   "aside": false,
+   "text": "Engineers on"
+  },
+  {
+   "f0": 801,
+   "f1": 836,
+   "aside": false,
+   "text": "the ground are / now developing"
+  },
+  {
+   "f0": 836,
+   "f1": 904,
+   "aside": false,
+   "text": "new procedures / for that stuck line."
+  },
+  {
+   "f0": 904,
+   "f1": 919,
+   "aside": false,
+   "text": "Next try"
+  },
+  {
+   "f0": 919,
+   "f1": 984,
+   "aside": false,
+   "text": "is no earlier / than Sunday, Dec."
+  },
+  {
+   "f0": 984,
+   "f1": 1015,
+   "aside": false,
+   "text": "27."
+  },
+  {
+   "f0": 1015,
+   "f1": 1060,
+   "aside": false,
+   "text": "Until that clamp / comes off,"
+  },
+  {
+   "f0": 1060,
+   "f1": 1110,
+   "aside": false,
+   "text": "the spare pump / has to wait,"
+  }
+ ],
+ "cues": 18,
+ "cat": {
+  "opening": "zero_g",
+  "share": 0.432,
+  "framesOn": 479,
+  "windows": [
+   [
+    0,
+    134
+   ],
+   [
+    451,
+    595
+   ],
+   [
+    712,
+    890
+   ],
+   [
+    1090,
+    1109
+   ]
+  ],
+  "moves": [
+   "open zero_g",
+   "point",
+   "what",
+   "exit zip",
+   "enter pop",
+   "gasp",
+   "hold wrench",
+   "use",
+   "shrug",
+   "enter skid",
+   "thumbs",
+   "hold clipboard",
+   "nod",
+   "listen"
+  ],
+  "tools": [
+   "wrench",
+   "clipboard"
+  ],
+  "customTools": [],
+  "savedToLibrary": [],
+  "cutins": [],
+  "loopFrom": 1090,
+  "hits": 76,
+  "hardHits": 0,
+  "exemptHits": 76
+ },
+ "problems": [],
+ "notes": [],
+ "warnings": [],
+ "qaFrames": [
+  0,
+  1,
+  81,
+  160,
+  161,
+  168,
+  173,
+  217,
+  265,
+  266,
+  272,
+  278,
+  309,
+  345,
+  346,
+  353,
+  358,
+  389,
+  423,
+  424,
+  430,
+  436,
+  464,
+  467,
+  507,
+  583,
+  584,
+  591,
+  596,
+  611,
+  629,
+  630,
+  636,
+  642,
+  668,
+  699,
+  700,
+  706,
+  712,
+  744,
+  781,
+  782,
+  788,
+  794,
+  843,
+  896,
+  897,
+  904,
+  909,
+  956,
+  984,
+  987,
+  1006,
+  1007,
+  1015,
+  1021,
+  1063,
+  1109
+ ]
+}

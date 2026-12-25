@@ -1,0 +1,42 @@
+{
+ "title": "A Stuck Clamp Stalled the Christmas Eve Spacewalk",
+ "title_hook": "consequence",
+ "peg": "news",
+ "peg_event": {
+  "what": "Second spacewalk to finish replacing the failed cooling pump, no earlier than Dec. 27",
+  "date": "2026-12-27",
+  "source": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+ },
+ "description": "On the Christmas Eve spacewalk, astronauts removed two of four fluid lines from the space station's failed cooling pump before a stuck clamp got in the way. The crew is safe. The next spacewalk is scheduled no earlier than Sunday, Dec. 27.\n\nSources:\nhttps://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/\nhttps://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/\n\nCredits:\nSpacewalk, station and spacesuit photos: NASA\n\nNarration: AI voice. Music: AI-generated (Google Lyria). Mascot: original animation.",
+ "tags": [
+  "How Does That Work",
+  "spacewalk",
+  "space station",
+  "ISS",
+  "Christmas Eve",
+  "NASA",
+  "astronauts",
+  "cooling pump",
+  "space news",
+  "Downlink Cat"
+ ],
+ "series": "How Does That Work",
+ "show": "Space Explained",
+ "story_key": "space-station:stuck-clamp-spacewalk",
+ "subjects": [
+  "Spacewalk",
+  "Space Station"
+ ],
+ "hook_type": "midthought",
+ "fourth_wall": false,
+ "tone": "normal",
+ "follow_up_of": "wRlqNxAVgHs",
+ "new_facts": [
+  "A stuck clamp got in the way on the Christmas Eve spacewalk",
+  "Two of four fluid lines were removed",
+  "Next spacewalk no earlier than Sunday, Dec. 27"
+ ],
+ "ai_disclosure": true,
+ "related_long_form": null,
+ "made_for_kids": false
+}

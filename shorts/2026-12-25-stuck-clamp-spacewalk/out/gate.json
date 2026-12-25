@@ -1,0 +1,29 @@
+{
+  "checked": "2026-12-25T11:25:02Z",
+  "publish_at": "2026-12-25T17:00:00Z",
+  "passed": true,
+  "fails": [],
+  "info": {
+    "channel_videos": 45,
+    "log_lines_repaired": 0,
+    "channel_read": "2026-12-25T11:25:03Z",
+    "style": "classic",
+    "ending": "loop",
+    "show_mix_7d": {
+      "Space Explained": 4,
+      "Space News": 3
+    },
+    "loop": {
+      "first_last_similarity": 0.9945,
+      "first_last_histogram": 0.9934,
+      "head_silence_s": 0.0,
+      "tail_silence_s": 0.0
+    },
+    "longest_static_hold_s": 1.0,
+    "lufs": -14.0,
+    "true_peak": -2.3,
+    "video": "1080x1920, 37.0 s",
+    "quotes": "quotecheck exit 0"
+  },
+  "dry_run": false
+}

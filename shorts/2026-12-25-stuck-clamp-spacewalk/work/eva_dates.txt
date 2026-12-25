@@ -1,0 +1,28 @@
+URL: https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/
+FETCHED: 2026-12-25T11:15:19Z
+STATUS: 200
+
+NASA Updates Spacewalk Dates to Replace Space Station Pump Module
+jsc2021e064216_alt (Dec. 9, 2021) — This mosaic depicts the International Space Station pictured from the SpaceX Crew Dragon Endeavour during a fly around of the orbiting lab that took place following its undocking from the Harmony module’s space-facing port on Nov. 8, 2021.
+NASA
+NASA will continue its coverage no earlier than Sunday, Dec. 27, for the second in a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The U.S. spacewalk 103 is scheduled to start at 7:30 a.m. EST, with coverage beginning at 6 a.m.
+The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally. Restoring both loops to full operations provide critical redundancy for safe operations. During the spacewalks, the crew will work to replace a faulty pump on the station’s truss with a spare already at the space station.
+NASA will stream its spacewalk coverage through a variety of platforms. Learn where to watch online:
+https://www.nasa.gov/live
+During the Dec. 24 spacewalk, the crew experienced issues attempting to remove a stuck alignment device, called a spool positioning device, on the failed pump module, which is a clamp that must be removed prior to the release of the quick disconnect.
+On Dec. 27, during U.S. spacewalk 103, NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk will continue efforts to remove the failed pump module and temporarily stow it. This will include efforts to finish uninstalling two of four quick disconnect fluid lines attached to the failed pump module on the station’s port truss structure. Engineers on the ground currently are developing procedures to remove the stuck fluid line.
+After the failed pump is moved to a temporary stowage location, the crew then will install the spare pump module in its place, securing it with bolts and connecting fluid lines and electrical cables.
+If necessary, a third spacewalk, U.S. spacewalk 104, will be scheduled to complete any remaining tasks to the install of the spare module and permanently stow the failed unit.
+NASA will share additional details for U.S. spacewalks 103 and 104, as needed, closer to each operation on the agency’s website and space station blog. The spacewalks will be the 288th and 289th conducted in support of space station assembly, maintenance, and upgrades.
+Learn more about station activities by following the space station blog, @space_station on X, as well as the ISS Facebook and ISS Instagram accounts.
+Get the latest from NASA delivered every week. Subscribe here.
+Joshua A. Finch
+Joseph A. Zakrzewski
+December 24, 2026 6:53PM
+Categories
+
+IMAGES:
+https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg | og:image
+https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg?w=2048 | This mosaic depicts the International Space Station pictured from the SpaceX Crew Dragon Endeavour during a fly around of the orbiting lab that took place follo
+https://secure.gravatar.com/avatar/d14c113cba5e93722fe5070538bb98ef1ce013e43b16b048abdcaab97a98a2df?s=300&d=blank&r=g | 
+https://www.nasa.gov/wp-content/themes/nasa/assets/images/solar-system/nasa-starfield.webp | 

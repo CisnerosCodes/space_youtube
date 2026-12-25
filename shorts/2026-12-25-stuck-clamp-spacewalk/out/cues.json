@@ -1,0 +1,136 @@
+[
+ {
+  "frame": 75,
+  "fps": 30,
+  "t": 2.5,
+  "type": "cat_chirp",
+  "note": "the cat reacts (what)"
+ },
+ {
+  "frame": 163,
+  "fps": 30,
+  "t": 5.433,
+  "type": "scene_move",
+  "note": "hook irises into the dot, crew opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 207,
+  "fps": 30,
+  "t": 6.9,
+  "type": "number_slam",
+  "note": "crew: 6 H 20 MIN slams in"
+ },
+ {
+  "frame": 266,
+  "fps": 30,
+  "t": 8.867,
+  "type": "hard_cut",
+  "note": "crew leaves left, pump arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 353,
+  "fps": 30,
+  "t": 11.767,
+  "type": "number_slam",
+  "note": "lines: TWO OF FOUR slams in"
+ },
+ {
+  "frame": 424,
+  "fps": 30,
+  "t": 14.133,
+  "type": "hard_cut",
+  "note": "lines leaves down, snag arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 464,
+  "fps": 30,
+  "t": 15.467,
+  "type": "reveal_hit",
+  "note": "snag: reveal on \"snag:\" (punch-in zoom)"
+ },
+ {
+  "frame": 464,
+  "fps": 30,
+  "t": 15.467,
+  "type": "reveal",
+  "note": "snag: swell into the reveal on \"snag:\""
+ },
+ {
+  "frame": 586,
+  "fps": 30,
+  "t": 19.533,
+  "type": "scene_move",
+  "note": "snag irises into the dot, jobs opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 630,
+  "fps": 30,
+  "t": 21,
+  "type": "hard_cut",
+  "note": "jobs leaves up, plugs arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 649,
+  "fps": 30,
+  "t": 21.633,
+  "type": "number_slam",
+  "note": "plugs: THREE OF FIVE slams in"
+ },
+ {
+  "frame": 700,
+  "fps": 30,
+  "t": 23.333,
+  "type": "hard_cut",
+  "note": "plugs leaves left, bolts arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 782,
+  "fps": 30,
+  "t": 26.067,
+  "type": "hard_cut",
+  "note": "bolts leaves up, ground arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 959,
+  "fps": 30,
+  "t": 31.967,
+  "type": "chip_in",
+  "note": "the next dated event appears"
+ },
+ {
+  "frame": 973,
+  "fps": 30,
+  "t": 32.433,
+  "type": "number_slam",
+  "note": "next: DEC. 27 slams in"
+ },
+ {
+  "frame": 984,
+  "fps": 30,
+  "t": 32.8,
+  "type": "reveal_hit",
+  "note": "next: reveal on \"27.\" (punch-in zoom)"
+ },
+ {
+  "frame": 984,
+  "fps": 30,
+  "t": 32.8,
+  "type": "reveal",
+  "note": "next: swell into the reveal on \"27.\""
+ },
+ {
+  "frame": 1066,
+  "fps": 30,
+  "t": 35.533,
+  "type": "impact",
+  "note": "loop: the hook line lands again (loop)",
+  "gain_db": -3
+ }
+]

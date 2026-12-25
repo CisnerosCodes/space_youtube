@@ -1,0 +1,64 @@
+{
+  "checked": "2026-12-25T11:24:51Z",
+  "publish_at": "2026-12-25T17:00:00Z",
+  "passed": true,
+  "fails": [],
+  "info": {
+    "channel_videos": 45,
+    "log_lines_repaired": 0,
+    "channel_read": "2026-12-25T11:24:52Z",
+    "style": "classic",
+    "ending": "loop",
+    "show_mix_7d": {
+      "Space Explained": 4,
+      "Space News": 3
+    },
+    "loop": {
+      "first_last_similarity": 0.9945,
+      "first_last_histogram": 0.9934,
+      "head_silence_s": 0.0,
+      "tail_silence_s": 0.0
+    },
+    "longest_static_hold_s": 1.0,
+    "lufs": -14.0,
+    "true_peak": -2.3,
+    "video": "1080x1920, 37.0 s",
+    "quotes": "quotecheck exit 0"
+  },
+  "dry_run": true
+}
+{
+  "snippet": {
+    "title": "A Stuck Clamp Stalled the Christmas Eve Spacewalk",
+    "description": "On the Christmas Eve spacewalk, astronauts removed two of four fluid lines from the space station's failed cooling pump before a stuck clamp got in the way. The crew is safe. The next spacewalk is scheduled no earlier than Sunday, Dec. 27.\n\nSources:\nhttps://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/\nhttps://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/\n\nCredits:\nSpacewalk, station and spacesuit photos: NASA\n\nNarration: AI voice. Music: AI-generated (Google Lyria). Mascot: original animation.",
+    "tags": [
+      "How Does That Work",
+      "spacewalk",
+      "space station",
+      "ISS",
+      "Christmas Eve",
+      "NASA",
+      "astronauts",
+      "cooling pump",
+      "space news",
+      "Downlink Cat",
+      "dc-key-space-station--stuck-clamp-spacewalk",
+      "dc-hook-midthought",
+      "dc-pose-zero_g",
+      "dc-bed-bedB_lofi",
+      "dc-peg-news"
+    ],
+    "categoryId": "28",
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en"
+  },
+  "status": {
+    "privacyStatus": "private",
+    "publishAt": "2026-12-25T17:00:00Z",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "embeddable": true,
+    "license": "youtube"
+  }
+}
+video: /home/user/space_youtube/shorts/2026-12-25-stuck-clamp-spacewalk/out/final.mp4 (24.2 MB)

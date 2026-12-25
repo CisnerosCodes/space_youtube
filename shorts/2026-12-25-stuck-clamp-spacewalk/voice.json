@@ -1,0 +1,125 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "stt_model": "openai/whisper-large-v3",
+ "created": "2026-12-25T11:17:50Z",
+ "seconds": 36.84,
+ "text": "And that is how one stuck clamp stalled the space station repair on Christmas Eve. Menon and Kutryk spent 6 hours and 20 minutes outside, working to swap a failed cooling pump. Two of four fluid lines came off. Then came the snag: a stuck clamp, called a spool positioning device. So they switched jobs, unplugged three of five electrical connectors, loosened bolts, and moved a grapple bar. Engineers on the ground are now developing new procedures for that stuck line. Next try is no earlier than Sunday, Dec. 27. Until that clamp comes off, the spare pump has to wait,",
+ "direction": "You are a young, nerdy science creator in your early twenties, a little scrawny, filming a vertical video for your followers. Talk like a popular creator on TikTok or YouTube Shorts, not a narrator: conversational, a grin in your voice, genuinely hyped. Hit the hook hard, take a tiny beat before each reveal, punch the key words (stuck, clamp, two, snag, switched, Engineers, wait), speed up through setup lines and slow down on the payoff. Energy: high. A little more cat: a playful purr on a few r sounds and a small 'mrr'-like rise on the question line. Still natural, never a meow. Calm and quick, a half beat before \"a stuck clamp\"; never alarmed; the last word stays open and rising with no trailing breath.",
+ "usd": 0.009372,
+ "cost": {
+  "tts_usd": 0.008442,
+  "stt_usd": 0.00093,
+  "total_usd": 0.009372,
+  "estimated": false,
+  "note": "tts cost from /generation (retried while 404); estimated at 0.000227 USD per audio second when it never answered"
+ },
+ "takes_tried": 1,
+ "chosen_take": 1,
+ "verified": true,
+ "diff": {
+  "ok": true,
+  "counts": {
+   "content": 0,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 2,
+   "contraction": 0
+  },
+  "script_tokens": 101,
+  "heard_tokens": 101,
+  "differences": [],
+  "joined": [
+   {
+    "script": "Kutryk",
+    "heard": "Kutrick",
+    "script_index": [
+     17
+    ],
+    "heard_index": [
+     17
+    ],
+    "kind": "joined"
+   },
+   {
+    "script": "Dec.",
+    "heard": "December",
+    "script_index": [
+     88
+    ],
+    "heard_index": [
+     88
+    ],
+    "kind": "joined"
+   }
+  ]
+ },
+ "gaps": [],
+ "takes": [
+  {
+   "take": 1,
+   "file": "work/voice/take1.mp3",
+   "seconds": 37.21,
+   "generation_id": "gen-tts-1798197443-NiYKLNhPs1hawVc69YHU",
+   "stt_usd": 0.00093,
+   "gaps": [],
+   "diff": {
+    "ok": true,
+    "counts": {
+     "content": 0,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 2,
+     "contraction": 0
+    },
+    "script_tokens": 101,
+    "heard_tokens": 101,
+    "differences": [],
+    "joined": [
+     {
+      "script": "Kutryk",
+      "heard": "Kutrick",
+      "script_index": [
+       17
+      ],
+      "heard_index": [
+       17
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       88
+      ],
+      "heard_index": [
+       88
+      ],
+      "kind": "joined"
+     }
+    ]
+   },
+   "tts_usd": 0.008442,
+   "tts_usd_estimated": false
+  }
+ ],
+ "elapsed_s": 26.7,
+ "tightened": {
+  "seconds_before": 37.21,
+  "seconds_after": 36.84,
+  "removed_s": 0.35,
+  "max_pause": 0.34,
+  "keep": 0.26,
+  "cuts": [
+   [
+    26.078,
+    26.225
+   ],
+   [
+    33.766,
+    33.97
+   ]
+  ]
+ }
+}
