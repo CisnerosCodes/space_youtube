@@ -122,7 +122,8 @@ def plan(history, date):
     allowed.sort(key=lambda s: (last_run[s] is not None, last_run[s] or when))
     mix = rules.show_mix(history, when, days=6)
     news_allowed = True   # correction test: news is never capped; the evergreen quota below decides the day
-    recent = sorted((r for r in history if rules.row_time(r) and rules.is_short(r) and rules.TEST_START <= rules.row_time(r) < when),
+    recent = sorted((r for r in history if rules.row_time(r) and rules.is_short(r) and rules.TEST_START <= rules.row_time(r) < when
+                     and not rules.trial_on(rules.row_time(r))),
                     key=rules.row_time)[-6:]
     evergreen_used = [r for r in recent if rules.peg_of(r) == "evergreen"]
     evergreen_allowed = len(evergreen_used) < rules.MAX_EVERGREEN_PER_7
@@ -141,6 +142,7 @@ def plan(history, date):
     return {
         "date": date, "slot_utc": when.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "already_scheduled": [{"title": r.get("title"), "publish_at": r.get("publish_at")} for r in same_day],
+        "trial": rules.trial_on(when),
         "show": {"news_allowed": news_allowed, "last_6_days": {k: v for k, v in mix.items() if k},
                  "rule": "Correction test: the show mix is suspended; the peg decides the day."},
         "peg": {"evergreen_allowed": evergreen_allowed, "evergreen_in_last_6": len(evergreen_used),
@@ -190,6 +192,9 @@ def main():
     print(f"{p['date']} (slot {p['slot_utc']}); channel read {info.get('channel_read')}; log lines repaired: {info.get('log_lines_repaired', 0)}")
     if p["already_scheduled"]:
         print("  ALREADY SCHEDULED for this slot: " + "; ".join(f"{r['title']} ({r['publish_at']})" for r in p["already_scheduled"]) + ". Make nothing today.")
+    if p["trial"]:
+        print(f"  STYLE TRIAL \"{p['trial']}\" owns this day (PLAYBOOK.md, Style trials). The daily run makes nothing today, even when "
+              "nothing is scheduled yet: log skipped and say so in the report.")
     print(f"  peg: {p['peg']['rule']}")
     print(f"  series allowed (least recent first): {', '.join(p['series']['allowed'])}")
     for s, why in p["series"]["blocked"].items():

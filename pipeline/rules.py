@@ -18,6 +18,7 @@ Correction test from Dec 15, 2026 (PLAYBOOK.md, Correction test; the owner's rul
   packaging_rules(meta, history, when)       names the object or mission, a concrete hook, an evergreen title is a
                                              direct question or a "what happens if" premise, no title frame twice in 7 days
   opening_rules(meta, report)                the hook picture holds at least 1.5 s and its on-screen text names the subject
+  trial_rules(meta, when)                    on a style trial's days only that style goes out (PLAYBOOK.md, Style trials)
   same_day_rules(history, when)              never two uploads (Short or long-form) on the same UTC day
 """
 import difflib, json, re, subprocess
@@ -33,6 +34,13 @@ NEWS_PEG_FUTURE_DAYS = 14                                  # rule 3: or a dated 
 OPENING_MIN_FRAMES = 45                                    # rule 6: 1.5 s at 30 fps
 FRAME_WINDOW_DAYS = 7                                      # rule 5: no title pattern from the last 7 days
 PEGS = ("news", "evergreen")
+
+# ---------------------------------------------------------------- style trials (owner, Dec 26, 2026)
+# The owner ended the correction test on Dec 26 and started three-day style trials. On a trial's days only a Short that
+# declares that trial in metadata.json ("trial": "<name>") may go out, so the old style cannot upload beside it. The
+# news quota and the question-title rule do not apply to a trial Short, and trial Shorts do not use up the quota
+# afterwards. Every other rule (one a day, truth, repeats, rotation, title, opening) applies to a trial Short in full.
+TRIALS = {"channel-9": ("2026-12-27", "2026-12-28", "2026-12-29")}
 TITLE_HOOKS = ("number", "date", "consequence")
 
 WINDOW_DAYS = 14
@@ -174,6 +182,23 @@ def has_phrase(text, phrase):
     return bool(p.strip()) and p in _words(text)
 
 
+def trial_on(when):
+    """The style trial that owns this publish day, or None."""
+    day = when.date().isoformat()
+    return next((name for name, days in TRIALS.items() if day in days), None)
+
+
+def trial_rules(meta, when):
+    """On a trial day only the trial's own style goes out, and a trial Short goes out only on its trial's days."""
+    declared, owner = meta.get("trial"), trial_on(when)
+    if declared == owner:
+        return []
+    if owner:
+        return [f'trial: {when.date()} belongs to the "{owner}" style trial (PLAYBOOK.md, Style trials); this Short '
+                f"declares {declared!r}, so it does not go out that day"]
+    return [f'trial: metadata.trial is {declared!r}, but {when.date()} is not one of its days ({", ".join(TRIALS.get(declared, ())) or "unknown trial"})']
+
+
 def peg_of(row):
     """news or evergreen for a history row: the record tag first, else the story key, else the show (a row with
     nothing to go on counts as evergreen, so the quota errs toward news)."""
@@ -210,7 +235,10 @@ def peg_rules(meta, history, when, factcheck_md=None):
                              f"{NEWS_PEG_FUTURE_DAYS} days of the publish time; take the explainer path (if the evergreen quota allows) or another story")
             if factcheck_md is not None and ev["source"] not in factcheck_md:
                 fails.append("peg: peg_event.source is not a source in factcheck.md; the date must be quoted from its primary page")
+    if meta.get("trial") and meta["trial"] == trial_on(when):
+        return fails                        # the quota is for the regular format
     shorts = sorted((r for r in history if row_time(r) and is_short(r) and TEST_START <= row_time(r) < when
+                     and not trial_on(row_time(r))
                      and r.get("video_id") != meta.get("video_id")), key=row_time)
     window = shorts[-6:]                    # this Short and the 6 before it make the 7
     used = [r for r in window if peg_of(r) == "evergreen"]
@@ -245,7 +273,8 @@ def packaging_rules(meta, history, when):
         fails.append("title: title_hook is number, but the title has no number")
     elif hook == "date" and not date_in_title(title, when):
         fails.append("title: title_hook is date, but the title has no date")
-    if meta.get("peg") == "evergreen" and not (title.rstrip().endswith("?") or WHAT_IF.match(title)):
+    in_trial = bool(meta.get("trial")) and meta["trial"] == trial_on(when)
+    if meta.get("peg") == "evergreen" and not in_trial and not (title.rstrip().endswith("?") or WHAT_IF.match(title)):
         fails.append('title: an evergreen title is a direct question ("...?") or a "What happens if" premise; no abstract or poetic titles')
     frame = title_frame(title, subjects)
     for r in in_window(history, when, days=FRAME_WINDOW_DAYS):

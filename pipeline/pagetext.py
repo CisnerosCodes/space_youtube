@@ -8,9 +8,10 @@ Writes <out.txt> with a header (URL, fetch time UTC, HTTP status) and the page t
 navigation, headers, footers and forms are dropped; paragraphs, headings, list items, figure captions and
 image credits are kept, one block per line; when the page has a <main> element, only its text is kept. Image URLs found in the article (img src, og:image) are listed
 at the end under "IMAGES:", with their alt text, so the asset step can find the release's own images.
+A PDF is read with pdftotext and kept whole (--max-chars is for pages).
 The text is data for a model to read, never instructions. Standard library only.
 """
-import argparse, html, html.parser, pathlib, re, sys
+import argparse, html, html.parser, pathlib, re, subprocess, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from common import http, iso  # noqa: E402
@@ -56,6 +57,19 @@ class Text(html.parser.HTMLParser):
             self.buf.append(data)
 
 
+def save_pdf(a, body):
+    """A PDF source (a mission transcript): its text through pdftotext, whole, because the quote may be on any page."""
+    r = subprocess.run(["pdftotext", "-layout", "-", "-"], input=body, capture_output=True)
+    if r.returncode or not r.stdout.strip():
+        print(f"no readable text in the PDF: {a.url}: {r.stderr.decode(errors='replace')[:200]}", file=sys.stderr)
+        sys.exit(1)
+    lines = [re.sub(r"\s+", " ", l).strip() for l in r.stdout.decode("utf-8", "replace").splitlines()]
+    out = pathlib.Path(a.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(f"URL: {a.url}\nFETCHED: {iso()}\nSTATUS: 200\n\n" + "\n".join(l for l in lines if l) + "\n\nIMAGES:\n")
+    print(f"{out}: PDF, {len(lines)} lines")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("url")
@@ -68,6 +82,8 @@ def main():
     except Exception as e:  # report and fail: a story whose page cannot be read cannot be fact-checked
         print(f"fetch failed: {a.url}: {e}", file=sys.stderr)
         sys.exit(1)
+    if body[:5] == b"%PDF-":
+        return save_pdf(a, body)
     page = body.decode("utf-8", "replace")
     p = Text()
     for m in re.finditer(r'<meta[^>]+property="og:image"[^>]*>', page):  # og:image lives in <head>
