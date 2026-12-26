@@ -1,0 +1,44 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "created": "2026-12-26T18:03:43+00:00",
+ "text": "This is Channel 9. If your radio starts talking at night, do not answer it. In 2018, a man in Canada was listening to satellites. He heard one that should have been dead. It belonged to NASA. It had been missing for twelve years. The mission was over. Everyone had moved on. But it was still up there. Still spinning. Still calling. Nobody was calling back. In other news, Channel 9 went off the air in 1987. So who are you listening to?",
+ "usd": 0.012554,
+ "cost": {
+  "total_usd": 0.012554,
+  "estimated": true
+ },
+ "verified": true,
+ "checks": {
+  "voice": {
+   "ok": true,
+   "counts": {
+    "content": 0,
+    "spelling": 0,
+    "minor": 0,
+    "joined": 0,
+    "contraction": 0
+   },
+   "script_tokens": 83,
+   "heard_tokens": 83,
+   "differences": [],
+   "joined": [],
+   "heard": "This is Channel 9. If your radio starts talking at night, do not answer it. In 2018, a man in Canada was listening to satellites. He heard one that should have been dead. It belonged to NASA. It had been missing for 12 years. The mission was over. Everyone had moved on. But it was still up there, still spinning. Still calling. Nobody was calling back. In other news, Channel 9 went off the air in 1987. So, who are you listening to?"
+  },
+  "final_mix": {
+   "ok": true,
+   "counts": {
+    "content": 0,
+    "spelling": 0,
+    "minor": 0,
+    "joined": 0,
+    "contraction": 0
+   },
+   "script_tokens": 83,
+   "heard_tokens": 83,
+   "differences": [],
+   "joined": [],
+   "heard": "This is Channel 9. If your radio starts talking at night, do not answer it. In 2018, a man in Canada was listening to satellites. He heard one that should have been dead. It belonged to NASA. It had been missing for 12 years. The mission was over. Everyone had moved on. But it was still up there. Still spinning. Still calling. Nobody was calling back. In other news, Channel 9 went off the air in 1987. So, who are you listening to?"
+  }
+ }
+}

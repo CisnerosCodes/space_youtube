@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-26T11:24:34Z",
+ "fetched": "2026-12-26T18:04:02Z",
  "channel_id": "UC30o4V9vQ6ReBOpbCY2_7lg",
  "title": "Downlink Cat",
  "subscribers": 22,
- "views": 18888,
- "video_count": 46,
+ "views": 19016,
+ "video_count": 47,
  "videos": [
   {
    "video_id": "RnfeV1Nu2hU",
@@ -1164,7 +1164,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 39,
-   "views": 1679,
+   "views": 1680,
    "likes": 16,
    "comments": 0,
    "series": "Space History"
@@ -1193,7 +1193,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 38,
-   "views": 998,
+   "views": 1001,
    "likes": 10,
    "comments": 3,
    "series": "How Does That Work"
@@ -1222,7 +1222,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 41,
-   "views": 201,
+   "views": 205,
    "likes": 4,
    "comments": 0,
    "series": "By the Numbers"
@@ -1251,10 +1251,39 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 38,
-   "views": 157,
+   "views": 195,
    "likes": 2,
    "comments": 0,
    "series": "How Does That Work"
+  },
+  {
+   "video_id": "fEhZqLrH7CI",
+   "title": "Can the Sun Rise Twice in One Morning on Mercury?",
+   "tags": [
+    "BepiColombo",
+    "Downlink Cat",
+    "Mercury",
+    "NASA",
+    "What If",
+    "astronomy",
+    "dc-bed-bedE_arp",
+    "dc-hook-reveal",
+    "dc-key-explainer--mercury-sunrise",
+    "dc-peg-evergreen",
+    "dc-pose-dot_ride",
+    "planets",
+    "solar system",
+    "space facts",
+    "sunrise"
+   ],
+   "publish_at": "2026-12-26T17:00:27Z",
+   "privacy": "public",
+   "scheduled": false,
+   "seconds": 40,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "series": "What If"
   }
  ]
 }

@@ -1,0 +1,22 @@
+{
+  "checked": "2026-12-26T18:04:01Z",
+  "publish_at": "2026-12-27T17:00:00Z",
+  "passed": true,
+  "fails": [],
+  "info": {
+    "channel_videos": 47,
+    "log_lines_repaired": 0,
+    "channel_read": "2026-12-26T18:04:02Z",
+    "style": "channel-9",
+    "ending": "cut",
+    "show_mix_7d": {
+      "Space Explained": 5,
+      "Space News": 2
+    },
+    "lufs": -13.7,
+    "true_peak": -1.9,
+    "video": "1080x1920, 36.9 s",
+    "quotes": "quotecheck exit 0"
+  },
+  "dry_run": false
+}

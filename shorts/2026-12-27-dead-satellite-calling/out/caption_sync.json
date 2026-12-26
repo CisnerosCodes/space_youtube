@@ -1,0 +1,175 @@
+{
+ "method": "first word of each caption phrase, 30 fps frames",
+ "outsideTwoFrames": [],
+ "maxAbsDiffFrames": 0.9,
+ "rows": [
+  {
+   "text": "THIS IS CHANNEL 9",
+   "spokenFrame": 13.5,
+   "shownFrame": 14,
+   "diff": 0.5
+  },
+  {
+   "text": "IF YOUR RADIO STARTS",
+   "spokenFrame": 67.8,
+   "shownFrame": 68,
+   "diff": 0.2
+  },
+  {
+   "text": "TALKING AT NIGHT",
+   "spokenFrame": 97.8,
+   "shownFrame": 98,
+   "diff": 0.2
+  },
+  {
+   "text": "DO NOT ANSWER IT",
+   "spokenFrame": 135.3,
+   "shownFrame": 136,
+   "diff": 0.7
+  },
+  {
+   "text": "IN 2018",
+   "spokenFrame": 181.2,
+   "shownFrame": 182,
+   "diff": 0.8
+  },
+  {
+   "text": "A MAN IN CANADA",
+   "spokenFrame": 218.9,
+   "shownFrame": 219,
+   "diff": 0.1
+  },
+  {
+   "text": "WAS LISTENING TO",
+   "spokenFrame": 243.6,
+   "shownFrame": 244,
+   "diff": 0.4
+  },
+  {
+   "text": "SATELLITES",
+   "spokenFrame": 263.8,
+   "shownFrame": 264,
+   "diff": 0.2
+  },
+  {
+   "text": "HE HEARD ONE",
+   "spokenFrame": 292.7,
+   "shownFrame": 293,
+   "diff": 0.3
+  },
+  {
+   "text": "THAT SHOULD HAVE",
+   "spokenFrame": 310.7,
+   "shownFrame": 311,
+   "diff": 0.3
+  },
+  {
+   "text": "BEEN DEAD",
+   "spokenFrame": 331.3,
+   "shownFrame": 332,
+   "diff": 0.7
+  },
+  {
+   "text": "IT BELONGED TO",
+   "spokenFrame": 367.0,
+   "shownFrame": 367,
+   "diff": 0.0
+  },
+  {
+   "text": "NASA",
+   "spokenFrame": 391.8,
+   "shownFrame": 391,
+   "diff": -0.8
+  },
+  {
+   "text": "IT HAD BEEN MISSING",
+   "spokenFrame": 427.1,
+   "shownFrame": 428,
+   "diff": 0.9
+  },
+  {
+   "text": "FOR 12 YEARS",
+   "spokenFrame": 447.0,
+   "shownFrame": 447,
+   "diff": 0.0
+  },
+  {
+   "text": "THE MISSION WAS OVER",
+   "spokenFrame": 512.7,
+   "shownFrame": 513,
+   "diff": 0.3
+  },
+  {
+   "text": "EVERYONE HAD MOVED ON",
+   "spokenFrame": 566.9,
+   "shownFrame": 567,
+   "diff": 0.1
+  },
+  {
+   "text": "BUT IT WAS",
+   "spokenFrame": 628.3,
+   "shownFrame": 629,
+   "diff": 0.7
+  },
+  {
+   "text": "STILL UP THERE",
+   "spokenFrame": 637.8,
+   "shownFrame": 637,
+   "diff": -0.8
+  },
+  {
+   "text": "STILL SPINNING",
+   "spokenFrame": 674.7,
+   "shownFrame": 675,
+   "diff": 0.3
+  },
+  {
+   "text": "STILL CALLING",
+   "spokenFrame": 718.3,
+   "shownFrame": 719,
+   "diff": 0.7
+  },
+  {
+   "text": "NOBODY WAS CALLING BACK",
+   "spokenFrame": 759.2,
+   "shownFrame": 760,
+   "diff": 0.8
+  },
+  {
+   "text": "IN OTHER NEWS",
+   "spokenFrame": 839.7,
+   "shownFrame": 840,
+   "diff": 0.3
+  },
+  {
+   "text": "CHANNEL 9",
+   "spokenFrame": 867.8,
+   "shownFrame": 868,
+   "diff": 0.2
+  },
+  {
+   "text": "WENT OFF THE AIR",
+   "spokenFrame": 885.9,
+   "shownFrame": 886,
+   "diff": 0.1
+  },
+  {
+   "text": "IN 1987",
+   "spokenFrame": 913.4,
+   "shownFrame": 914,
+   "diff": 0.6
+  },
+  {
+   "text": "SO WHO ARE YOU",
+   "spokenFrame": 990.4,
+   "shownFrame": 991,
+   "diff": 0.6
+  },
+  {
+   "text": "LISTENING TO?",
+   "spokenFrame": 1034.2,
+   "shownFrame": 1035,
+   "diff": 0.8
+  }
+ ]
+}

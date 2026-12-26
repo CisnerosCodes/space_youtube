@@ -1,0 +1,98 @@
+[
+ {
+  "line": "2",
+  "claim": "A man in Canada was listening to satellites",
+  "quote": "Amateur astronomer Scott Tilley in Roberts Creek, British Columbia, using his home satellite detection rig, begins his nightly sky scan",
+  "url": "https://www.nasa.gov/feature/goddard/2018/a-detailed-timeline-of-the-image-mission-recovery",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "He heard one he did not expect",
+  "quote": "Tilley detects an unexpected radio frequency signal.",
+  "url": "https://www.nasa.gov/feature/goddard/2018/a-detailed-timeline-of-the-image-mission-recovery",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "It should have been dead",
+  "quote": "a 2007 eclipse came and went while IMAGE remained silent, and the mission was declared over.",
+  "url": "https://www.nasa.gov/feature/goddard/2018/a-detailed-timeline-of-the-image-mission-recovery",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "It belonged to NASA",
+  "quote": "it came back as NASA spacecraft 26113, corresponding to the IMAGE mission.",
+  "url": "https://www.nasa.gov/feature/goddard/2018/a-detailed-timeline-of-the-image-mission-recovery",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "It had been missing for twelve years (Dec. 2005 to Jan. 2018)",
+  "quote": "contact was unexpectedly lost on Dec. 18, 2005.",
+  "url": "https://www.nasa.gov/feature/goddard/2018/nasa-image-confirmed",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "4",
+  "claim": "The mission was over",
+  "quote": "After a 2007 eclipse failed to induce a reboot, the mission was declared over.",
+  "url": "https://www.nasa.gov/feature/goddard/2018/nasa-image-confirmed",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "4",
+  "claim": "Still spinning",
+  "quote": "Oscillation of the signal was also consistent with the last known spin rate for IMAGE.",
+  "url": "https://www.nasa.gov/feature/goddard/2018/nasa-image-confirmed",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "4",
+  "claim": "Still calling",
+  "quote": "suggesting based on analysis of the Doppler Curve that the spacecraft has been transmitting since at least May 4, 2017.",
+  "url": "https://www.nasa.gov/feature/goddard/2018/a-detailed-timeline-of-the-image-mission-recovery",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "Everyone had moved on",
+  "quote": "The types of hardware and operating systems used in the IMAGE Mission Operations Center no longer exist",
+  "url": "https://www.nasa.gov/feature/goddard/2018/nasa-image-confirmed",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "5",
+  "claim": "Nobody was calling back: nobody else had detected it",
+  "quote": "No one else had detected this satellite in recent years.",
+  "url": "https://www.nasa.gov/feature/goddard/2018/a-detailed-timeline-of-the-image-mission-recovery",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "screen",
+  "claim": "Last contact: Dec 18, 2005",
+  "quote": "until its last contact on Dec. 18, 2005.",
+  "url": "https://www.nasa.gov/feature/goddard/2018/a-detailed-timeline-of-the-image-mission-recovery",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "screen",
+  "claim": "Spacecraft ID 166",
+  "quote": "at last reads its ID number: 166, matching the IMAGE spacecraft.",
+  "url": "https://www.nasa.gov/feature/goddard/2018/a-detailed-timeline-of-the-image-mission-recovery",
+  "match": true,
+  "page_file": "source1.txt"
+ }
+]

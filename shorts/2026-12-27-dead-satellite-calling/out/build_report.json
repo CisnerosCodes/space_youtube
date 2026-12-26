@@ -1,0 +1,37 @@
+{
+ "built": "2026-12-26T18:03:08+00:00",
+ "style": "channel-9",
+ "ending": "cut",
+ "size": [
+  1080,
+  1920
+ ],
+ "frames": 1108,
+ "seconds": 36.93,
+ "bed": "c9_ep1_music_box",
+ "cat": {
+  "opening": "anchor_desk"
+ },
+ "fourthWall": false,
+ "hook": {
+  "type": "midthought",
+  "text": "A dead NASA satellite was still calling"
+ },
+ "beats": [
+  {
+   "type": "hook",
+   "T0": 0,
+   "T1": 66
+  }
+ ],
+ "creditAudit": {
+  "photoFrames": 0,
+  "photoMisses": 0,
+  "sourceFrames": 647,
+  "sourceMisses": 0,
+  "illustrationFrames": 0,
+  "illustrationMisses": 0,
+  "note": "the pictures are drawn animation; there is no AI image, so no frame needs the AI illustration label"
+ },
+ "problems": []
+}
