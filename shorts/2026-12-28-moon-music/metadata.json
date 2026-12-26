@@ -1,0 +1,33 @@
+{
+ "title": "What Was the Music Apollo 10 Heard Behind the Moon?",
+ "title_hook": "consequence",
+ "trial": "channel-9",
+ "peg": "evergreen",
+ "peg_event": null,
+ "description": "In May 1969, the crew of Apollo 10 was behind the Moon, out of contact with Earth, when a whistling sound came through their headsets. NASA's cockpit transcript has them calling it music, and John Young saying nobody would believe them. About an hour and a half later, Tom Stafford traced the noise to one of their own radio channels, VHF B.\n\nThe transcript is real. Channel 9 is made up.\n\nSources:\nhttps://www.nasa.gov/wp-content/uploads/2026/01/as10-lm.pdf\nhttps://www.nasa.gov/history/charlie-brown-and-snoopy-in-lunar-orbit/\n\nCredits:\nAll pictures are original animation, not to scale. The astronauts are drawings, not portraits. The music is a new recording made for this Short, not the sound the crew heard.\n\nNarration: AI voice. Music and sound effects: made with code for this channel. Mascot: original animation.",
+ "tags": [
+  "space horror",
+  "scary space facts",
+  "Apollo 10",
+  "Apollo 10 moon music",
+  "far side of the Moon",
+  "NASA",
+  "space mystery",
+  "analog horror",
+  "true space stories",
+  "Downlink Cat"
+ ],
+ "series": "How Does That Work",
+ "show": "Space Explained",
+ "story_key": "apollo-10:moon-music",
+ "subjects": [
+  "Apollo 10"
+ ],
+ "hook_type": "question",
+ "fourth_wall": false,
+ "tone": "normal",
+ "follow_up_of": null,
+ "ai_disclosure": true,
+ "related_long_form": null,
+ "made_for_kids": false
+}

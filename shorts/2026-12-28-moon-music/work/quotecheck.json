@@ -1,0 +1,58 @@
+[
+ {
+  "line": "2",
+  "claim": "1969, Apollo 10",
+  "quote": "Apollo 10 slipped behind the Moon, and communications with Mission Control was temporarily cut off",
+  "url": "https://www.nasa.gov/history/charlie-brown-and-snoopy-in-lunar-orbit/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "Three astronauts",
+  "quote": "Commander Thomas P. Stafford, Lunar Module Pilot Eugene A. Cernan, and Command Module Pilot John W. Young",
+  "url": "https://www.nasa.gov/history/charlie-brown-and-snoopy-in-lunar-orbit/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "You hear that? That whistling sound?",
+  "quote": "You hear that? That whistling sound?",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/01/as10-lm.pdf",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "3",
+  "claim": "The man in the other ship heard it too (CMP is John Young, in the command module)",
+  "quote": "Did you hear that whistling sound, too?",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/01/as10-lm.pdf",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Two in the lander, one in the other ship",
+  "quote": "Stafford and Cernan transferred to Snoopy, leaving Young in Charlie Brown",
+  "url": "https://www.nasa.gov/history/charlie-brown-and-snoopy-in-lunar-orbit/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "Nobody will believe us",
+  "quote": "Nobody will believe us.",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/01/as10-lm.pdf",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "5",
+  "claim": "On their own radio",
+  "quote": "That weird noise is on VHF B.",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/01/as10-lm.pdf",
+  "match": true,
+  "page_file": "source2.txt"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "line": "2",
+  "claim": "Two men walked on the Moon",
+  "quote": "Moon-walking astronauts Neil Armstrong and Edwin Aldrin Jr.",
+  "url": "https://images-api.nasa.gov/search?q=as11-44-6642",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "The third stayed in orbit",
+  "quote": "The landing craft is separated from the command module, in which Collins continues to orbit the Moon.",
+  "url": "https://www.nasa.gov/wp-content/uploads/static/history/ap11ann/apollo11_log/log.htm",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "3",
+  "claim": "47 minutes behind the Moon; nobody that alone since Adam",
+  "quote": "Not since Adam has any human known such solitude as Mike Collins is experiencing during this 47 minutes of each lunar revolution",
+  "url": "https://www.nasa.gov/wp-content/uploads/static/history/ap11ann/apollo11_log/log.htm",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "3",
+  "claim": "It was Mission Control that said it",
+  "quote": "still circling the Moon in the Command/Service Module, Mission Control observes",
+  "url": "https://www.nasa.gov/wp-content/uploads/static/history/ap11ann/apollo11_log/log.htm",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "3",
+  "claim": "He lost the Earth: nobody to talk to",
+  "quote": "with no one to talk to except his tape recorder aboard Columbia.",
+  "url": "https://www.nasa.gov/wp-content/uploads/static/history/ap11ann/apollo11_log/log.htm",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "4",
+  "claim": "The picture: two men in the lander, the Earth behind",
+  "quote": "With a half-Earth in the background, the Lunar Module ascent stage with Moon-walking astronauts Neil Armstrong and Edwin Aldrin Jr. approaches",
+  "url": "https://images-api.nasa.gov/search?q=as11-44-6642",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "He took it, from the other ship",
+  "quote": "Command Module manned by Michael Collins",
+  "url": "https://images-api.nasa.gov/search?q=as11-44-6642",
+  "match": true,
+  "page_file": "source1.txt"
+ }
+]

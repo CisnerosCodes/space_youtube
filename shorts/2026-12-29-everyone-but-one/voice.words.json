@@ -1,0 +1,479 @@
+{
+ "words": [
+  {
+   "w": "This",
+   "start": 0.36,
+   "end": 0.58
+  },
+  {
+   "w": "is",
+   "start": 0.58,
+   "end": 0.88
+  },
+  {
+   "w": "Channel",
+   "start": 0.88,
+   "end": 1.24
+  },
+  {
+   "w": "9.",
+   "start": 1.24,
+   "end": 1.76
+  },
+  {
+   "w": "If",
+   "start": 2.34,
+   "end": 2.48
+  },
+  {
+   "w": "everyone",
+   "start": 2.48,
+   "end": 2.86
+  },
+  {
+   "w": "is",
+   "start": 2.86,
+   "end": 3.14
+  },
+  {
+   "w": "in",
+   "start": 3.14,
+   "end": 3.26
+  },
+  {
+   "w": "the",
+   "start": 3.26,
+   "end": 3.3
+  },
+  {
+   "w": "photograph,",
+   "start": 3.3,
+   "end": 3.96
+  },
+  {
+   "w": "ask",
+   "start": 3.96,
+   "end": 4.56
+  },
+  {
+   "w": "who",
+   "start": 4.56,
+   "end": 4.86
+  },
+  {
+   "w": "took",
+   "start": 4.86,
+   "end": 5.06
+  },
+  {
+   "w": "it.",
+   "start": 5.06,
+   "end": 5.42
+  },
+  {
+   "w": "In",
+   "start": 5.42,
+   "end": 5.66
+  },
+  {
+   "w": "1969,",
+   "start": 5.66,
+   "end": 6.7
+  },
+  {
+   "w": "two",
+   "start": 6.7,
+   "end": 7.1
+  },
+  {
+   "w": "men",
+   "start": 7.1,
+   "end": 7.38
+  },
+  {
+   "w": "walked",
+   "start": 7.38,
+   "end": 7.7
+  },
+  {
+   "w": "on",
+   "start": 7.7,
+   "end": 7.9
+  },
+  {
+   "w": "the",
+   "start": 7.9,
+   "end": 8.0
+  },
+  {
+   "w": "moon.",
+   "start": 8.0,
+   "end": 8.28
+  },
+  {
+   "w": "The",
+   "start": 8.82,
+   "end": 8.98
+  },
+  {
+   "w": "third",
+   "start": 8.98,
+   "end": 9.24
+  },
+  {
+   "w": "stayed",
+   "start": 9.24,
+   "end": 9.62
+  },
+  {
+   "w": "in",
+   "start": 9.62,
+   "end": 9.9
+  },
+  {
+   "w": "orbit.",
+   "start": 9.9,
+   "end": 10.4
+  },
+  {
+   "w": "Alone,",
+   "start": 10.92,
+   "end": 11.42
+  },
+  {
+   "w": "every",
+   "start": 11.42,
+   "end": 11.98
+  },
+  {
+   "w": "time",
+   "start": 11.98,
+   "end": 12.3
+  },
+  {
+   "w": "he",
+   "start": 12.3,
+   "end": 12.5
+  },
+  {
+   "w": "went",
+   "start": 12.5,
+   "end": 12.68
+  },
+  {
+   "w": "behind",
+   "start": 12.68,
+   "end": 12.92
+  },
+  {
+   "w": "the",
+   "start": 12.92,
+   "end": 13.1
+  },
+  {
+   "w": "moon,",
+   "start": 13.1,
+   "end": 13.42
+  },
+  {
+   "w": "he",
+   "start": 13.42,
+   "end": 13.62
+  },
+  {
+   "w": "lost",
+   "start": 13.62,
+   "end": 13.9
+  },
+  {
+   "w": "the",
+   "start": 13.9,
+   "end": 14.12
+  },
+  {
+   "w": "Earth",
+   "start": 14.12,
+   "end": 14.32
+  },
+  {
+   "w": "for",
+   "start": 14.32,
+   "end": 14.68
+  },
+  {
+   "w": "47",
+   "start": 14.68,
+   "end": 15.1
+  },
+  {
+   "w": "minutes.",
+   "start": 15.1,
+   "end": 15.66
+  },
+  {
+   "w": "Mission",
+   "start": 16.5,
+   "end": 16.68
+  },
+  {
+   "w": "Control",
+   "start": 16.68,
+   "end": 17.0
+  },
+  {
+   "w": "said",
+   "start": 17.0,
+   "end": 17.24
+  },
+  {
+   "w": "nobody",
+   "start": 17.24,
+   "end": 17.56
+  },
+  {
+   "w": "had",
+   "start": 17.56,
+   "end": 17.78
+  },
+  {
+   "w": "been",
+   "start": 17.78,
+   "end": 17.92
+  },
+  {
+   "w": "that",
+   "start": 17.92,
+   "end": 18.06
+  },
+  {
+   "w": "alone",
+   "start": 18.06,
+   "end": 18.3
+  },
+  {
+   "w": "since",
+   "start": 18.3,
+   "end": 18.88
+  },
+  {
+   "w": "Adam.",
+   "start": 18.88,
+   "end": 19.36
+  },
+  {
+   "w": "Then",
+   "start": 19.77,
+   "end": 20.09
+  },
+  {
+   "w": "he",
+   "start": 20.09,
+   "end": 20.39
+  },
+  {
+   "w": "took",
+   "start": 20.39,
+   "end": 20.65
+  },
+  {
+   "w": "this",
+   "start": 20.65,
+   "end": 20.85
+  },
+  {
+   "w": "picture.",
+   "start": 20.85,
+   "end": 21.43
+  },
+  {
+   "w": "Two",
+   "start": 21.45,
+   "end": 22.09
+  },
+  {
+   "w": "men",
+   "start": 22.09,
+   "end": 22.33
+  },
+  {
+   "w": "in",
+   "start": 22.33,
+   "end": 22.51
+  },
+  {
+   "w": "the",
+   "start": 22.51,
+   "end": 22.59
+  },
+  {
+   "w": "lander,",
+   "start": 22.59,
+   "end": 22.99
+  },
+  {
+   "w": "behind",
+   "start": 22.99,
+   "end": 23.65
+  },
+  {
+   "w": "them",
+   "start": 23.65,
+   "end": 23.97
+  },
+  {
+   "w": "the",
+   "start": 23.97,
+   "end": 24.45
+  },
+  {
+   "w": "earth.",
+   "start": 24.45,
+   "end": 24.95
+  },
+  {
+   "w": "Everyone",
+   "start": 25.53,
+   "end": 25.85
+  },
+  {
+   "w": "alive",
+   "start": 25.85,
+   "end": 26.17
+  },
+  {
+   "w": "is",
+   "start": 26.17,
+   "end": 26.71
+  },
+  {
+   "w": "somewhere",
+   "start": 26.71,
+   "end": 27.09
+  },
+  {
+   "w": "in",
+   "start": 27.09,
+   "end": 27.57
+  },
+  {
+   "w": "this",
+   "start": 27.57,
+   "end": 27.79
+  },
+  {
+   "w": "picture.",
+   "start": 27.79,
+   "end": 28.27
+  },
+  {
+   "w": "Everyone",
+   "start": 28.7,
+   "end": 29.16
+  },
+  {
+   "w": "except",
+   "start": 29.16,
+   "end": 29.82
+  },
+  {
+   "w": "him.",
+   "start": 29.82,
+   "end": 30.58
+  },
+  {
+   "w": "In",
+   "start": 31.58,
+   "end": 31.68
+  },
+  {
+   "w": "other",
+   "start": 31.68,
+   "end": 31.84
+  },
+  {
+   "w": "news,",
+   "start": 31.84,
+   "end": 32.28
+  },
+  {
+   "w": "we",
+   "start": 32.28,
+   "end": 32.68
+  },
+  {
+   "w": "did",
+   "start": 32.68,
+   "end": 32.9
+  },
+  {
+   "w": "a",
+   "start": 32.9,
+   "end": 33.1
+  },
+  {
+   "w": "second",
+   "start": 33.1,
+   "end": 33.46
+  },
+  {
+   "w": "count.",
+   "start": 33.46,
+   "end": 33.94
+  },
+  {
+   "w": "There",
+   "start": 33.94,
+   "end": 34.56
+  },
+  {
+   "w": "are",
+   "start": 34.56,
+   "end": 34.74
+  },
+  {
+   "w": "two",
+   "start": 34.74,
+   "end": 35.08
+  },
+  {
+   "w": "people",
+   "start": 35.08,
+   "end": 35.42
+  },
+  {
+   "w": "behind",
+   "start": 35.42,
+   "end": 35.9
+  },
+  {
+   "w": "the",
+   "start": 35.9,
+   "end": 36.04
+  },
+  {
+   "w": "camera.",
+   "start": 36.04,
+   "end": 36.44
+  },
+  {
+   "w": "Do",
+   "start": 37.7,
+   "end": 37.8
+  },
+  {
+   "w": "not",
+   "start": 37.8,
+   "end": 38.18
+  },
+  {
+   "w": "turn",
+   "start": 38.18,
+   "end": 38.64
+  },
+  {
+   "w": "around.",
+   "start": 38.64,
+   "end": 39.38
+  }
+ ]
+}

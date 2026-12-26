@@ -1,0 +1,193 @@
+{
+ "method": "first word of each caption phrase, 30 fps frames",
+ "outsideTwoFrames": [],
+ "maxAbsDiffFrames": 1.0,
+ "rows": [
+  {
+   "text": "THIS IS CHANNEL 9",
+   "spokenFrame": 13.5,
+   "shownFrame": 14,
+   "diff": 0.5
+  },
+  {
+   "text": "IF YOU HEAR MUSIC",
+   "spokenFrame": 59.1,
+   "shownFrame": 60,
+   "diff": 0.9
+  },
+  {
+   "text": "TONIGHT",
+   "spokenFrame": 81.1,
+   "shownFrame": 82,
+   "diff": 0.9
+  },
+  {
+   "text": "DO NOT HUM ALONG",
+   "spokenFrame": 103.3,
+   "shownFrame": 104,
+   "diff": 0.7
+  },
+  {
+   "text": "IN 1969",
+   "spokenFrame": 151.2,
+   "shownFrame": 152,
+   "diff": 0.8
+  },
+  {
+   "text": "THREE ASTRONAUTS",
+   "spokenFrame": 186.0,
+   "shownFrame": 186,
+   "diff": 0.0
+  },
+  {
+   "text": "FLEW BEHIND THE MOON",
+   "spokenFrame": 218.4,
+   "shownFrame": 219,
+   "diff": 0.6
+  },
+  {
+   "text": "NO CONTACT",
+   "spokenFrame": 269.5,
+   "shownFrame": 270,
+   "diff": 0.5
+  },
+  {
+   "text": "WITH EARTH",
+   "spokenFrame": 284.5,
+   "shownFrame": 285,
+   "diff": 0.5
+  },
+  {
+   "text": "THEN",
+   "spokenFrame": 320.3,
+   "shownFrame": 321,
+   "diff": 0.7
+  },
+  {
+   "text": "THE MUSIC STARTED",
+   "spokenFrame": 339.9,
+   "shownFrame": 340,
+   "diff": 0.1
+  },
+  {
+   "text": "ONE OF THEM SAID",
+   "spokenFrame": 385.9,
+   "shownFrame": 386,
+   "diff": 0.1
+  },
+  {
+   "text": "YOU HEAR THAT?",
+   "spokenFrame": 421.8,
+   "shownFrame": 422,
+   "diff": 0.2
+  },
+  {
+   "text": "THAT WHISTLING SOUND?",
+   "spokenFrame": 439.3,
+   "shownFrame": 440,
+   "diff": 0.7
+  },
+  {
+   "text": "THE MAN IN",
+   "spokenFrame": 503.5,
+   "shownFrame": 504,
+   "diff": 0.5
+  },
+  {
+   "text": "THE OTHER SHIP",
+   "spokenFrame": 517.0,
+   "shownFrame": 518,
+   "diff": 1.0
+  },
+  {
+   "text": "HEARD IT TOO",
+   "spokenFrame": 531.5,
+   "shownFrame": 532,
+   "diff": 0.5
+  },
+  {
+   "text": "HE SAID",
+   "spokenFrame": 571.4,
+   "shownFrame": 572,
+   "diff": 0.6
+  },
+  {
+   "text": "NOBODY WILL",
+   "spokenFrame": 583.3,
+   "shownFrame": 584,
+   "diff": 0.7
+  },
+  {
+   "text": "BELIEVE US",
+   "spokenFrame": 616.0,
+   "shownFrame": 617,
+   "diff": 1.0
+  },
+  {
+   "text": "IT TOOK THEM",
+   "spokenFrame": 654.3,
+   "shownFrame": 655,
+   "diff": 0.7
+  },
+  {
+   "text": "AN HOUR AND A HALF",
+   "spokenFrame": 667.6,
+   "shownFrame": 668,
+   "diff": 0.4
+  },
+  {
+   "text": "TO FIND IT",
+   "spokenFrame": 703.3,
+   "shownFrame": 704,
+   "diff": 0.7
+  },
+  {
+   "text": "IT WAS ON",
+   "spokenFrame": 741.8,
+   "shownFrame": 742,
+   "diff": 0.2
+  },
+  {
+   "text": "THEIR OWN RADIO",
+   "spokenFrame": 755.3,
+   "shownFrame": 756,
+   "diff": 0.7
+  },
+  {
+   "text": "IN OTHER NEWS",
+   "spokenFrame": 812.9,
+   "shownFrame": 813,
+   "diff": 0.1
+  },
+  {
+   "text": "CHANNEL 9",
+   "spokenFrame": 838.1,
+   "shownFrame": 839,
+   "diff": 0.9
+  },
+  {
+   "text": "HAS NEVER PLAYED",
+   "spokenFrame": 856.8,
+   "shownFrame": 857,
+   "diff": 0.2
+  },
+  {
+   "text": "ANY MUSIC",
+   "spokenFrame": 890.9,
+   "shownFrame": 891,
+   "diff": 0.1
+  },
+  {
+   "text": "SO WHAT ARE YOU",
+   "spokenFrame": 969.1,
+   "shownFrame": 970,
+   "diff": 0.9
+  },
+  {
+   "text": "HUMMING?",
+   "spokenFrame": 1017.5,
+   "shownFrame": 1018,
+   "diff": 0.5
+  }
+ ]
+}

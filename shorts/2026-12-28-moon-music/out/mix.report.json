@@ -1,0 +1,10 @@
+{
+ "measured_file": "out/final.mp4",
+ "tool": "ffmpeg ebur128",
+ "loop": false,
+ "final": {
+  "integrated_lufs": -13.6,
+  "lra": 2.7,
+  "true_peak_dbtp": -2.0
+ }
+}

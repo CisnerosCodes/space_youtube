@@ -1,0 +1,229 @@
+{
+ "method": "first word of each caption phrase, 30 fps frames",
+ "outsideTwoFrames": [],
+ "maxAbsDiffFrames": 1.0,
+ "rows": [
+  {
+   "text": "THIS IS CHANNEL 9",
+   "spokenFrame": 13.5,
+   "shownFrame": 14,
+   "diff": 0.5
+  },
+  {
+   "text": "IF EVERYONE IS IN",
+   "spokenFrame": 71.0,
+   "shownFrame": 72,
+   "diff": 1.0
+  },
+  {
+   "text": "THE PHOTOGRAPH",
+   "spokenFrame": 97.0,
+   "shownFrame": 98,
+   "diff": 1.0
+  },
+  {
+   "text": "ASK WHO TOOK IT",
+   "spokenFrame": 128.0,
+   "shownFrame": 129,
+   "diff": 1.0
+  },
+  {
+   "text": "IN 1969",
+   "spokenFrame": 168.6,
+   "shownFrame": 169,
+   "diff": 0.4
+  },
+  {
+   "text": "TWO MEN WALKED",
+   "spokenFrame": 209.8,
+   "shownFrame": 210,
+   "diff": 0.2
+  },
+  {
+   "text": "ON THE MOON",
+   "spokenFrame": 231.1,
+   "shownFrame": 232,
+   "diff": 0.9
+  },
+  {
+   "text": "THE THIRD STAYED",
+   "spokenFrame": 265.0,
+   "shownFrame": 265,
+   "diff": 0.0
+  },
+  {
+   "text": "IN ORBIT",
+   "spokenFrame": 288.7,
+   "shownFrame": 289,
+   "diff": 0.3
+  },
+  {
+   "text": "ALONE",
+   "spokenFrame": 328.1,
+   "shownFrame": 329,
+   "diff": 0.9
+  },
+  {
+   "text": "EVERY TIME HE WENT",
+   "spokenFrame": 355.6,
+   "shownFrame": 356,
+   "diff": 0.4
+  },
+  {
+   "text": "BEHIND THE MOON",
+   "spokenFrame": 380.3,
+   "shownFrame": 381,
+   "diff": 0.7
+  },
+  {
+   "text": "HE LOST THE EARTH",
+   "spokenFrame": 402.7,
+   "shownFrame": 403,
+   "diff": 0.3
+  },
+  {
+   "text": "FOR 47 MINUTES",
+   "spokenFrame": 429.8,
+   "shownFrame": 430,
+   "diff": 0.2
+  },
+  {
+   "text": "MISSION CONTROL SAID",
+   "spokenFrame": 496.2,
+   "shownFrame": 497,
+   "diff": 0.8
+  },
+  {
+   "text": "NOBODY HAD BEEN",
+   "spokenFrame": 517.2,
+   "shownFrame": 518,
+   "diff": 0.8
+  },
+  {
+   "text": "THAT ALONE",
+   "spokenFrame": 537.7,
+   "shownFrame": 538,
+   "diff": 0.3
+  },
+  {
+   "text": "SINCE ADAM",
+   "spokenFrame": 548.6,
+   "shownFrame": 549,
+   "diff": 0.4
+  },
+  {
+   "text": "THEN HE TOOK",
+   "spokenFrame": 596.1,
+   "shownFrame": 597,
+   "diff": 0.9
+  },
+  {
+   "text": "THIS PICTURE",
+   "spokenFrame": 619.6,
+   "shownFrame": 620,
+   "diff": 0.4
+  },
+  {
+   "text": "TWO MEN",
+   "spokenFrame": 648.3,
+   "shownFrame": 649,
+   "diff": 0.7
+  },
+  {
+   "text": "IN THE LANDER",
+   "spokenFrame": 669.5,
+   "shownFrame": 670,
+   "diff": 0.5
+  },
+  {
+   "text": "BEHIND THEM",
+   "spokenFrame": 700.7,
+   "shownFrame": 701,
+   "diff": 0.3
+  },
+  {
+   "text": "THE EARTH",
+   "spokenFrame": 729.5,
+   "shownFrame": 730,
+   "diff": 0.5
+  },
+  {
+   "text": "EVERYONE ALIVE",
+   "spokenFrame": 766.4,
+   "shownFrame": 767,
+   "diff": 0.6
+  },
+  {
+   "text": "IS SOMEWHERE",
+   "spokenFrame": 784.6,
+   "shownFrame": 785,
+   "diff": 0.4
+  },
+  {
+   "text": "IN THIS PICTURE",
+   "spokenFrame": 812.6,
+   "shownFrame": 813,
+   "diff": 0.4
+  },
+  {
+   "text": "EVERYONE",
+   "spokenFrame": 864.1,
+   "shownFrame": 865,
+   "diff": 0.9
+  },
+  {
+   "text": "EXCEPT HIM",
+   "spokenFrame": 888.7,
+   "shownFrame": 889,
+   "diff": 0.3
+  },
+  {
+   "text": "IN OTHER NEWS",
+   "spokenFrame": 950.3,
+   "shownFrame": 951,
+   "diff": 0.7
+  },
+  {
+   "text": "WE DID A",
+   "spokenFrame": 968.5,
+   "shownFrame": 969,
+   "diff": 0.5
+  },
+  {
+   "text": "SECOND COUNT",
+   "spokenFrame": 992.6,
+   "shownFrame": 993,
+   "diff": 0.4
+  },
+  {
+   "text": "THERE ARE TWO",
+   "spokenFrame": 1031.1,
+   "shownFrame": 1032,
+   "diff": 0.9
+  },
+  {
+   "text": "PEOPLE BEHIND",
+   "spokenFrame": 1052.1,
+   "shownFrame": 1053,
+   "diff": 0.9
+  },
+  {
+   "text": "THE CAMERA",
+   "spokenFrame": 1076.1,
+   "shownFrame": 1077,
+   "diff": 0.9
+  },
+  {
+   "text": "DO NOT",
+   "spokenFrame": 1133.8,
+   "shownFrame": 1134,
+   "diff": 0.2
+  },
+  {
+   "text": "TURN AROUND",
+   "spokenFrame": 1145.0,
+   "shownFrame": 1145,
+   "diff": 0.0
+  }
+ ]
+}

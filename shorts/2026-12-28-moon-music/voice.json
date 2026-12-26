@@ -1,0 +1,56 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "created": "2026-12-26T18:24:56+00:00",
+ "text": "This is Channel 9. If you hear music tonight, do not hum along. In 1969, three astronauts flew behind the Moon. No contact with Earth. Then, the music started. One of them said, you hear that? That whistling sound? The man in the other ship heard it too. He said, nobody will believe us. It took them an hour and a half to find it. It was on their own radio. In other news, Channel 9 has never played any music. So what are you humming?",
+ "usd": 0.020542,
+ "cost": {
+  "total_usd": 0.020542,
+  "estimated": true
+ },
+ "verified": true,
+ "checks": {
+  "voice": {
+   "ok": true,
+   "counts": {
+    "content": 0,
+    "spelling": 0,
+    "minor": 0,
+    "joined": 0,
+    "contraction": 0
+   },
+   "script_tokens": 86,
+   "heard_tokens": 86,
+   "differences": [],
+   "joined": [],
+   "heard": "This is Channel 9. If you hear music tonight, do not hum along. In 1969, three astronauts flew behind the moon. No contact with Earth. Then the music started. One of them said, \"You hear that? That whistling sound?\" The man in the other ship heard it too. He said, \"Nobody will believe us.\" It took them an hour and a half to find it. It was on their own radio. In other news, Channel 9 has never played any music. So, what are you humming?"
+  },
+  "final_mix": {
+   "ok": true,
+   "counts": {
+    "content": 0,
+    "spelling": 0,
+    "minor": 1,
+    "joined": 0,
+    "contraction": 0
+   },
+   "script_tokens": 86,
+   "heard_tokens": 86,
+   "differences": [
+    {
+     "script": "in",
+     "heard": "on",
+     "script_index": [
+      41
+     ],
+     "heard_index": [
+      41
+     ],
+     "kind": "minor"
+    }
+   ],
+   "joined": [],
+   "heard": "This is Channel 9. If you hear music tonight, do not hum along. In 1969, three astronauts flew behind the moon. No contact with Earth. Then, the music started. One of them said, \"You hear that? That whistling sound?\" The man on the other ship heard it too. He said, \"Nobody will believe us.\" It took them an hour and a half to find it. It was on their own radio. In other news, Channel 9 has never played any music. So, what are you humming?"
+  }
+ }
+}
