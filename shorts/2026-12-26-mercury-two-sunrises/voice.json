@@ -1,0 +1,95 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "stt_model": "openai/whisper-large-v3",
+ "created": "2026-12-26T11:16:27Z",
+ "seconds": 38.6,
+ "text": "From some parts of Mercury, the morning Sun appears to rise twice. You would watch it rise briefly, set, and rise again. Why? Mercury spins slowly, turning once every 59 Earth days. Its orbit is egg-shaped, and closest to the Sun, the planet is moving fastest. That is when sunrise stops behaving. Up there, the Sun would look more than three times as large as it does from Earth. One full day and night lasts 176 Earth days, just over two Mercury years. This month, two BepiColombo orbiters from Europe and Japan split up around that very planet. So choose your spot well, because only",
+ "direction": "You are a young, nerdy science creator in your early twenties, a little scrawny, filming a vertical video for your followers. Talk like a popular creator on TikTok or YouTube Shorts, not a narrator: conversational, a grin in your voice, genuinely hyped. Hit the hook hard, take a tiny beat before each reveal, punch the key words (twice, briefly, 59, fastest, three, 176, spot), speed up through setup lines and slow down on the payoff. Energy: high. A little more cat: a playful purr on a few r sounds and a small 'mrr'-like rise on the question line. Still natural, never a meow. Curious and quick, a half beat before \"rise again\"; say BepiColombo as Bep-ee-co-LOM-bo; the last word stays open and rising with no trailing breath.",
+ "usd": 0.009395,
+ "cost": {
+  "tts_usd": 0.009095,
+  "stt_usd": 0.000301,
+  "total_usd": 0.009395,
+  "estimated": false,
+  "note": "tts cost from /generation (retried while 404); estimated at 0.000227 USD per audio second when it never answered"
+ },
+ "takes_tried": 1,
+ "chosen_take": 1,
+ "verified": true,
+ "diff": {
+  "ok": true,
+  "counts": {
+   "content": 0,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 0,
+   "contraction": 0
+  },
+  "script_tokens": 106,
+  "heard_tokens": 106,
+  "differences": [],
+  "joined": []
+ },
+ "gaps": [],
+ "takes": [
+  {
+   "take": 1,
+   "file": "work/voice/take1.mp3",
+   "seconds": 40.1,
+   "generation_id": "gen-tts-1798283760-6XFc5YMgA4iP1jqt5aKo",
+   "stt_usd": 0.000301,
+   "gaps": [],
+   "diff": {
+    "ok": true,
+    "counts": {
+     "content": 0,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 0,
+     "contraction": 0
+    },
+    "script_tokens": 106,
+    "heard_tokens": 106,
+    "differences": [],
+    "joined": []
+   },
+   "tts_usd": 0.0090945,
+   "tts_usd_estimated": false
+  }
+ ],
+ "elapsed_s": 26.9,
+ "tightened": {
+  "seconds_before": 40.1,
+  "seconds_after": 38.6,
+  "removed_s": 1.44,
+  "max_pause": 0.34,
+  "keep": 0.26,
+  "cuts": [
+   [
+    6.502,
+    6.618
+   ],
+   [
+    8.044,
+    8.453
+   ],
+   [
+    9.153,
+    9.512
+   ],
+   [
+    13.584,
+    13.68
+   ],
+   [
+    21.74,
+    21.823
+   ],
+   [
+    32.39,
+    32.767
+   ]
+  ]
+ }
+}

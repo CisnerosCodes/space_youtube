@@ -1,0 +1,139 @@
+[
+ {
+  "frame": 83,
+  "fps": 30,
+  "t": 2.767,
+  "type": "reveal_hit",
+  "note": "hook: reveal on \"twice.\" (punch-in zoom)"
+ },
+ {
+  "frame": 83,
+  "fps": 30,
+  "t": 2.767,
+  "type": "reveal",
+  "note": "hook: swell into the reveal on \"twice.\""
+ },
+ {
+  "frame": 108,
+  "fps": 30,
+  "t": 3.6,
+  "type": "hard_cut",
+  "note": "hook leaves up, sunrise arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 234,
+  "fps": 30,
+  "t": 7.8,
+  "type": "scene_move",
+  "note": "sunrise irises into the dot, why opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 298,
+  "fps": 30,
+  "t": 9.933,
+  "type": "scene_move",
+  "note": "why shrinks into the dot, spin opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 329,
+  "fps": 30,
+  "t": 10.967,
+  "type": "number_slam",
+  "note": "spin: 59 counts up",
+  "gain_db": -2
+ },
+ {
+  "frame": 370,
+  "fps": 30,
+  "t": 12.333,
+  "type": "hard_cut",
+  "note": "spin leaves left, orbit arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 393,
+  "fps": 30,
+  "t": 13.1,
+  "type": "cat_in",
+  "note": "the cat enters (pop)"
+ },
+ {
+  "frame": 516,
+  "fps": 30,
+  "t": 17.2,
+  "type": "hard_cut",
+  "note": "orbit leaves up, behave arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 613,
+  "fps": 30,
+  "t": 20.433,
+  "type": "scene_move",
+  "note": "behave irises into the dot, size opens",
+  "gain_db": -1
+ },
+ {
+  "frame": 670,
+  "fps": 30,
+  "t": 22.333,
+  "type": "number_slam",
+  "note": "size: THREE slams in"
+ },
+ {
+  "frame": 736,
+  "fps": 30,
+  "t": 24.533,
+  "type": "hard_cut",
+  "note": "size leaves down, day arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 799,
+  "fps": 30,
+  "t": 26.633,
+  "type": "reveal_hit",
+  "note": "day: reveal on \"176\" (punch-in zoom)"
+ },
+ {
+  "frame": 799,
+  "fps": 30,
+  "t": 26.633,
+  "type": "reveal",
+  "note": "day: swell into the reveal on \"176\""
+ },
+ {
+  "frame": 840,
+  "fps": 30,
+  "t": 28,
+  "type": "cutin",
+  "note": "the reaction cut-in (stunned, 0.50 s)",
+  "sfx": "pop"
+ },
+ {
+  "frame": 885,
+  "fps": 30,
+  "t": 29.5,
+  "type": "number_slam",
+  "note": "years: TWO slams in"
+ },
+ {
+  "frame": 935,
+  "fps": 30,
+  "t": 31.167,
+  "type": "hard_cut",
+  "note": "years leaves left, bepi arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 1137,
+  "fps": 30,
+  "t": 37.9,
+  "type": "impact",
+  "note": "loop: the hook line lands again (loop)",
+  "gain_db": -3
+ }
+]

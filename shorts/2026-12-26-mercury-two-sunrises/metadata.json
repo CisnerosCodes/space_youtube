@@ -1,0 +1,30 @@
+{
+ "title": "Can the Sun Rise Twice in One Morning on Mercury?",
+ "title_hook": "consequence",
+ "peg": "evergreen",
+ "description": "From some parts of Mercury, the morning Sun appears to rise briefly, set, and rise again. It happens when the planet is closest to the Sun and moving fastest. One full day and night on Mercury lasts 176 Earth days.\n\nSources:\nhttps://science.nasa.gov/mercury/facts/\nhttps://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury\n\nCredits:\nMercury globes and Derain basin: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington\nFirst color image from orbit: NASA\n\nNarration: AI voice. Music: AI-generated (Google Lyria). Mascot: original animation.",
+ "tags": [
+  "What If",
+  "Mercury",
+  "sunrise",
+  "planets",
+  "NASA",
+  "BepiColombo",
+  "solar system",
+  "astronomy",
+  "space facts",
+  "Downlink Cat"
+ ],
+ "series": "What If",
+ "show": "Space Explained",
+ "story_key": "explainer:mercury-sunrise",
+ "subjects": [
+  "Mercury"
+ ],
+ "hook_type": "reveal",
+ "fourth_wall": false,
+ "tone": "normal",
+ "ai_disclosure": true,
+ "related_long_form": null,
+ "made_for_kids": false
+}

@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-25T11:25:03Z",
+ "fetched": "2026-12-26T11:24:34Z",
  "channel_id": "UC30o4V9vQ6ReBOpbCY2_7lg",
  "title": "Downlink Cat",
  "subscribers": 22,
- "views": 18625,
- "video_count": 45,
+ "views": 18888,
+ "video_count": 46,
  "videos": [
   {
    "video_id": "RnfeV1Nu2hU",
@@ -878,7 +878,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 600,
-   "views": 251,
+   "views": 253,
    "likes": 3,
    "comments": 0,
    "series": null
@@ -1135,7 +1135,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 41,
-   "views": 445,
+   "views": 446,
    "likes": 5,
    "comments": 0,
    "series": "Launch Day"
@@ -1164,7 +1164,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 39,
-   "views": 1674,
+   "views": 1679,
    "likes": 16,
    "comments": 0,
    "series": "Space History"
@@ -1193,8 +1193,8 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 38,
-   "views": 961,
-   "likes": 9,
+   "views": 998,
+   "likes": 10,
    "comments": 3,
    "series": "How Does That Work"
   },
@@ -1222,10 +1222,39 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 41,
-   "views": 86,
-   "likes": 1,
+   "views": 201,
+   "likes": 4,
    "comments": 0,
    "series": "By the Numbers"
+  },
+  {
+   "video_id": "Y8JZxReDfHk",
+   "title": "A Stuck Clamp Stalled the Christmas Eve Spacewalk",
+   "tags": [
+    "Christmas Eve",
+    "Downlink Cat",
+    "How Does That Work",
+    "ISS",
+    "NASA",
+    "astronauts",
+    "cooling pump",
+    "dc-bed-bedB_lofi",
+    "dc-hook-midthought",
+    "dc-key-space-station--stuck-clamp-spacewalk",
+    "dc-peg-news",
+    "dc-pose-zero_g",
+    "space news",
+    "space station",
+    "spacewalk"
+   ],
+   "publish_at": "2026-12-25T17:00:21Z",
+   "privacy": "public",
+   "scheduled": false,
+   "seconds": 38,
+   "views": 157,
+   "likes": 2,
+   "comments": 0,
+   "series": "How Does That Work"
   }
  ]
 }

@@ -1,0 +1,106 @@
+[
+ {
+  "line": "1",
+  "claim": "The morning Sun appears to rise twice from some parts",
+  "quote": "The morning Sun appears to rise briefly, set, and rise again from some parts of the planet's surface.",
+  "url": "https://science.nasa.gov/mercury/facts/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "It rises briefly, sets, and rises again",
+  "quote": "rise briefly, set, and rise again",
+  "url": "https://science.nasa.gov/mercury/facts/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "One rotation every 59 Earth days",
+  "quote": "Mercury spins slowly on its axis and completes one rotation every 59 Earth days.",
+  "url": "https://science.nasa.gov/mercury/facts/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "The orbit is egg-shaped",
+  "quote": "Mercury's highly eccentric, egg-shaped orbit",
+  "url": "https://science.nasa.gov/mercury/facts/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "Fastest when closest to the Sun",
+  "quote": "when Mercury is moving fastest in its elliptical orbit around the Sun (and it is closest to the Sun)",
+  "url": "https://science.nasa.gov/mercury/facts/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Sun looks more than three times as large",
+  "quote": "the Sun would appear more than three times as large as it does when viewed from Earth",
+  "url": "https://science.nasa.gov/mercury/facts/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "7",
+  "claim": "One solar day is 176 Earth days, just over two Mercury years",
+  "quote": "One Mercury solar day (one full day-night cycle) equals 176 Earth days – just over two years on Mercury.",
+  "url": "https://science.nasa.gov/mercury/facts/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "8",
+  "claim": "Two orbiters in orbit around Mercury this December",
+  "quote": "BepiColombo officially has two spacecraft in orbit around Mercury!",
+  "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "8",
+  "claim": "Europe and Japan",
+  "quote": "ESA’s Mercury Planetary Orbiter (MPO) and JAXA’s Mercury Magnetospheric Orbiter (Mio)",
+  "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Mercury seen by NASA's MESSENGER; credit NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+  "quote": "Mercury",
+  "url": "https://images-api.nasa.gov/search?nasa_id=PIA19412",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "First color image of Mercury from orbit; credit NASA",
+  "quote": "First Color Image of Mercury",
+  "url": "https://images-api.nasa.gov/search?nasa_id=GSFC_20171208_Archive_e001922",
+  "match": true,
+  "page_file": "source4.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Mercury globe, enhanced color; credit NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+  "quote": "Colors of the Innermost Planet",
+  "url": "https://images-api.nasa.gov/search?nasa_id=PIA16853",
+  "match": true,
+  "page_file": "source5.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Mercury globe; credit NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+  "quote": "Mercury Globe",
+  "url": "https://images-api.nasa.gov/search?nasa_id=PIA15160",
+  "match": true,
+  "page_file": "source6.txt"
+ }
+]

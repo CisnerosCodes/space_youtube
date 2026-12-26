@@ -1,0 +1,557 @@
+{
+ "built": "2026-12-26T11:22:06.695Z",
+ "shortDir": "shorts/2026-12-26-mercury-two-sunrises",
+ "style": "classic",
+ "format": "short",
+ "size": [
+  1080,
+  1920
+ ],
+ "ending": "loop",
+ "series": "WHAT IF",
+ "seriesColor": "#B79CFF",
+ "bed": "bedE_arp",
+ "frames": 1170,
+ "seconds": 39,
+ "buildSeconds": 9,
+ "hook": {
+  "type": "reveal",
+  "text": "Can the Sun rise twice on Mercury?",
+  "lines": [
+   "CAN THE SUN",
+   "RISE *TWICE*",
+   "ON MERCURY?"
+  ]
+ },
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 412,
+  "photoMisses": 0,
+  "sourceFrames": 743,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0,
+  "cutinFrames": 15,
+  "cutinMisses": 0
+ },
+ "loop": {
+  "similarity": 0.9837,
+  "firstFrame": 0,
+  "lastFrame": 1169,
+  "threshold": 0.97,
+  "meanAbsDiff": 1.486,
+  "stepBefore": 1.542,
+  "stepAcross": 1.486,
+  "stepAfter": 1.332,
+  "firstPng": "out/loop_first.png",
+  "lastPng": "out/loop_last.png",
+  "captions": "hidden for the comparison",
+  "pngSize": "540 x 960 (half size)",
+  "continuous": true,
+  "ok": true
+ },
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.409,
+  "pictureHoldMaxS": 1.67,
+  "pictureHoldAtFrame": 685,
+  "pictureHoldLimitS": 3,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 3.332,
+  "reveals": [
+   {
+    "beat": "hook",
+    "frame": 83,
+    "word": "twice."
+   },
+   {
+    "beat": "day",
+    "frame": 799,
+    "word": "176"
+   }
+  ],
+  "lastWordEndS": 38.6,
+  "tailS": 0.4,
+  "beats120": 78,
+  "onBeatGrid": true
+ },
+ "next": [],
+ "beats": [
+  {
+   "i": 0,
+   "id": "hook",
+   "type": "hook",
+   "word": 0,
+   "T0": 0,
+   "T1": 108,
+   "end": 120,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": 83
+  },
+  {
+   "i": 1,
+   "id": "sunrise",
+   "type": "diagram",
+   "word": 114,
+   "T0": 108,
+   "T1": 232,
+   "end": 244,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 2,
+   "id": "why",
+   "type": "photo",
+   "word": 239,
+   "T0": 232,
+   "T1": 296,
+   "end": 308,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 3,
+   "id": "spin",
+   "type": "count",
+   "word": 302,
+   "T0": 296,
+   "T1": 370,
+   "end": 382,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 4,
+   "id": "orbit",
+   "type": "diagram",
+   "word": 376,
+   "T0": 370,
+   "T1": 516,
+   "end": 528,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 5,
+   "id": "behave",
+   "type": "diagram",
+   "word": 522,
+   "T0": 516,
+   "T1": 611,
+   "end": 623,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 6,
+   "id": "size",
+   "type": "count",
+   "word": 618,
+   "T0": 611,
+   "T1": 736,
+   "end": 748,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 7,
+   "id": "day",
+   "type": "photo",
+   "word": 742,
+   "T0": 736,
+   "T1": 857,
+   "end": 869,
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 799
+  },
+  {
+   "i": 8,
+   "id": "years",
+   "type": "count",
+   "word": 863,
+   "T0": 857,
+   "T1": 935,
+   "end": 947,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 9,
+   "id": "bepi",
+   "type": "diagram",
+   "word": 941,
+   "T0": 935,
+   "T1": 1054,
+   "end": 1066,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 10,
+   "id": "planet",
+   "type": "photo",
+   "word": 1061,
+   "T0": 1054,
+   "T1": 1087,
+   "end": 1101,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 11,
+   "id": "loop",
+   "type": "loop",
+   "word": 1095,
+   "T0": 1087,
+   "T1": 1170,
+   "end": 1170,
+   "transition": {
+    "type": "iris",
+    "frames": 14,
+    "N": 14
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 0,
+   "f1": 8,
+   "aside": false,
+   "text": "From some"
+  },
+  {
+   "f0": 8,
+   "f1": 50,
+   "aside": false,
+   "text": "parts of Mercury, / the morning"
+  },
+  {
+   "f0": 50,
+   "f1": 114,
+   "aside": false,
+   "text": "Sun appears / to rise twice."
+  },
+  {
+   "f0": 114,
+   "f1": 136,
+   "aside": false,
+   "text": "You would watch"
+  },
+  {
+   "f0": 136,
+   "f1": 239,
+   "aside": false,
+   "text": "it rise briefly, set, / and rise again."
+  },
+  {
+   "f0": 239,
+   "f1": 255,
+   "aside": false,
+   "text": "Why?"
+  },
+  {
+   "f0": 255,
+   "f1": 312,
+   "aside": false,
+   "text": "Mercury spins / slowly, turning"
+  },
+  {
+   "f0": 312,
+   "f1": 376,
+   "aside": false,
+   "text": "once every 59 / Earth days."
+  },
+  {
+   "f0": 376,
+   "f1": 420,
+   "aside": false,
+   "text": "Its orbit / is egg-shaped,"
+  },
+  {
+   "f0": 420,
+   "f1": 464,
+   "aside": false,
+   "text": "and closest / to the Sun,"
+  },
+  {
+   "f0": 464,
+   "f1": 522,
+   "aside": false,
+   "text": "the planet / is moving fastest."
+  },
+  {
+   "f0": 522,
+   "f1": 551,
+   "aside": false,
+   "text": "That is when"
+  },
+  {
+   "f0": 551,
+   "f1": 618,
+   "aside": false,
+   "text": "sunrise stops / behaving."
+  },
+  {
+   "f0": 618,
+   "f1": 660,
+   "aside": false,
+   "text": "Up there, the Sun / would look"
+  },
+  {
+   "f0": 660,
+   "f1": 704,
+   "aside": false,
+   "text": "more than three / times as large"
+  },
+  {
+   "f0": 704,
+   "f1": 742,
+   "aside": false,
+   "text": "as it does / from Earth."
+  },
+  {
+   "f0": 742,
+   "f1": 777,
+   "aside": false,
+   "text": "One full day"
+  },
+  {
+   "f0": 777,
+   "f1": 863,
+   "aside": false,
+   "text": "and night lasts / 176 Earth days,"
+  },
+  {
+   "f0": 863,
+   "f1": 941,
+   "aside": false,
+   "text": "just over two / Mercury years."
+  },
+  {
+   "f0": 941,
+   "f1": 983,
+   "aside": false,
+   "text": "This month, / two BepiColombo"
+  },
+  {
+   "f0": 983,
+   "f1": 1026,
+   "aside": false,
+   "text": "orbiters from / Europe and Japan"
+  },
+  {
+   "f0": 1026,
+   "f1": 1095,
+   "aside": false,
+   "text": "split up around / that very planet."
+  },
+  {
+   "f0": 1095,
+   "f1": 1118,
+   "aside": false,
+   "text": "So choose"
+  },
+  {
+   "f0": 1118,
+   "f1": 1170,
+   "aside": false,
+   "text": "your spot well, / because only"
+  }
+ ],
+ "cues": 18,
+ "cat": {
+  "opening": "dot_ride",
+  "share": 0.553,
+  "framesOn": 647,
+  "windows": [
+   [
+    0,
+    244
+   ],
+   [
+    387,
+    619
+   ],
+   [
+    947,
+    947
+   ],
+   [
+    949,
+    1089
+   ],
+   [
+    1158,
+    1169
+   ]
+  ],
+  "moves": [
+   "open dot_ride",
+   "gasp",
+   "point",
+   "what",
+   "sign",
+   "exit zip",
+   "enter pop",
+   "hold pointer",
+   "use",
+   "shrug",
+   "exit jet",
+   "enter skid",
+   "nod",
+   "push",
+   "bounce",
+   "exit float"
+  ],
+  "tools": [
+   "pointer"
+  ],
+  "customTools": [],
+  "savedToLibrary": [],
+  "cutins": [
+   {
+    "frame": 840,
+    "face": "stunned",
+    "seconds": 0.5,
+    "end": 855,
+    "take": 851,
+    "ground": "amber",
+    "beat": "day",
+    "scale": 1.9,
+    "mouthReach": 109.4
+   }
+  ],
+  "loopFrom": 1158,
+  "hits": 168,
+  "hardHits": 0,
+  "exemptHits": 105
+ },
+ "problems": [],
+ "notes": [
+  "cat leaves the safe zone on 63 frames outside entrances and exits: 498-534, 536-537, 570-593",
+  "beat size: more than 40% of the band y 640 to 1150 is empty (no picture, no line art, no cat) on frames 631, 636, 641, 646, 651, 656 (fill the frame: a larger lens, a lower diagram, the cat)"
+ ],
+ "warnings": [],
+ "qaFrames": [
+  0,
+  54,
+  83,
+  86,
+  107,
+  108,
+  114,
+  120,
+  173,
+  231,
+  232,
+  239,
+  244,
+  268,
+  295,
+  296,
+  302,
+  308,
+  336,
+  369,
+  370,
+  376,
+  382,
+  446,
+  515,
+  516,
+  522,
+  528,
+  567,
+  610,
+  611,
+  618,
+  623,
+  677,
+  735,
+  736,
+  742,
+  748,
+  799,
+  800,
+  802,
+  839,
+  840,
+  842,
+  853,
+  854,
+  855,
+  856,
+  857,
+  863,
+  869,
+  899,
+  934,
+  935,
+  941,
+  947,
+  998,
+  1053,
+  1054,
+  1061,
+  1066,
+  1074,
+  1086,
+  1087,
+  1095,
+  1101,
+  1133,
+  1169
+ ]
+}
