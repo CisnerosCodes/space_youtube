@@ -206,6 +206,25 @@ def test_correction_test():
     assert rules.same_day_rules([longf], when) and not rules.same_day_rules([prev], when)
 
 
+def test_style_trial():
+    """Owner, Dec 26, 2026: on a trial's days only the trial style goes out, and every other rule still applies."""
+    day, after = rules.parse_utc("2026-12-28T17:00:00Z"), rules.parse_utc("2026-12-30T17:00:00Z")
+    assert rules.trial_on(day) == "channel-9" and rules.trial_on(after) is None
+    assert rules.trial_rules({"trial": "channel-9"}, day) == [] and rules.trial_rules({}, after) == []
+    assert rules.trial_rules({}, day) and rules.trial_rules({"trial": "channel-9"}, after) and rules.trial_rules({"trial": "x"}, day)
+    def row(d, vid):
+        return {"publish_at": f"2026-12-{d}T17:00:00Z", "date": f"2026-12-{d}", "title": vid, "video_id": vid, "peg": "evergreen"}
+    hist = [row(25, "a"), row(26, "b"), row(27, "t1")]
+    assert rules.peg_rules({"peg": "evergreen", "trial": "channel-9"}, hist, day) == []
+    assert rules.peg_rules({"peg": "evergreen"}, hist, day)                      # the quota still holds outside the trial style
+    assert rules.peg_rules({"peg": "evergreen"}, hist[1:], after) == []          # a trial Short does not use up the quota
+    meta = {"title": "This Dead NASA Satellite Was Still Calling 12 Years Later", "subjects": ["NASA Satellite"],
+            "peg": "evergreen", "title_hook": "number", "trial": "channel-9"}
+    assert rules.packaging_rules(meta, [], day) == []
+    assert rules.packaging_rules(dict(meta, trial=None), [], after)              # not a question
+    assert rules.packaging_rules(dict(meta, title="It Was Still Calling"), [], day)   # a trial title still names the subject
+
+
 def test_retention_maths():
     import retention
     curve = [[0.1, 1.2], [0.25, 0.8], [0.5, 0.6], [1.0, 0.2]]
