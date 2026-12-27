@@ -32,6 +32,7 @@ Gates:
   quotes     pipeline/quotecheck.py refetches every source now and every quote still matches (exit 0)
   once       not already uploaded; no other Short scheduled within 20 hours of this one, and no other upload of any
              kind (long-form included) on the same UTC day
+  trial      on a style trial's days (rules.TRIALS) only a Short that declares that trial goes out
   peg        (correction test) news-pegged or evergreen; a news peg is a dated event from the last 72 hours or the
              next 14 days, quoted in factcheck.md; at most 2 evergreen Shorts in any 7
   packaging  (correction test) the title names the object or mission, carries a concrete hook (number, date or
@@ -181,6 +182,7 @@ def gates(d, when, skip_quotes=False, offline=False):
     fails += rules.rotation_rules(meta, br, history, when)
     fails += rules.fourth_wall_rules(meta, br, history, when)
     # the correction test (PLAYBOOK.md, Correction test)
+    fails += rules.trial_rules(meta, when)
     fails += rules.peg_rules(meta, history, when, (d / "factcheck.md").read_text() if (d / "factcheck.md").exists() else None)
     fails += rules.packaging_rules(meta, history, when)
     if br is not None:

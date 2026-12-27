@@ -2,7 +2,23 @@
 
 The rules every script, video, title and upload must follow. The pipeline reads this file; change it here, not in code. Rules marked **(gate)** are also enforced by `pipeline/autopublish.py`, which uploads nothing when one fails.
 
-## Correction test, Dec 15 to Dec 28, 2026 (owner decision; read this first)
+## Style trials (owner decision, Dec 26, 2026; read this first)
+The owner ended the correction test two days early ("We can start now") and set the direction: weirder visuals, a planned script with a twist, much richer sound, and space horror as the niche: true space stories, told as something frightening. A style runs for three days, one Short a day at 17:00 UTC. If it does not work, the next style takes its place.
+
+| Order | Style | Days |
+|---|---|---|
+| 1 | **Channel 9** (`channel-9`): a local TV station that went off the air in 1987 is still broadcasting, and the cat reads true space stories at 3:07 in the morning | Dec 27, 28, 29 |
+| 2 | Giant cat | only if Channel 9 does not work |
+| 3 | Safety card | only if the giant cat does not work |
+
+- **(gate) On a trial's days only that style goes out.** `rules.TRIALS` holds the days and a trial Short declares `"trial"` in `metadata.json`. **The unattended daily run makes nothing on those days**, even when it finds nothing scheduled: it logs `skipped` and says so.
+- **The decision on Channel 9 is made on Dec 30**, after 17:00 UTC, when the second Short is 48 hours old. A Short passes above 412 views at 48 hours. Two passes: the style stays. Two misses: the giant cat is next. One of each: the third Short decides on Dec 31.
+- Until that decision the regular format fills Dec 30 onward under the rules below, so no day is lost. With only three Shorts this is a rough read, not proof.
+- What does not change: the hard rules, the fact-check gate, one Short a day, no repeat stories. The frame (the station, 1987, the warnings) is fiction and says nothing about space; every statement about space is real, quoted in `factcheck.md` and labeled with its source on screen. Never imitate a real emergency alert tone.
+- The trial Shorts are drawn with `lab/channel9/` (three.js, rendered frame by frame). They carry no photos unless credited on screen.
+- For a trial Short the news quota and the question-title rule below do not apply, and it does not use up the quota.
+
+## Correction test, Dec 15 to Dec 26, 2026 (closed early by the owner; its rules stay in force for the regular format)
 Why: from Nov 30 channel views per day held (about 223 a day before, 268 after), but the median Short at 7 or more days old fell from 427 views (Nov 11 to 28) to 247 (Dec 1 on), and subscribers per 1,000 views fell from 1.7 to 0.8. Three things changed at once on Nov 30 (cadence about doubled, topics moved from dated news to evergreen explainers, the style went back to v1). Dated news Shorts were consistent (every one from Nov 11 to 28 landed between 172 and 1,220 views); evergreen Shorts ranged from 4 to 1,236, and the Shorts feed tested and dropped the abstract ones. Long-form has not worked yet (116, 57 and 185 views), and the back catalog is dead (the 18 videos before Dec 1 gained 72 views together in 14 days): all growth comes from new Shorts.
 
 This test changes cadence, pegging and packaging only. **The style does not change** (the v1 look: black Full Bleed, amber Telemetry type, the small Night Shift cat), and neither does channel branding, so the test measures one thing at a time. Where a rule below conflicts with a rule further down this file, this section wins until the owner closes the test.
@@ -22,7 +38,7 @@ The owner has moved on to another channel, left Downlink Cat with Claude to impr
 - **Claude decides alone:** topics, titles, scripts, visual style, video length, the posting schedule (never more than one Short a day), the channel description, and merging its own changes into `main`.
 - **Claude asks the owner first:** deleting a video, changing the channel's name or logo, opening an account anywhere, replying to people publicly, and spending above $0.10 per video.
 - Not loosened by this: the news bar, the truth rules, the fact-check gate and the inauthentic-content rules.
-- The owner gets the test report on Dec 28, then one short report every Monday.
+- The owner gets a reading of the closed test on Dec 28 (numbers only; no new change starts from it), then one short report every Monday.
 
 ### What the retention data says (first read Dec 22, 2026)
 This repository is public and YouTube shows these numbers only to the channel owner, so only the conclusions are here. Run `python3 pipeline/retention.py` for the numbers; its table is gitignored. Never commit them or put them in a pull request.
@@ -31,7 +47,7 @@ This repository is public and YouTube shows these numbers only to the channel ow
 - **The cliff is seconds 5 to 10**, right after the hook.
 - Almost all views come from the Shorts feed, and very few viewers subscribe.
 
-### Plan from Dec 29 (after the test is read; nothing here applies before then)
+### Plan from Dec 29 (replaced on Dec 26 by Style trials above; kept as ideas, start none of it while a trial runs)
 Change one thing at a time. Judge each by views at 48 hours, the "stayed" share and subscribers gained.
 1. **A first second that stops the swipe, on a story people already know.** On Dec 22, five Shorts held 40% of all views: four on major missions (Artemis II, MMX, Europa Clipper twice) and "What happens if you fall into Jupiter". Prefer that kind of subject, with a picture that visibly moves in the first second. Target: a "stayed" share at the level of the Shorts above 1,000 views.
 2. **Fix seconds 5 to 10.** The second beat gives a new surprise or image, not background. Target: 70% still watching at 15 seconds.

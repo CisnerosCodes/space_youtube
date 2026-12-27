@@ -24,7 +24,12 @@ Finish with the runbook's report as your final message, 3 to 6 plain lines, form
 
 Moved on Dec 22, 2026: the first daily task ("Downlink Cat daily Short") started a fresh session each day without this repository in its sources, so every push was refused with 403. It is disabled, not deleted. The task above fires into one standing session that was created with the repository attached; its push to `daily-runs` was tested that day. Never enable both: they run at the same minute. A task that fires into a standing session has no completion notification setting, so the phone notifications of the old task are gone.
 
-## Correction test, Dec 15 to Dec 28, 2026
+## Style trials, from Dec 26, 2026
+
+- The owner closed the correction test on Dec 26 and started three-day style trials (`PLAYBOOK.md`, Style trials). The daily task keeps running and makes nothing on a trial day.
+- The project thread that runs the trials makes and schedules the trial Shorts. The weekly report on Dec 28 reads the closed test and starts no change.
+
+## Correction test, Dec 15 to Dec 28, 2026 (closed on Dec 26)
 
 - The daily task's prompt defers to `PLAYBOOK.md` and `pipeline/RUNBOOK.md` from `origin/main`, so the test's rules take effect for the daily run when the pull request that adds them is merged.
 - **Weekly long-form: disabled on Dec 15, 2026** (owner, rule 2: paused until the channel passes 100 subscribers). Its prompt below is kept as it was; re-enable the task in the Claude app when the channel passes 100. `pipeline/longform.py` refuses to upload below 100 as well.
