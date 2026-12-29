@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-28T11:13:58Z",
+ "fetched": "2026-12-29T11:13:52Z",
  "channel_id": "UC30o4V9vQ6ReBOpbCY2_7lg",
  "title": "Downlink Cat",
  "subscribers": 23,
- "views": 19256,
- "video_count": 48,
+ "views": 19680,
+ "video_count": 49,
  "videos": [
   {
    "video_id": "RnfeV1Nu2hU",
@@ -1164,7 +1164,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 39,
-   "views": 1683,
+   "views": 1689,
    "likes": 16,
    "comments": 0,
    "series": "Space History"
@@ -1193,7 +1193,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 38,
-   "views": 1009,
+   "views": 1010,
    "likes": 10,
    "comments": 3,
    "series": "How Does That Work"
@@ -1251,7 +1251,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 38,
-   "views": 238,
+   "views": 239,
    "likes": 2,
    "comments": 0,
    "series": "How Does That Work"
@@ -1309,8 +1309,8 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 37,
-   "views": 271,
-   "likes": 7,
+   "views": 537,
+   "likes": 10,
    "comments": 0,
    "series": null
   },
@@ -1334,12 +1334,12 @@
     "space mystery",
     "true space stories"
    ],
-   "publish_at": "2026-12-28T17:00:00Z",
-   "privacy": "private",
-   "scheduled": true,
+   "publish_at": "2026-12-28T17:00:06Z",
+   "privacy": "public",
+   "scheduled": false,
    "seconds": 37,
-   "views": 0,
-   "likes": 0,
+   "views": 20,
+   "likes": 1,
    "comments": 0,
    "series": null
   },
