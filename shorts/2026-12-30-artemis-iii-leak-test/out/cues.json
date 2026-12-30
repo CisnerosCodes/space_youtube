@@ -1,0 +1,135 @@
+[
+ {
+  "frame": 100,
+  "fps": 30,
+  "t": 3.333,
+  "type": "reveal_hit",
+  "note": "speed: reveal on \".82\" (punch-in zoom)"
+ },
+ {
+  "frame": 100,
+  "fps": 30,
+  "t": 3.333,
+  "type": "reveal",
+  "note": "speed: swell into the reveal on \".82\""
+ },
+ {
+  "frame": 201,
+  "fps": 30,
+  "t": 6.7,
+  "type": "cat_in",
+  "note": "the cat enters (skid)"
+ },
+ {
+  "frame": 213,
+  "fps": 30,
+  "t": 7.1,
+  "type": "number_slam",
+  "note": "weigh: 3.4 MILLION slams in"
+ },
+ {
+  "frame": 269,
+  "fps": 30,
+  "t": 8.967,
+  "type": "hard_cut",
+  "note": "weigh leaves left, miles arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 292,
+  "fps": 30,
+  "t": 9.733,
+  "type": "number_slam",
+  "note": "miles: 4 MILES slams in"
+ },
+ {
+  "frame": 344,
+  "fps": 30,
+  "t": 11.467,
+  "type": "hard_cut",
+  "note": "miles leaves down, lookup arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 473,
+  "fps": 30,
+  "t": 15.767,
+  "type": "cat_chirp",
+  "note": "the cat leans into the lens (fourth-wall aside)"
+ },
+ {
+  "frame": 515,
+  "fps": 30,
+  "t": 17.167,
+  "type": "hard_cut",
+  "note": "the aside snaps back",
+  "sfx": "whoosh_short",
+  "gain_db": -2
+ },
+ {
+  "frame": 571,
+  "fps": 30,
+  "t": 19.033,
+  "type": "number_slam",
+  "note": "test: TANKING TEST slams in"
+ },
+ {
+  "frame": 619,
+  "fps": 30,
+  "t": 20.633,
+  "type": "hard_cut",
+  "note": "test leaves left, teams arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 804,
+  "fps": 30,
+  "t": 26.8,
+  "type": "reveal_hit",
+  "note": "leak: reveal on \"leaks\" (punch-in zoom)"
+ },
+ {
+  "frame": 804,
+  "fps": 30,
+  "t": 26.8,
+  "type": "reveal",
+  "note": "leak: swell into the reveal on \"leaks\""
+ },
+ {
+  "frame": 847,
+  "fps": 30,
+  "t": 28.233,
+  "type": "cutin",
+  "note": "the reaction cut-in (deadpan, 0.60 s)",
+  "sfx": "pop"
+ },
+ {
+  "frame": 874,
+  "fps": 30,
+  "t": 29.133,
+  "type": "reveal_hit",
+  "note": "fix: reveal on \"Redesigned\" (punch-in zoom)"
+ },
+ {
+  "frame": 874,
+  "fps": 30,
+  "t": 29.133,
+  "type": "reveal",
+  "note": "fix: swell into the reveal on \"Redesigned\""
+ },
+ {
+  "frame": 982,
+  "fps": 30,
+  "t": 32.733,
+  "type": "chip_in",
+  "note": "the next dated event appears"
+ },
+ {
+  "frame": 1077,
+  "fps": 30,
+  "t": 35.9,
+  "type": "impact",
+  "note": "loop: the hook line lands again (loop)",
+  "gain_db": -3
+ }
+]

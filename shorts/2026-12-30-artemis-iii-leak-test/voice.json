@@ -1,0 +1,333 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "stt_model": "openai/whisper-large-v3",
+ "created": "2026-12-30T11:17:39Z",
+ "seconds": 36.55,
+ "text": "Artemis III just crawled to the launch pad at a top speed of .82 mph. On Monday, Dec. 28, a 3.4-million-pound rocket rode about 4 miles to Pad 39B. But look up: there is no upper stage and no Orion spacecraft. My headset is not plugged into anything. This trip is for a tanking test, not a launch. Teams will practice loading propellant into the core stage. The catch is the liquid hydrogen line, where teams saw leaks during Artemis I and II tanking. Redesigned quick disconnects on that line face the test, with coverage set for Wednesday, Jan. 6. Checking that fix is the whole reason",
+ "direction": "You are a young, nerdy science creator in your early twenties, a little scrawny, filming a vertical video for your followers. Talk like a popular creator on TikTok or YouTube Shorts, not a narrator: conversational, a grin in your voice, genuinely hyped. Hit the hook hard, take a tiny beat before each reveal, punch the key words (crawled, .82, top, tanking, hydrogen, leaks, Redesigned), speed up through setup lines and slow down on the payoff. Energy: high. A little more cat: a playful purr on a few r sounds and a small 'mrr'-like rise on the question line. Still natural, never a meow. Quick and bright; say the headset line flat and dry, straight to the viewer, then pick the pace back up; the last word stays open and rising.",
+ "usd": 0.028397,
+ "cost": {
+  "tts_usd": 0.026844,
+  "stt_usd": 0.001553,
+  "total_usd": 0.028397,
+  "estimated": false,
+  "note": "tts cost from /generation (retried while 404); estimated at 0.000227 USD per audio second when it never answered"
+ },
+ "takes_tried": 3,
+ "chosen_take": 3,
+ "verified": true,
+ "diff": {
+  "ok": false,
+  "counts": {
+   "content": 1,
+   "spelling": 0,
+   "minor": 0,
+   "joined": 2,
+   "contraction": 0
+  },
+  "script_tokens": 108,
+  "heard_tokens": 110,
+  "differences": [
+   {
+    "script": ".82 mph.",
+    "heard": "0.82 miles per hour.",
+    "script_index": [
+     13
+    ],
+    "heard_index": [
+     13
+    ],
+    "kind": "content"
+   }
+  ],
+  "joined": [
+   {
+    "script": "Dec.",
+    "heard": "December",
+    "script_index": [
+     17
+    ],
+    "heard_index": [
+     19
+    ],
+    "kind": "joined"
+   },
+   {
+    "script": "Jan.",
+    "heard": "January",
+    "script_index": [
+     98
+    ],
+    "heard_index": [
+     102
+    ],
+    "kind": "joined"
+   }
+  ]
+ },
+ "gaps": [],
+ "takes": [
+  {
+   "take": 1,
+   "file": "work/voice/take1.mp3",
+   "seconds": 40.38,
+   "generation_id": "gen-tts-1798629410-6q6jEWDyP9QAoZldqdnc",
+   "stt_usd": 0.000303,
+   "gaps": [],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 3,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 2,
+     "contraction": 0
+    },
+    "script_tokens": 108,
+    "heard_tokens": 110,
+    "differences": [
+     {
+      "script": ".82 mph.",
+      "heard": "0 .82 miles per hour.",
+      "script_index": [
+       13
+      ],
+      "heard_index": [
+       13
+      ],
+      "kind": "content"
+     },
+     {
+      "script": "I",
+      "heard": "1",
+      "script_index": [
+       80
+      ],
+      "heard_index": [
+       86
+      ],
+      "kind": "content"
+     },
+     {
+      "script": "II",
+      "heard": "2",
+      "script_index": [
+       82
+      ],
+      "heard_index": [
+       88
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": [
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       17
+      ],
+      "heard_index": [
+       20
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "Jan.",
+      "heard": "January",
+      "script_index": [
+       98
+      ],
+      "heard_index": [
+       104
+      ],
+      "kind": "joined"
+     }
+    ]
+   },
+   "tts_usd": 0.009164,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 2,
+   "file": "work/voice/take2.mp3",
+   "seconds": 39.86,
+   "generation_id": "gen-tts-1798629424-WnRREgd8V37ETgQS7CxH",
+   "stt_usd": 0.000299,
+   "gaps": [],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 3,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 2,
+     "contraction": 0
+    },
+    "script_tokens": 108,
+    "heard_tokens": 110,
+    "differences": [
+     {
+      "script": ".82 mph.",
+      "heard": "0 .82 miles per hour.",
+      "script_index": [
+       13
+      ],
+      "heard_index": [
+       13
+      ],
+      "kind": "content"
+     },
+     {
+      "script": "I",
+      "heard": "1",
+      "script_index": [
+       80
+      ],
+      "heard_index": [
+       86
+      ],
+      "kind": "content"
+     },
+     {
+      "script": "II",
+      "heard": "2",
+      "script_index": [
+       82
+      ],
+      "heard_index": [
+       88
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": [
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       17
+      ],
+      "heard_index": [
+       20
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "Jan.",
+      "heard": "January",
+      "script_index": [
+       98
+      ],
+      "heard_index": [
+       104
+      ],
+      "kind": "joined"
+     }
+    ]
+   },
+   "tts_usd": 0.009047,
+   "tts_usd_estimated": false
+  },
+  {
+   "take": 3,
+   "file": "work/voice/take3.mp3",
+   "seconds": 38.03,
+   "generation_id": "gen-tts-1798629439-xumgiJ9BYESf2bpPRhBr",
+   "stt_usd": 0.000951,
+   "gaps": [],
+   "diff": {
+    "ok": false,
+    "counts": {
+     "content": 1,
+     "spelling": 0,
+     "minor": 0,
+     "joined": 2,
+     "contraction": 0
+    },
+    "script_tokens": 108,
+    "heard_tokens": 110,
+    "differences": [
+     {
+      "script": ".82 mph.",
+      "heard": "0.82 miles per hour.",
+      "script_index": [
+       13
+      ],
+      "heard_index": [
+       13
+      ],
+      "kind": "content"
+     }
+    ],
+    "joined": [
+     {
+      "script": "Dec.",
+      "heard": "December",
+      "script_index": [
+       17
+      ],
+      "heard_index": [
+       19
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "Jan.",
+      "heard": "January",
+      "script_index": [
+       98
+      ],
+      "heard_index": [
+       102
+      ],
+      "kind": "joined"
+     }
+    ]
+   },
+   "tts_usd": 0.008633,
+   "tts_usd_estimated": false
+  }
+ ],
+ "elapsed_s": 48.9,
+ "aliases": {
+  "Dec": "December",
+  "Jan": "January",
+  ".82mph": "0.82milesperhour"
+ },
+ "promoted": "Take 3 has every word; mph was read as miles per hour, the same words spelled out.",
+ "tightened": {
+  "seconds_before": 38.03,
+  "seconds_after": 36.55,
+  "removed_s": 1.42,
+  "max_pause": 0.34,
+  "keep": 0.26,
+  "cuts": [
+   [
+    11.538,
+    11.707
+   ],
+   [
+    12.095,
+    12.467
+   ],
+   [
+    12.984,
+    13.07
+   ],
+   [
+    16.251,
+    16.482
+   ],
+   [
+    21.561,
+    21.792
+   ],
+   [
+    30.118,
+    30.447
+   ]
+  ]
+ }
+}

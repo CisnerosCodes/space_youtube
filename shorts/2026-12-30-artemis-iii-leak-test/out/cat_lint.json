@@ -1,0 +1,2519 @@
+{
+ "windows": [
+  [
+   0,
+   99
+  ],
+  [
+   199,
+   341
+  ],
+  [
+   476,
+   514
+  ],
+  [
+   637,
+   958
+  ],
+  [
+   1073,
+   1109
+  ]
+ ],
+ "framesOn": 641,
+ "share": 0.577,
+ "hits": [
+  {
+   "frame": 96,
+   "kind": "caption",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    174,
+    18
+   ]
+  },
+  {
+   "frame": 328,
+   "kind": "caption",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    155,
+    9
+   ]
+  },
+  {
+   "frame": 335,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    162,
+    14
+   ]
+  },
+  {
+   "frame": 336,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    175,
+    98
+   ]
+  },
+  {
+   "frame": 337,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    187,
+    195
+   ]
+  },
+  {
+   "frame": 338,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    191,
+    216
+   ]
+  },
+  {
+   "frame": 339,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    187,
+    169
+   ]
+  },
+  {
+   "frame": 340,
+   "kind": "subject",
+   "during": "exit jet",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    181,
+    22
+   ]
+  },
+  {
+   "frame": 476,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 477,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    383,
+    517
+   ]
+  },
+  {
+   "frame": 477,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 478,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    203,
+    96
+   ]
+  },
+  {
+   "frame": 478,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    333,
+    1024
+   ]
+  },
+  {
+   "frame": 478,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 479,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    163,
+    96
+   ]
+  },
+  {
+   "frame": 479,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    293,
+    1098
+   ]
+  },
+  {
+   "frame": 479,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 480,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    115,
+    96
+   ]
+  },
+  {
+   "frame": 480,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    243,
+    1013
+   ]
+  },
+  {
+   "frame": 480,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 481,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    115,
+    96
+   ]
+  },
+  {
+   "frame": 481,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    242,
+    1013
+   ]
+  },
+  {
+   "frame": 481,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 482,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    96
+   ]
+  },
+  {
+   "frame": 482,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    240,
+    1012
+   ]
+  },
+  {
+   "frame": 482,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 483,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    96
+   ]
+  },
+  {
+   "frame": 483,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    237,
+    1011
+   ]
+  },
+  {
+   "frame": 483,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 484,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    113,
+    96
+   ]
+  },
+  {
+   "frame": 484,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    234,
+    1010
+   ]
+  },
+  {
+   "frame": 484,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 485,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    112,
+    96
+   ]
+  },
+  {
+   "frame": 485,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    230,
+    1009
+   ]
+  },
+  {
+   "frame": 485,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 486,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    221,
+    96
+   ]
+  },
+  {
+   "frame": 486,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    229,
+    1014
+   ]
+  },
+  {
+   "frame": 486,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 487,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    231,
+    96
+   ]
+  },
+  {
+   "frame": 487,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    233,
+    951
+   ]
+  },
+  {
+   "frame": 487,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 488,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    240,
+    96
+   ]
+  },
+  {
+   "frame": 488,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    234,
+    852
+   ]
+  },
+  {
+   "frame": 488,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 489,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    244,
+    96
+   ]
+  },
+  {
+   "frame": 489,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    231,
+    764
+   ]
+  },
+  {
+   "frame": 489,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 490,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    243,
+    96
+   ]
+  },
+  {
+   "frame": 490,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    224,
+    702
+   ]
+  },
+  {
+   "frame": 490,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 491,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    238,
+    96
+   ]
+  },
+  {
+   "frame": 491,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    216,
+    659
+   ]
+  },
+  {
+   "frame": 491,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 492,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    228,
+    96
+   ]
+  },
+  {
+   "frame": 492,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    204,
+    627
+   ]
+  },
+  {
+   "frame": 492,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 493,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    222,
+    96
+   ]
+  },
+  {
+   "frame": 493,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    196,
+    609
+   ]
+  },
+  {
+   "frame": 493,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 494,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    219,
+    96
+   ]
+  },
+  {
+   "frame": 494,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    192,
+    607
+   ]
+  },
+  {
+   "frame": 494,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 495,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    219,
+    96
+   ]
+  },
+  {
+   "frame": 495,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    191,
+    597
+   ]
+  },
+  {
+   "frame": 495,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 496,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    220,
+    96
+   ]
+  },
+  {
+   "frame": 496,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    191,
+    589
+   ]
+  },
+  {
+   "frame": 496,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 497,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    223,
+    96
+   ]
+  },
+  {
+   "frame": 497,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    193,
+    580
+   ]
+  },
+  {
+   "frame": 497,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 498,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    223,
+    96
+   ]
+  },
+  {
+   "frame": 498,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    207,
+    96
+   ]
+  },
+  {
+   "frame": 498,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    193,
+    571
+   ]
+  },
+  {
+   "frame": 498,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 499,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    224,
+    96
+   ]
+  },
+  {
+   "frame": 499,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    208,
+    96
+   ]
+  },
+  {
+   "frame": 499,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    193,
+    571
+   ]
+  },
+  {
+   "frame": 499,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 500,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    224,
+    96
+   ]
+  },
+  {
+   "frame": 500,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    208,
+    96
+   ]
+  },
+  {
+   "frame": 500,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    194,
+    572
+   ]
+  },
+  {
+   "frame": 500,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 501,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    224,
+    96
+   ]
+  },
+  {
+   "frame": 501,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    208,
+    96
+   ]
+  },
+  {
+   "frame": 501,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    195,
+    576
+   ]
+  },
+  {
+   "frame": 501,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 502,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    225,
+    96
+   ]
+  },
+  {
+   "frame": 502,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    209,
+    96
+   ]
+  },
+  {
+   "frame": 502,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    196,
+    582
+   ]
+  },
+  {
+   "frame": 502,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 503,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    226,
+    96
+   ]
+  },
+  {
+   "frame": 503,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    210,
+    96
+   ]
+  },
+  {
+   "frame": 503,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    197,
+    591
+   ]
+  },
+  {
+   "frame": 503,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 504,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    226,
+    96
+   ]
+  },
+  {
+   "frame": 504,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    210,
+    96
+   ]
+  },
+  {
+   "frame": 504,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    199,
+    603
+   ]
+  },
+  {
+   "frame": 504,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 505,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    227,
+    96
+   ]
+  },
+  {
+   "frame": 505,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    211,
+    96
+   ]
+  },
+  {
+   "frame": 505,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    201,
+    618
+   ]
+  },
+  {
+   "frame": 505,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 506,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    228,
+    96
+   ]
+  },
+  {
+   "frame": 506,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    212,
+    96
+   ]
+  },
+  {
+   "frame": 506,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    203,
+    639
+   ]
+  },
+  {
+   "frame": 506,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 507,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    229,
+    96
+   ]
+  },
+  {
+   "frame": 507,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    213,
+    96
+   ]
+  },
+  {
+   "frame": 507,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    206,
+    669
+   ]
+  },
+  {
+   "frame": 507,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 508,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    230,
+    96
+   ]
+  },
+  {
+   "frame": 508,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    214,
+    96
+   ]
+  },
+  {
+   "frame": 508,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    210,
+    711
+   ]
+  },
+  {
+   "frame": 508,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 509,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    231,
+    96
+   ]
+  },
+  {
+   "frame": 509,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    215,
+    96
+   ]
+  },
+  {
+   "frame": 509,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    215,
+    768
+   ]
+  },
+  {
+   "frame": 509,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 510,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    232,
+    96
+   ]
+  },
+  {
+   "frame": 510,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    216,
+    96
+   ]
+  },
+  {
+   "frame": 510,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    220,
+    830
+   ]
+  },
+  {
+   "frame": 510,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 511,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    233,
+    96
+   ]
+  },
+  {
+   "frame": 511,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    217,
+    96
+   ]
+  },
+  {
+   "frame": 511,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    224,
+    881
+   ]
+  },
+  {
+   "frame": 511,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 512,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    235,
+    96
+   ]
+  },
+  {
+   "frame": 512,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    219,
+    96
+   ]
+  },
+  {
+   "frame": 512,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    228,
+    921
+   ]
+  },
+  {
+   "frame": 512,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 513,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    233,
+    96
+   ]
+  },
+  {
+   "frame": 513,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    217,
+    96
+   ]
+  },
+  {
+   "frame": 513,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    227,
+    937
+   ]
+  },
+  {
+   "frame": 513,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 514,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    191,
+    96
+   ]
+  },
+  {
+   "frame": 514,
+   "kind": "caption",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    175,
+    96
+   ]
+  },
+  {
+   "frame": 514,
+   "kind": "subject",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    187,
+    778
+   ]
+  },
+  {
+   "frame": 514,
+   "kind": "safe",
+   "during": "aside",
+   "exempt": true,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 637,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    167,
+    69
+   ]
+  },
+  {
+   "frame": 637,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    167,
+    96
+   ]
+  },
+  {
+   "frame": 638,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    167,
+    96
+   ]
+  },
+  {
+   "frame": 638,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    167,
+    96
+   ]
+  },
+  {
+   "frame": 639,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    167,
+    96
+   ]
+  },
+  {
+   "frame": 639,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    167,
+    96
+   ]
+  },
+  {
+   "frame": 640,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    96
+   ]
+  },
+  {
+   "frame": 640,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    96
+   ]
+  },
+  {
+   "frame": 641,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    96
+   ]
+  },
+  {
+   "frame": 641,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    96
+   ]
+  },
+  {
+   "frame": 642,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    96
+   ]
+  },
+  {
+   "frame": 642,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    96
+   ]
+  },
+  {
+   "frame": 643,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    96
+   ]
+  },
+  {
+   "frame": 643,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    92
+   ]
+  },
+  {
+   "frame": 644,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    96
+   ]
+  },
+  {
+   "frame": 644,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    90
+   ]
+  },
+  {
+   "frame": 645,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    96
+   ]
+  },
+  {
+   "frame": 645,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    89
+   ]
+  },
+  {
+   "frame": 646,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    96
+   ]
+  },
+  {
+   "frame": 646,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    114,
+    88
+   ]
+  },
+  {
+   "frame": 647,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    119,
+    96
+   ]
+  },
+  {
+   "frame": 647,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    119,
+    88
+   ]
+  },
+  {
+   "frame": 648,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    172,
+    96
+   ]
+  },
+  {
+   "frame": 648,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    172,
+    88
+   ]
+  },
+  {
+   "frame": 649,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    172,
+    96
+   ]
+  },
+  {
+   "frame": 649,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    172,
+    88
+   ]
+  },
+  {
+   "frame": 650,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    172,
+    96
+   ]
+  },
+  {
+   "frame": 650,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    172,
+    88
+   ]
+  },
+  {
+   "frame": 651,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    172,
+    96
+   ]
+  },
+  {
+   "frame": 651,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    172,
+    89
+   ]
+  },
+  {
+   "frame": 652,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    172,
+    96
+   ]
+  },
+  {
+   "frame": 652,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    172,
+    89
+   ]
+  },
+  {
+   "frame": 653,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    171,
+    96
+   ]
+  },
+  {
+   "frame": 653,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    171,
+    89
+   ]
+  },
+  {
+   "frame": 654,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    167,
+    96
+   ]
+  },
+  {
+   "frame": 654,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    167,
+    90
+   ]
+  },
+  {
+   "frame": 655,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    108,
+    96
+   ]
+  },
+  {
+   "frame": 655,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    108,
+    90
+   ]
+  },
+  {
+   "frame": 656,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    152,
+    96
+   ]
+  },
+  {
+   "frame": 656,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    152,
+    90
+   ]
+  },
+  {
+   "frame": 657,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    152,
+    96
+   ]
+  },
+  {
+   "frame": 657,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    152,
+    90
+   ]
+  },
+  {
+   "frame": 658,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    151,
+    96
+   ]
+  },
+  {
+   "frame": 658,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    151,
+    90
+   ]
+  },
+  {
+   "frame": 659,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    150,
+    96
+   ]
+  },
+  {
+   "frame": 659,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    150,
+    89
+   ]
+  },
+  {
+   "frame": 660,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    150,
+    96
+   ]
+  },
+  {
+   "frame": 660,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    150,
+    89
+   ]
+  },
+  {
+   "frame": 661,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    149,
+    96
+   ]
+  },
+  {
+   "frame": 661,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    149,
+    89
+   ]
+  },
+  {
+   "frame": 662,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    149,
+    96
+   ]
+  },
+  {
+   "frame": 662,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    149,
+    88
+   ]
+  },
+  {
+   "frame": 663,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    149,
+    96
+   ]
+  },
+  {
+   "frame": 663,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    149,
+    88
+   ]
+  },
+  {
+   "frame": 664,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    150,
+    96
+   ]
+  },
+  {
+   "frame": 664,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    150,
+    88
+   ]
+  },
+  {
+   "frame": 665,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    159,
+    96
+   ]
+  },
+  {
+   "frame": 665,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    159,
+    88
+   ]
+  },
+  {
+   "frame": 666,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    166,
+    96
+   ]
+  },
+  {
+   "frame": 666,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    166,
+    88
+   ]
+  },
+  {
+   "frame": 667,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    171,
+    96
+   ]
+  },
+  {
+   "frame": 667,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    171,
+    90
+   ]
+  },
+  {
+   "frame": 668,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    178,
+    96
+   ]
+  },
+  {
+   "frame": 669,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    182,
+    96
+   ]
+  },
+  {
+   "frame": 670,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    182,
+    96
+   ]
+  },
+  {
+   "frame": 671,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    172,
+    96
+   ]
+  },
+  {
+   "frame": 672,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    166,
+    96
+   ]
+  },
+  {
+   "frame": 673,
+   "kind": "caption",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    162,
+    44
+   ]
+  },
+  {
+   "frame": 680,
+   "kind": "subject",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    9,
+    260
+   ]
+  },
+  {
+   "frame": 681,
+   "kind": "subject",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    10,
+    260
+   ]
+  },
+  {
+   "frame": 682,
+   "kind": "subject",
+   "during": "enter pop",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    8,
+    274
+   ]
+  },
+  {
+   "frame": 811,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 812,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 813,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 814,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 815,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 816,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 817,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 818,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 819,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 820,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 821,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 822,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 823,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 824,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 825,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 826,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 827,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 828,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 829,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 830,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 831,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 832,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 833,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 834,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 835,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 836,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 837,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 838,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 839,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 840,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 841,
+   "kind": "safe",
+   "during": "enter pop",
+   "exempt": false,
+   "transit": false,
+   "overlap": null
+  },
+  {
+   "frame": 955,
+   "kind": "caption",
+   "during": "exit zip",
+   "exempt": true,
+   "transit": false,
+   "overlap": [
+    108,
+    18
+   ]
+  }
+ ],
+ "moves": [
+  "open jump",
+  "what",
+  "exit zip",
+  "enter skid",
+  "gasp",
+  "point",
+  "exit jet",
+  "aside",
+  "enter pop",
+  "nod",
+  "hold flashlight",
+  "use",
+  "hold wrench",
+  "thumbs"
+ ],
+ "opening": "jump",
+ "loopFrom": 1073,
+ "firstOn": -37,
+ "problems": [],
+ "cutins": [
+  {
+   "frame": 847,
+   "face": "deadpan",
+   "seconds": 0.6,
+   "end": 865,
+   "take": 858,
+   "ground": "amber",
+   "beat": "leak",
+   "k": 1.9,
+   "mouthReach": 109.4
+  }
+ ],
+ "aside": {
+  "f0": 473,
+  "f1": 513,
+  "end": 517,
+  "seconds": 1.33
+ }
+}

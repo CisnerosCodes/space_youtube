@@ -1,0 +1,35 @@
+{
+ "title": "Artemis III Hits the Pad to Test a Hydrogen Leak Fix",
+ "title_hook": "consequence",
+ "peg": "news",
+ "peg_event": {
+  "what": "Artemis III short stack tanking test",
+  "date": "2027-01-06",
+  "source": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+ },
+ "description": "On Monday, Dec. 28, NASA's Artemis III rocket rolled to Launch Pad 39B without its upper stage or the Orion spacecraft. It is there for a tanking test of redesigned hydrogen line connections, where leaks happened during Artemis I and II tanking. Test coverage is set for Jan. 6.\n\nSources:\nhttps://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/\nhttps://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/\nhttps://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/\n\nCredits:\nRollout: NASA/Clayton Rougelot\nAt the pad: NASA/Jonathan Shaban\nVehicle Assembly Building: NASA/Frank Michaux\n\nNarration: AI voice. Music: AI-generated (Google Lyria). Mascot: original animation.",
+ "tags": [
+  "How Does That Work",
+  "Artemis III",
+  "Artemis",
+  "NASA",
+  "SLS",
+  "rocket",
+  "Moon",
+  "Kennedy Space Center",
+  "space news",
+  "Downlink Cat"
+ ],
+ "series": "How Does That Work",
+ "show": "Space Explained",
+ "story_key": "artemis-iii:short-stack-tanking-test",
+ "subjects": [
+  "Artemis III"
+ ],
+ "hook_type": "number",
+ "fourth_wall": true,
+ "tone": "normal",
+ "ai_disclosure": true,
+ "related_long_form": null,
+ "made_for_kids": false
+}

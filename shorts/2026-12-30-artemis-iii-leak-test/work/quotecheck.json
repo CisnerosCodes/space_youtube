@@ -1,0 +1,106 @@
+[
+ {
+  "line": "1",
+  "claim": "The rocket's maximum speed on the way was .82 mph",
+  "quote": "Moving at a maximum speed of .82 mph, the crawler carried the 212-foot-tall stage slowly and steadily toward the pad.",
+  "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "Rollout on Monday, Dec. 28, to Pad 39B",
+  "quote": "began rolling to Launch Pad 39B shortly after 6 a.m. EST on Monday, Dec. 28",
+  "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "2",
+  "claim": "3.4-million-pound rocket, about 4 miles",
+  "quote": "carefully carries the 3.4-million-pound rocket stacked on top of the mobile launcher approximately 4 miles along crawlerway.",
+  "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "3",
+  "claim": "No upper stage and no Orion spacecraft",
+  "quote": "includes the core stage and solid rocket boosters without the upper stage or the Orion spacecraft",
+  "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "5",
+  "claim": "The trip is for a tanking test",
+  "quote": "ahead of performing a tanking test to practice procedures associated with loading propellants into the rocket’s core stage.",
+  "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Teams practice loading propellant into the core stage",
+  "quote": "practice launch countdown procedures for loading propellant into the rocket’s core stage",
+  "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "7",
+  "claim": "Leaks on the hydrogen line during Artemis I and II tanking",
+  "quote": "for the liquid hydrogen umbilical line where teams experienced leaks during previous Artemis I and II tanking operations.",
+  "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "8",
+  "claim": "Redesigned quick-disconnect interfaces are being tested",
+  "quote": "to verify the capabilities of the in-house redesigned quick-disconnect interfaces",
+  "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "8",
+  "claim": "Tanking test coverage Wednesday, Jan. 6",
+  "quote": "Wednesday, Jan. 6:",
+  "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The rollout on Dec. 28; credit NASA/Clayton Rougelot",
+  "quote": "begins to roll out on the mobile launcher from the Vehicle Assembly Building to Launch Complex 39B",
+  "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The rocket at the pad; credit NASA/Jonathan Shaban",
+  "quote": "arrives at Launch Complex 39B at NASA’s Kennedy Space Center in Florida on Monday, Dec. 28, 2026.",
+  "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The stacked rocket in the Vehicle Assembly Building; credit NASA/Frank Michaux",
+  "quote": "is integrated with the solid rocket boosters for Artemis III in High Bay 3 of the Vehicle Assembly Building",
+  "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "The sketch shows the hydrogen leak at the quick disconnect",
+  "quote": "quick disconnect hardware that previously experienced hydrogen leaks during Artemis I and II missions.",
+  "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+  "match": true,
+  "page_file": "source3.txt"
+ }
+]

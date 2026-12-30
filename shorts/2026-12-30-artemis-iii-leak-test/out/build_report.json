@@ -1,0 +1,594 @@
+{
+ "built": "2026-12-30T11:22:00.422Z",
+ "shortDir": "shorts/2026-12-30-artemis-iii-leak-test",
+ "style": "classic",
+ "format": "short",
+ "size": [
+  1080,
+  1920
+ ],
+ "ending": "loop",
+ "series": "HOW DOES THAT WORK",
+ "seriesColor": "#F5B83D",
+ "bed": "bedA_pluck",
+ "frames": 1110,
+ "seconds": 37,
+ "buildSeconds": 8.5,
+ "hook": {
+  "type": "number",
+  "text": "Artemis III is missing its top. Why?",
+  "lines": [
+   "ARTEMIS III IS",
+   "*MISSING* ITS",
+   "*TOP.* WHY?"
+  ]
+ },
+ "fourthWall": true,
+ "aside": {
+  "f0": 473,
+  "f1": 513,
+  "end": 517,
+  "seconds": 1.33
+ },
+ "creditAudit": {
+  "photoFrames": 704,
+  "photoMisses": 0,
+  "sourceFrames": 388,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0,
+  "cutinFrames": 18,
+  "cutinMisses": 0
+ },
+ "loop": {
+  "similarity": 0.989,
+  "firstFrame": 0,
+  "lastFrame": 1109,
+  "threshold": 0.97,
+  "meanAbsDiff": 1.292,
+  "stepBefore": 1.032,
+  "stepAcross": 1.292,
+  "stepAfter": 1.368,
+  "firstPng": "out/loop_first.png",
+  "lastPng": "out/loop_last.png",
+  "captions": "hidden for the comparison",
+  "pngSize": "540 x 960 (half size)",
+  "continuous": true,
+  "ok": true
+ },
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.244,
+  "pictureHoldMaxS": 1.1,
+  "pictureHoldAtFrame": 691,
+  "pictureHoldLimitS": 3,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 7.054,
+  "reveals": [
+   {
+    "beat": "speed",
+    "frame": 100,
+    "word": ".82"
+   },
+   {
+    "beat": "leak",
+    "frame": 804,
+    "word": "leaks"
+   },
+   {
+    "beat": "fix",
+    "frame": 874,
+    "word": "Redesigned"
+   }
+  ],
+  "lastWordEndS": 36.3,
+  "tailS": 0.7,
+  "beats120": 74,
+  "onBeatGrid": true
+ },
+ "next": [
+  {
+   "beat": "date",
+   "text": "TANKING TEST",
+   "date": "WED 06 JAN"
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "id": "hook",
+   "type": "hook",
+   "word": 3,
+   "T0": 0,
+   "T1": 95,
+   "end": 105,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "speed",
+   "type": "photo",
+   "word": 100,
+   "T0": 95,
+   "T1": 164,
+   "end": 176,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 10,
+    "N": 10
+   },
+   "reveal": 100
+  },
+  {
+   "i": 2,
+   "id": "weigh",
+   "type": "photo",
+   "word": 171,
+   "T0": 164,
+   "T1": 269,
+   "end": 281,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 3,
+   "id": "miles",
+   "type": "photo",
+   "word": 275,
+   "T0": 269,
+   "T1": 344,
+   "end": 356,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 4,
+   "id": "lookup",
+   "type": "photo",
+   "word": 350,
+   "T0": 344,
+   "T1": 386,
+   "end": 398,
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 5,
+   "id": "missing",
+   "type": "diagram",
+   "word": 392,
+   "T0": 386,
+   "T1": 531,
+   "end": 543,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 6,
+   "id": "test",
+   "type": "photo",
+   "word": 538,
+   "T0": 531,
+   "T1": 619,
+   "end": 631,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 7,
+   "id": "teams",
+   "type": "photo",
+   "word": 625,
+   "T0": 619,
+   "T1": 679,
+   "end": 691,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 8,
+   "id": "leak",
+   "type": "diagram",
+   "word": 686,
+   "T0": 679,
+   "T1": 868,
+   "end": 880,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 804
+  },
+  {
+   "i": 9,
+   "id": "fix",
+   "type": "diagram",
+   "word": 874,
+   "T0": 868,
+   "T1": 950,
+   "end": 962,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 874
+  },
+  {
+   "i": 10,
+   "id": "date",
+   "type": "photo",
+   "word": 956,
+   "T0": 950,
+   "T1": 1024,
+   "end": 1038,
+   "transition": {
+    "type": "push",
+    "dir": "down",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 11,
+   "id": "loop",
+   "type": "loop",
+   "word": 1032,
+   "T0": 1024,
+   "T1": 1110,
+   "end": 1110,
+   "transition": {
+    "type": "iris",
+    "frames": 14,
+    "N": 14
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 3,
+   "f1": 27,
+   "aside": false,
+   "text": "Artemis III"
+  },
+  {
+   "f0": 27,
+   "f1": 68,
+   "aside": false,
+   "text": "just crawled / to the launch pad"
+  },
+  {
+   "f0": 68,
+   "f1": 171,
+   "aside": false,
+   "text": "at a top speed / of .82 mph."
+  },
+  {
+   "f0": 171,
+   "f1": 195,
+   "aside": false,
+   "text": "On Monday, Dec."
+  },
+  {
+   "f0": 195,
+   "f1": 213,
+   "aside": false,
+   "text": "28, a"
+  },
+  {
+   "f0": 213,
+   "f1": 281,
+   "aside": false,
+   "text": "3.4-million-pound / rocket rode"
+  },
+  {
+   "f0": 281,
+   "f1": 350,
+   "aside": false,
+   "text": "about 4 miles / to Pad 39B."
+  },
+  {
+   "f0": 350,
+   "f1": 377,
+   "aside": false,
+   "text": "But look up:"
+  },
+  {
+   "f0": 377,
+   "f1": 407,
+   "aside": false,
+   "text": "there is no upper"
+  },
+  {
+   "f0": 407,
+   "f1": 473,
+   "aside": false,
+   "text": "stage and no / Orion spacecraft."
+  },
+  {
+   "f0": 473,
+   "f1": 486,
+   "aside": true,
+   "text": "My headset"
+  },
+  {
+   "f0": 486,
+   "f1": 517,
+   "aside": true,
+   "text": "is not plugged / into anything."
+  },
+  {
+   "f0": 538,
+   "f1": 566,
+   "aside": false,
+   "text": "This trip is for"
+  },
+  {
+   "f0": 566,
+   "f1": 625,
+   "aside": false,
+   "text": "a tanking test, / not a launch."
+  },
+  {
+   "f0": 625,
+   "f1": 668,
+   "aside": false,
+   "text": "Teams will / practice loading"
+  },
+  {
+   "f0": 668,
+   "f1": 715,
+   "aside": false,
+   "text": "propellant into the / core stage."
+  },
+  {
+   "f0": 715,
+   "f1": 730,
+   "aside": false,
+   "text": "The catch"
+  },
+  {
+   "f0": 730,
+   "f1": 786,
+   "aside": false,
+   "text": "is the liquid / hydrogen line,"
+  },
+  {
+   "f0": 786,
+   "f1": 810,
+   "aside": false,
+   "text": "where teams / saw leaks"
+  },
+  {
+   "f0": 810,
+   "f1": 874,
+   "aside": false,
+   "text": "during Artemis I / and II tanking."
+  },
+  {
+   "f0": 874,
+   "f1": 897,
+   "aside": false,
+   "text": "Redesigned quick"
+  },
+  {
+   "f0": 897,
+   "f1": 942,
+   "aside": false,
+   "text": "disconnects on / that line face"
+  },
+  {
+   "f0": 942,
+   "f1": 976,
+   "aside": false,
+   "text": "the test, / with coverage set"
+  },
+  {
+   "f0": 976,
+   "f1": 1006,
+   "aside": false,
+   "text": "for Wednesday, / Jan."
+  },
+  {
+   "f0": 1006,
+   "f1": 1032,
+   "aside": false,
+   "text": "6."
+  },
+  {
+   "f0": 1032,
+   "f1": 1056,
+   "aside": false,
+   "text": "Checking that fix"
+  },
+  {
+   "f0": 1056,
+   "f1": 1110,
+   "aside": false,
+   "text": "is the whole / reason"
+  }
+ ],
+ "cues": 18,
+ "cat": {
+  "opening": "jump",
+  "share": 0.577,
+  "framesOn": 641,
+  "windows": [
+   [
+    0,
+    99
+   ],
+   [
+    199,
+    341
+   ],
+   [
+    476,
+    514
+   ],
+   [
+    637,
+    958
+   ],
+   [
+    1073,
+    1109
+   ]
+  ],
+  "moves": [
+   "open jump",
+   "what",
+   "exit zip",
+   "enter skid",
+   "gasp",
+   "point",
+   "exit jet",
+   "aside",
+   "enter pop",
+   "nod",
+   "hold flashlight",
+   "use",
+   "hold wrench",
+   "thumbs"
+  ],
+  "tools": [
+   "flashlight",
+   "wrench"
+  ],
+  "customTools": [],
+  "savedToLibrary": [],
+  "cutins": [
+   {
+    "frame": 847,
+    "face": "deadpan",
+    "seconds": 0.6,
+    "end": 865,
+    "take": 858,
+    "ground": "amber",
+    "beat": "leak",
+    "scale": 1.9,
+    "mouthReach": 109.4
+   }
+  ],
+  "loopFrom": 1073,
+  "hits": 242,
+  "hardHits": 0,
+  "exemptHits": 211
+ },
+ "problems": [],
+ "notes": [
+  "cat leaves the safe zone on 31 frames outside entrances and exits: 811-841"
+ ],
+ "warnings": [],
+ "qaFrames": [
+  0,
+  3,
+  49,
+  94,
+  95,
+  100,
+  103,
+  105,
+  132,
+  163,
+  164,
+  171,
+  176,
+  220,
+  268,
+  269,
+  275,
+  281,
+  310,
+  343,
+  344,
+  350,
+  356,
+  368,
+  385,
+  386,
+  392,
+  398,
+  462,
+  481,
+  493,
+  516,
+  530,
+  531,
+  538,
+  543,
+  579,
+  618,
+  619,
+  625,
+  631,
+  652,
+  678,
+  679,
+  686,
+  691,
+  777,
+  804,
+  807,
+  846,
+  847,
+  849,
+  860,
+  864,
+  865,
+  867,
+  868,
+  874,
+  877,
+  880,
+  912,
+  949,
+  950,
+  956,
+  962,
+  990,
+  1023,
+  1024,
+  1032,
+  1038,
+  1071,
+  1109
+ ]
+}

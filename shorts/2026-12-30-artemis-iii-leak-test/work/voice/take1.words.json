@@ -1,0 +1,573 @@
+{
+ "audio": "take1.mp3",
+ "duration": 40.38,
+ "text": "Artemis III just crawled to the launch pad at a top speed of 0.82 miles per hour.  On Monday, December 28th, a 3.4 million pound rocket rode about four miles to pad 39B.  But look up.  There is no upper stage and no Orion spacecraft.  My headset is not plugged into anything.  This trip is for a tanking test, not a launch.  Teams will practice loading propellant into the core stage.  The catch is the liquid hydrogen line, where teams saw leaks during Artemis 1 and 2 tanking.  Redesigned quick disconnects on that line face the test, with coverage set for Wednesday, January 6th.  Checking that fix is the whole reason.",
+ "words": [
+  {
+   "w": "Artemis",
+   "start": 0,
+   "end": 0.38
+  },
+  {
+   "w": "III",
+   "start": 0.38,
+   "end": 0.6
+  },
+  {
+   "w": "just",
+   "start": 0.6,
+   "end": 1.1
+  },
+  {
+   "w": "crawled",
+   "start": 1.1,
+   "end": 1.92
+  },
+  {
+   "w": "to",
+   "start": 1.92,
+   "end": 2.06
+  },
+  {
+   "w": "the",
+   "start": 2.06,
+   "end": 2.12
+  },
+  {
+   "w": "launch",
+   "start": 2.12,
+   "end": 2.4
+  },
+  {
+   "w": "pad",
+   "start": 2.4,
+   "end": 2.62
+  },
+  {
+   "w": "at",
+   "start": 2.62,
+   "end": 2.94
+  },
+  {
+   "w": "a",
+   "start": 2.94,
+   "end": 3.04
+  },
+  {
+   "w": "top",
+   "start": 3.04,
+   "end": 3.38
+  },
+  {
+   "w": "speed",
+   "start": 3.38,
+   "end": 3.66
+  },
+  {
+   "w": "of",
+   "start": 3.66,
+   "end": 4.06
+  },
+  {
+   "w": "0",
+   "start": 4.06,
+   "end": 4.26
+  },
+  {
+   "w": ".82",
+   "start": 4.26,
+   "end": 5.16
+  },
+  {
+   "w": "miles",
+   "start": 5.16,
+   "end": 5.64
+  },
+  {
+   "w": "per",
+   "start": 5.64,
+   "end": 5.92
+  },
+  {
+   "w": "hour.",
+   "start": 5.92,
+   "end": 6.34
+  },
+  {
+   "w": "On",
+   "start": 6.34,
+   "end": 6.88
+  },
+  {
+   "w": "Monday,",
+   "start": 6.88,
+   "end": 7.3
+  },
+  {
+   "w": "December",
+   "start": 7.3,
+   "end": 7.54
+  },
+  {
+   "w": "28th,",
+   "start": 7.54,
+   "end": 8.24
+  },
+  {
+   "w": "a",
+   "start": 8.24,
+   "end": 8.46
+  },
+  {
+   "w": "3",
+   "start": 8.46,
+   "end": 8.62
+  },
+  {
+   "w": ".4",
+   "start": 8.62,
+   "end": 9.32
+  },
+  {
+   "w": "million",
+   "start": 9.32,
+   "end": 9.78
+  },
+  {
+   "w": "pound",
+   "start": 9.78,
+   "end": 10.18
+  },
+  {
+   "w": "rocket",
+   "start": 10.18,
+   "end": 10.62
+  },
+  {
+   "w": "rode",
+   "start": 10.62,
+   "end": 11.24
+  },
+  {
+   "w": "about",
+   "start": 11.24,
+   "end": 11.48
+  },
+  {
+   "w": "four",
+   "start": 11.48,
+   "end": 12.06
+  },
+  {
+   "w": "miles",
+   "start": 12.06,
+   "end": 12.62
+  },
+  {
+   "w": "to",
+   "start": 12.62,
+   "end": 12.86
+  },
+  {
+   "w": "pad",
+   "start": 12.86,
+   "end": 13.04
+  },
+  {
+   "w": "39B.",
+   "start": 13.04,
+   "end": 13.84
+  },
+  {
+   "w": "But",
+   "start": 13.84,
+   "end": 14.32
+  },
+  {
+   "w": "look",
+   "start": 14.32,
+   "end": 14.76
+  },
+  {
+   "w": "up.",
+   "start": 14.76,
+   "end": 15
+  },
+  {
+   "w": "There",
+   "start": 15.3,
+   "end": 15.44
+  },
+  {
+   "w": "is",
+   "start": 15.44,
+   "end": 15.72
+  },
+  {
+   "w": "no",
+   "start": 15.72,
+   "end": 16.14
+  },
+  {
+   "w": "upper",
+   "start": 16.14,
+   "end": 16.5
+  },
+  {
+   "w": "stage",
+   "start": 16.5,
+   "end": 16.76
+  },
+  {
+   "w": "and",
+   "start": 16.76,
+   "end": 17.08
+  },
+  {
+   "w": "no",
+   "start": 17.08,
+   "end": 17.38
+  },
+  {
+   "w": "Orion",
+   "start": 17.38,
+   "end": 17.72
+  },
+  {
+   "w": "spacecraft.",
+   "start": 17.72,
+   "end": 18.36
+  },
+  {
+   "w": "My",
+   "start": 18.46,
+   "end": 18.98
+  },
+  {
+   "w": "headset",
+   "start": 18.98,
+   "end": 19.22
+  },
+  {
+   "w": "is",
+   "start": 19.22,
+   "end": 19.48
+  },
+  {
+   "w": "not",
+   "start": 19.48,
+   "end": 19.74
+  },
+  {
+   "w": "plugged",
+   "start": 19.74,
+   "end": 20.0
+  },
+  {
+   "w": "into",
+   "start": 20.0,
+   "end": 20.16
+  },
+  {
+   "w": "anything.",
+   "start": 20.16,
+   "end": 20.64
+  },
+  {
+   "w": "This",
+   "start": 21.18,
+   "end": 21.52
+  },
+  {
+   "w": "trip",
+   "start": 21.52,
+   "end": 21.86
+  },
+  {
+   "w": "is",
+   "start": 21.86,
+   "end": 22.08
+  },
+  {
+   "w": "for",
+   "start": 22.08,
+   "end": 22.3
+  },
+  {
+   "w": "a",
+   "start": 22.3,
+   "end": 22.48
+  },
+  {
+   "w": "tanking",
+   "start": 22.48,
+   "end": 23.08
+  },
+  {
+   "w": "test,",
+   "start": 23.08,
+   "end": 23.4
+  },
+  {
+   "w": "not",
+   "start": 23.4,
+   "end": 23.72
+  },
+  {
+   "w": "a",
+   "start": 23.72,
+   "end": 23.92
+  },
+  {
+   "w": "launch.",
+   "start": 23.92,
+   "end": 24.4
+  },
+  {
+   "w": "Teams",
+   "start": 24.4,
+   "end": 24.94
+  },
+  {
+   "w": "will",
+   "start": 24.94,
+   "end": 25.04
+  },
+  {
+   "w": "practice",
+   "start": 25.04,
+   "end": 25.34
+  },
+  {
+   "w": "loading",
+   "start": 25.34,
+   "end": 25.72
+  },
+  {
+   "w": "propellant",
+   "start": 25.72,
+   "end": 26.22
+  },
+  {
+   "w": "into",
+   "start": 26.22,
+   "end": 26.4
+  },
+  {
+   "w": "the",
+   "start": 26.4,
+   "end": 26.52
+  },
+  {
+   "w": "core",
+   "start": 26.52,
+   "end": 26.64
+  },
+  {
+   "w": "stage.",
+   "start": 26.64,
+   "end": 27.14
+  },
+  {
+   "w": "The",
+   "start": 27.14,
+   "end": 27.6
+  },
+  {
+   "w": "catch",
+   "start": 27.6,
+   "end": 27.92
+  },
+  {
+   "w": "is",
+   "start": 27.92,
+   "end": 28.24
+  },
+  {
+   "w": "the",
+   "start": 28.24,
+   "end": 28.38
+  },
+  {
+   "w": "liquid",
+   "start": 28.38,
+   "end": 28.74
+  },
+  {
+   "w": "hydrogen",
+   "start": 28.74,
+   "end": 29.18
+  },
+  {
+   "w": "line,",
+   "start": 29.18,
+   "end": 29.64
+  },
+  {
+   "w": "where",
+   "start": 29.64,
+   "end": 29.8
+  },
+  {
+   "w": "teams",
+   "start": 29.8,
+   "end": 30.06
+  },
+  {
+   "w": "saw",
+   "start": 30.06,
+   "end": 30.24
+  },
+  {
+   "w": "leaks",
+   "start": 30.24,
+   "end": 30.52
+  },
+  {
+   "w": "during",
+   "start": 30.52,
+   "end": 30.7
+  },
+  {
+   "w": "Artemis",
+   "start": 30.7,
+   "end": 31.08
+  },
+  {
+   "w": "1",
+   "start": 31.08,
+   "end": 31.24
+  },
+  {
+   "w": "and",
+   "start": 31.24,
+   "end": 31.5
+  },
+  {
+   "w": "2",
+   "start": 31.5,
+   "end": 31.76
+  },
+  {
+   "w": "tanking.",
+   "start": 31.76,
+   "end": 32.32
+  },
+  {
+   "w": "Redesigned",
+   "start": 32.9,
+   "end": 33.24
+  },
+  {
+   "w": "quick",
+   "start": 33.24,
+   "end": 33.4
+  },
+  {
+   "w": "disconnects",
+   "start": 33.4,
+   "end": 34.04
+  },
+  {
+   "w": "on",
+   "start": 34.04,
+   "end": 34.14
+  },
+  {
+   "w": "that",
+   "start": 34.14,
+   "end": 34.32
+  },
+  {
+   "w": "line",
+   "start": 34.32,
+   "end": 34.58
+  },
+  {
+   "w": "face",
+   "start": 34.58,
+   "end": 34.9
+  },
+  {
+   "w": "the",
+   "start": 34.9,
+   "end": 35.1
+  },
+  {
+   "w": "test,",
+   "start": 35.1,
+   "end": 35.52
+  },
+  {
+   "w": "with",
+   "start": 35.52,
+   "end": 35.86
+  },
+  {
+   "w": "coverage",
+   "start": 35.86,
+   "end": 36.2
+  },
+  {
+   "w": "set",
+   "start": 36.2,
+   "end": 36.38
+  },
+  {
+   "w": "for",
+   "start": 36.38,
+   "end": 36.6
+  },
+  {
+   "w": "Wednesday,",
+   "start": 36.6,
+   "end": 37.1
+  },
+  {
+   "w": "January",
+   "start": 37.1,
+   "end": 37.34
+  },
+  {
+   "w": "6th.",
+   "start": 37.34,
+   "end": 37.92
+  },
+  {
+   "w": "Checking",
+   "start": 38.02,
+   "end": 38.62
+  },
+  {
+   "w": "that",
+   "start": 38.62,
+   "end": 38.72
+  },
+  {
+   "w": "fix",
+   "start": 38.72,
+   "end": 38.98
+  },
+  {
+   "w": "is",
+   "start": 38.98,
+   "end": 39.3
+  },
+  {
+   "w": "the",
+   "start": 39.3,
+   "end": 39.52
+  },
+  {
+   "w": "whole",
+   "start": 39.52,
+   "end": 39.84
+  },
+  {
+   "w": "reason.",
+   "start": 39.84,
+   "end": 40.26
+  }
+ ],
+ "text_script": "Artemis III just crawled to the launch pad at a top speed of .82 mph. On Monday, Dec. 28, a 3.4-million-pound rocket rode about 4 miles to Pad 39B. But look up: there is no upper stage and no Orion spacecraft. My headset is not plugged into anything. This trip is for a tanking test, not a launch. Teams will practice loading propellant into the core stage. The catch is the liquid hydrogen line, where teams saw leaks during Artemis I and II tanking. Redesigned quick disconnects on that line face the test, with coverage set for Wednesday, Jan. 6. Checking that fix is the whole reason"
+}
