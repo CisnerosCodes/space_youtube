@@ -40,7 +40,11 @@ PEGS = ("news", "evergreen")
 # declares that trial in metadata.json ("trial": "<name>") may go out, so the old style cannot upload beside it. The
 # news quota and the question-title rule do not apply to a trial Short, and trial Shorts do not use up the quota
 # afterwards. Every other rule (one a day, truth, repeats, rotation, title, opening) applies to a trial Short in full.
-TRIALS = {"channel-9": ("2026-12-27", "2026-12-28", "2026-12-29")}
+# From the second trial on, a trial title is a statement, never a question: on Dec 30 the 6 Shorts with question titles
+# had a median of 39 public views and the other 44 had 292. That is a pattern, not proof.
+TRIALS = {"channel-9": ("2026-12-27", "2026-12-28", "2026-12-29"),
+          "giant-cat": ("2027-01-01", "2027-01-02", "2027-01-03")}
+QUESTION_TITLES_OK = ("channel-9",)
 TITLE_HOOKS = ("number", "date", "consequence")
 
 WINDOW_DAYS = 14
@@ -276,6 +280,8 @@ def packaging_rules(meta, history, when):
     in_trial = bool(meta.get("trial")) and meta["trial"] == trial_on(when)
     if meta.get("peg") == "evergreen" and not in_trial and not (title.rstrip().endswith("?") or WHAT_IF.match(title)):
         fails.append('title: an evergreen title is a direct question ("...?") or a "What happens if" premise; no abstract or poetic titles')
+    if in_trial and meta["trial"] not in QUESTION_TITLES_OK and title.rstrip().endswith("?"):
+        fails.append("title: a trial title is a statement, not a question (PLAYBOOK.md, Style trials)")
     frame = title_frame(title, subjects)
     for r in in_window(history, when, days=FRAME_WINDOW_DAYS):
         if not is_short(r) or r.get("video_id") == meta.get("video_id"):
