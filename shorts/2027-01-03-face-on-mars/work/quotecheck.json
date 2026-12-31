@@ -1,0 +1,74 @@
+[
+ {
+  "line": "1",
+  "claim": "A NASA spacecraft took it in 1976",
+  "quote": "NASA's Viking 1 Orbiter spacecraft photographed this region in the northern latitudes of Mars on July 25, 1976",
+  "url": "https://science.nasa.gov/photojournal/geologic-face-on-mars-formation/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "1",
+  "claim": "There is a face in it",
+  "quote": "the eroded rock that resembles a human face near the center of the image",
+  "url": "https://science.nasa.gov/photojournal/geologic-face-on-mars-formation/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "A mile wide",
+  "quote": "The feature is 1.5 kilometers (one mile) across",
+  "url": "https://science.nasa.gov/photojournal/geologic-face-on-mars-formation/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "NASA said rock and shadows",
+  "quote": "which resembles a human head, is formed by shadows giving the illusion of eyes, nose and mouth",
+  "url": "https://science.nasa.gov/resource/the-face-on-mars/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "4",
+  "claim": "In 2001 another spacecraft turned to look",
+  "quote": "On April 8, 2001, the first opportunity since April 1998 arose to turn the spacecraft and point the MOC",
+  "url": "https://science.nasa.gov/resource/highest-resolution-view-of-face-on-mars/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "5",
+  "claim": "No face, a hill",
+  "quote": "Planetary geologists attribute the origin of the formation to purely natural processes.",
+  "url": "https://science.nasa.gov/photojournal/geologic-face-on-mars-formation/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "5",
+  "claim": "One hill among thousands",
+  "quote": "one of thousands of buttes, mesas, ridges, and knobs",
+  "url": "https://science.nasa.gov/resource/highest-resolution-view-of-face-on-mars/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Part of the eye was never on Mars",
+  "quote": "Bit errors comprise part of one of the 'eyes' and 'nostrils' on the eroded rock",
+  "url": "https://science.nasa.gov/photojournal/geologic-face-on-mars-formation/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "7",
+  "claim": "The data went missing",
+  "quote": "The speckled appearance of the image is due to missing data, called bit errors, caused by problems in transmission",
+  "url": "https://science.nasa.gov/photojournal/geologic-face-on-mars-formation/",
+  "match": true,
+  "page_file": "source1.txt"
+ }
+]

@@ -1,0 +1,44 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "created": "2026-12-31T17:28:47+00:00",
+ "text": "Saturn has an eye. It is more than a thousand miles wide. When NASA's Cassini spacecraft got there in 2004, that end of the planet was dark. It was winter. Five years later, the light was creeping in. But the middle was still black. Then spring came. And there it was. Already open. It is a hurricane. But it never drifts away. It is locked to the pole. And nobody knows how long it has been there. Now look at the other pole. It has an eye too. Who turned on the light?",
+ "usd": 0.009551,
+ "cost": {
+  "total_usd": 0.009551,
+  "estimated": true
+ },
+ "verified": true,
+ "checks": {
+  "voice": {
+   "ok": true,
+   "counts": {
+    "content": 0,
+    "spelling": 0,
+    "minor": 0,
+    "joined": 0,
+    "contraction": 0
+   },
+   "script_tokens": 92,
+   "heard_tokens": 92,
+   "differences": [],
+   "joined": [],
+   "heard": "Saturn has an eye. It is more than a thousand miles wide. When NASA's Cassini spacecraft got there in 2004, that end of the planet was dark. It was winter. Five years later, the light was creeping in, but the middle was still black. Then spring came, and there it was, already open. It is a hurricane, but it never drifts away. It is locked to the pole. And nobody knows how long it has been there. Now look at the other pole. It has an eye, too. Who turned on the light?"
+  },
+  "final_mix": {
+   "ok": true,
+   "counts": {
+    "content": 0,
+    "spelling": 0,
+    "minor": 0,
+    "joined": 0,
+    "contraction": 0
+   },
+   "script_tokens": 92,
+   "heard_tokens": 92,
+   "differences": [],
+   "joined": [],
+   "heard": "Saturn has an eye. It is more than a thousand miles wide. When NASA's Cassini spacecraft got there in 2004, that end of the planet was dark. It was winter. Five years later, the light was creeping in, but the middle was still black. Then spring came, and there it was, already open. It is a hurricane, but it never drifts away. It is locked to the pole, and nobody knows how long it has been there. Now look at the other pole. It has an eye, too. Who turned on the light?"
+  }
+ }
+}

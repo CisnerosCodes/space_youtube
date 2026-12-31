@@ -1,0 +1,33 @@
+{
+ "title": "Part of the Face on Mars Was Never on Mars",
+ "title_hook": "consequence",
+ "trial": "giant-cat",
+ "peg": "evergreen",
+ "peg_event": null,
+ "description": "On July 25, 1976, NASA's Viking 1 orbiter photographed a hill on Mars that looks like a human face. It is about a mile wide, and shadows make the nose and the mouth. NASA says that missing data makes up part of one of the eyes: points that were lost while the picture was sent to Earth. In 2001, Mars Global Surveyor took a sharper photo, and it shows a hill.\n\nThe photos are real. The giant cat is drawn into them and is made up. The squares over the eye are a drawing, not a map of the missing points.\n\nSources:\nhttps://science.nasa.gov/photojournal/geologic-face-on-mars-formation/\nhttps://science.nasa.gov/resource/the-face-on-mars/\nhttps://science.nasa.gov/resource/highest-resolution-view-of-face-on-mars/\n\nCredits:\nViking 1 photo PIA01141, enlarged: NASA/JPL. Mars Global Surveyor photo PIA03225: NASA/JPL/MSSS. Mars globe PIA00407: NASA/JPL/USGS. All other pictures are original animation.\n\nNarration: AI voice. Music and sound effects: made with code for this channel. Mascot: original animation.",
+ "tags": [
+  "space horror",
+  "scary space facts",
+  "Face on Mars",
+  "Mars",
+  "Viking 1",
+  "Cydonia",
+  "NASA",
+  "Mars mystery",
+  "true space stories",
+  "Downlink Cat"
+ ],
+ "series": "Space History",
+ "show": "Space Explained",
+ "story_key": "face-on-mars:missing-eye",
+ "subjects": [
+  "Face on Mars"
+ ],
+ "hook_type": "midthought",
+ "fourth_wall": false,
+ "tone": "normal",
+ "follow_up_of": null,
+ "ai_disclosure": true,
+ "related_long_form": null,
+ "made_for_kids": false
+}

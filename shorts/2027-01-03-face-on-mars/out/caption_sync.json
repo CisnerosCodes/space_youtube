@@ -1,0 +1,127 @@
+{
+ "method": "first word of each caption phrase, 30 fps frames",
+ "outsideTwoFrames": [],
+ "maxAbsDiffFrames": 0.6,
+ "rows": [
+  {
+   "text": "IN 1976",
+   "spokenFrame": 9.0,
+   "shownFrame": 9,
+   "diff": 0.0
+  },
+  {
+   "text": "A NASA SPACECRAFT",
+   "spokenFrame": 40.4,
+   "shownFrame": 40,
+   "diff": -0.4
+  },
+  {
+   "text": "TOOK THIS PICTURE OF MARS",
+   "spokenFrame": 71.4,
+   "shownFrame": 72,
+   "diff": 0.6
+  },
+  {
+   "text": "THERE IS A FACE IN IT",
+   "spokenFrame": 135.1,
+   "shownFrame": 135,
+   "diff": -0.1
+  },
+  {
+   "text": "THE FACE IS",
+   "spokenFrame": 187.4,
+   "shownFrame": 188,
+   "diff": 0.6
+  },
+  {
+   "text": "A MILE WIDE",
+   "spokenFrame": 215.2,
+   "shownFrame": 215,
+   "diff": -0.2
+  },
+  {
+   "text": "NASA SAID IT WAS ONLY A HILL",
+   "spokenFrame": 266.5,
+   "shownFrame": 267,
+   "diff": 0.5
+  },
+  {
+   "text": "AND THE FACE WAS ONLY SHADOWS",
+   "spokenFrame": 319.3,
+   "shownFrame": 319,
+   "diff": -0.3
+  },
+  {
+   "text": "SO IN 2001",
+   "spokenFrame": 380.7,
+   "shownFrame": 381,
+   "diff": 0.3
+  },
+  {
+   "text": "ANOTHER SPACECRAFT",
+   "spokenFrame": 412.1,
+   "shownFrame": 412,
+   "diff": -0.1
+  },
+  {
+   "text": "TURNED AROUND TO LOOK AGAIN",
+   "spokenFrame": 449.9,
+   "shownFrame": 450,
+   "diff": 0.1
+  },
+  {
+   "text": "THERE WAS NO FACE",
+   "spokenFrame": 510.2,
+   "shownFrame": 510,
+   "diff": -0.2
+  },
+  {
+   "text": "IT WAS ONLY A HILL",
+   "spokenFrame": 544.0,
+   "shownFrame": 544,
+   "diff": 0.0
+  },
+  {
+   "text": "NOW GO BACK TO THE FIRST PICTURE",
+   "spokenFrame": 623.6,
+   "shownFrame": 624,
+   "diff": 0.4
+  },
+  {
+   "text": "LOOK AT THE EYE",
+   "spokenFrame": 675.8,
+   "shownFrame": 676,
+   "diff": 0.2
+  },
+  {
+   "text": "BUT PART OF IT",
+   "spokenFrame": 706.7,
+   "shownFrame": 707,
+   "diff": 0.3
+  },
+  {
+   "text": "WAS NEVER ON MARS",
+   "spokenFrame": 734.4,
+   "shownFrame": 735,
+   "diff": 0.6
+  },
+  {
+   "text": "IT IS A HOLE IN THE PICTURE",
+   "spokenFrame": 808.0,
+   "shownFrame": 808,
+   "diff": -0.0
+  },
+  {
+   "text": "WHERE THE DATA WENT MISSING",
+   "spokenFrame": 875.1,
+   "shownFrame": 875,
+   "diff": -0.1
+  },
+  {
+   "text": "so who was looking through it?",
+   "spokenFrame": 961.0,
+   "shownFrame": 961,
+   "diff": -0.0
+  }
+ ]
+}

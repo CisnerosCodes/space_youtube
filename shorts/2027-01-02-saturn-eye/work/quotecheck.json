@@ -1,0 +1,82 @@
+[
+ {
+  "line": "1",
+  "claim": "The eye is more than a thousand miles wide (screen: 1,250)",
+  "quote": "Measurements have sized the eye at a staggering 1,250 miles (2,000 kilometers) across",
+  "url": "https://science.nasa.gov/photojournal/the-rose/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "Winter and darkness when Cassini arrived in 2004",
+  "quote": "When the spacecraft arrived in the Saturnian system in 2004, it was northern winter and the north pole was in darkness.",
+  "url": "https://science.nasa.gov/photojournal/the-rose/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Five years later the light was coming",
+  "quote": "as the planet approached its August 2009 equinox and signaled the start of northern spring, the hexagon was revealed to Cassini's cameras",
+  "url": "https://science.nasa.gov/photojournal/spring-reveals-saturns-hexagon-jet-stream/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "3",
+  "claim": "The middle was still black",
+  "quote": "do not show the region directly around the north pole because it had not yet fully emerged from the polar winter night",
+  "url": "https://science.nasa.gov/photojournal/spring-reveals-saturns-hexagon-jet-stream/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "4",
+  "claim": "Seen in sunlight in spring",
+  "quote": "This image is among the first sunlit views of Saturn's north pole captured by Cassini's imaging cameras.",
+  "url": "https://science.nasa.gov/photojournal/the-rose/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "5",
+  "claim": "It is a hurricane-like storm",
+  "quote": "shows the clouds of a hurricane-like storm, which circulate around the north pole of Saturn",
+  "url": "https://science.nasa.gov/photojournal/saturn-hurricane-movie/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "5",
+  "claim": "It does not drift, it is locked to the pole",
+  "quote": "The polar hurricanes on Saturn are locked to their poles.",
+  "url": "https://science.nasa.gov/photojournal/saturn-hurricane-movie/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Nobody knows how long it has been there",
+  "quote": "it is not known how long this newly discovered north-polar hurricane has been active",
+  "url": "https://science.nasa.gov/photojournal/the-rose/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "8",
+  "claim": "The other pole has one too",
+  "quote": "A similar feature exists at Saturn's southern pole",
+  "url": "https://science.nasa.gov/photojournal/saturn-hurricane-movie/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "8",
+  "claim": "It has a well developed eye",
+  "quote": "Such a storm, with a well-developed eye ringed by towering clouds",
+  "url": "https://science.nasa.gov/photojournal/looking-saturn-in-the-eye/",
+  "match": true,
+  "page_file": "source4.txt"
+ }
+]

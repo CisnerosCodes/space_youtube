@@ -1,0 +1,37 @@
+{
+ "built": "2026-12-31T17:28:23+00:00",
+ "style": "giant-cat",
+ "ending": "cut",
+ "size": [
+  1080,
+  1920
+ ],
+ "frames": 1104,
+ "seconds": 36.8,
+ "bed": "gc2_choir_bells",
+ "cat": {
+  "opening": "pupil_in_storm"
+ },
+ "fourthWall": false,
+ "hook": {
+  "type": "number",
+  "text": "SATURN'S EYE 1,250 MILES WIDE"
+ },
+ "beats": [
+  {
+   "type": "hook",
+   "T0": 0,
+   "T1": 62
+  }
+ ],
+ "creditAudit": {
+  "photoFrames": 1104,
+  "photoMisses": 0,
+  "sourceFrames": 974,
+  "sourceMisses": 0,
+  "illustrationFrames": 0,
+  "illustrationMisses": 0,
+  "note": "the pictures are drawn animation and credited photos; there is no AI image, so no frame needs the AI illustration label"
+ },
+ "problems": []
+}

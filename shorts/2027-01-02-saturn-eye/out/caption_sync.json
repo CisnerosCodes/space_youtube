@@ -1,0 +1,151 @@
+{
+ "method": "first word of each caption phrase, 30 fps frames",
+ "outsideTwoFrames": [],
+ "maxAbsDiffFrames": 0.6,
+ "rows": [
+  {
+   "text": "SATURN HAS AN EYE",
+   "spokenFrame": 23.2,
+   "shownFrame": 23,
+   "diff": -0.2
+  },
+  {
+   "text": "IT IS MORE THAN A",
+   "spokenFrame": 97.4,
+   "shownFrame": 98,
+   "diff": 0.6
+  },
+  {
+   "text": "THOUSAND MILES WIDE",
+   "spokenFrame": 122.6,
+   "shownFrame": 123,
+   "diff": 0.4
+  },
+  {
+   "text": "WHEN NASA'S CASSINI SPACECRAFT",
+   "spokenFrame": 177.0,
+   "shownFrame": 177,
+   "diff": 0.0
+  },
+  {
+   "text": "GOT THERE IN 2004",
+   "spokenFrame": 212.4,
+   "shownFrame": 213,
+   "diff": 0.6
+  },
+  {
+   "text": "THAT END OF THE PLANET",
+   "spokenFrame": 265.3,
+   "shownFrame": 265,
+   "diff": -0.3
+  },
+  {
+   "text": "WAS DARK",
+   "spokenFrame": 287.1,
+   "shownFrame": 287,
+   "diff": -0.1
+  },
+  {
+   "text": "IT WAS WINTER",
+   "spokenFrame": 302.4,
+   "shownFrame": 303,
+   "diff": 0.6
+  },
+  {
+   "text": "FIVE YEARS LATER",
+   "spokenFrame": 332.3,
+   "shownFrame": 332,
+   "diff": -0.3
+  },
+  {
+   "text": "THE LIGHT WAS CREEPING IN",
+   "spokenFrame": 362.2,
+   "shownFrame": 362,
+   "diff": -0.2
+  },
+  {
+   "text": "BUT THE MIDDLE",
+   "spokenFrame": 420.2,
+   "shownFrame": 420,
+   "diff": -0.2
+  },
+  {
+   "text": "WAS STILL BLACK",
+   "spokenFrame": 465.7,
+   "shownFrame": 466,
+   "diff": 0.3
+  },
+  {
+   "text": "THEN SPRING CAME",
+   "spokenFrame": 507.4,
+   "shownFrame": 508,
+   "diff": 0.6
+  },
+  {
+   "text": "AND THERE IT WAS",
+   "spokenFrame": 561.3,
+   "shownFrame": 561,
+   "diff": -0.3
+  },
+  {
+   "text": "ALREADY OPEN",
+   "spokenFrame": 607.9,
+   "shownFrame": 608,
+   "diff": 0.1
+  },
+  {
+   "text": "IT IS A HURRICANE",
+   "spokenFrame": 648.1,
+   "shownFrame": 648,
+   "diff": -0.1
+  },
+  {
+   "text": "BUT IT NEVER DRIFTS AWAY",
+   "spokenFrame": 679.4,
+   "shownFrame": 680,
+   "diff": 0.6
+  },
+  {
+   "text": "IT IS LOCKED TO THE POLE",
+   "spokenFrame": 729.1,
+   "shownFrame": 729,
+   "diff": -0.1
+  },
+  {
+   "text": "AND NOBODY KNOWS",
+   "spokenFrame": 788.5,
+   "shownFrame": 789,
+   "diff": 0.5
+  },
+  {
+   "text": "HOW LONG IT HAS BEEN THERE",
+   "spokenFrame": 808.9,
+   "shownFrame": 809,
+   "diff": 0.1
+  },
+  {
+   "text": "NOW LOOK AT THE OTHER POLE",
+   "spokenFrame": 876.9,
+   "shownFrame": 877,
+   "diff": 0.1
+  },
+  {
+   "text": "IT HAS AN EYE",
+   "spokenFrame": 923.7,
+   "shownFrame": 924,
+   "diff": 0.3
+  },
+  {
+   "text": "TOO",
+   "spokenFrame": 950.0,
+   "shownFrame": 950,
+   "diff": 0.0
+  },
+  {
+   "text": "who turned on the light?",
+   "spokenFrame": 1009.5,
+   "shownFrame": 1010,
+   "diff": 0.5
+  }
+ ]
+}
