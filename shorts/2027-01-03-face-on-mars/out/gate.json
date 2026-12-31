@@ -1,14 +1,12 @@
 {
-  "checked": "2026-12-31T17:34:42Z",
+  "checked": "2026-12-31T17:41:38Z",
   "publish_at": "2027-01-03T17:00:00Z",
-  "passed": false,
-  "fails": [
-    "voice: voice.json is not verified"
-  ],
+  "passed": true,
+  "fails": [],
   "info": {
     "channel_videos": 54,
     "log_lines_repaired": 0,
-    "channel_read": "2026-12-31T17:34:43Z",
+    "channel_read": "2026-12-31T17:41:39Z",
     "style": "giant-cat",
     "ending": "cut",
     "show_mix_7d": {
@@ -16,8 +14,8 @@
       "Space News": 0
     },
     "lufs": -13.7,
-    "true_peak": -2.0,
-    "video": "1080x1920, 36.5 s",
+    "true_peak": -1.9,
+    "video": "1080x1920, 35.8 s",
     "quotes": "quotecheck exit 0"
   },
   "dry_run": false

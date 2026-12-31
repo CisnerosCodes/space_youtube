@@ -6,7 +6,7 @@
 > So in 2001, another spacecraft turned around to look again.
 > There was no face. It was only a hill.
 > Now go back to the first picture. Look at the eye.
-> But part of it was never on Mars. It is a hole in the picture, where the data went missing.
+> But part of it was never on Mars. There was a hole in the picture, where the data went missing.
 > So who was looking through it?
 
 Hook: midthought. On-screen hook text: "A face on Mars. NASA, 1976"

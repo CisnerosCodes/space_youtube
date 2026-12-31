@@ -101,27 +101,27 @@
   },
   {
    "text": "WAS NEVER ON MARS",
-   "spokenFrame": 734.4,
-   "shownFrame": 735,
+   "spokenFrame": 729.5,
+   "shownFrame": 730,
+   "diff": 0.5
+  },
+  {
+   "text": "THERE WAS A HOLE IN THE PICTURE",
+   "spokenFrame": 806.4,
+   "shownFrame": 807,
    "diff": 0.6
   },
   {
-   "text": "IT IS A HOLE IN THE PICTURE",
-   "spokenFrame": 808.0,
-   "shownFrame": 808,
-   "diff": -0.0
-  },
-  {
    "text": "WHERE THE DATA WENT MISSING",
-   "spokenFrame": 875.1,
-   "shownFrame": 875,
-   "diff": -0.1
+   "spokenFrame": 861.3,
+   "shownFrame": 861,
+   "diff": -0.3
   },
   {
    "text": "so who was looking through it?",
-   "spokenFrame": 961.0,
-   "shownFrame": 961,
-   "diff": -0.0
+   "spokenFrame": 940.5,
+   "shownFrame": 941,
+   "diff": 0.5
   }
  ]
 }

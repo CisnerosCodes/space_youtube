@@ -1,9 +1,9 @@
 // Giant cat, Short 3: the face on Mars. Real Viking and Mars Global Surveyor photos; the eyes, the marks and the cat are drawn into them.
 const V='VIKING 1 PHOTO, JULY 25, 1976. NASA/JPL',MG='MARS GLOBAL SURVEYOR PHOTO, 2001. NASA/JPL/MSSS';
-SH=[[0,V],[2.1,V],[N[1].s-.08,V],[N[2].s-.08,V],[N[3].s-.08,'MARS, VIKING PHOTOS. NASA/JPL/USGS'],[N[4].s-.05,MG],[M.back-.08,V],[w(6,'it',1)-.1,V],[M.op,V]];
+SH=[[0,V],[2.1,V],[N[1].s-.08,V],[N[2].s-.08,V],[N[3].s-.08,'MARS, VIKING PHOTOS. NASA/JPL/USGS'],[N[4].s-.05,MG],[M.back-.08,V],[w(6,'there')-.1,V],[M.op,V]];
 window.FACTS=[[0,Math.round(M.op*30)/30]];HOOK=[['A FACE ON MARS',104],['NASA, 1976',118]];
 CAPS=[[N[0].s,'IN *1976',150],[w(0,'a'),'A NASA|SPACECRAFT',118],[w(0,'took'),'TOOK THIS PICTURE|OF *MARS',84],[w(0,'there'),'THERE IS|*A FACE|IN IT',124],[N[1].s,'THE FACE IS',104],[w(1,'a'),'*A MILE WIDE',116],[N[2].s,'NASA SAID IT WAS|ONLY A HILL',84],[w(2,'and'),'AND THE FACE WAS|ONLY *SHADOWS',84],[N[3].s,'SO IN *2001',116],[w(3,'another'),'ANOTHER|SPACECRAFT',118],[w(3,'turned'),'TURNED AROUND|TO LOOK AGAIN',92],[N[4].s,'THERE WAS|*NO FACE',128],[w(4,'it'),'IT WAS ONLY|A HILL',116],
-[N[5].s,'NOW GO BACK TO|THE FIRST PICTURE',86],[w(5,'look'),'LOOK AT|*THE EYE',130],[w(6,'but'),'BUT PART OF IT',98],[w(6,'was'),'WAS NEVER|ON *MARS',124],[w(6,'it',1),'IT IS *A HOLE|IN THE PICTURE',98],[w(6,'where'),'WHERE THE DATA|WENT *MISSING',96],[w(7,'so'),'so who was|looking through it?',88]];
+[N[5].s,'NOW GO BACK TO|THE FIRST PICTURE',86],[w(5,'look'),'LOOK AT|*THE EYE',130],[w(6,'but'),'BUT PART OF IT',98],[w(6,'was'),'WAS NEVER|ON *MARS',124],[w(6,'there'),'THERE WAS *A HOLE|IN THE PICTURE',98],[w(6,'where'),'WHERE THE DATA|WENT *MISSING',96],[w(7,'so'),'so who was|looking through it?',88]];
 GAP=[[M.op-.25,w(7,'so')-.013]];capY=1400;
 // v.jpg is PIA01141 enlarged five times: the eye is at (1694,609), the middle of the face at (1735,700)
 const vik=(cx,cy,z,y=820,f='')=>`<g transform="translate(540 ${y}) scale(${z}) translate(${-cx} ${-cy})"${f?` style="filter:${f}"`:''}>${img('v.jpg',0,0,3200,2360)}</g>`;

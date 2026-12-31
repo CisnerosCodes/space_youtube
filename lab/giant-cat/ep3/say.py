@@ -24,7 +24,7 @@ L={'op':[
 ('Puck',"So in 2001, another spacecraft turned around to look again.",N+"Building, tense."),
 ('Puck',"There was no face. It was only a hill.",N+"Quiet, relieved, final."),
 ('Puck',"Now go back to the first picture. Look at the eye.",N+"Suddenly hushed, leaning in."),
-('Puck',"But part of it was never on Mars. It is a hole in the picture, where the data went missing.",N+"Slow, growing horror."),
+('Puck',"But part of it was never on Mars. There was a hole in the picture, where the data went missing.",N+"Slow, growing horror."),
 ('Puck',"So who was looking through it?",W)]}
 def go(a):
     k,i,(v,t,d)=a; w=Path(f'v/{k}{i}.wav');m=Path(f'v/{k}{i}.mp3')

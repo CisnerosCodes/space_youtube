@@ -1,14 +1,14 @@
 {
  "model": "google/gemini-3.8-flash-tts",
  "voice": "Puck",
- "created": "2026-12-31T17:34:42+00:00",
- "text": "In 1976, a NASA spacecraft took this picture of Mars. There is a face in it. The face is a mile wide. NASA said it was only a hill, and the face was only shadows. So in 2001, another spacecraft turned around to look again. There was no face. It was only a hill. Now go back to the first picture. Look at the eye. But part of it was never on Mars. It is a hole in the picture, where the data went missing. So who was looking through it?",
- "usd": 0.012547,
+ "created": "2026-12-31T17:41:38+00:00",
+ "text": "In 1976, a NASA spacecraft took this picture of Mars. There is a face in it. The face is a mile wide. NASA said it was only a hill, and the face was only shadows. So in 2001, another spacecraft turned around to look again. There was no face. It was only a hill. Now go back to the first picture. Look at the eye. But part of it was never on Mars. There was a hole in the picture, where the data went missing. So who was looking through it?",
+ "usd": 0.024537,
  "cost": {
-  "total_usd": 0.012547,
+  "total_usd": 0.024537,
   "estimated": true
  },
- "verified": false,
+ "verified": true,
  "checks": {
   "voice": {
    "ok": true,
@@ -23,34 +23,22 @@
    "heard_tokens": 91,
    "differences": [],
    "joined": [],
-   "heard": "In 1976, a NASA spacecraft took this picture of Mars. There is a face in it. The face is a mile wide. Nasa said it was only a hill, and the face was only shadows. So in 2001, another spacecraft turned around to look again. There was no face. It was only a hill. Now go back to the first picture. Look at the eye. But part of it was never on Mars. It is a hole in the picture. where the data went missing. So who was looking through it?"
+   "heard": "In 1976, a NASA spacecraft took this picture of Mars. There is a face in it. The face is a mile wide. Nasa said it was only a hill, and the face was only shadows. So in 2001, another spacecraft turned around to look again. There was no face. It was only a hill. Now go back to the first picture. Look at the eye. But part of it was never on Mars. There was a hole in the picture where the data went missing. So who was looking through it?"
   },
   "final_mix": {
-   "ok": false,
+   "ok": true,
    "counts": {
-    "content": 1,
+    "content": 0,
     "spelling": 0,
     "minor": 0,
     "joined": 0,
     "contraction": 0
    },
    "script_tokens": 91,
-   "heard_tokens": 90,
-   "differences": [
-    {
-     "script": "a hole",
-     "heard": "all",
-     "script_index": [
-      75
-     ],
-     "heard_index": [
-      75
-     ],
-     "kind": "content"
-    }
-   ],
+   "heard_tokens": 91,
+   "differences": [],
    "joined": [],
-   "heard": "In 1976, a NASA spacecraft took this picture of Mars. There is a face in it. The face is a mile wide. NASA said it was only a hill, and the face was only shadows. So in 2001, another spacecraft turned around to look again. There was no face. It was only a hill. Now go back to the first picture. Look at the eye. But part of it was never on Mars. It is all in the picture where the data went missing. So who was looking through it?"
+   "heard": "In 1976, a NASA spacecraft took this picture of Mars. There is a face in it. The face is a mile wide. NASA said it was only a hill, and the face was only shadows. So in 2001, another spacecraft turned around to look again. There was no face. It was only a hill. Now go back to the first picture. Look at the eye. But part of it was never on Mars. There was a hole in the picture where the data went missing. So who was looking through it?"
   }
  }
 }
