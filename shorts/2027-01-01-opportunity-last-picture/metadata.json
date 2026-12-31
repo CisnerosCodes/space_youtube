@@ -1,0 +1,33 @@
+{
+ "title": "Opportunity's Last Picture Was Aimed Straight at the Sun",
+ "title_hook": "consequence",
+ "trial": "giant-cat",
+ "peg": "evergreen",
+ "peg_event": null,
+ "description": "Opportunity was built to last 90 days on Mars. It worked for more than 14 years, until a dust storm covered the planet in June 2018. This dark, noisy picture is the last data it sent. The camera was pointed at the Sun, and the dust storm had blotted the Sun out. NASA sent more than a thousand commands to restore contact and ended the mission in February 2019.\n\nThe photos are real. The giant cat is drawn into them and is made up.\n\nSources:\nhttps://science.nasa.gov/photojournal/opportunitys-last-message/\nhttps://www.nasa.gov/news-release/nasas-record-setting-opportunity-rover-mission-on-mars-comes-to-end/\nhttps://science.nasa.gov/mission/mer-opportunity/\n\nCredits:\nLast picture (PIA22929, cropped and brightened) and Opportunity from above, 2014: NASA/JPL-Caltech/Cornell/ASU. Rover shadows (PIA06739, PIA17956) and tracks (PIA22928): NASA/JPL-Caltech. Simulated Mars sky (PIA22521): NASA/JPL-Caltech/TAMU. All other pictures are original animation.\n\nNarration: AI voice. Music and sound effects: made with code for this channel. Mascot: original animation.",
+ "tags": [
+  "space horror",
+  "scary space facts",
+  "Opportunity rover",
+  "Mars",
+  "last picture",
+  "NASA",
+  "Mars rover",
+  "dust storm",
+  "true space stories",
+  "Downlink Cat"
+ ],
+ "series": "Space History",
+ "show": "Space Explained",
+ "story_key": "opportunity:last-picture",
+ "subjects": [
+  "Opportunity"
+ ],
+ "hook_type": "reveal",
+ "fourth_wall": false,
+ "tone": "normal",
+ "follow_up_of": null,
+ "ai_disclosure": true,
+ "related_long_form": null,
+ "made_for_kids": false
+}

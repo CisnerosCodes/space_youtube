@@ -1,0 +1,145 @@
+{
+ "method": "first word of each caption phrase, 30 fps frames",
+ "outsideTwoFrames": [],
+ "maxAbsDiffFrames": 0.6,
+ "rows": [
+  {
+   "text": "THIS IS THE LAST PICTURE",
+   "spokenFrame": 9.0,
+   "shownFrame": 9,
+   "diff": 0.0
+  },
+  {
+   "text": "THE OPPORTUNITY ROVER",
+   "spokenFrame": 40.6,
+   "shownFrame": 41,
+   "diff": 0.4
+  },
+  {
+   "text": "EVER SENT FROM MARS",
+   "spokenFrame": 70.1,
+   "shownFrame": 70,
+   "diff": -0.1
+  },
+  {
+   "text": "THE ROVER WAS",
+   "spokenFrame": 124.4,
+   "shownFrame": 125,
+   "diff": 0.6
+  },
+  {
+   "text": "ONLY BUILT TO LAST",
+   "spokenFrame": 137.0,
+   "shownFrame": 137,
+   "diff": 0.0
+  },
+  {
+   "text": "90 DAYS",
+   "spokenFrame": 160.6,
+   "shownFrame": 161,
+   "diff": 0.4
+  },
+  {
+   "text": "SIX YEARS LATER",
+   "spokenFrame": 205.9,
+   "shownFrame": 206,
+   "diff": 0.1
+  },
+  {
+   "text": "IT WAS STILL GOING",
+   "spokenFrame": 226.9,
+   "shownFrame": 227,
+   "diff": 0.1
+  },
+  {
+   "text": "TEN YEARS LATER",
+   "spokenFrame": 260.8,
+   "shownFrame": 261,
+   "diff": 0.2
+  },
+  {
+   "text": "STILL GOING",
+   "spokenFrame": 287.2,
+   "shownFrame": 287,
+   "diff": -0.2
+  },
+  {
+   "text": "THEN A STORM",
+   "spokenFrame": 325.9,
+   "shownFrame": 326,
+   "diff": 0.1
+  },
+  {
+   "text": "SWALLOWED THE WHOLE PLANET",
+   "spokenFrame": 355.5,
+   "shownFrame": 356,
+   "diff": 0.5
+  },
+  {
+   "text": "AND THE ROVER",
+   "spokenFrame": 409.7,
+   "shownFrame": 410,
+   "diff": 0.3
+  },
+  {
+   "text": "WENT SILENT",
+   "spokenFrame": 458.4,
+   "shownFrame": 459,
+   "diff": 0.6
+  },
+  {
+   "text": "NASA SENT IT",
+   "spokenFrame": 490.9,
+   "shownFrame": 491,
+   "diff": 0.1
+  },
+  {
+   "text": "MORE THAN 1,000 COMMANDS",
+   "spokenFrame": 508.8,
+   "shownFrame": 509,
+   "diff": 0.2
+  },
+  {
+   "text": "NOTHING EVER CAME BACK",
+   "spokenFrame": 572.2,
+   "shownFrame": 572,
+   "diff": -0.2
+  },
+  {
+   "text": "NOW LOOK AT THAT LAST PICTURE AGAIN",
+   "spokenFrame": 623.8,
+   "shownFrame": 624,
+   "diff": 0.2
+  },
+  {
+   "text": "THE CAMERA WAS POINTING",
+   "spokenFrame": 681.7,
+   "shownFrame": 682,
+   "diff": 0.3
+  },
+  {
+   "text": "STRAIGHT AT THE SUN",
+   "spokenFrame": 705.2,
+   "shownFrame": 705,
+   "diff": -0.2
+  },
+  {
+   "text": "SOMETHING WAS",
+   "spokenFrame": 770.3,
+   "shownFrame": 770,
+   "diff": -0.3
+  },
+  {
+   "text": "IN THE WAY",
+   "spokenFrame": 804.1,
+   "shownFrame": 804,
+   "diff": -0.1
+  },
+  {
+   "text": "you can stop calling",
+   "spokenFrame": 884.1,
+   "shownFrame": 884,
+   "diff": -0.1
+  }
+ ]
+}

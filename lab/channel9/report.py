@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Measure a finished Channel 9 Short and write the reports the publish gate reads.
+"""Measure a finished Channel 9 or giant cat Short and write the reports the publish gate reads.
 
 usage: python3 lab/channel9/report.py <short_dir> <page.html> --hook "on-screen hook" --hook-type reveal --opening POSE --bed NAME
 
@@ -29,6 +29,7 @@ def main():
     ap.add_argument("page", type=pathlib.Path)
     for n in ("hook", "hook-type", "opening", "bed"):
         ap.add_argument("--" + n, required=True)
+    ap.add_argument("--style", default="channel-9")
     a = ap.parse_args()
     d, out = a.short_dir.resolve(), a.short_dir.resolve() / "out"
     video, raw = out / "final.mp4", d / "work" / "audit.json"
@@ -75,13 +76,13 @@ def main():
     if abs(int(st["nb_read_frames"]) - len(frames)) > 1 or st["r_frame_rate"] != f"{fps}/1":
         problems.append(f"final.mp4 has {st['nb_read_frames']} frames at {st['r_frame_rate']}, the page has {len(frames)} at {fps}")
     (out / "build_report.json").write_text(json.dumps({
-        "built": datetime.now(timezone.utc).isoformat(timespec="seconds"), "style": "channel-9", "ending": "cut",
+        "built": datetime.now(timezone.utc).isoformat(timespec="seconds"), "style": a.style, "ending": "cut",
         "size": [st["width"], st["height"]], "frames": len(frames), "seconds": round(float(pr["format"]["duration"]), 2),
         "bed": a.bed, "cat": {"opening": a.opening}, "fourthWall": False, "hook": {"type": a.hook_type, "text": a.hook},
         "beats": [{"type": "hook", "T0": 0, "T1": T1}],
         "creditAudit": {"photoFrames": len(photo), "photoMisses": len(miss_p), "sourceFrames": len(fact), "sourceMisses": len(miss_s),
                         "illustrationFrames": 0, "illustrationMisses": 0,
-                        "note": "the pictures are drawn animation; there is no AI image, so no frame needs the AI illustration label"},
+                        "note": "the pictures are drawn animation and credited photos; there is no AI image, so no frame needs the AI illustration label"},
         "problems": problems}, indent=1))
     if miss_s:
         print("source label missing on frames", miss_s[:5], "...", len(miss_s))

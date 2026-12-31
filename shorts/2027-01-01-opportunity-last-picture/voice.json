@@ -1,0 +1,44 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "created": "2026-12-31T17:16:33+00:00",
+ "text": "This is the last picture the Opportunity rover ever sent from Mars. The rover was only built to last ninety days. Six years later, it was still going. Ten years later, still going. Then a storm swallowed the whole planet, and the rover went silent. NASA sent it more than a thousand commands. Nothing ever came back. Now look at that last picture again. The camera was pointing straight at the Sun. Something was in the way. You can stop calling.",
+ "usd": 0.008492,
+ "cost": {
+  "total_usd": 0.008492,
+  "estimated": true
+ },
+ "verified": true,
+ "checks": {
+  "voice": {
+   "ok": true,
+   "counts": {
+    "content": 0,
+    "spelling": 0,
+    "minor": 0,
+    "joined": 0,
+    "contraction": 0
+   },
+   "script_tokens": 80,
+   "heard_tokens": 80,
+   "differences": [],
+   "joined": [],
+   "heard": "This is the last picture the Opportunity Rover ever sent from Mars. The rover was only built to last 90 days. Six years later, it was still going. Ten years later, still going. Then a storm swallowed the whole planet, and the rover went silent. NASA sent it more than a thousand commands. Nothing ever came back. Now look at that last picture again. The camera was pointing straight at the sun. Something was in the way. You can stop calling."
+  },
+  "final_mix": {
+   "ok": true,
+   "counts": {
+    "content": 0,
+    "spelling": 0,
+    "minor": 0,
+    "joined": 0,
+    "contraction": 0
+   },
+   "script_tokens": 80,
+   "heard_tokens": 80,
+   "differences": [],
+   "joined": [],
+   "heard": "This is the last picture the Opportunity Rover ever sent from Mars. The rover was only built to last 90 days. Six years later, it was still going. Ten years later, still going. Then, a storm swallowed the whole planet, and the rover went silent. NASA sent it more than a thousand commands. Nothing ever came back. Now look at that last picture again. The camera was pointing straight at the sun. Something was in the way. You can stop calling."
+  }
+ }
+}

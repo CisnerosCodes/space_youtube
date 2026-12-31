@@ -1,0 +1,74 @@
+[
+ {
+  "line": "1",
+  "claim": "The last picture the rover sent",
+  "quote": "incomplete image was the last data NASA's Opportunity rover sent back from Perseverance Valley on Mars",
+  "url": "https://science.nasa.gov/photojournal/opportunitys-last-message/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "Built to last 90 days",
+  "quote": "Designed to last just 90 Martian days and travel 1,100 yards",
+  "url": "https://www.nasa.gov/news-release/nasas-record-setting-opportunity-rover-mission-on-mars-comes-to-end/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "3",
+  "claim": "Still going after six and after ten years",
+  "quote": "In June 2015, Mars passed almost directly behind the Sun",
+  "url": "https://science.nasa.gov/mission/mer-opportunity/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "3",
+  "claim": "It landed in January 2004",
+  "quote": "Jan. 24, 2004: Mars landing",
+  "url": "https://science.nasa.gov/mission/mer-opportunity/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "4",
+  "claim": "A storm over the whole planet, then silence",
+  "quote": "Opportunity went quiet during a historic Mars-wide dust storm in 2018",
+  "url": "https://science.nasa.gov/mission/mer-opportunity/",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "5",
+  "claim": "More than a thousand commands",
+  "quote": "After more than a thousand commands to restore contact",
+  "url": "https://www.nasa.gov/news-release/nasas-record-setting-opportunity-rover-mission-on-mars-comes-to-end/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "5",
+  "claim": "Nothing came back",
+  "quote": "The solar-powered rover’s final communication was received June 10.",
+  "url": "https://www.nasa.gov/news-release/nasas-record-setting-opportunity-rover-mission-on-mars-comes-to-end/",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "7",
+  "claim": "The camera pointed at the Sun",
+  "quote": "with its solar filter pointed at the Sun",
+  "url": "https://science.nasa.gov/photojournal/opportunitys-last-message/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "8",
+  "claim": "Something was in the way: dust",
+  "quote": "since the dust storm blotted out the Sun, the image is dark",
+  "url": "https://science.nasa.gov/photojournal/opportunitys-last-message/",
+  "match": true,
+  "page_file": "source1.txt"
+ }
+]

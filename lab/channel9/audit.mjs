@@ -14,7 +14,11 @@ await p.goto('file://' + page + '?w=54');
 await p.evaluate(() => window.ready);
 const res = await p.evaluate(async (FPS) => {
   const frames = [], n = Math.round(DUR * FPS);
-  for (let i = 0; i < n; i++) { window.__drawn = []; await frame(i / FPS); frames.push(window.__drawn); }
+  for (let i = 0; i < n; i++) { window.__drawn = []; await frame(i / FPS);
+    // an SVG page (lab/giant-cat) draws <text>: read what is in the picture; a caption's lines count as one phrase
+    const S = document.getElementById('S');
+    if (S) for (const e of S.querySelectorAll('g[data-cap], text')) if (e.tagName === 'g') window.__drawn.push([...e.children].map((l) => l.textContent).join(' ')); else if (!e.closest('g[data-cap]')) window.__drawn.push(e.textContent);
+    frames.push(window.__drawn); }
   return { fps: FPS, seconds: DUR, captions: CAPS.map((c) => c[1]).filter(Boolean), facts: window.FACTS, credits: window.CREDITS || [], lines: META.channel.L.map((l) => ({ text: l.text, w: l.w })), frames };
 }, FPS);
 await b.close();
