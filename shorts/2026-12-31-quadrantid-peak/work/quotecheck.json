@@ -1,0 +1,122 @@
+[
+ {
+  "line": "1",
+  "claim": "Up to 200 Quadrantid meteors per hour",
+  "quote": "60 to as many as 200 Quadrantid meteors can be seen per hour under perfect conditions.",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "Peak night is Jan. 3 to 4, 2027",
+  "quote": "Peak night: Jan 3-4, 2027",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "2",
+  "claim": "That number needs perfect conditions",
+  "quote": "under perfect conditions",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "3",
+  "claim": "The peak lasts only a few hours",
+  "quote": "The Quadrantids peak, on the other hand, is much shorter — only a few hours.",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "4",
+  "claim": "Most showers come from comets; these come from asteroid 2003 EH1",
+  "quote": "Unlike most meteor showers which originate from comets, the Quadrantids originate from an asteroid: asteroid 2003 EH1.",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "5",
+  "claim": "About two miles across",
+  "quote": "its diameter measures only about two miles (three kilometers) across.",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "5",
+  "claim": "It might be a dead comet",
+  "quote": "“dead comet” or a “rock comet.”",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Best from the Northern Hemisphere, away from lights",
+  "quote": "The Quadrantids are best viewed in the Northern Hemisphere",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "6",
+  "claim": "Lie back with feet facing northeast",
+  "quote": "Lie flat on your back with your feet facing northeast and look up",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "7",
+  "claim": "About 30 minutes for the eyes to adapt",
+  "quote": "After about 30 minutes in the dark, your eyes will adapt",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "8",
+  "claim": "Dress for winter",
+  "quote": "Come prepared for winter weather",
+  "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+  "match": true,
+  "page_file": "source1.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Perseid meteor, 2021; credit NASA/Bill Ingalls",
+  "quote": "a meteor streaks across the sky during the annual Perseid meteor shower, Wednesday, Aug. 11, 2021",
+  "url": "https://images-api.nasa.gov/search?nasa_id=NHQ202108110001",
+  "match": true,
+  "page_file": "source2.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Perseid meteor, 2021; credit NASA/Bill Ingalls",
+  "quote": "a meteor streaks across the sky during the annual Perseid meteor shower, Tuesday, Aug. 10, 2021",
+  "url": "https://images-api.nasa.gov/search?nasa_id=NHQ202108100009",
+  "match": true,
+  "page_file": "source3.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Perseid meteor, 2021; credit NASA/Bill Ingalls",
+  "quote": "during the annual Perseid meteor shower",
+  "url": "https://images-api.nasa.gov/search?nasa_id=NHQ202108110005",
+  "match": true,
+  "page_file": "source4.txt"
+ },
+ {
+  "line": "visual",
+  "claim": "Meteor, 2025; credit NASA/Bill Ingalls",
+  "quote": "a meteor streaks across the sky during the annual Perseid and Alpha Capricornids meteor showers",
+  "url": "https://images-api.nasa.gov/search?nasa_id=NHQ202508030001",
+  "match": true,
+  "page_file": "source5.txt"
+ }
+]

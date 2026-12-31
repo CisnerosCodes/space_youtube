@@ -1,0 +1,119 @@
+[
+ {
+  "frame": 137,
+  "fps": 30,
+  "t": 4.567,
+  "type": "number_slam",
+  "note": "night: JAN. 3 TO 4 slams in"
+ },
+ {
+  "frame": 181,
+  "fps": 30,
+  "t": 6.033,
+  "type": "number_slam",
+  "note": "rate: 200 counts up",
+  "gain_db": -2
+ },
+ {
+  "frame": 248,
+  "fps": 30,
+  "t": 8.267,
+  "type": "hard_cut",
+  "note": "rate leaves left, late arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 293,
+  "fps": 30,
+  "t": 9.767,
+  "type": "cat_in",
+  "note": "the cat enters (skid)"
+ },
+ {
+  "frame": 322,
+  "fps": 30,
+  "t": 10.733,
+  "type": "number_slam",
+  "note": "hours: A FEW HOURS slams in"
+ },
+ {
+  "frame": 337,
+  "fps": 30,
+  "t": 11.233,
+  "type": "reveal_hit",
+  "note": "hours: reveal on \"few\" (punch-in zoom)"
+ },
+ {
+  "frame": 337,
+  "fps": 30,
+  "t": 11.233,
+  "type": "reveal",
+  "note": "hours: swell into the reveal on \"few\""
+ },
+ {
+  "frame": 360,
+  "fps": 30,
+  "t": 12,
+  "type": "hard_cut",
+  "note": "hours leaves left, comets arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 427,
+  "fps": 30,
+  "t": 14.233,
+  "type": "hard_cut",
+  "note": "comets leaves up, asteroid arrives",
+  "sfx": "whoosh_short"
+ },
+ {
+  "frame": 461,
+  "fps": 30,
+  "t": 15.367,
+  "type": "reveal_hit",
+  "note": "asteroid: reveal on \"asteroid\" (punch-in zoom)"
+ },
+ {
+  "frame": 461,
+  "fps": 30,
+  "t": 15.367,
+  "type": "reveal",
+  "note": "asteroid: swell into the reveal on \"asteroid\""
+ },
+ {
+  "frame": 471,
+  "fps": 30,
+  "t": 15.7,
+  "type": "number_slam",
+  "note": "asteroid: 2003 EH1 slams in"
+ },
+ {
+  "frame": 565,
+  "fps": 30,
+  "t": 18.833,
+  "type": "number_slam",
+  "note": "size: TWO MILES slams in"
+ },
+ {
+  "frame": 679,
+  "fps": 30,
+  "t": 22.633,
+  "type": "chip_in",
+  "note": "the next dated event appears"
+ },
+ {
+  "frame": 831,
+  "fps": 30,
+  "t": 27.7,
+  "type": "number_slam",
+  "note": "eyes: 30 slams in"
+ },
+ {
+  "frame": 935,
+  "fps": 30,
+  "t": 31.167,
+  "type": "impact",
+  "note": "loop: the hook line lands again (loop)",
+  "gain_db": -3
+ }
+]

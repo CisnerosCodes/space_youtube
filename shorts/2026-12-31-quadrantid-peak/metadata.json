@@ -1,0 +1,36 @@
+{
+ "title": "Quadrantids Peak Jan. 3: Up to 200 Meteors an Hour",
+ "title_hook": "date",
+ "peg": "news",
+ "peg_event": {
+  "what": "Quadrantid meteor shower peak night",
+  "date": "2027-01-03",
+  "source": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/"
+ },
+ "description": "The Quadrantid meteor shower peaks on the night of Jan. 3 to 4, 2027, for only a few hours. Under perfect conditions, 60 to as many as 200 meteors per hour can be seen, best from the Northern Hemisphere. The photos show other meteor showers.\n\nSources:\nhttps://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/\n\nCredits:\nMeteor photos (Perseids 2021 and a 2025 meteor): NASA/Bill Ingalls\n\nNarration: AI voice. Music: AI-generated (Google Lyria). Mascot: original animation.",
+ "tags": [
+  "By the Numbers",
+  "Quadrantids",
+  "meteor shower",
+  "meteors",
+  "skywatching",
+  "NASA",
+  "night sky",
+  "astronomy",
+  "space news",
+  "Downlink Cat"
+ ],
+ "series": "By the Numbers",
+ "show": "Space Explained",
+ "story_key": "quadrantids:2027-peak",
+ "subjects": [
+  "Quadrantids",
+  "Quadrantid"
+ ],
+ "hook_type": "question",
+ "fourth_wall": false,
+ "tone": "normal",
+ "ai_disclosure": true,
+ "related_long_form": null,
+ "made_for_kids": false
+}

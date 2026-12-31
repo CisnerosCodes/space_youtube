@@ -1,0 +1,145 @@
+{
+ "model": "google/gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "stt_model": "openai/whisper-large-v3",
+ "created": "2026-12-31T11:17:43Z",
+ "seconds": 31.85,
+ "text": "Want to see up to 200 Quadrantid meteors in an hour? The peak night is Jan. 3 to 4, and that number needs perfect conditions. Do not be late, because the peak lasts only a few hours. Most meteor showers come from comets, but this one comes from asteroid 2003 EH1. It is only about two miles across, and it might be a dead comet. From the Northern Hemisphere, find a dark spot and lie back with your feet facing northeast. Give your eyes about 30 minutes to adjust. Dress warm on Jan. 3, if you",
+ "direction": "You are a young, nerdy science creator in your early twenties, a little scrawny, filming a vertical video for your followers. Talk like a popular creator on TikTok or YouTube Shorts, not a narrator: conversational, a grin in your voice, genuinely hyped. Hit the hook hard, take a tiny beat before each reveal, punch the key words (200, peak, hours, asteroid, northeast, 30, warm), speed up through setup lines and slow down on the payoff. Energy: high. A little more cat: a playful purr on a few r sounds and a small 'mrr'-like rise on the question line. Still natural, never a meow. Excited and quick, a half beat before \"asteroid\"; the last word stays open and rising with no trailing breath.",
+ "usd": 0.007561,
+ "cost": {
+  "tts_usd": 0.007319,
+  "stt_usd": 0.000242,
+  "total_usd": 0.007561,
+  "estimated": false,
+  "note": "tts cost from /generation (retried while 404); estimated at 0.000227 USD per audio second when it never answered"
+ },
+ "takes_tried": 1,
+ "chosen_take": 1,
+ "verified": true,
+ "diff": {
+  "ok": true,
+  "counts": {
+   "content": 0,
+   "spelling": 1,
+   "minor": 0,
+   "joined": 2,
+   "contraction": 0
+  },
+  "script_tokens": 96,
+  "heard_tokens": 96,
+  "differences": [
+   {
+    "script": "Quadrantid",
+    "heard": "quadranted",
+    "script_index": [
+     6
+    ],
+    "heard_index": [
+     6
+    ],
+    "kind": "spelling"
+   }
+  ],
+  "joined": [
+   {
+    "script": "Jan.",
+    "heard": "January",
+    "script_index": [
+     15
+    ],
+    "heard_index": [
+     15
+    ],
+    "kind": "joined"
+   },
+   {
+    "script": "Jan.",
+    "heard": "January",
+    "script_index": [
+     92
+    ],
+    "heard_index": [
+     92
+    ],
+    "kind": "joined"
+   }
+  ]
+ },
+ "gaps": [],
+ "takes": [
+  {
+   "take": 1,
+   "file": "work/voice/take1.mp3",
+   "seconds": 32.22,
+   "generation_id": "gen-tts-1798715839-vI5fXYcYCKFduiM5UBSx",
+   "stt_usd": 0.000242,
+   "gaps": [],
+   "diff": {
+    "ok": true,
+    "counts": {
+     "content": 0,
+     "spelling": 1,
+     "minor": 0,
+     "joined": 2,
+     "contraction": 0
+    },
+    "script_tokens": 96,
+    "heard_tokens": 96,
+    "differences": [
+     {
+      "script": "Quadrantid",
+      "heard": "quadranted",
+      "script_index": [
+       6
+      ],
+      "heard_index": [
+       6
+      ],
+      "kind": "spelling"
+     }
+    ],
+    "joined": [
+     {
+      "script": "Jan.",
+      "heard": "January",
+      "script_index": [
+       15
+      ],
+      "heard_index": [
+       15
+      ],
+      "kind": "joined"
+     },
+     {
+      "script": "Jan.",
+      "heard": "January",
+      "script_index": [
+       92
+      ],
+      "heard_index": [
+       92
+      ],
+      "kind": "joined"
+     }
+    ]
+   },
+   "tts_usd": 0.0073185,
+   "tts_usd_estimated": false
+  }
+ ],
+ "elapsed_s": 23.8,
+ "tightened": {
+  "seconds_before": 32.22,
+  "seconds_after": 31.85,
+  "removed_s": 0.36,
+  "max_pause": 0.34,
+  "keep": 0.26,
+  "cuts": [
+   [
+    22.32,
+    22.678
+   ]
+  ]
+ }
+}

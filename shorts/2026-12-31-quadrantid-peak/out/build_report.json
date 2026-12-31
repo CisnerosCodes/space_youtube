@@ -1,0 +1,542 @@
+{
+ "built": "2026-12-31T11:23:15.900Z",
+ "shortDir": "shorts/2026-12-31-quadrantid-peak",
+ "style": "classic",
+ "format": "short",
+ "size": [
+  1080,
+  1920
+ ],
+ "ending": "loop",
+ "series": "BY THE NUMBERS",
+ "seriesColor": "#B6E04C",
+ "bed": "bedC_chip",
+ "frames": 960,
+ "seconds": 32,
+ "buildSeconds": 9.3,
+ "hook": {
+  "type": "question",
+  "text": "Can you catch 200 Quadrantid meteors?",
+  "lines": [
+   "CAN YOU CATCH",
+   "*200* QUADRANTID",
+   "METEORS?"
+  ]
+ },
+ "fourthWall": false,
+ "aside": null,
+ "creditAudit": {
+  "photoFrames": 407,
+  "photoMisses": 0,
+  "sourceFrames": 553,
+  "sourceMisses": 0,
+  "examples": [],
+  "emptyFrames": 0,
+  "duplicateFrames": 0
+ },
+ "loop": {
+  "similarity": 0.9657,
+  "firstFrame": 0,
+  "lastFrame": 959,
+  "threshold": 0.97,
+  "meanAbsDiff": 1.392,
+  "stepBefore": 1.304,
+  "stepAcross": 1.392,
+  "stepAfter": 1.104,
+  "firstPng": "out/loop_first.png",
+  "lastPng": "out/loop_last.png",
+  "captions": "hidden for the comparison",
+  "pngSize": "540 x 960 (half size)",
+  "continuous": true,
+  "ok": true
+ },
+ "rhythm": {
+  "firstFrameMoving": true,
+  "firstFrameMotion": 0.768,
+  "pictureHoldMaxS": 0.7,
+  "pictureHoldAtFrame": 809,
+  "pictureHoldLimitS": 3,
+  "stillThreshold": 0.03,
+  "meanPictureMotion": 3.554,
+  "reveals": [
+   {
+    "beat": "hours",
+    "frame": 337,
+    "word": "few"
+   },
+   {
+    "beat": "asteroid",
+    "frame": 461,
+    "word": "asteroid"
+   }
+  ],
+  "lastWordEndS": 31.633,
+  "tailS": 0.367,
+  "beats120": 64,
+  "onBeatGrid": true
+ },
+ "next": [
+  {
+   "beat": "dark",
+   "text": "QUADRANTID PEAK",
+   "date": "SUN 03 JAN"
+  }
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "id": "hook",
+   "type": "hook",
+   "word": 0,
+   "T0": 0,
+   "T1": 114,
+   "end": 126,
+   "transition": {
+    "type": "none",
+    "N": 0
+   },
+   "reveal": null
+  },
+  {
+   "i": 1,
+   "id": "night",
+   "type": "photo",
+   "word": 121,
+   "T0": 114,
+   "T1": 175,
+   "end": 187,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 2,
+   "id": "rate",
+   "type": "count",
+   "word": 181,
+   "T0": 175,
+   "T1": 248,
+   "end": 260,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 3,
+   "id": "late",
+   "type": "photo",
+   "word": 254,
+   "T0": 248,
+   "T1": 291,
+   "end": 303,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 4,
+   "id": "hours",
+   "type": "count",
+   "word": 298,
+   "T0": 291,
+   "T1": 360,
+   "end": 372,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 337
+  },
+  {
+   "i": 5,
+   "id": "comets",
+   "type": "diagram",
+   "word": 366,
+   "T0": 360,
+   "T1": 427,
+   "end": 439,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 6,
+   "id": "asteroid",
+   "type": "count",
+   "word": 433,
+   "T0": 427,
+   "T1": 521,
+   "end": 533,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": 461
+  },
+  {
+   "i": 7,
+   "id": "size",
+   "type": "count",
+   "word": 527,
+   "T0": 521,
+   "T1": 664,
+   "end": 676,
+   "transition": {
+    "type": "morph",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 8,
+   "id": "dark",
+   "type": "photo",
+   "word": 671,
+   "T0": 664,
+   "T1": 731,
+   "end": 743,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 9,
+   "id": "lie",
+   "type": "diagram",
+   "word": 737,
+   "T0": 731,
+   "T1": 799,
+   "end": 811,
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 10,
+   "id": "eyes",
+   "type": "count",
+   "word": 806,
+   "T0": 799,
+   "T1": 864,
+   "end": 876,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 11,
+   "id": "warm",
+   "type": "photo",
+   "word": 870,
+   "T0": 864,
+   "T1": 905,
+   "end": 917,
+   "transition": {
+    "type": "push",
+    "dir": "left",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  },
+  {
+   "i": 12,
+   "id": "loop",
+   "type": "loop",
+   "word": 912,
+   "T0": 905,
+   "T1": 960,
+   "end": 960,
+   "transition": {
+    "type": "iris",
+    "frames": 12,
+    "N": 12
+   },
+   "reveal": null
+  }
+ ],
+ "chunks": [
+  {
+   "f0": 0,
+   "f1": 66,
+   "aside": false,
+   "text": "Want to see up / to 200 Quadrantid"
+  },
+  {
+   "f0": 66,
+   "f1": 107,
+   "aside": false,
+   "text": "meteors in / an hour?"
+  },
+  {
+   "f0": 107,
+   "f1": 148,
+   "aside": false,
+   "text": "The peak night / is Jan."
+  },
+  {
+   "f0": 148,
+   "f1": 193,
+   "aside": false,
+   "text": "3 to 4, / and that number"
+  },
+  {
+   "f0": 193,
+   "f1": 254,
+   "aside": false,
+   "text": "needs perfect / conditions."
+  },
+  {
+   "f0": 254,
+   "f1": 315,
+   "aside": false,
+   "text": "Do not be late, / because the peak"
+  },
+  {
+   "f0": 315,
+   "f1": 366,
+   "aside": false,
+   "text": "lasts only / a few hours."
+  },
+  {
+   "f0": 366,
+   "f1": 407,
+   "aside": false,
+   "text": "Most meteor / showers come"
+  },
+  {
+   "f0": 407,
+   "f1": 456,
+   "aside": false,
+   "text": "from comets, but / this one comes"
+  },
+  {
+   "f0": 456,
+   "f1": 527,
+   "aside": false,
+   "text": "from asteroid / 2003 EH1."
+  },
+  {
+   "f0": 527,
+   "f1": 601,
+   "aside": false,
+   "text": "It is only about / two miles across,"
+  },
+  {
+   "f0": 601,
+   "f1": 671,
+   "aside": false,
+   "text": "and it might be / a dead comet."
+  },
+  {
+   "f0": 671,
+   "f1": 708,
+   "aside": false,
+   "text": "From the Northern / Hemisphere, find"
+  },
+  {
+   "f0": 708,
+   "f1": 751,
+   "aside": false,
+   "text": "a dark spot / and lie back"
+  },
+  {
+   "f0": 751,
+   "f1": 806,
+   "aside": false,
+   "text": "with your feet / facing northeast."
+  },
+  {
+   "f0": 806,
+   "f1": 827,
+   "aside": false,
+   "text": "Give your eyes"
+  },
+  {
+   "f0": 827,
+   "f1": 870,
+   "aside": false,
+   "text": "about 30 minutes / to adjust."
+  },
+  {
+   "f0": 870,
+   "f1": 912,
+   "aside": false,
+   "text": "Dress warm / on Jan."
+  },
+  {
+   "f0": 912,
+   "f1": 960,
+   "aside": false,
+   "text": "3, if you"
+  }
+ ],
+ "cues": 16,
+ "cat": {
+  "opening": "skid",
+  "share": 0.491,
+  "framesOn": 471,
+  "windows": [
+   [
+    0,
+    120
+   ],
+   [
+    289,
+    289
+   ],
+   [
+    291,
+    391
+   ],
+   [
+    601,
+    668
+   ],
+   [
+    737,
+    906
+   ],
+   [
+    950,
+    959
+   ]
+  ],
+  "moves": [
+   "open skid",
+   "point",
+   "what",
+   "exit zip",
+   "enter skid",
+   "gasp",
+   "nod",
+   "exit jet",
+   "enter pop",
+   "shrug",
+   "hold pointer",
+   "use",
+   "bounce",
+   "hold wool_hat"
+  ],
+  "tools": [
+   "pointer",
+   "wool_hat"
+  ],
+  "customTools": [
+   "wool_hat"
+  ],
+  "savedToLibrary": [
+   "wool_hat"
+  ],
+  "cutins": [],
+  "loopFrom": 950,
+  "hits": 129,
+  "hardHits": 0,
+  "exemptHits": 109
+ },
+ "problems": [],
+ "notes": [
+  "cat leaves the safe zone on 20 frames outside entrances and exits: 837, 842-847, 853-858, 863-866, 868-870",
+  "beat comets: more than 40% of the band y 640 to 1150 is empty (no picture, no line art, no cat) on frames 390, 395, 400, 405, 410 (fill the frame: a larger lens, a lower diagram, the cat)",
+  "beat size: more than 40% of the band y 640 to 1150 is empty (no picture, no line art, no cat) on frames 541, 546, 551, 556, 561 (fill the frame: a larger lens, a lower diagram, the cat)"
+ ],
+ "warnings": [],
+ "qaFrames": [
+  0,
+  57,
+  113,
+  114,
+  121,
+  126,
+  148,
+  174,
+  175,
+  181,
+  187,
+  215,
+  247,
+  248,
+  254,
+  260,
+  273,
+  290,
+  291,
+  298,
+  303,
+  329,
+  337,
+  340,
+  359,
+  360,
+  366,
+  372,
+  397,
+  426,
+  427,
+  433,
+  439,
+  461,
+  464,
+  477,
+  520,
+  521,
+  527,
+  533,
+  596,
+  663,
+  664,
+  671,
+  676,
+  701,
+  730,
+  731,
+  737,
+  743,
+  768,
+  798,
+  799,
+  806,
+  811,
+  835,
+  863,
+  864,
+  870,
+  876,
+  888,
+  904,
+  905,
+  912,
+  917,
+  936,
+  959
+ ]
+}

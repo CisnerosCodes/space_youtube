@@ -1,0 +1,787 @@
+{
+ "generated": "2026-12-31",
+ "aligner": "pipeline/engine/align_captions.mjs",
+ "script": "script.md",
+ "timing": "voice.words.json",
+ "audio": "voice.mp3",
+ "audioPath": "voice.mp3",
+ "duration": 31.92,
+ "transcriptDuration": 31.85,
+ "words": [
+  {
+   "i": 0,
+   "text": "Want",
+   "start": 0,
+   "end": 0.1,
+   "matched": true,
+   "src": 0
+  },
+  {
+   "i": 1,
+   "text": "to",
+   "start": 0.1,
+   "end": 0.22,
+   "matched": true,
+   "src": 1
+  },
+  {
+   "i": 2,
+   "text": "see",
+   "start": 0.22,
+   "end": 0.36,
+   "matched": true,
+   "src": 2
+  },
+  {
+   "i": 3,
+   "text": "up",
+   "start": 0.36,
+   "end": 0.48,
+   "matched": true,
+   "src": 3
+  },
+  {
+   "i": 4,
+   "text": "to",
+   "start": 0.48,
+   "end": 0.6,
+   "matched": true,
+   "src": 4
+  },
+  {
+   "i": 5,
+   "text": "200",
+   "start": 0.6,
+   "end": 1.08,
+   "matched": true,
+   "src": 5
+  },
+  {
+   "i": 6,
+   "text": "Quadrantid",
+   "start": 1.08,
+   "end": 2.2,
+   "matched": true,
+   "src": 6
+  },
+  {
+   "i": 7,
+   "text": "meteors",
+   "start": 2.2,
+   "end": 2.6,
+   "matched": true,
+   "src": 7
+  },
+  {
+   "i": 8,
+   "text": "in",
+   "start": 2.6,
+   "end": 2.78,
+   "matched": true,
+   "src": 8
+  },
+  {
+   "i": 9,
+   "text": "an",
+   "start": 2.78,
+   "end": 2.92,
+   "matched": true,
+   "src": 9
+  },
+  {
+   "i": 10,
+   "text": "hour?",
+   "start": 2.92,
+   "end": 3.2,
+   "matched": true,
+   "src": 10
+  },
+  {
+   "i": 11,
+   "text": "The",
+   "start": 3.58,
+   "end": 4.04,
+   "matched": true,
+   "src": 11
+  },
+  {
+   "i": 12,
+   "text": "peak",
+   "start": 4.04,
+   "end": 4.18,
+   "matched": true,
+   "src": 12
+  },
+  {
+   "i": 13,
+   "text": "night",
+   "start": 4.18,
+   "end": 4.38,
+   "matched": true,
+   "src": 13
+  },
+  {
+   "i": 14,
+   "text": "is",
+   "start": 4.38,
+   "end": 4.58,
+   "matched": true,
+   "src": 14
+  },
+  {
+   "i": 15,
+   "text": "Jan.",
+   "start": 4.58,
+   "end": 4.92,
+   "matched": true,
+   "src": 15
+  },
+  {
+   "i": 16,
+   "text": "3",
+   "start": 4.92,
+   "end": 5.42,
+   "matched": true,
+   "src": 16
+  },
+  {
+   "i": 17,
+   "text": "to",
+   "start": 5.42,
+   "end": 5.52,
+   "matched": true,
+   "src": 17
+  },
+  {
+   "i": 18,
+   "text": "4,",
+   "start": 5.52,
+   "end": 5.9,
+   "matched": true,
+   "src": 18
+  },
+  {
+   "i": 19,
+   "text": "and",
+   "start": 5.9,
+   "end": 6.04,
+   "matched": true,
+   "src": 19
+  },
+  {
+   "i": 20,
+   "text": "that",
+   "start": 6.04,
+   "end": 6.18,
+   "matched": true,
+   "src": 20
+  },
+  {
+   "i": 21,
+   "text": "number",
+   "start": 6.18,
+   "end": 6.44,
+   "matched": true,
+   "src": 21
+  },
+  {
+   "i": 22,
+   "text": "needs",
+   "start": 6.44,
+   "end": 6.68,
+   "matched": true,
+   "src": 22
+  },
+  {
+   "i": 23,
+   "text": "perfect",
+   "start": 6.68,
+   "end": 7.32,
+   "matched": true,
+   "src": 23
+  },
+  {
+   "i": 24,
+   "text": "conditions.",
+   "start": 7.32,
+   "end": 7.82,
+   "matched": true,
+   "src": 24
+  },
+  {
+   "i": 25,
+   "text": "Do",
+   "start": 8.48,
+   "end": 8.92,
+   "matched": true,
+   "src": 25
+  },
+  {
+   "i": 26,
+   "text": "not",
+   "start": 8.92,
+   "end": 9.36,
+   "matched": true,
+   "src": 26
+  },
+  {
+   "i": 27,
+   "text": "be",
+   "start": 9.36,
+   "end": 9.58,
+   "matched": true,
+   "src": 27
+  },
+  {
+   "i": 28,
+   "text": "late,",
+   "start": 9.58,
+   "end": 9.92,
+   "matched": true,
+   "src": 28
+  },
+  {
+   "i": 29,
+   "text": "because",
+   "start": 9.92,
+   "end": 10.14,
+   "matched": true,
+   "src": 29
+  },
+  {
+   "i": 30,
+   "text": "the",
+   "start": 10.14,
+   "end": 10.3,
+   "matched": true,
+   "src": 30
+  },
+  {
+   "i": 31,
+   "text": "peak",
+   "start": 10.3,
+   "end": 10.5,
+   "matched": true,
+   "src": 31
+  },
+  {
+   "i": 32,
+   "text": "lasts",
+   "start": 10.5,
+   "end": 10.72,
+   "matched": true,
+   "src": 32
+  },
+  {
+   "i": 33,
+   "text": "only",
+   "start": 10.72,
+   "end": 11.04,
+   "matched": true,
+   "src": 33
+  },
+  {
+   "i": 34,
+   "text": "a",
+   "start": 11.04,
+   "end": 11.22,
+   "matched": true,
+   "src": 34
+  },
+  {
+   "i": 35,
+   "text": "few",
+   "start": 11.22,
+   "end": 11.44,
+   "matched": true,
+   "src": 35
+  },
+  {
+   "i": 36,
+   "text": "hours.",
+   "start": 11.44,
+   "end": 11.88,
+   "matched": true,
+   "src": 36
+  },
+  {
+   "i": 37,
+   "text": "Most",
+   "start": 12.2,
+   "end": 12.78,
+   "matched": true,
+   "src": 37
+  },
+  {
+   "i": 38,
+   "text": "meteor",
+   "start": 12.78,
+   "end": 13.04,
+   "matched": true,
+   "src": 38
+  },
+  {
+   "i": 39,
+   "text": "showers",
+   "start": 13.04,
+   "end": 13.26,
+   "matched": true,
+   "src": 39
+  },
+  {
+   "i": 40,
+   "text": "come",
+   "start": 13.26,
+   "end": 13.56,
+   "matched": true,
+   "src": 40
+  },
+  {
+   "i": 41,
+   "text": "from",
+   "start": 13.56,
+   "end": 13.78,
+   "matched": true,
+   "src": 41
+  },
+  {
+   "i": 42,
+   "text": "comets,",
+   "start": 13.78,
+   "end": 14.2,
+   "matched": true,
+   "src": 42
+  },
+  {
+   "i": 43,
+   "text": "but",
+   "start": 14.2,
+   "end": 14.42,
+   "matched": true,
+   "src": 43
+  },
+  {
+   "i": 44,
+   "text": "this",
+   "start": 14.42,
+   "end": 14.72,
+   "matched": true,
+   "src": 44
+  },
+  {
+   "i": 45,
+   "text": "one",
+   "start": 14.72,
+   "end": 14.9,
+   "matched": true,
+   "src": 45
+  },
+  {
+   "i": 46,
+   "text": "comes",
+   "start": 14.9,
+   "end": 15.2,
+   "matched": true,
+   "src": 46
+  },
+  {
+   "i": 47,
+   "text": "from",
+   "start": 15.2,
+   "end": 15.38,
+   "matched": true,
+   "src": 47
+  },
+  {
+   "i": 48,
+   "text": "asteroid",
+   "start": 15.38,
+   "end": 15.7,
+   "matched": true,
+   "src": 48
+  },
+  {
+   "i": 49,
+   "text": "2003",
+   "start": 15.7,
+   "end": 16.42,
+   "matched": true,
+   "src": 49
+  },
+  {
+   "i": 50,
+   "text": "EH1.",
+   "start": 16.42,
+   "end": 17.02,
+   "matched": true,
+   "src": 50
+  },
+  {
+   "i": 51,
+   "text": "It",
+   "start": 17.58,
+   "end": 18.12,
+   "matched": true,
+   "src": 51
+  },
+  {
+   "i": 52,
+   "text": "is",
+   "start": 18.12,
+   "end": 18.28,
+   "matched": true,
+   "src": 52
+  },
+  {
+   "i": 53,
+   "text": "only",
+   "start": 18.28,
+   "end": 18.58,
+   "matched": true,
+   "src": 53
+  },
+  {
+   "i": 54,
+   "text": "about",
+   "start": 18.58,
+   "end": 18.82,
+   "matched": true,
+   "src": 54
+  },
+  {
+   "i": 55,
+   "text": "two",
+   "start": 18.82,
+   "end": 19.24,
+   "matched": true,
+   "src": 55
+  },
+  {
+   "i": 56,
+   "text": "miles",
+   "start": 19.24,
+   "end": 19.56,
+   "matched": true,
+   "src": 56
+  },
+  {
+   "i": 57,
+   "text": "across,",
+   "start": 19.56,
+   "end": 20.02,
+   "matched": true,
+   "src": 57
+  },
+  {
+   "i": 58,
+   "text": "and",
+   "start": 20.02,
+   "end": 20.28,
+   "matched": true,
+   "src": 58
+  },
+  {
+   "i": 59,
+   "text": "it",
+   "start": 20.28,
+   "end": 20.34,
+   "matched": true,
+   "src": 59
+  },
+  {
+   "i": 60,
+   "text": "might",
+   "start": 20.34,
+   "end": 20.6,
+   "matched": true,
+   "src": 60
+  },
+  {
+   "i": 61,
+   "text": "be",
+   "start": 20.6,
+   "end": 20.84,
+   "matched": true,
+   "src": 61
+  },
+  {
+   "i": 62,
+   "text": "a",
+   "start": 20.84,
+   "end": 21.04,
+   "matched": true,
+   "src": 62
+  },
+  {
+   "i": 63,
+   "text": "dead",
+   "start": 21.04,
+   "end": 21.36,
+   "matched": true,
+   "src": 63
+  },
+  {
+   "i": 64,
+   "text": "comet.",
+   "start": 21.36,
+   "end": 21.88,
+   "matched": true,
+   "src": 64
+  },
+  {
+   "i": 65,
+   "text": "From",
+   "start": 22.352,
+   "end": 22.512,
+   "matched": true,
+   "src": 65
+  },
+  {
+   "i": 66,
+   "text": "the",
+   "start": 22.512,
+   "end": 22.632,
+   "matched": true,
+   "src": 66
+  },
+  {
+   "i": 67,
+   "text": "Northern",
+   "start": 22.632,
+   "end": 22.852,
+   "matched": true,
+   "src": 67,
+   "keep_with_next": true
+  },
+  {
+   "i": 68,
+   "text": "Hemisphere,",
+   "start": 22.852,
+   "end": 23.372,
+   "matched": true,
+   "src": 68
+  },
+  {
+   "i": 69,
+   "text": "find",
+   "start": 23.372,
+   "end": 23.612,
+   "matched": true,
+   "src": 69
+  },
+  {
+   "i": 70,
+   "text": "a",
+   "start": 23.612,
+   "end": 23.752,
+   "matched": true,
+   "src": 70
+  },
+  {
+   "i": 71,
+   "text": "dark",
+   "start": 23.752,
+   "end": 24.052,
+   "matched": true,
+   "src": 71
+  },
+  {
+   "i": 72,
+   "text": "spot",
+   "start": 24.052,
+   "end": 24.292,
+   "matched": true,
+   "src": 72
+  },
+  {
+   "i": 73,
+   "text": "and",
+   "start": 24.292,
+   "end": 24.572,
+   "matched": true,
+   "src": 73
+  },
+  {
+   "i": 74,
+   "text": "lie",
+   "start": 24.572,
+   "end": 24.752,
+   "matched": true,
+   "src": 74
+  },
+  {
+   "i": 75,
+   "text": "back",
+   "start": 24.752,
+   "end": 25.032,
+   "matched": true,
+   "src": 75
+  },
+  {
+   "i": 76,
+   "text": "with",
+   "start": 25.032,
+   "end": 25.272,
+   "matched": true,
+   "src": 76
+  },
+  {
+   "i": 77,
+   "text": "your",
+   "start": 25.272,
+   "end": 25.392,
+   "matched": true,
+   "src": 77
+  },
+  {
+   "i": 78,
+   "text": "feet",
+   "start": 25.392,
+   "end": 25.652,
+   "matched": true,
+   "src": 78
+  },
+  {
+   "i": 79,
+   "text": "facing",
+   "start": 25.652,
+   "end": 25.972,
+   "matched": true,
+   "src": 79
+  },
+  {
+   "i": 80,
+   "text": "northeast.",
+   "start": 25.972,
+   "end": 26.452,
+   "matched": true,
+   "src": 80
+  },
+  {
+   "i": 81,
+   "text": "Give",
+   "start": 26.852,
+   "end": 27.292,
+   "matched": true,
+   "src": 81
+  },
+  {
+   "i": 82,
+   "text": "your",
+   "start": 27.292,
+   "end": 27.392,
+   "matched": true,
+   "src": 82
+  },
+  {
+   "i": 83,
+   "text": "eyes",
+   "start": 27.392,
+   "end": 27.572,
+   "matched": true,
+   "src": 83
+  },
+  {
+   "i": 84,
+   "text": "about",
+   "start": 27.572,
+   "end": 27.712,
+   "matched": true,
+   "src": 84
+  },
+  {
+   "i": 85,
+   "text": "30",
+   "start": 27.712,
+   "end": 28.072,
+   "matched": true,
+   "src": 85
+  },
+  {
+   "i": 86,
+   "text": "minutes",
+   "start": 28.072,
+   "end": 28.292,
+   "matched": true,
+   "src": 86
+  },
+  {
+   "i": 87,
+   "text": "to",
+   "start": 28.292,
+   "end": 28.512,
+   "matched": true,
+   "src": 87
+  },
+  {
+   "i": 88,
+   "text": "adjust.",
+   "start": 28.512,
+   "end": 29.012,
+   "matched": true,
+   "src": 88
+  },
+  {
+   "i": 89,
+   "text": "Dress",
+   "start": 29.012,
+   "end": 29.452,
+   "matched": true,
+   "src": 89
+  },
+  {
+   "i": 90,
+   "text": "warm",
+   "start": 29.452,
+   "end": 29.772,
+   "matched": true,
+   "src": 90
+  },
+  {
+   "i": 91,
+   "text": "on",
+   "start": 29.772,
+   "end": 30.092,
+   "matched": true,
+   "src": 91
+  },
+  {
+   "i": 92,
+   "text": "Jan.",
+   "start": 30.092,
+   "end": 30.392,
+   "matched": true,
+   "src": 92
+  },
+  {
+   "i": 93,
+   "text": "3,",
+   "start": 30.392,
+   "end": 31.152,
+   "matched": true,
+   "src": 93
+  },
+  {
+   "i": 94,
+   "text": "if",
+   "start": 31.152,
+   "end": 31.332,
+   "matched": true,
+   "src": 94
+  },
+  {
+   "i": 95,
+   "text": "you",
+   "start": 31.332,
+   "end": 31.632,
+   "matched": true,
+   "src": 95
+  }
+ ],
+ "names": [
+  "Northern Hemisphere"
+ ],
+ "interpolated": [],
+ "substituted": [],
+ "warnings": []
+}

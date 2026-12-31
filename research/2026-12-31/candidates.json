@@ -1,0 +1,4062 @@
+{
+ "generated": "2026-12-31T11:14:41Z",
+ "date": "2026-12-31",
+ "window": {
+  "from": "2026-12-24T00:00:00Z",
+  "to": "2027-01-01T00:00:00Z"
+ },
+ "launch_window": {
+  "from": "2026-12-31T11:13:58Z",
+  "to": "2027-01-10T11:13:58Z"
+ },
+ "sources": [
+  {
+   "name": "Launch Library 2 upcoming",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?net__gte=2026-12-31T11%3A13%3A58Z&net__lte=2027-01-10T11%3A13%3A58Z&limit=50&mode=normal&ordering=net",
+   "fetched": "2026-12-31T11:13:59Z",
+   "items": 3
+  },
+  {
+   "name": "Launch Library 2 recent",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?net__gte=2026-12-24T00%3A00%3A00Z&net__lte=2026-12-31T11%3A13%3A58Z&limit=50&mode=normal&ordering=-net",
+   "fetched": "2026-12-31T11:13:59Z",
+   "items": 7
+  },
+  {
+   "name": "NASA",
+   "url": "https://www.nasa.gov/feed/",
+   "fetched": "2026-12-31T11:14:01Z",
+   "pages": [
+    "page 1: 10 items",
+    "page 2: 10 items",
+    "page 3: 10 items"
+   ],
+   "in_window": 11
+  },
+  {
+   "name": "NASA Science",
+   "url": "https://science.nasa.gov/feed/",
+   "fetched": "2026-12-31T11:14:08Z",
+   "pages": [
+    "page 1: 10 items",
+    "page 2: 10 items",
+    "page 3: 10 items",
+    "page 4: 10 items",
+    "page 5: 10 items",
+    "page 6: 10 items"
+   ],
+   "in_window": 26
+  },
+  {
+   "name": "ESA",
+   "url": "https://www.esa.int/rss/latest-news-homepage.rss",
+   "fetched": "2026-12-31T11:14:08Z",
+   "pages": [
+    "page 1: 15 items"
+   ],
+   "in_window": 1
+  },
+  {
+   "name": "ESA/Webb",
+   "url": "https://esawebb.org/news/feed/",
+   "fetched": "2026-12-31T11:14:09Z",
+   "pages": [
+    "page 1: 10 items"
+   ],
+   "in_window": 0
+  },
+  {
+   "name": "JPL",
+   "url": "https://www.jpl.nasa.gov/feeds/news",
+   "fetched": "2026-12-31T11:14:09Z",
+   "pages": [
+    "page 1: 100 items"
+   ],
+   "in_window": 1
+  },
+  {
+   "name": "ESA/Hubble",
+   "url": "https://esahubble.org/news/feed/",
+   "fetched": "2026-12-31T11:14:09Z",
+   "pages": [
+    "page 1: 10 items"
+   ],
+   "in_window": 1
+  },
+  {
+   "name": "ESO",
+   "url": "https://www.eso.org/public/news/feed/",
+   "fetched": "2026-12-31T11:14:10Z",
+   "pages": [
+    "page 1: 10 items"
+   ],
+   "in_window": 0
+  },
+  {
+   "name": "NOIRLab",
+   "url": "https://noirlab.edu/public/news/feed/",
+   "fetched": "2026-12-31T11:14:10Z",
+   "pages": [
+    "page 1: 10 items"
+   ],
+   "in_window": 0
+  },
+  {
+   "name": "AAS Nova",
+   "url": "https://aasnova.org/feed/",
+   "fetched": "2026-12-31T11:14:11Z",
+   "pages": [
+    "page 1: 600 items"
+   ],
+   "in_window": 6
+  },
+  {
+   "name": "Spaceflight News API (leads only)",
+   "url": "https://api.spaceflightnewsapi.net/v4/articles/?limit=40&published_at_gte=2026-12-24T00:00:00Z&published_at_lte=2027-01-01T00:00:00Z&ordering=-published_at",
+   "fetched": "2026-12-31T11:14:11Z",
+   "in_window": 40
+  }
+ ],
+ "skipped_not_news": 45,
+ "counts": {
+  "Launch Day": 3,
+  "Just Discovered": 32,
+  "How Does That Work": 32,
+  "By the Numbers": 4
+ },
+ "note": "Candidates only. Every fact must still be checked against the source page before a script uses it (see lab/research/2026-10-15_pilot_candidates.md for the quote-table method).",
+ "candidates": [
+  {
+   "id": "ll2-falcon-9-block-5-amazon-leo-lf-05",
+   "title": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
+   "published": "2027-01-07T23:49:00Z",
+   "source": "Launch Library 2 upcoming",
+   "summary": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+   "launch": {
+    "net": "2027-01-07T23:49:00Z",
+    "net_precision": "Minute",
+    "status": "TBC",
+    "status_name": "To Be Confirmed",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "mission": "Amazon Leo (LF-05)",
+    "mission_type": "Communications",
+    "orbit": "Low Earth Orbit",
+    "mission_description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+    "pad": "Space Launch Complex 40",
+    "location": "Cape Canaveral SFS, FL, USA",
+    "ll2_url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
+    "webcast_live": false,
+    "image_note": "LL2 images carry third-party licenses (often 'Unknown'); do not use them on screen."
+   },
+   "suggested_series": "Launch Day",
+   "series_scores": {
+    "Launch Day": 3
+   },
+   "images": {
+    "query": "Amazon",
+    "total_hits": 85,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "iss074e0492148",
+      "title": "The Ucayali River in the lowland Amazon rainforest of central Peru",
+      "date_created": "2026-04-15",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss074e0492148/iss074e0492148~large.jpg",
+      "page": "https://images.nasa.gov/details/iss074e0492148"
+     },
+     {
+      "nasa_id": "PIA26417",
+      "title": "NASA's EMIT Scans the Amazon River in Northern Brazil",
+      "date_created": "2024-11-14",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA26417/PIA26417~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA26417"
+     },
+     {
+      "nasa_id": "iss071e665075",
+      "title": "Two Roscosmos Soyuz crew ships",
+      "date_created": "2024-09-16",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss071e665075/iss071e665075~medium.jpg",
+      "page": "https://images.nasa.gov/details/iss071e665075"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "ll2-falcon-9-block-5-ussf-494",
+   "title": "Falcon 9 Block 5 | USSF-494",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
+   "published": "2027-01-08T23:02:00Z",
+   "source": "Launch Library 2 upcoming",
+   "summary": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
+   "launch": {
+    "net": "2027-01-08T23:02:00Z",
+    "net_precision": "Minute",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "mission": "USSF-494",
+    "mission_type": "Government/Top Secret",
+    "orbit": "Low Earth Orbit",
+    "mission_description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+    "pad": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA",
+    "ll2_url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
+    "webcast_live": false,
+    "image_note": "LL2 images carry third-party licenses (often 'Unknown'); do not use them on screen."
+   },
+   "suggested_series": "Launch Day",
+   "series_scores": {
+    "Launch Day": 3
+   },
+   "images": {
+    "query": "USSF-494",
+    "tried": [
+     "USSF-494"
+    ],
+    "usable": false,
+    "top": [],
+    "total_hits": 0
+   }
+  },
+  {
+   "id": "ll2-falcon-9-block-5-ussf-xxx-r-10",
+   "title": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb/",
+   "published": "2027-01-10T02:45:00Z",
+   "source": "Launch Library 2 upcoming",
+   "summary": "Note: USSF designation TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Forc",
+   "launch": {
+    "net": "2027-01-10T02:45:00Z",
+    "net_precision": "Minute",
+    "status": "TBC",
+    "status_name": "To Be Confirmed",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "mission": "USSF-xxx (\"R-10\")",
+    "mission_type": "Government/Top Secret",
+    "orbit": "Low Earth Orbit",
+    "mission_description": "Note: USSF designation TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+    "pad": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA",
+    "ll2_url": "https://ll.thespacedevs.com/2.3.0/launches/5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb/",
+    "webcast_live": false,
+    "image_note": "LL2 images carry third-party licenses (often 'Unknown'); do not use them on screen."
+   },
+   "suggested_series": "Launch Day",
+   "series_scores": {
+    "Launch Day": 3
+   },
+   "images": {
+    "query": "USSF-xxx (\"R-10\")",
+    "tried": [
+     "USSF-xxx (\"R-10\")",
+     "USSF-xxx"
+    ],
+    "usable": false,
+    "top": [],
+    "total_hits": 0
+   }
+  },
+  {
+   "id": "ll2-vega-c-iride-1",
+   "title": "Vega-C | IRIDE 1",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
+   "published": "2026-12-28T09:44:25Z",
+   "source": "Launch Library 2 recent",
+   "summary": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+   "launch": {
+    "net": "2026-12-28T09:44:25Z",
+    "net_precision": "Second",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "provider": "Avio S.p.A",
+    "rocket": "Vega-C",
+    "mission": "IRIDE 1",
+    "mission_type": "Earth Science",
+    "orbit": "Low Earth Orbit",
+    "mission_description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+    "pad": "Ariane Launch Area 1 (ELV)",
+    "location": "Guiana Space Centre, French Guiana",
+    "ll2_url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
+    "webcast_live": false,
+    "image_note": "LL2 images carry third-party licenses (often 'Unknown'); do not use them on screen."
+   },
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "Launch Day": 3
+   },
+   "images": {
+    "query": "IRIDE 1",
+    "tried": [
+     "IRIDE 1",
+     "IRIDE"
+    ],
+    "usable": false,
+    "top": [],
+    "total_hits": 0
+   }
+  },
+  {
+   "id": "ll2-electron-the-fast-and-the-curious-blacksky-gen-3-7",
+   "title": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
+   "published": "2026-12-27T13:56:00Z",
+   "source": "Launch Library 2 recent",
+   "summary": "Note: Payload and customer identities were not publicly announced.\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "launch": {
+    "net": "2026-12-27T13:56:00Z",
+    "net_precision": "Minute",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "provider": "Rocket Lab",
+    "rocket": "Electron",
+    "mission": "The Fast And The Curious (BlackSky Gen-3 7)",
+    "mission_type": "Earth Science",
+    "orbit": "Low Earth Orbit",
+    "mission_description": "Note: Payload and customer identities were not publicly announced.\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+    "pad": "Rocket Lab Launch Complex 1A",
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "ll2_url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
+    "webcast_live": false,
+    "image_note": "LL2 images carry third-party licenses (often 'Unknown'); do not use them on screen."
+   },
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "Launch Day": 3
+   },
+   "images": {
+    "query": "The Fast And The Curious",
+    "total_hits": 1,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "PIA23122",
+      "title": "Spitzer Captures Messier 87",
+      "date_created": "2019-04-25",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech/IPAC/Event Horizon Telescope Collaboration",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA23122/PIA23122~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA23122"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "ll2-smart-dragon-3-geely-constellation-group-07",
+   "title": "Smart Dragon 3 | Geely Constellation Group 07",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
+   "published": "2026-12-27T00:51:00Z",
+   "source": "Launch Library 2 recent",
+   "summary": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
+   "launch": {
+    "net": "2026-12-27T00:51:00Z",
+    "net_precision": "Minute",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "provider": "China Rocket Co. Ltd.",
+    "rocket": "Smart Dragon 3",
+    "mission": "Geely Constellation Group 07",
+    "mission_type": "Communications",
+    "orbit": "Low Earth Orbit",
+    "mission_description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
+    "pad": "Haiyang offshore launch location",
+    "location": "Haiyang Oriental Spaceport",
+    "ll2_url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
+    "webcast_live": false,
+    "image_note": "LL2 images carry third-party licenses (often 'Unknown'); do not use them on screen."
+   },
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "Launch Day": 3
+   },
+   "images": {
+    "query": "Geely Constellation Group 07",
+    "tried": [
+     "Geely Constellation Group 07",
+     "Geely Constellation Group",
+     "Geely Constellation",
+     "Geely"
+    ],
+    "usable": false,
+    "top": [],
+    "total_hits": 0
+   }
+  },
+  {
+   "id": "ll2-falcon-9-block-5-starlink-group-15-21",
+   "title": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+   "published": "2026-12-26T22:28:02Z",
+   "source": "Launch Library 2 recent",
+   "summary": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "launch": {
+    "net": "2026-12-26T22:28:02Z",
+    "net_precision": "Second",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "mission": "Starlink Group 15-21",
+    "mission_type": "Communications",
+    "orbit": "Low Earth Orbit",
+    "mission_description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+    "pad": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA",
+    "ll2_url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+    "webcast_live": false,
+    "image_note": "LL2 images carry third-party licenses (often 'Unknown'); do not use them on screen."
+   },
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "Launch Day": 3
+   },
+   "images": {
+    "query": "Starlink",
+    "total_hits": 4,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-20220421-PH-KLS01_0042",
+      "title": "Artemis I, Crew-4, & Starlink Rockets on the Pad",
+      "date_created": "2022-04-21",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20220421-PH-KLS01_0042/KSC-20220421-PH-KLS01_0042~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20220421-PH-KLS01_0042"
+     },
+     {
+      "nasa_id": "KSC-20220421-PH-KLS01_0054",
+      "title": "Artemis I, Crew-4, & Starlink Rockets on the Pad",
+      "date_created": "2022-04-21",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20220421-PH-KLS01_0054/KSC-20220421-PH-KLS01_0054~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20220421-PH-KLS01_0054"
+     },
+     {
+      "nasa_id": "ARC-1996-AC96-0339-2",
+      "title": "ARC-1996-AC96-0339-2",
+      "date_created": "1996-08-22",
+      "center": "ARC",
+      "credit": "ER-2",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/ARC-1996-AC96-0339-2/ARC-1996-AC96-0339-2~medium.jpg",
+      "page": "https://images.nasa.gov/details/ARC-1996-AC96-0339-2"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "ll2-long-march-4b-yaogan-56-04-to-09",
+   "title": "Long March 4B | Yaogan 56-04 to 09",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+   "published": "2026-12-26T11:40:00Z",
+   "source": "Launch Library 2 recent",
+   "summary": "6 Chinese military “remote sensing” satellite of unknown purposes.",
+   "launch": {
+    "net": "2026-12-26T11:40:00Z",
+    "net_precision": "Minute",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "rocket": "Long March 4B",
+    "mission": "Yaogan 56-04 to 09",
+    "mission_type": "Government/Top Secret",
+    "orbit": "Low Earth Orbit",
+    "mission_description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
+    "pad": "Launch Area 94 (SLS-2 / 603)",
+    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "ll2_url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+    "webcast_live": false,
+    "image_note": "LL2 images carry third-party licenses (often 'Unknown'); do not use them on screen."
+   },
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "Launch Day": 3
+   },
+   "images": {
+    "query": "Yaogan 56-04 to 09",
+    "tried": [
+     "Yaogan 56-04 to 09",
+     "Yaogan 56-04 to",
+     "Yaogan 56-04",
+     "Yaogan"
+    ],
+    "usable": false,
+    "top": [],
+    "total_hits": 0
+   }
+  },
+  {
+   "id": "ll2-soyuz-21bfregat-kosmos-2626-eks-7tundra-7",
+   "title": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/",
+   "published": "2026-12-26T03:06:00Z",
+   "source": "Launch Library 2 recent",
+   "summary": "Note: Payload identity and launch time are tentative, based on actual orbit parameters. Kosmos designation uncertain.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+   "launch": {
+    "net": "2026-12-26T03:06:00Z",
+    "net_precision": "Minute",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "provider": "Russian Space Forces",
+    "rocket": "Soyuz 2.1b Fregat",
+    "mission": "Kosmos 2626? (EKS 7/Tundra 7)",
+    "mission_type": "Government/Top Secret",
+    "orbit": "Elliptical Orbit",
+    "mission_description": "Note: Payload identity and launch time are tentative, based on actual orbit parameters. Kosmos designation uncertain.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+    "pad": "43/4 (43R)",
+    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "ll2_url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/",
+    "webcast_live": false,
+    "image_note": "LL2 images carry third-party licenses (often 'Unknown'); do not use them on screen."
+   },
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "Launch Day": 3
+   },
+   "images": {
+    "query": "Kosmos",
+    "total_hits": 4,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-20180518-PH_WNS01_0007",
+      "title": "Robotic Mining Competition - Awards Ceremony",
+      "date_created": "2018-05-18",
+      "center": "KSC",
+      "credit": "Kennedy Space Center Visitor Com",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20180518-PH_WNS01_0007/KSC-20180518-PH_WNS01_0007~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20180518-PH_WNS01_0007"
+     },
+     {
+      "nasa_id": "KSC-20170526-PH_LCH01_0109",
+      "title": "Robotic Mining Competition Awards Ceremony",
+      "date_created": "2017-05-26",
+      "center": "KSC",
+      "credit": "NASA/Leif Heimbold",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20170526-PH_LCH01_0109/KSC-20170526-PH_LCH01_0109~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20170526-PH_LCH01_0109"
+     },
+     {
+      "nasa_id": "2014-2690",
+      "title": "2014-2690",
+      "date_created": "2014-05-23",
+      "center": "KSC",
+      "credit": "NASA/KSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/2014-2690/2014-2690~medium.jpg",
+      "page": "https://images.nasa.gov/details/2014-2690"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "ll2-long-march-2c-yaogan-51-01-to-03",
+   "title": "Long March 2C | Yaogan 51-01 to 03",
+   "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
+   "published": "2026-12-24T14:27:00Z",
+   "source": "Launch Library 2 recent",
+   "summary": "3 Chinese military “remote sensing” satellite of unknown purposes.",
+   "launch": {
+    "net": "2026-12-24T14:27:00Z",
+    "net_precision": "Minute",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "rocket": "Long March 2C",
+    "mission": "Yaogan 51-01 to 03",
+    "mission_type": "Government/Top Secret",
+    "orbit": "Low Earth Orbit",
+    "mission_description": "3 Chinese military “remote sensing” satellite of unknown purposes.",
+    "pad": "Launch Complex 3 (LC-3/LA-1)",
+    "location": "Xichang Satellite Launch Center, People's Republic of China",
+    "ll2_url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
+    "webcast_live": false,
+    "image_note": "LL2 images carry third-party licenses (often 'Unknown'); do not use them on screen."
+   },
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "Launch Day": 3
+   },
+   "images": {
+    "query": "Yaogan 51-01 to 03",
+    "tried": [
+     "Yaogan 51-01 to 03",
+     "Yaogan 51-01 to",
+     "Yaogan 51-01",
+     "Yaogan"
+    ],
+    "usable": false,
+    "top": [],
+    "total_hits": 0
+   }
+  },
+  {
+   "id": "nasa-earth-earth-observatory-counting-down-to-2027-one",
+   "title": "Counting Down to 2027: One",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+   "published": "2026-12-31T05:00:00Z",
+   "source": "NASA",
+   "news_release": false,
+   "categories": [
+    "Clouds",
+    "Earth Observatory",
+    "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
+    "Topography"
+   ],
+   "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 1,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [
+    "earth science"
+   ],
+   "images": {
+    "query": "Counting Down",
+    "total_hits": 61,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-20260117-PH-KLS03_0065",
+      "title": "Artemis II Rollout",
+      "date_created": "2026-01-17",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20260117-PH-KLS03_0065/KSC-20260117-PH-KLS03_0065~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20260117-PH-KLS03_0065"
+     },
+     {
+      "nasa_id": "KSC-20260117-PH-KLS03_0137",
+      "title": "Artemis II Rollout",
+      "date_created": "2026-01-17",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20260117-PH-KLS03_0137/KSC-20260117-PH-KLS03_0137~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20260117-PH-KLS03_0137"
+     },
+     {
+      "nasa_id": "KSC-20260117-PH-KLS03_0164",
+      "title": "Artemis II Rollout",
+      "date_created": "2026-01-17",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20260117-PH-KLS03_0164/KSC-20260117-PH-KLS03_0164~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20260117-PH-KLS03_0164"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-missions-artemis-nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "published": "2026-12-30T19:21:39Z",
+   "source": "NASA",
+   "news_release": false,
+   "categories": [
+    "Artemis",
+    "Andre Douglas",
+    "Artemis 3",
+    "Frank Rubio",
+    "Kennedy Space Center",
+    "Randolph J. Bresnik"
+   ],
+   "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 6,
+    "Launch Day": 1
+   },
+   "flags": [],
+   "images": {
+    "query": "Artemis III Short Stack",
+    "total_hits": 179,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "SLS_KSC_Artemis III Short Stack Rollout_3",
+      "title": "Artemis III Short Stack Rollout Outside VAB – is rolling ",
+      "date_created": "2026-12-28",
+      "center": "MSFC",
+      "credit": "n/a",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_3/SLS_KSC_Artemis III Short Stack Rollout_3~large.jpg",
+      "page": "https://images.nasa.gov/details/SLS_KSC_Artemis III Short Stack Rollout_3"
+     },
+     {
+      "nasa_id": "SLS_KSC_Artemis III Short Stack Rollout_1",
+      "title": "Artemis III Short Stack Rollout Outside VAB – is rolling ",
+      "date_created": "2026-12-28",
+      "center": "MSFC",
+      "credit": "n/a",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_1/SLS_KSC_Artemis III Short Stack Rollout_1~large.jpg",
+      "page": "https://images.nasa.gov/details/SLS_KSC_Artemis III Short Stack Rollout_1"
+     },
+     {
+      "nasa_id": "SLS_KSC_Artemis III Short Stack Rollout_2",
+      "title": "Artemis III Short Stack Rollout Outside VAB – is rolling ",
+      "date_created": "2026-12-28",
+      "center": "MSFC",
+      "credit": "n/a",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_2/SLS_KSC_Artemis III Short Stack Rollout_2~large.jpg",
+      "page": "https://images.nasa.gov/details/SLS_KSC_Artemis III Short Stack Rollout_2"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-image-article-snowy-chicago",
+   "title": "Snowy Chicago",
+   "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+   "published": "2026-12-30T16:33:12Z",
+   "source": "NASA",
+   "news_release": false,
+   "categories": [
+    "Earth",
+    "International Space Station (ISS)"
+   ],
+   "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
+   "suggested_series": "By the Numbers",
+   "series_scores": {
+    "By the Numbers": 1,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Snowy",
+    "total_hits": 56,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "iss066e089960",
+      "title": "Earth Observations taken by Expedition 66 crew",
+      "date_created": "2021-12-11",
+      "center": "JSC",
+      "credit": "Mark Vande Hei",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss066e089960/iss066e089960~medium.jpg",
+      "page": "https://images.nasa.gov/details/iss066e089960"
+     },
+     {
+      "nasa_id": "GSFC_20171208_Archive_e000972",
+      "title": "Snowy CME",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000972/GSFC_20171208_Archive_e000972~small.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000972"
+     },
+     {
+      "nasa_id": "GSFC_20171208_Archive_e001252",
+      "title": "NASA's Aqua Satellite Sees a Northeastern Snowy Blanket",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001252/GSFC_20171208_Archive_e001252~medium.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001252"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-earth-earth-observatory-counting-down-to-2027-two",
+   "title": "Counting Down to 2027: Two",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+   "published": "2026-12-30T05:00:00Z",
+   "source": "NASA",
+   "news_release": false,
+   "categories": [
+    "Earth Observatory",
+    "Surface Water"
+   ],
+   "summary": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [
+    "earth science"
+   ],
+   "images": {
+    "query": "Counting Down",
+    "total_hits": 61,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-20260117-PH-KLS03_0065",
+      "title": "Artemis II Rollout",
+      "date_created": "2026-01-17",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20260117-PH-KLS03_0065/KSC-20260117-PH-KLS03_0065~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20260117-PH-KLS03_0065"
+     },
+     {
+      "nasa_id": "KSC-20260117-PH-KLS03_0137",
+      "title": "Artemis II Rollout",
+      "date_created": "2026-01-17",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20260117-PH-KLS03_0137/KSC-20260117-PH-KLS03_0137~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20260117-PH-KLS03_0137"
+     },
+     {
+      "nasa_id": "KSC-20260117-PH-KLS03_0164",
+      "title": "Artemis II Rollout",
+      "date_created": "2026-01-17",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20260117-PH-KLS03_0164/KSC-20260117-PH-KLS03_0164~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20260117-PH-KLS03_0164"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-news-release-nasa-awards-program-analysis-support-services-contract",
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "published": "2026-12-29T21:05:59Z",
+   "source": "NASA",
+   "news_release": true,
+   "categories": [
+    "Goddard Space Flight Center",
+    "Langley Research Center"
+   ],
+   "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
+   "suggested_series": "By the Numbers",
+   "series_scores": {
+    "By the Numbers": 2,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Awards Program Analysis",
+    "total_hits": 3,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "ACD25-0023-012",
+      "title": "Orion Circle of Excellence Presentation and Award Ceremony",
+      "date_created": "2025-03-13",
+      "center": "ARC",
+      "credit": "Brandon Torres",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/ACD25-0023-012/ACD25-0023-012~medium.jpg",
+      "page": "https://images.nasa.gov/details/ACD25-0023-012"
+     },
+     {
+      "nasa_id": "0203516",
+      "title": "Around Marshall",
+      "date_created": "2003-01-16",
+      "center": "MSFC",
+      "credit": "NASA/MSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/0203516/0203516~medium.jpg",
+      "page": "https://images.nasa.gov/details/0203516"
+     },
+     {
+      "nasa_id": "0102171",
+      "title": "Space Station",
+      "date_created": "1977-01-01",
+      "center": "MSFC",
+      "credit": "NASA/MSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/0102171/0102171~medium.jpg",
+      "page": "https://images.nasa.gov/details/0102171"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-image-article-dramatic-colorful-scene-in-orion-a",
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "published": "2026-12-29T15:23:02Z",
+   "source": "NASA",
+   "news_release": false,
+   "categories": [
+    "Chandra X-Ray Observatory"
+   ],
+   "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 5,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Dramatic Colorful Scene",
+    "total_hits": 5,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "PIA26126",
+      "title": "Ice Clouds - False Color",
+      "date_created": "2023-09-11",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech/ASU",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA26126/PIA26126~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA26126"
+     },
+     {
+      "nasa_id": "PIA23645",
+      "title": "Pale Blue Dot Revisited",
+      "date_created": "2020-02-12",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA23645/PIA23645~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA23645"
+     },
+     {
+      "nasa_id": "GSFC_20171208_Archive_e001704",
+      "title": "Landsat View: Istanbul, Turkey",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001704/GSFC_20171208_Archive_e001704~small.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001704"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-earth-earth-observatory-counting-down-to-2027-three",
+   "title": "Counting Down to 2027: Three",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+   "published": "2026-12-29T05:00:00Z",
+   "source": "NASA",
+   "news_release": false,
+   "categories": [
+    "Earth Observatory",
+    "Heat & Radiation",
+    "Ice & Glaciers",
+    "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
+    "Volcanoes"
+   ],
+   "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [
+    "earth science"
+   ],
+   "images": {
+    "query": "Counting Down",
+    "total_hits": 61,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-20260117-PH-KLS03_0065",
+      "title": "Artemis II Rollout",
+      "date_created": "2026-01-17",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20260117-PH-KLS03_0065/KSC-20260117-PH-KLS03_0065~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20260117-PH-KLS03_0065"
+     },
+     {
+      "nasa_id": "KSC-20260117-PH-KLS03_0137",
+      "title": "Artemis II Rollout",
+      "date_created": "2026-01-17",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20260117-PH-KLS03_0137/KSC-20260117-PH-KLS03_0137~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20260117-PH-KLS03_0137"
+     },
+     {
+      "nasa_id": "KSC-20260117-PH-KLS03_0164",
+      "title": "Artemis II Rollout",
+      "date_created": "2026-01-17",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20260117-PH-KLS03_0164/KSC-20260117-PH-KLS03_0164~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20260117-PH-KLS03_0164"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-isition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
+   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+   "published": "2026-12-28T15:25:51Z",
+   "source": "NASA",
+   "news_release": false,
+   "categories": [
+    "Earth Science"
+   ],
+   "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 3,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Acquisition Applications",
+    "total_hits": 2,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-20190925-PH-FWM01_0033",
+      "title": "Orbital Syngas Commodity Augmentation Reactor (OSCAR) Flight Har",
+      "date_created": "2019-09-25",
+      "center": "KSC",
+      "credit": "NASA/Frank Michaux",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20190925-PH-FWM01_0033/KSC-20190925-PH-FWM01_0033~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20190925-PH-FWM01_0033"
+     },
+     {
+      "nasa_id": "ED05-0081-1",
+      "title": "NASA Dryden's Lori Losey was named NASA's 2004 Videographer of the Year in part for her camera work during NASA's AirSAR 2004 science mission in Chile.",
+      "date_created": "2004-03-11",
+      "center": "AFRC",
+      "credit": "NASA/Jim Ross",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/ED05-0081-1/ED05-0081-1~medium.jpg",
+      "page": "https://images.nasa.gov/details/ED05-0081-1"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-image-article-webb-telescope-brings-hidden-stars-to-light",
+   "title": "Webb Telescope Brings Hidden Stars to Light",
+   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "published": "2026-12-28T15:13:01Z",
+   "source": "NASA",
+   "news_release": false,
+   "categories": [
+    "James Webb Space Telescope (JWST)",
+    "Star Clusters"
+   ],
+   "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 2,
+    "Just Discovered": 15,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Webb Telescope Brings Hidden",
+    "total_hits": 1,
+    "usable": false,
+    "top": [
+     {
+      "nasa_id": "southern_ring_nebula",
+      "title": "James Webb Space Telescope Southern Ring Nebula (NIRCam and MIRI Images Side by Side)",
+      "date_created": "2022-07-12",
+      "center": "STScI",
+      "credit": "NASA ESA CSA STScI",
+      "public_domain_likely": false,
+      "note": "credit or text names a third party or a copyright; check before use",
+      "preview": "https://images-assets.nasa.gov/image/southern_ring_nebula/southern_ring_nebula~medium.jpg",
+      "page": "https://images.nasa.gov/details/southern_ring_nebula"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-earth-earth-observatory-counting-down-to-2027-four",
+   "title": "Counting Down to 2027: Four",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+   "published": "2026-12-28T05:01:00Z",
+   "source": "NASA",
+   "news_release": false,
+   "categories": [
+    "Earth Observatory",
+    "Landsat 9",
+    "Surface Water"
+   ],
+   "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [
+    "earth science"
+   ],
+   "images": {
+    "query": "Counting Down",
+    "total_hits": 61,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-20260117-PH-KLS03_0065",
+      "title": "Artemis II Rollout",
+      "date_created": "2026-01-17",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20260117-PH-KLS03_0065/KSC-20260117-PH-KLS03_0065~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20260117-PH-KLS03_0065"
+     },
+     {
+      "nasa_id": "KSC-20260117-PH-KLS03_0137",
+      "title": "Artemis II Rollout",
+      "date_created": "2026-01-17",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20260117-PH-KLS03_0137/KSC-20260117-PH-KLS03_0137~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20260117-PH-KLS03_0137"
+     },
+     {
+      "nasa_id": "KSC-20260117-PH-KLS03_0164",
+      "title": "Artemis II Rollout",
+      "date_created": "2026-01-17",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20260117-PH-KLS03_0164/KSC-20260117-PH-KLS03_0164~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20260117-PH-KLS03_0164"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-sions-hubble-nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "published": "2026-12-24T10:00:00Z",
+   "source": "NASA",
+   "news_release": false,
+   "categories": [
+    "Astrophysics",
+    "Astrophysics Division",
+    "Exoplanets",
+    "Goddard Space Flight Center",
+    "Hubble Space Telescope",
+    "Stars"
+   ],
+   "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 20,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Hubble Telescope Spots Host",
+    "total_hits": 1,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "GSFC_20171208_Archive_e002091",
+      "title": "Hubble Catches Jupiter's Largest Moon Going to the 'Dark Side'",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002091/GSFC_20171208_Archive_e002091~small.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002091"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-ames-intelligent-systems-distributed-spacecraft-autonomy-aco-lo",
+   "title": "Announcement of Collaborative Opportunity project with Lunar Outpost (ACO-LO)",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/aco-lo/",
+   "published": "2026-12-30T23:54:09Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [],
+   "summary": "Find out more about the Announcement of Collaborative Opportunity award funded between Lunar Outpost LLC and NASA Ames Research Center’s Distributed Spacecraft Autonomy (DSA) group, known as ACO-LO. This effort primarily consists of porting DSA software for Lunar Outpost space systems. Lunar Outpost Selected by NASA to Advance Starweave Autonomous Robotic Swarm Software The post Announcement of Co",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 2,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Announcement Collaborative Opportunity project",
+    "total_hits": 20,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-20220728-PH-FMX02_0030",
+      "title": "REACT Demonstration",
+      "date_created": "2022-07-28",
+      "center": "KSC",
+      "credit": "NASA/Frank Michaux",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20220728-PH-FMX02_0030/KSC-20220728-PH-FMX02_0030~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20220728-PH-FMX02_0030"
+     },
+     {
+      "nasa_id": "KSC-20220728-PH-FMX02_0116",
+      "title": "REACT Demonstration",
+      "date_created": "2022-07-28",
+      "center": "KSC",
+      "credit": "NASA/Frank Michaux",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20220728-PH-FMX02_0116/KSC-20220728-PH-FMX02_0116~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20220728-PH-FMX02_0116"
+     },
+     {
+      "nasa_id": "KSC-20220728-PH-FMX02_0027",
+      "title": "REACT Demonstration",
+      "date_created": "2022-07-28",
+      "center": "KSC",
+      "credit": "NASA/Frank Michaux",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20220728-PH-FMX02_0027/KSC-20220728-PH-FMX02_0027~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20220728-PH-FMX02_0027"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-ames-intelligent-systems-distributed-spacecraft-autonomy-caps-dsa",
+   "title": "Cislunar Autonomy Platform Software – Distributed Spacecraft Autonomy (CAPS-DSA)",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/caps-dsa/",
+   "published": "2026-12-30T23:53:16Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [],
+   "summary": "The CAPS-DSA, or Cislunar Autonomy Platform Software – Distributed Spacecraft Autonomy, is the Announcement of Collaborative Opportunity (ACO) award funded between Advanced Space LLC and NASA Ames Research Center’s DSA group. This effort primarily consists of porting DSA software for the CAPSTONE 02 spacecraft and other Advanced Space systems. The post Cislunar Autonomy Platform Software – Distrib",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Cislunar",
+    "total_hits": 29,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "NHQ202603250001",
+      "title": "NASA Update on Implementation of National Space Policy",
+      "date_created": "2026-03-25",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202603250001/NHQ202603250001~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202603250001"
+     },
+     {
+      "nasa_id": "NHQ202301240005",
+      "title": "NASA and DARPA Collaboration on Rocket Propulsion Technology Ann",
+      "date_created": "2023-01-24",
+      "center": "HQ",
+      "credit": "NASA/Joel Kowsky",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202301240005/NHQ202301240005~medium.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202301240005"
+     },
+     {
+      "nasa_id": "NHQ202301240004",
+      "title": "NASA and DARPA Collaboration on Rocket Propulsion Technology Ann",
+      "date_created": "2023-01-24",
+      "center": "HQ",
+      "credit": "NASA/Joel Kowsky",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202301240004/NHQ202301240004~medium.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202301240004"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-ames-intelligent-systems-distributed-spacecraft-autonomy-disstrack",
+   "title": "DISSTRack",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/disstrack/",
+   "published": "2026-12-30T23:50:19Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [],
+   "summary": "Simulating lunar position, navigation, and timing strategies, the Distributed Intelligent Space Systems Test Rack (DISSTRack) team within NASA Ames Intelligent Systems Division serves as a testbed for hardware, software, and simulation capabilities. Hardware A multi-processor-in-the-loop testbed, applying state-of-the-art scalable test coordination, enables building, testing, and validating hundre",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 4,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "DISSTRack",
+    "tried": [
+     "DISSTRack"
+    ],
+    "usable": false,
+    "top": [],
+    "total_hits": 0
+   }
+  },
+  {
+   "id": "nasa-science-ames-intelligent-systems-distributed-spacecraft-autonomy-lumen",
+   "title": "LUMEN",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/lumen/",
+   "published": "2026-12-30T23:49:10Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [],
+   "summary": "Low-light Universal Mapping for Extreme eNvironments is a technology for 3D mapping in extreme low-light environments. Today, it is difficult to accurately map the topography of these shadowy terrains using traditional reconstruction methods (e.g., Multi-View Stereo). Even with extremely sensitive, dedicated payloads (e.g., ShadowCam), resulting maps can still be too coarse for operational plannin",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 1,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "LUMEN",
+    "tried": [
+     "LUMEN"
+    ],
+    "usable": false,
+    "top": [],
+    "total_hits": 0
+   }
+  },
+  {
+   "id": "nasa-science-ames-intelligent-systems-distributed-spacecraft-autonomy-ate-trac",
+   "title": "ATE-TRAC",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/ate-trac/",
+   "published": "2026-12-30T23:48:09Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [],
+   "summary": "Demonstrating autonomous, event-driven flight operations for spacecraft by executing modular sub-experiments within isolated software containers based on incoming sensor data. The Autonomous Tasking Executive (ATE) dynamically selects and schedules appropriate containerized tasks while providing trusted runtime assurance across containerized applications. Demonstrating autonomous, event-driven fli",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "ATE",
+    "total_hits": 2,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "s134e008462",
+      "title": "STS-134 Crew Members prepare for EVA-2",
+      "date_created": "2011-05-22",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/s134e008462/s134e008462~medium.jpg",
+      "page": "https://images.nasa.gov/details/s134e008462"
+     },
+     {
+      "nasa_id": "s81-39573",
+      "title": "INFLIGHT (CREW ACTIVITY) - STS-2 - OUTER SPACE",
+      "date_created": "1981-11-16",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/s81-39573/s81-39573~medium.jpg",
+      "page": "https://images.nasa.gov/details/s81-39573"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-ames-intelligent-systems-distributed-spacecraft-autonomy-cornn",
+   "title": "Cooperative Orbital Reconnaissance using Neural Networks (CORNN)",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/cornn/",
+   "published": "2026-12-30T23:46:41Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [],
+   "summary": "Cooperative Orbital Reconnaissance using Neural Networks (CORNN) is a federated learning technology for 3D mapping, using Neural Radiance Fields (NeRFs) to build accurate terrain and vegetation models in near real time from sparse satellite acquisitions. Traditional 3D mapping techniques degrade when illumination or season varies widely between views, or when the surface exhibits harsh shadows […]",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 1,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Cooperative Orbital Reconnaissance using",
+    "total_hits": 7,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "PIA26231",
+      "title": "1,000 Days of Perseverance",
+      "date_created": "2023-12-12",
+      "center": "JPL",
+      "credit": "    NASA/JPL-Caltech/University of Arizona",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA26231/PIA26231~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA26231"
+     },
+     {
+      "nasa_id": "PIA24922",
+      "title": "Perseverance's Route to the Delta",
+      "date_created": "2022-09-15",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech/University of Arizona/USGS/JHU-APL",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA24922/PIA24922~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA24922"
+     },
+     {
+      "nasa_id": "PIA25244",
+      "title": "Potential Driving Routes for NASA's Perseverance Rover",
+      "date_created": "2022-09-15",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech/University of Arizona/USGS/JHU-APL",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA25244/PIA25244~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA25244"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-ames-intelligent-systems-distributed-spacecraft-autonomy-stardom",
+   "title": "STARDOM",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/stardom/",
+   "published": "2026-12-30T23:44:58Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [],
+   "summary": "Advancing autonomous multi-agent capabilities by continuing to improve the Distributed Spacecraft Autonomy software stack for distributed automated maneuvering and tracking. Building upon Starling’s pioneering demonstrations of cross-link networking, ad-hoc multi-hop routing, and fully distributed autonomous operations, STARDOM enables spacecraft swarms to autonomously calculate optimal positions ",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 5,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "STARDOM",
+    "tried": [
+     "STARDOM"
+    ],
+    "usable": false,
+    "top": [],
+    "total_hits": 0
+   }
+  },
+  {
+   "id": "nasa-science-ames-intelligent-systems-distributed-spacecraft-autonomy-lunar-swarm",
+   "title": "Lunar Swarm",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/lunar-swarm/",
+   "published": "2026-12-30T23:42:37Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [],
+   "summary": "A swarm is a multi-agent, coordinated, autonomous system distributed across multiple spacecraft. Our team works to identify existing swarm capabilities and asses their potential for persistent lunar space situational awareness, surface monitoring, and distributed autonomy demonstrations. A key objective is to inform the design of a next-generation multi-agent swarm that can perform autonomous dist",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Lunar Swarm",
+    "total_hits": 1,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "NHQ202603250002",
+      "title": "NASA Update on Implementation of National Space Policy",
+      "date_created": "2026-03-25",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202603250002/NHQ202603250002~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202603250002"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-ames-intelligent-systems-distributed-spacecraft-autonomy",
+   "title": "Distributed Spacecraft Autonomy",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/",
+   "published": "2026-12-30T23:36:39Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [],
+   "summary": "The Distributed Spacecraft Autonomy (DSA) Group at NASA’s Ames’ Intelligent Systems Division designs, develops, deploys, and operates advanced swarm technologies on multi-spacecraft missions. DSA technologies are ideal for missions requiring rapid response, high-resolution spatiotemporal coverage, and reduced reliance on continuous communication with Earth. ​ The post Distributed Spacecraft Autono",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 2,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Distributed Spacecraft Autonomy",
+    "total_hits": 2,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "PIA26170",
+      "title": "CADRE Team in the Mars Yard",
+      "date_created": "2024-03-07",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA26170/PIA26170~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA26170"
+     },
+     {
+      "nasa_id": "PIA26168",
+      "title": "CADRE Test Rovers in the Mars Yard",
+      "date_created": "2024-03-07",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA26168/PIA26168~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA26168"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-ames-intelligent-systems-coded-structures-lab",
+   "title": "Coded Structures Lab",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/coded-structures-lab/",
+   "published": "2026-12-30T17:22:44Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [],
+   "summary": "The Coded Structures Lab (CSL) at NASA Ames Research Center conducts research across material science, robotics, and algorithms, for application to aeronautics and space systems. The lab’s work incorporates a building-block based approach to tunable flexible aerostructures and automated assembly of ultralight lattice-based structures for space infrastructure. Pushing the limits of material science",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 1,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Coded Structures",
+    "total_hits": 3,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "GSFC_20171208_Archive_e002077",
+      "title": "Hubble confirms cosmic acceleration with weak lensing",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002077/GSFC_20171208_Archive_e002077~medium.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002077"
+     },
+     {
+      "nasa_id": "PIA11984",
+      "title": "Kepler Diamond Mine of Stars",
+      "date_created": "2009-04-16",
+      "center": "JPL",
+      "credit": "NASA/Ames/JPL-Caltech",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA11984/PIA11984~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA11984"
+     },
+     {
+      "nasa_id": "iss016e005121",
+      "title": "Earth Observations taken by the Expedition 16 Crew",
+      "date_created": "2007-10-21",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss016e005121/iss016e005121~medium.jpg",
+      "page": "https://images.nasa.gov/details/iss016e005121"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-ames-intelligent-systems-act-lab",
+   "title": "ACT Lab",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/act-lab/",
+   "published": "2026-12-30T17:06:15Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [],
+   "summary": "ACT Lab is the specialized flight testing and simulation facility within the Advanced Control and Evolvable Systems research group at Ames’ Intelligent System Division. Capabilities include research, development, and evaluation of advanced flight control systems, adaptive and optimal control technologies, flight management systems, and aerospace vehicle operations. The ACT Lab also supports simula",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 2,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "ACT Lab",
+    "total_hits": 121,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "MSFC_2018_08_15_1801303",
+      "title": "NASA Administrator Jim Bridenstine visits Marshall Space Flight ",
+      "date_created": "2018-08-15",
+      "center": "MSFC",
+      "credit": "Fred Deaton",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/MSFC_2018_08_15_1801303/MSFC_2018_08_15_1801303~medium.jpg",
+      "page": "https://images.nasa.gov/details/MSFC_2018_08_15_1801303"
+     },
+     {
+      "nasa_id": "MSFC_2018_08_15_1801302",
+      "title": "NASA Administrator Jim Bridenstine visits Marshall Space Flight ",
+      "date_created": "2018-08-15",
+      "center": "MSFC",
+      "credit": "Fred Deaton",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/MSFC_2018_08_15_1801302/MSFC_2018_08_15_1801302~medium.jpg",
+      "page": "https://images.nasa.gov/details/MSFC_2018_08_15_1801302"
+     },
+     {
+      "nasa_id": "MSFC_2018_08_15_1801299",
+      "title": "NASA Administrator Jim Bridenstine visits Marshall Space Flight ",
+      "date_created": "2018-08-15",
+      "center": "MSFC",
+      "credit": "Fred Deaton",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/MSFC_2018_08_15_1801299/MSFC_2018_08_15_1801299~medium.jpg",
+      "page": "https://images.nasa.gov/details/MSFC_2018_08_15_1801299"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-ames-intelligent-systems-roverscape",
+   "title": "Roverscape",
+   "url": "https://www.nasa.gov/ames/intelligent-systems/roverscape/",
+   "published": "2026-12-29T22:35:31Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [],
+   "summary": "Roverscape at NASA Ames Research Center is a 100m x 80m (football field-sized) outdoor research and development facility supporting robotic mobility, autonomous navigation, perception, excavation, drilling, and surface operations technologies for lunar, Martian, and other planetary exploration missions. The facility provides realistic terrain, regolith simulants, boulder fields, craters, lighting ",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 1,
+    "How Does That Work": 2,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Roverscape",
+    "total_hits": 15,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "ACD24-0128-019",
+      "title": "VIPER Family Day",
+      "date_created": "2024-08-14",
+      "center": "ARC",
+      "credit": "Don Richey",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/ACD24-0128-019/ACD24-0128-019~medium.jpg",
+      "page": "https://images.nasa.gov/details/ACD24-0128-019"
+     },
+     {
+      "nasa_id": "ACD24-0128-017",
+      "title": "VIPER Family Day",
+      "date_created": "2024-08-14",
+      "center": "ARC",
+      "credit": "Don Richey",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/ACD24-0128-017/ACD24-0128-017~medium.jpg",
+      "page": "https://images.nasa.gov/details/ACD24-0128-017"
+     },
+     {
+      "nasa_id": "ACD24-0128-015",
+      "title": "VIPER Family Day",
+      "date_created": "2024-08-14",
+      "center": "ARC",
+      "credit": "Don Richey",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/ACD24-0128-015/ACD24-0128-015~medium.jpg",
+      "page": "https://images.nasa.gov/details/ACD24-0128-015"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-s-scientific-balloons-2026-12-29-second-nasa-balloon-ready-for-antarctica-flight",
+   "title": "Second NASA Balloon Ready for Antarctica Flight",
+   "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/",
+   "published": "2026-12-29T21:17:46Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [
+    "Astrophysics",
+    "Cosmic Rays",
+    "Gamma Rays",
+    "Scientific Balloons",
+    "The Universe"
+   ],
+   "summary": "NASA’s ADAPT (Antarctic Demonstrator for the Advanced Particle-astrophysics Telescope) scientific balloon payload passed its readiness review ahead of an anticipated multiday flight from the South Pole. It is part of the agency’s 2026-2027 Long-Duration Balloon campaign. The ADAPT mission is designed to test new detectors for studying our high-energy universe with future space-based observatories.",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 4,
+    "How Does That Work": 1,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Second Balloon",
+    "total_hits": 8,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "GSFC2024HASP0202",
+      "title": "GSFC2024HASP0202",
+      "date_created": "2024-08-28",
+      "center": "GSFC",
+      "credit": "Sophia Roberts",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC2024HASP0202/GSFC2024HASP0202~medium.jpg",
+      "page": "https://images.nasa.gov/details/GSFC2024HASP0202"
+     },
+     {
+      "nasa_id": "NHQ202108100018",
+      "title": "NASA Leadership Tours Wallops Flight Facility",
+      "date_created": "2021-08-10",
+      "center": "HQ",
+      "credit": "NASA/Joel Kowsky",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202108100018/NHQ202108100018~medium.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202108100018"
+     },
+     {
+      "nasa_id": "GSFC_20171208_Archive_e000645",
+      "title": "IMG_4293",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000645/GSFC_20171208_Archive_e000645~medium.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000645"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-ogs-commercialcrew-2026-12-29-nasas-boeing-starliner-1-spacecraft-fueling-begins",
+   "title": "NASA’s Boeing Starliner-1: Spacecraft Fueling Begins",
+   "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/",
+   "published": "2026-12-29T19:30:40Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [
+    "Commercial Crew",
+    "Commercial Space",
+    "International Space Station (ISS)"
+   ],
+   "summary": "Boeing personnel began several days of fueling activities this week to load the Starliner spacecraft with propellant ahead of launch next month. Launch remains targeted for no earlier than 2:35 p.m. EST Tuesday, Jan. 19, from Space Launch Complex 41 at Cape Canaveral Space Force Station in Florida. With the Starliner spacecraft positioned inside Boeing’s […] The post NASA’s Boeing Starliner-1: Spa",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 6,
+    "How Does That Work": 0,
+    "Launch Day": 1
+   },
+   "flags": [],
+   "images": {
+    "query": "Boeing Starliner 1 Spacecraft",
+    "total_hits": 161,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-20240530-PH-ILW01_0183",
+      "title": "Boeing CFT Atlas V/Starliner Roll to Pad",
+      "date_created": "2024-05-30",
+      "center": "KSC",
+      "credit": "NASA/Isaac Watson",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20240530-PH-ILW01_0183/KSC-20240530-PH-ILW01_0183~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20240530-PH-ILW01_0183"
+     },
+     {
+      "nasa_id": "KSC-20240530-PH-ILW01_0166",
+      "title": "Boeing CFT Atlas V/Starliner Roll to Pad",
+      "date_created": "2024-05-30",
+      "center": "KSC",
+      "credit": "NASA/Isaac Watson",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20240530-PH-ILW01_0166/KSC-20240530-PH-ILW01_0166~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20240530-PH-ILW01_0166"
+     },
+     {
+      "nasa_id": "KSC-20240530-PH-ILW01_0131",
+      "title": "Boeing CFT Atlas V/Starliner Roll to Pad",
+      "date_created": "2024-05-30",
+      "center": "KSC",
+      "credit": "NASA/Isaac Watson",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20240530-PH-ILW01_0131/KSC-20240530-PH-ILW01_0131~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20240530-PH-ILW01_0131"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-n-2026-12-29-astronauts-complete-spacewalk-restore-station-cooling-functionality",
+   "title": "Astronauts Complete Spacewalk, Restore Station Cooling Functionality",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+   "published": "2026-12-29T18:49:36Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [
+    "Anil Menon",
+    "International Space Station (ISS)",
+    "ISS Research"
+   ],
+   "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk concluded their spacewalk outside the International Space Station at 1:33 p.m. EST, completing work to restore full functionality to one of the space station’s two external cooling loops. The post Astronauts Complete Spacewalk, Restore Station Cooling Functionality appeared first on NASA Science .",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 5,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Astronauts Complete Spacewalk",
+    "total_hits": 473,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "iss074e0403696",
+      "title": "NASA astronauts Jessica Meir and Chris Williams complete a spacewalk",
+      "date_created": "2026-03-18",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss074e0403696/iss074e0403696~large.jpg",
+      "page": "https://images.nasa.gov/details/iss074e0403696"
+     },
+     {
+      "nasa_id": "iss073e0008882",
+      "title": "NASA astronaut Nichole Ayers is pictured after completing a spacewalk",
+      "date_created": "2025-05-01",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss073e0008882/iss073e0008882~medium.jpg",
+      "page": "https://images.nasa.gov/details/iss073e0008882"
+     },
+     {
+      "nasa_id": "jsc2024e035666",
+      "title": "NASA astronaut Jonny Kim",
+      "date_created": "2024-05-17",
+      "center": "JSC",
+      "credit": "NASA/James Blair",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/jsc2024e035666/jsc2024e035666~medium.jpg",
+      "page": "https://images.nasa.gov/details/jsc2024e035666"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-blogs-mars-2026-12-29-nasa-builds-skyfall-missions-heat-shield",
+   "title": "NASA Builds SkyFall Mission’s Heat Shield",
+   "url": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
+   "published": "2026-12-29T18:00:00Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [
+    "Mars",
+    "Mars Exploration Program",
+    "Planetary Science",
+    "Science Mission Directorate",
+    "SkyFall"
+   ],
+   "summary": "When the capsule carrying NASA’s SkyFall helicopters reaches Mars in 2030, getting safely to the planet’s surface will depend on a critical system designed, developed, and built in-house. NASA is constructing its own planetary thermal protection system to shield SkyFall’s exterior and the three helicopters inside from the intense heat of the capsule’s entry through […] The post NASA Builds SkyFall",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 2,
+    "How Does That Work": 4,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Builds",
+    "total_hits": 30472,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "GRC-2021-C-01855",
+      "title": "Research Support Building",
+      "date_created": "2021-07-01",
+      "center": "GRC",
+      "credit": "NASA/GRC/Jef Janis",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GRC-2021-C-01855/GRC-2021-C-01855~medium.jpg",
+      "page": "https://images.nasa.gov/details/GRC-2021-C-01855"
+     },
+     {
+      "nasa_id": "GRC-2021-C-01743",
+      "title": "Research Support Building",
+      "date_created": "2021-07-01",
+      "center": "GRC",
+      "credit": "NASA/GRC/Jef Janis",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GRC-2021-C-01743/GRC-2021-C-01743~medium.jpg",
+      "page": "https://images.nasa.gov/details/GRC-2021-C-01743"
+     },
+     {
+      "nasa_id": "GRC-2021-C-01809",
+      "title": "Research Support Building",
+      "date_created": "2021-07-01",
+      "center": "GRC",
+      "credit": "NASA/GRC/Jef Janis",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GRC-2021-C-01809/GRC-2021-C-01809~medium.jpg",
+      "page": "https://images.nasa.gov/details/GRC-2021-C-01809"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-tion-2026-12-29-spacewalk-begins-to-complete-pump-module-installation-on-station",
+   "title": "Spacewalk Begins to Complete Pump Module Installation on Station",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/",
+   "published": "2026-12-29T12:11:56Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [
+    "Anil Menon",
+    "International Space Station (ISS)",
+    "ISS Research"
+   ],
+   "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk began a spacewalk at 7:06 a.m. EST outside the International Space Station to continue installing a spare pump module on one of the station’s external cooling loops. The post Spacewalk Begins to Complete Pump Module Installation on Station appeared first on NASA Science .",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 5,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Spacewalk Begins Complete",
+    "total_hits": 32,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "iss042e283203",
+      "title": "Virts during EVA 29",
+      "date_created": "2015-02-21",
+      "center": "JSC",
+      "credit": "Barry Wilmore",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss042e283203/iss042e283203~medium.jpg",
+      "page": "https://images.nasa.gov/details/iss042e283203"
+     },
+     {
+      "nasa_id": "KSC-2009-6626",
+      "title": "KSC-2009-6626",
+      "date_created": "2009-11-27",
+      "center": "KSC",
+      "credit": "NASA/KSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-2009-6626/KSC-2009-6626~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-2009-6626"
+     },
+     {
+      "nasa_id": "KSC-2009-6627",
+      "title": "KSC-2009-6627",
+      "date_created": "2009-11-27",
+      "center": "KSC",
+      "credit": "NASA/KSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-2009-6627/KSC-2009-6627~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-2009-6627"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science-2026-12-29-spacewalkers-prepare-to-exit-station-and-complete-thermal-maintenance",
+   "title": "Spacewalkers Prepare to Exit Station and Complete Thermal Maintenance",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalkers-prepare-to-exit-station-and-complete-thermal-maintenance/",
+   "published": "2026-12-29T11:02:32Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [
+    "Anil Menon",
+    "International Space Station (ISS)",
+    "ISS Research"
+   ],
+   "summary": "NASA is streaming live coverage as two astronauts prepare for the third in a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops. The loops help regulate temperatures aboard the orbiting laboratory, and one shut down unexpectedly Dec. 21. The post Spacewalkers Prepare to Exit Station and Complete Thermal Maintenance appeared fir",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 13,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Spacewalkers Prepare Exit Station",
+    "total_hits": 105,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "iss074e0777341",
+      "title": "NASA astronauts Jessica Meir and Chris Williams pose for a portrait inside the Quest airlock",
+      "date_created": "2026-06-29",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss074e0777341/iss074e0777341~large.jpg",
+      "page": "https://images.nasa.gov/details/iss074e0777341"
+     },
+     {
+      "nasa_id": "iss072e518461",
+      "title": "A spacesuit is pictured staged inside the Quest airlock",
+      "date_created": "2025-01-23",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss072e518461/iss072e518461~medium.jpg",
+      "page": "https://images.nasa.gov/details/iss072e518461"
+     },
+     {
+      "nasa_id": "iss072e451687",
+      "title": "NASA astronauts evaluate their spacesuits",
+      "date_created": "2025-01-09",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss072e451687/iss072e451687~medium.jpg",
+      "page": "https://images.nasa.gov/details/iss072e451687"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "nasa-science--missions-2026-12-28-artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test",
+   "title": "Artemis III SLS Short Stack Arrives at Pad for Tanking Test",
+   "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+   "published": "2026-12-28T22:54:45Z",
+   "source": "NASA Science",
+   "news_release": false,
+   "categories": [
+    "Artemis 3",
+    "Humans in Space",
+    "Kennedy Space Center",
+    "Marshall Space Flight Center",
+    "Space Launch System (SLS)"
+   ],
+   "summary": "At approximately 4 p.m. EST on Monday, Dec. 28, NASA’s Artemis III SLS (Space Launch System) short stack rocket arrived at Launch Pad 39B after an 10-hour journey from the Vehicle Assembly Building at the agency’s Kennedy Space Center in Florida. NASA’s crawler-transporter 2 began its 4-mile trek with the integrated SLS core stage and solid […] The post Artemis III SLS Short Stack Arrives at Pad f",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 4,
+    "Launch Day": 1
+   },
+   "flags": [],
+   "images": {
+    "query": "Artemis III SLS Short",
+    "total_hits": 172,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "SLS_KSC_Artemis III Short Stack Rollout_sunrise_2",
+      "title": "SLS_KSC_Artemis III Short Stack Rollout Sunrise",
+      "date_created": "2026-12-29",
+      "center": "MSFC",
+      "credit": "n/a",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_sunrise_2/SLS_KSC_Artemis III Short Stack Rollout_sunrise_2~large.jpg",
+      "page": "https://images.nasa.gov/details/SLS_KSC_Artemis III Short Stack Rollout_sunrise_2"
+     },
+     {
+      "nasa_id": "NHQ20261229_admin_0007",
+      "title": "WinterFEST at Kennedy Space Center",
+      "date_created": "2026-12-29",
+      "center": "KSC",
+      "credit": "NASA/John Kraus",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ20261229_admin_0007/NHQ20261229_admin_0007~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ20261229_admin_0007"
+     },
+     {
+      "nasa_id": "NHQ20261229_admin_0009",
+      "title": "WinterFEST at Kennedy Space Center",
+      "date_created": "2026-12-29",
+      "center": "KSC",
+      "credit": "NASA/John Kraus",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ20261229_admin_0009/NHQ20261229_admin_0009~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ20261229_admin_0009"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "esa-rates-earth-observation-programmes-iride-six-radar-satellites-join-italy-s-iride",
+   "title": "Six radar satellites join Italy’s IRIDE",
+   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+   "published": "2026-12-28T12:30:00Z",
+   "source": "ESA",
+   "news_release": false,
+   "categories": [],
+   "summary": "Six Nimbus SAR satellites have joined the IRIDE constellation. The satellites were launched on Vega-C from Europe’s Spaceport in French Guiana.",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 1
+   },
+   "flags": [],
+   "images": {
+    "query": "Six radar satellites",
+    "total_hits": 7,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "PIA26495",
+      "title": "NASA Radar Looks at Palos Verdes Landslides",
+      "date_created": "2025-01-31",
+      "center": "JPL",
+      "credit": "NASA Earth Observatory",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA26495/PIA26495~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA26495"
+     },
+     {
+      "nasa_id": "PIA25774",
+      "title": "SWOT Satellite's Land 'First Light'",
+      "date_created": "2023-03-24",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA25774/PIA25774~small.jpg",
+      "page": "https://images.nasa.gov/details/PIA25774"
+     },
+     {
+      "nasa_id": "PIA25772",
+      "title": "SWOT Satellite's Sea Level 'First Light'",
+      "date_created": "2023-03-24",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA25772/PIA25772~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA25772"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "jpl-news-nasa-builds-skyfall-missions-heat-shield",
+   "title": "NASA Builds SkyFall Mission’s Heat Shield",
+   "url": "https://www.jpl.nasa.gov/news/nasa-builds-skyfall-missions-heat-shield",
+   "published": "2026-12-29T18:20:00Z",
+   "source": "JPL",
+   "news_release": false,
+   "categories": [],
+   "summary": "The milestone highlights a renewed emphasis on using in-house NASA expertise to tackle ambitious missions faster and more affordably.",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 3,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Builds",
+    "total_hits": 30472,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "GRC-2021-C-01855",
+      "title": "Research Support Building",
+      "date_created": "2021-07-01",
+      "center": "GRC",
+      "credit": "NASA/GRC/Jef Janis",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GRC-2021-C-01855/GRC-2021-C-01855~medium.jpg",
+      "page": "https://images.nasa.gov/details/GRC-2021-C-01855"
+     },
+     {
+      "nasa_id": "GRC-2021-C-01743",
+      "title": "Research Support Building",
+      "date_created": "2021-07-01",
+      "center": "GRC",
+      "credit": "NASA/GRC/Jef Janis",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GRC-2021-C-01743/GRC-2021-C-01743~medium.jpg",
+      "page": "https://images.nasa.gov/details/GRC-2021-C-01743"
+     },
+     {
+      "nasa_id": "GRC-2021-C-01809",
+      "title": "Research Support Building",
+      "date_created": "2021-07-01",
+      "center": "GRC",
+      "credit": "NASA/GRC/Jef Janis",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GRC-2021-C-01809/GRC-2021-C-01809~medium.jpg",
+      "page": "https://images.nasa.gov/details/GRC-2021-C-01809"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "esa-hubble-news-heic2615",
+   "title": "Science Release: Hubble spots host star stripping planet’s atmosphere",
+   "url": "https://esahubble.org/news/heic2615/",
+   "published": "2026-12-24T10:00:00Z",
+   "source": "ESA/Hubble",
+   "news_release": false,
+   "categories": [],
+   "summary": "Young planets outside our Solar System, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space. Astronomers using the NASA/ESA Hubble Space Telescope have found a planet whose atmosphere is not only bei",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 21,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "images": {
+    "query": "Science Release Hubble spots",
+    "total_hits": 8,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "GSFC_20171208_Archive_e000537",
+      "title": "Hubble’s Planetary Portrait Captures New Changes in Jupiter’s Great Red Spot",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000537/GSFC_20171208_Archive_e000537~medium.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000537"
+     },
+     {
+      "nasa_id": "GSFC_20171208_Archive_e000536",
+      "title": "Hubble’s Planetary Portrait Captures New Changes in Jupiter’s Great Red Spot",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000536/GSFC_20171208_Archive_e000536~small.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000536"
+     },
+     {
+      "nasa_id": "GSFC_20171208_Archive_e002091",
+      "title": "Hubble Catches Jupiter's Largest Moon Going to the 'Dark Side'",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002091/GSFC_20171208_Archive_e002091~small.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002091"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "aas-nova-2026-12-30-selections-from-2026-building-a-3d-map-of-the-early-universe",
+   "title": "Selections from 2026: Building a 3D Map of the Early Universe",
+   "url": "https://aasnova.org/2026/12/30/selections-from-2026-building-a-3d-map-of-the-early-universe/?utm_source=rss&utm_medium=rss&utm_campaign=selections-from-2026-building-a-3d-map-of-the-early-universe",
+   "published": "2026-12-30T17:00:28Z",
+   "source": "AAS Nova",
+   "news_release": false,
+   "categories": [
+    "Features",
+    "Highlights",
+    "cosmology",
+    "large-scale structure of the universe",
+    "surveys"
+   ],
+   "summary": "Using observations from the Hobby-Eberly Telescope Dark Energy Experiment, researchers mapped the location of excited hydrogen gas in the early universe. The post Selections from 2026: Building a 3D Map of the Early Universe appeared first on AAS Nova .",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 1,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Selections 2026 Building",
+    "total_hits": 11,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "NHQ202611170013",
+      "title": "NASA's Voyager 1 Spacecraft Light-Day",
+      "date_created": "2026-11-17",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202611170013/NHQ202611170013~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202611170013"
+     },
+     {
+      "nasa_id": "NHQ202611170011",
+      "title": "NASA's Voyager 1 Spacecraft Light-Day",
+      "date_created": "2026-11-17",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202611170011/NHQ202611170011~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202611170011"
+     },
+     {
+      "nasa_id": "NHQ202611170010",
+      "title": "NASA's Voyager 1 Spacecraft Light-Day",
+      "date_created": "2026-11-17",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202611170010/NHQ202611170010~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202611170010"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "aas-nova-10-3847-psj-aea60b",
+   "title": "A Cross-Laboratory Comparison Study of Titan Haze Analogs: Surface Energy II",
+   "url": "https://doi.org/10.3847/PSJ/aea60b#new_tab?utm_source=rss&utm_medium=rss&utm_campaign=a-cross-laboratory-comparison-study-of-titan-haze-analogs-surface-energy-ii",
+   "published": "2026-12-30T17:00:02Z",
+   "source": "AAS Nova",
+   "news_release": false,
+   "categories": [
+    "Journals Digest"
+   ],
+   "summary": "Eric C. Austin et al 2026 Planet. Sci. J. 7 227 A comparison of laboratory-created Titan haze particles shows that though any substrate can be used, samples must be kept pristine and not exposed to ambient Earth air, as this changes the surface chemistry of the sample. The post A Cross-Laboratory Comparison Study of Titan Haze Analogs: Surface Energy II appeared first on AAS Nova .",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 5,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Cross Laboratory",
+    "total_hits": 63,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "iss073e0988953",
+      "title": "The HTV-X1 cargo spacecraft is pictured berthed to the Harmony module",
+      "date_created": "2025-10-29",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss073e0988953/iss073e0988953~large.jpg",
+      "page": "https://images.nasa.gov/details/iss073e0988953"
+     },
+     {
+      "nasa_id": "iss068e026073",
+      "title": "iss068e026073",
+      "date_created": "2022-12-02",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss068e026073/iss068e026073~medium.jpg",
+      "page": "https://images.nasa.gov/details/iss068e026073"
+     },
+     {
+      "nasa_id": "PIA25133",
+      "title": "Up Close With a Solar Panel on Psyche",
+      "date_created": "2022-03-07",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA25133/PIA25133~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA25133"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "aas-nova-2026-12-29-selections-from-2026-a-supernova-firework-comes-into-focus",
+   "title": "Selections from 2026: A Supernova Firework Comes into Focus",
+   "url": "https://aasnova.org/2026/12/29/selections-from-2026-a-supernova-firework-comes-into-focus/?utm_source=rss&utm_medium=rss&utm_campaign=selections-from-2026-a-supernova-firework-comes-into-focus",
+   "published": "2026-12-29T17:00:19Z",
+   "source": "AAS Nova",
+   "news_release": false,
+   "categories": [
+    "Features",
+    "Highlights",
+    "supernova remnants",
+    "supernovae"
+   ],
+   "summary": "New imaging revealed fine details in Pa 30, an unusual nebula thought to be associated with a supernova witnessed in the year 1181. The post Selections from 2026: A Supernova Firework Comes into Focus appeared first on AAS Nova .",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 3,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Selections 2026",
+    "total_hits": 25,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "NHQ202611170013",
+      "title": "NASA's Voyager 1 Spacecraft Light-Day",
+      "date_created": "2026-11-17",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202611170013/NHQ202611170013~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202611170013"
+     },
+     {
+      "nasa_id": "NHQ202611170011",
+      "title": "NASA's Voyager 1 Spacecraft Light-Day",
+      "date_created": "2026-11-17",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202611170011/NHQ202611170011~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202611170011"
+     },
+     {
+      "nasa_id": "NHQ202611170010",
+      "title": "NASA's Voyager 1 Spacecraft Light-Day",
+      "date_created": "2026-11-17",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202611170010/NHQ202611170010~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202611170010"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "aas-nova-10-3847-1538-4357-aea28c",
+   "title": "Feeding the Little Monster: An Accreting Intermediate-Mass Black Hole in a Minor Merger Secondary Galaxy",
+   "url": "https://doi.org/10.3847/1538-4357/aea28c#new_tab?utm_source=rss&utm_medium=rss&utm_campaign=feeding-the-little-monster-an-accreting-intermediate-mass-black-hole-in-a-minor-merger-secondary-galaxy",
+   "published": "2026-12-29T17:00:06Z",
+   "source": "AAS Nova",
+   "news_release": false,
+   "categories": [
+    "Journals Digest"
+   ],
+   "summary": "Marko Mićić and Julia St. Pierre 2026 ApJ 1010 159 A newly discovered X-ray source may involve a black hole of 800 to 5,000 solar masses accreting at 0.2–0.5 of the Eddington rate; this source helps to illuminate how supermassive black holes assemble in dwarf galaxies. The post Feeding the Little Monster: An Accreting Intermediate-Mass Black Hole in a Minor Merger Secondary Galaxy appeared first o",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 12,
+    "How Does That Work": 2,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Feeding Little",
+    "total_hits": 3,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "PIA22325",
+      "title": "First Drilled Sample on Mars Since 2016",
+      "date_created": "2018-05-23",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA22325/PIA22325~small.jpg",
+      "page": "https://images.nasa.gov/details/PIA22325"
+     },
+     {
+      "nasa_id": "GSFC_20171208_Archive_e001709",
+      "title": "Scanning Webb’s Surrogate Eye",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001709/GSFC_20171208_Archive_e001709~medium.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001709"
+     },
+     {
+      "nasa_id": "PIA03899",
+      "title": "NASA Keeps Watch on a Potential Disaster in the Icy Andes",
+      "date_created": "2003-04-11",
+      "center": "JPL",
+      "credit": "Image credit: NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA03899/PIA03899~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA03899"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "aas-nova-2026-12-28-selections-from-2026-a-second-young-planet-around-wispit-2",
+   "title": "Selections from 2026: A Second Young Planet Around WISPIT 2",
+   "url": "https://aasnova.org/2026/12/28/selections-from-2026-a-second-young-planet-around-wispit-2/?utm_source=rss&utm_medium=rss&utm_campaign=selections-from-2026-a-second-young-planet-around-wispit-2",
+   "published": "2026-12-28T17:00:51Z",
+   "source": "AAS Nova",
+   "news_release": false,
+   "categories": [
+    "Features",
+    "Highlights",
+    "direct imaging",
+    "exoplanets",
+    "protoplanetary disks",
+    "spectroscopy"
+   ],
+   "summary": "Researchers confirmed the discovery of the massive protoplanet WISPIT 2c, making the WISPIT 2 planetary system just the second system with two directly imaged protoplanets. The post Selections from 2026: A Second Young Planet Around WISPIT 2 appeared first on AAS Nova .",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 9,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Selections 2026",
+    "total_hits": 25,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "NHQ202611170013",
+      "title": "NASA's Voyager 1 Spacecraft Light-Day",
+      "date_created": "2026-11-17",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202611170013/NHQ202611170013~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202611170013"
+     },
+     {
+      "nasa_id": "NHQ202611170011",
+      "title": "NASA's Voyager 1 Spacecraft Light-Day",
+      "date_created": "2026-11-17",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202611170011/NHQ202611170011~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202611170011"
+     },
+     {
+      "nasa_id": "NHQ202611170010",
+      "title": "NASA's Voyager 1 Spacecraft Light-Day",
+      "date_created": "2026-11-17",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202611170010/NHQ202611170010~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202611170010"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "aas-nova-10-3847-1538-3881-aeac14",
+   "title": "Searching for Planets Around Altair with JWST/NIRcam",
+   "url": "https://doi.org/10.3847/1538-3881/aeac14#new_tab?utm_source=rss&utm_medium=rss&utm_campaign=searching-for-planets-around-altair-with-jwst-nircam",
+   "published": "2026-12-28T17:00:24Z",
+   "source": "AAS Nova",
+   "news_release": false,
+   "categories": [
+    "Journals Digest"
+   ],
+   "summary": "Tiffany Meshkat et al 2026 AJ 172 280 Recent analyses have revised Altair’s age to just 88 million years, making it a promising target for direct imaging of young planets; however, observations have found no such companions thus far. The post Searching for Planets Around Altair with JWST/NIRcam appeared first on AAS Nova .",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 1,
+    "Just Discovered": 6,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Searching Planets Around",
+    "total_hits": 88,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "PIA24481",
+      "title": "Perseverance Drive Visualization",
+      "date_created": "2021-03-05",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA24481/PIA24481~small.jpg",
+      "page": "https://images.nasa.gov/details/PIA24481"
+     },
+     {
+      "nasa_id": "PIA23920",
+      "title": "The Mars 2020 Perseverance Rover Mission (Illustration)",
+      "date_created": "2020-06-15",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA23920/PIA23920~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA23920"
+     },
+     {
+      "nasa_id": "PIA19831",
+      "title": "Little Black Spot on the Star Today Artist Concept",
+      "date_created": "2015-07-30",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA19831/PIA19831~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA19831"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through",
+   "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
+   "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+   "published": "2026-12-31T06:00:24Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "European Spaceflight"
+   ],
+   "summary": "A Czech satellite originally expected to be launched aboard a Falcon 9 rocket will instead fly aboard Vega C, with the project’s coordinator citing a significant reduction in available SpaceX rideshare slots. In a 28 December Czech-language article for the Czech Astronomical Society, Brno Observatory and Planetarium director Jiří Dušek confirmed that the observatory’s BRNOsat […] The post Czech Sa",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 2,
+    "How Does That Work": 0,
+    "Launch Day": 1
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Czech Satellite",
+    "total_hits": 1,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "PIA25251",
+      "title": "Radar Observations of Near-Earth Asteroid 7335 1989 JA",
+      "date_created": "2022-06-29",
+      "center": "JPL",
+      "credit": "NASA/JPL-Caltech",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA25251/PIA25251~medium.jpg",
+      "page": "https://images.nasa.gov/details/PIA25251"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-centers-and-facilities-nesc-2026-nasa-engineering-safety-center-honor-awards",
+   "title": "2026 NASA Engineering & Safety Center Honor Awards",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+   "published": "2026-12-30T20:20:27Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "NASA"
+   ],
+   "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 4,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "2026 Engineering Safety Center",
+    "total_hits": 18,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-20261116-PH-RCR01_0062",
+      "title": "Nov. 16 Swearing-In Ceremony",
+      "date_created": "2026-11-16",
+      "center": "KSC",
+      "credit": "NASA/Clayton Rougelot",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20261116-PH-RCR01_0062/KSC-20261116-PH-RCR01_0062~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20261116-PH-RCR01_0062"
+     },
+     {
+      "nasa_id": "KSC-20261116-PH-RCR01_0035",
+      "title": "Nov. 16 Swearing-In Ceremony",
+      "date_created": "2026-11-16",
+      "center": "KSC",
+      "credit": "NASA/Clayton Rougelot",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20261116-PH-RCR01_0035/KSC-20261116-PH-RCR01_0035~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20261116-PH-RCR01_0035"
+     },
+     {
+      "nasa_id": "KSC-20261116-PH-RCR01_0038",
+      "title": "Nov. 16 Swearing-In Ceremony",
+      "date_created": "2026-11-16",
+      "center": "KSC",
+      "credit": "NASA/Clayton Rougelot",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20261116-PH-RCR01_0038/KSC-20261116-PH-RCR01_0038~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20261116-PH-RCR01_0038"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted",
+   "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
+   "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+   "published": "2026-12-30T07:29:00Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "European Spaceflight"
+   ],
+   "summary": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21 December parliamentary question regarding contractual safeguards protecting the country’s access to Starshield, Defence Minister Louise Sandher-Jones confirmed that the service is contracted under SpaceX’s standard terms a",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 5,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "UK Government",
+    "total_hits": 13,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "ARC-2008-ACD08-0219-001",
+      "title": "ARC-2008-ACD08-0219-001",
+      "date_created": "2008-09-26",
+      "center": "ARC",
+      "credit": "Dominic Hart",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/ARC-2008-ACD08-0219-001/ARC-2008-ACD08-0219-001~medium.jpg",
+      "page": "https://images.nasa.gov/details/ARC-2008-ACD08-0219-001"
+     },
+     {
+      "nasa_id": "ARC-2008-ACD08-0219-002",
+      "title": "ARC-2008-ACD08-0219-002",
+      "date_created": "2008-09-26",
+      "center": "ARC",
+      "credit": "Dominic Hart",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/ARC-2008-ACD08-0219-002/ARC-2008-ACD08-0219-002~medium.jpg",
+      "page": "https://images.nasa.gov/details/ARC-2008-ACD08-0219-002"
+     },
+     {
+      "nasa_id": "ARC-2008-ACD08-0219-011",
+      "title": "ARC-2008-ACD08-0219-011",
+      "date_created": "2008-09-26",
+      "center": "ARC",
+      "credit": "Dominic Hart",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/ARC-2008-ACD08-0219-011/ARC-2008-ACD08-0219-011~medium.jpg",
+      "page": "https://images.nasa.gov/details/ARC-2008-ACD08-0219-011"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-news-iss-cooling-loop-b-back-in-operation",
+   "title": "ISS Cooling Loop B Back in Operation",
+   "url": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/",
+   "published": "2026-12-29T23:04:41Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "SpacePolicyOnline.com"
+   ],
+   "summary": "After a third spacewalk today, external Cooling Loop B is fully back in operation at the International Space Station. NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk completed […]",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 1,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "ISS Cooling",
+    "total_hits": 108,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "iss059e035608",
+      "title": "In-Flight Maintenance Thermal Amine Installation",
+      "date_created": "2019-04-25",
+      "center": "JSC",
+      "credit": "Anne McClain",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss059e035608/iss059e035608~medium.jpg",
+      "page": "https://images.nasa.gov/details/iss059e035608"
+     },
+     {
+      "nasa_id": "iss059e035660",
+      "title": "In-Flight Maintenance Thermal Amine Installation",
+      "date_created": "2019-04-25",
+      "center": "JSC",
+      "credit": "Anne McClain",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss059e035660/iss059e035660~medium.jpg",
+      "page": "https://images.nasa.gov/details/iss059e035660"
+     },
+     {
+      "nasa_id": "jsc2014e081846",
+      "title": "jsc2014e081846",
+      "date_created": "2014-09-23",
+      "center": "JSC",
+      "credit": "James Blair - NASA - JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/jsc2014e081846/jsc2014e081846~medium.jpg",
+      "page": "https://images.nasa.gov/details/jsc2014e081846"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-2026-12-spacex-605-satellite-lunarlink-network-moon-space",
+   "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+   "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+   "published": "2026-12-29T22:41:56Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "NASASpaceflight"
+   ],
+   "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com.",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "SpaceX unveils",
+    "total_hits": 15,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-2014-2736",
+      "title": "KSC-2014-2736",
+      "date_created": "2014-05-29",
+      "center": "KSC",
+      "credit": "NASA/KSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-2014-2736/KSC-2014-2736~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-2014-2736"
+     },
+     {
+      "nasa_id": "KSC-2014-2725",
+      "title": "KSC-2014-2725",
+      "date_created": "2014-05-29",
+      "center": "KSC",
+      "credit": "NASA/KSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-2014-2725/KSC-2014-2725~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-2014-2725"
+     },
+     {
+      "nasa_id": "KSC-2014-2727",
+      "title": "KSC-2014-2727",
+      "date_created": "2014-05-29",
+      "center": "KSC",
+      "credit": "NASA/KSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-2014-2727/KSC-2014-2727~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-2014-2727"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-2026-12-29-successful-spacewalk-complete-replacement-coolant-pump-up-and-running",
+   "title": "Successful spacewalk complete; replacement coolant pump up and running",
+   "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
+   "published": "2026-12-29T22:00:53Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "Spaceflight Now"
+   ],
+   "summary": "he spacewalkers ran into problem disconnecting a broken 780-pound ammonia coolant pump during their first outing on Christmas Eve and finally managed to install a replacement pump Sunday. During Tuesday's excursion, they successfully re-connected ammonia coolant lines to the new pump, clearing the way for flight controllers to power up the system.",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 1,
+    "How Does That Work": 4,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Successful spacewalk complete replacement",
+    "total_hits": 2,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "ED05-0166-06",
+      "title": "The sun rises on the Space Shuttle Discovery as it rests on the runway at Edwards Air Force Base, California, after a safe landing August 9, 2005",
+      "date_created": "2005-08-09",
+      "center": "AFRC",
+      "credit": "NASA/Carla Thomas",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/ED05-0166-06/ED05-0166-06~medium.jpg",
+      "page": "https://images.nasa.gov/details/ED05-0166-06"
+     },
+     {
+      "nasa_id": "ED05-0166-07",
+      "title": "The sun rises on the Space Shuttle Discovery as it rests on the runway at Edwards Air Force Base, California, after a safe landing August 9, 2005",
+      "date_created": "2005-08-09",
+      "center": "AFRC",
+      "credit": "NASA/Carla Thomas",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/ED05-0166-07/ED05-0166-07~medium.jpg",
+      "page": "https://images.nasa.gov/details/ED05-0166-07"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-ned-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system",
+   "title": "As it happened: Third spacewalk to complete repairs to space station cooling system",
+   "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
+   "published": "2026-12-29T21:47:58Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "Spaceflight Now"
+   ],
+   "summary": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 3,
+    "Launch Day": 1
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "happened Third",
+    "total_hits": 1,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "GSFC_20171208_Archive_e000929",
+      "title": "Comet Siding Spring Seen Next to Mars",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000929/GSFC_20171208_Archive_e000929~small.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000929"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-2026-12-sls-for-artemis-iii-heads-to-pad-for-testing",
+   "title": "SLS for Artemis III Heads to Pad for Testing",
+   "url": "https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/",
+   "published": "2026-12-29T18:21:04Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "Space Scout"
+   ],
+   "summary": "The familiar orange rocket left the Vehicle Assembly Building early Monday morning, and is now preparing for fueling tests in early January.",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 5,
+    "Launch Day": 1
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "SLS Artemis III Heads",
+    "total_hits": 23,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "NG_06022026_Artemis III Booster Segment Shipment to KSC-1-13",
+      "title": "SLS Booster Segments for Artemis III head to Kennedy",
+      "date_created": "2026-06-02",
+      "center": "MSFC",
+      "credit": "NASA/Brandon Hancock",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NG_06022026_Artemis III Booster Segment Shipment to KSC-1-13/NG_06022026_Artemis III Booster Segment Shipment to KSC-1-13~large.jpg",
+      "page": "https://images.nasa.gov/details/NG_06022026_Artemis III Booster Segment Shipment to KSC-1-13"
+     },
+     {
+      "nasa_id": "NG_06022026_Artemis III Booster Segment Shipment to KSC-1-44",
+      "title": "SLS Booster Segments for Artemis III head to Kennedy ",
+      "date_created": "2026-06-02",
+      "center": "MSFC",
+      "credit": "NASA/Brandon Hancock ",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NG_06022026_Artemis III Booster Segment Shipment to KSC-1-44/NG_06022026_Artemis III Booster Segment Shipment to KSC-1-44~large.jpg",
+      "page": "https://images.nasa.gov/details/NG_06022026_Artemis III Booster Segment Shipment to KSC-1-44"
+     },
+     {
+      "nasa_id": "NG_06022026_Artemis III Booster Segment Shipment to KSC-1-31",
+      "title": "SLS Booster Segments for Artemis III head to Kennedy ",
+      "date_created": "2026-06-02",
+      "center": "MSFC",
+      "credit": "NASA/Brandon Hancock",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NG_06022026_Artemis III Booster Segment Shipment to KSC-1-31/NG_06022026_Artemis III Booster Segment Shipment to KSC-1-31~large.jpg",
+      "page": "https://images.nasa.gov/details/NG_06022026_Artemis III Booster Segment Shipment to KSC-1-31"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-12-29-live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force",
+   "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+   "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+   "published": "2026-12-29T17:56:06Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "Spaceflight Now"
+   ],
+   "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 1
+   },
+   "flags": [
+    "media advisory (an event to cover, not a story yet)"
+   ],
+   "lead_only": true,
+   "images": {
+    "query": "Live coverage SpaceX Falcon",
+    "total_hits": 9,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-20240928-PH-FMX02_0046",
+      "title": "NASA’s SpaceX Crew-9 Liftoff",
+      "date_created": "2024-09-28",
+      "center": "KSC",
+      "credit": "NASA/Frank Michaux",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20240928-PH-FMX02_0046/KSC-20240928-PH-FMX02_0046~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20240928-PH-FMX02_0046"
+     },
+     {
+      "nasa_id": "KSC-20240928-PH-KLS01_0155",
+      "title": "NASA's SpaceX Crew-9 Astronaut Suit-Up",
+      "date_created": "2024-09-28",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20240928-PH-KLS01_0155/KSC-20240928-PH-KLS01_0155~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20240928-PH-KLS01_0155"
+     },
+     {
+      "nasa_id": "KSC-20230826-PH-KMO02_0004",
+      "title": "NASA’s SpaceX Crew-7 Live Launch Coverage",
+      "date_created": "2023-08-26",
+      "center": "KSC",
+      "credit": "NASA/Kevin O'Connell & Kevin Dav",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20230826-PH-KMO02_0004/KSC-20230826-PH-KMO02_0004~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20230826-PH-KMO02_0004"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-2026-12-launch-preview-122926",
+   "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+   "published": "2026-12-29T17:03:20Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "NASASpaceflight"
+   ],
+   "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com.",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 1
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Launch Preview",
+    "total_hits": 7,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "GSFC_20171208_Archive_e000037",
+      "title": "NICER Mission",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000037/GSFC_20171208_Archive_e000037~small.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000037"
+     },
+     {
+      "nasa_id": "KSC-00pp0754",
+      "title": "KSC-00pp0754",
+      "date_created": "2000-06-13",
+      "center": "KSC",
+      "credit": "NASA/KSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-00pp0754/KSC-00pp0754~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-00pp0754"
+     },
+     {
+      "nasa_id": "KSC00pp0754",
+      "title": "KSC00pp0754",
+      "date_created": "2000-06-13",
+      "center": "KSC",
+      "credit": "NASA/KSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC00pp0754/KSC00pp0754~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC00pp0754"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility",
+   "title": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
+   "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
+   "published": "2026-12-29T07:57:26Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "European Spaceflight"
+   ],
+   "summary": "The local council responsible for Scotland’s Western Isles has selected a preferred bidder to operate its Spaceport 1 suborbital launch facility. It has also launched a call for the final phase of the spaceport’s construction. Spaceport 1 is Scotland’s third commercial vertical launch site project, following Sutherland Spaceport in Melness and SaxaVord Spaceport on the […] The post Scotland Reache",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 1
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Scotland Reaches",
+    "total_hits": 1,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "PIA01728",
+      "title": "Space Radar Image of Kliuchevskoi, Russia",
+      "date_created": "1999-05-01",
+      "center": "JPL",
+      "credit": "NASA/JPL",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/PIA01728/PIA01728~small.jpg",
+      "page": "https://images.nasa.gov/details/PIA01728"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-temis-accords-nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
+   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "published": "2026-12-28T20:58:44Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "NASA"
+   ],
+   "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
+   "suggested_series": "By the Numbers",
+   "series_scores": {
+    "By the Numbers": 1,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Artemis Accords",
+    "total_hits": 404,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "NHQ202607160016",
+      "title": "Serbia Artemis Accords Signing",
+      "date_created": "2026-07-16",
+      "center": "HQ",
+      "credit": "NASA/Keegan Barber",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202607160016/NHQ202607160016~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202607160016"
+     },
+     {
+      "nasa_id": "NHQ202607160014",
+      "title": "Serbia Artemis Accords Signing",
+      "date_created": "2026-07-16",
+      "center": "HQ",
+      "credit": "NASA/Keegan Barber",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202607160014/NHQ202607160014~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202607160014"
+     },
+     {
+      "nasa_id": "NHQ202607160003",
+      "title": "Serbia Artemis Accords Signing",
+      "date_created": "2026-07-16",
+      "center": "HQ",
+      "credit": "NASA/Keegan Barber",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202607160003/NHQ202607160003~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202607160003"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-2026-12-vega-c-iride",
+   "title": "Avio’s Vega C launches all-Italian radar constellation",
+   "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+   "published": "2026-12-28T16:38:40Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "NASASpaceflight"
+   ],
+   "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com.",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 1
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Avio Vega C launches",
+    "tried": [
+     "Avio Vega C launches",
+     "Avio Vega C",
+     "Avio Vega",
+     "Avio"
+    ],
+    "usable": false,
+    "top": [],
+    "total_hits": 0
+   }
+  },
+  {
+   "id": "spaceflight-news-api-avio-completes-third-and-final-vega-c-mission-of-2026",
+   "title": "Avio Completes Third and Final Vega C Mission of 2026",
+   "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
+   "published": "2026-12-28T15:02:43Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "European Spaceflight"
+   ],
+   "summary": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07 billion IRIDE Earth observation programme. The launch took place five days later than originally planned following delays to an Ariane 6 mission. The Vega C rocket lifted off from the […] The post Avio Completes Third and Final",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 1,
+    "Just Discovered": 1,
+    "How Does That Work": 0,
+    "Launch Day": 1
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Avio Third Final Vega",
+    "tried": [
+     "Avio Third Final Vega",
+     "Avio Third Final",
+     "Avio Third",
+     "Avio"
+    ],
+    "usable": false,
+    "top": [],
+    "total_hits": 0
+   }
+  },
+  {
+   "id": "spaceflight-news-api-qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab",
+   "title": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
+   "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
+   "published": "2026-12-28T06:30:54Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "European Spaceflight"
+   ],
+   "summary": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inland Spain. In a 16 December article, European Spaceflight examined questions surrounding the project’s financing and technical feasibility. In the following written interview with European Spaceflight, AERTH Space Solutions managing director Rodrigo G",
+   "suggested_series": "By the Numbers",
+   "series_scores": {
+    "By the Numbers": 4,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Q",
+    "total_hits": 233,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-20260329-PH-KLS01_0002",
+      "title": " Artemis II Crew Q and A and Zero Gravity Indicator",
+      "date_created": "2026-03-29",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20260329-PH-KLS01_0002/KSC-20260329-PH-KLS01_0002~large.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20260329-PH-KLS01_0002"
+     },
+     {
+      "nasa_id": "MSFC-202100314",
+      "title": "Media members gather for Q&A session at Chamber Media Briefing a",
+      "date_created": "2021-09-08",
+      "center": "MSFC",
+      "credit": "EMMETT GIVEN",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/MSFC-202100314/MSFC-202100314~medium.jpg",
+      "page": "https://images.nasa.gov/details/MSFC-202100314"
+     },
+     {
+      "nasa_id": "MSFC-202100318",
+      "title": "Media reporter asks question during Q&A session at Chamber Media Briefing at USSRC, 4 of 4",
+      "date_created": "2021-09-08",
+      "center": "MSFC",
+      "credit": "EMMETT GIVEN",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/MSFC-202100318/MSFC-202100318~medium.jpg",
+      "page": "https://images.nasa.gov/details/MSFC-202100318"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-2026-12-sls-short-stack-39b-testing-artemis-iii",
+   "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+   "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+   "published": "2026-12-28T04:44:00Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "NASASpaceflight"
+   ],
+   "summary": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com.",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 4,
+    "Launch Day": 1
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "SLS Short Stack",
+    "total_hits": 172,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "SLS_KSC_Artemis III Short Stack Rollout_sunrise_2",
+      "title": "SLS_KSC_Artemis III Short Stack Rollout Sunrise",
+      "date_created": "2026-12-29",
+      "center": "MSFC",
+      "credit": "n/a",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_sunrise_2/SLS_KSC_Artemis III Short Stack Rollout_sunrise_2~large.jpg",
+      "page": "https://images.nasa.gov/details/SLS_KSC_Artemis III Short Stack Rollout_sunrise_2"
+     },
+     {
+      "nasa_id": "NHQ20261229_admin_0007",
+      "title": "WinterFEST at Kennedy Space Center",
+      "date_created": "2026-12-29",
+      "center": "KSC",
+      "credit": "NASA/John Kraus",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ20261229_admin_0007/NHQ20261229_admin_0007~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ20261229_admin_0007"
+     },
+     {
+      "nasa_id": "NHQ20261229_admin_0009",
+      "title": "WinterFEST at Kennedy Space Center",
+      "date_created": "2026-12-29",
+      "center": "KSC",
+      "credit": "NASA/John Kraus",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ20261229_admin_0009/NHQ20261229_admin_0009~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ20261229_admin_0009"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-7-astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair",
+   "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+   "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+   "published": "2026-12-27T21:16:14Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "Spaceflight Now"
+   ],
+   "summary": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to resolve a potentially major problem.",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 3,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Astronauts install spare pump",
+    "total_hits": 24,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "s127e007236",
+      "title": "Marshburn during EVA-2 on STS-127 / Expedition 20 Joint Operations",
+      "date_created": "2009-07-20",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/s127e007236/s127e007236~medium.jpg",
+      "page": "https://images.nasa.gov/details/s127e007236"
+     },
+     {
+      "nasa_id": "s127e007136",
+      "title": "Wolf during EVA-2 on STS-127 / Expedition 20 Joint Operations",
+      "date_created": "2009-07-20",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/s127e007136/s127e007136~medium.jpg",
+      "page": "https://images.nasa.gov/details/s127e007136"
+     },
+     {
+      "nasa_id": "s127e007156",
+      "title": "Wolf during EVA-2 on STS-127 / Expedition 20 Joint Operations",
+      "date_created": "2009-07-20",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/s127e007156/s127e007156~medium.jpg",
+      "page": "https://images.nasa.gov/details/s127e007156"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair",
+   "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+   "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+   "published": "2026-12-27T20:55:45Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "Spaceflight Now"
+   ],
+   "summary": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed coolant pump at the space station.",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 4,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "happened spacewalk",
+    "total_hits": 1,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "s31-02-021",
+      "title": "STS-31 crew activities",
+      "date_created": "2000-03-29",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/s31-02-021/s31-02-021~medium.jpg",
+      "page": "https://images.nasa.gov/details/s31-02-021"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-news-whats-happening-in-space-policy-december-27-2026-january-3-2027",
+   "title": "What’s Happening in Space Policy December 27, 2026-January 3, 2027",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/",
+   "published": "2026-12-27T16:17:55Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "SpacePolicyOnline.com"
+   ],
+   "summary": "Here is SpacePolicy Online.com’s list of space policy events for the week plus a day of December 27, 2026-January 3, 2027 and any insight we can offer about them. The […]",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 0,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Happening Space Policy",
+    "total_hits": 65,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "GSFC_20171208_Archive_e000343",
+      "title": "Mercury Transit (Composite Image)",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000343/GSFC_20171208_Archive_e000343~small.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000343"
+     },
+     {
+      "nasa_id": "GSFC_20171208_Archive_e000091",
+      "title": "Swedish Delegation Visits NASA Goddard",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000091/GSFC_20171208_Archive_e000091~medium.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000091"
+     },
+     {
+      "nasa_id": "GSFC_20171208_Archive_e000092",
+      "title": "Swedish Delegation Visits NASA Goddard",
+      "date_created": "2017-12-08",
+      "center": "GSFC",
+      "credit": "NASA/GSFC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000092/GSFC_20171208_Archive_e000092~medium.jpg",
+      "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000092"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-erage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays",
+   "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+   "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+   "published": "2026-12-26T16:07:23Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "Spaceflight Now"
+   ],
+   "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 12:07 p.m. PST (3:07 p.m. EST / 2007 UTC).",
+   "suggested_series": "Just Discovered",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 4,
+    "How Does That Work": 0,
+    "Launch Day": 1
+   },
+   "flags": [
+    "media advisory (an event to cover, not a story yet)",
+    "earth science"
+   ],
+   "lead_only": true,
+   "images": {
+    "query": "Live coverage Falcon 9",
+    "total_hits": 9,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-20240928-PH-FMX02_0046",
+      "title": "NASA’s SpaceX Crew-9 Liftoff",
+      "date_created": "2024-09-28",
+      "center": "KSC",
+      "credit": "NASA/Frank Michaux",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20240928-PH-FMX02_0046/KSC-20240928-PH-FMX02_0046~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20240928-PH-FMX02_0046"
+     },
+     {
+      "nasa_id": "KSC-20240928-PH-KLS01_0155",
+      "title": "NASA's SpaceX Crew-9 Astronaut Suit-Up",
+      "date_created": "2024-09-28",
+      "center": "KSC",
+      "credit": "NASA/Kim Shiflett",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20240928-PH-KLS01_0155/KSC-20240928-PH-KLS01_0155~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20240928-PH-KLS01_0155"
+     },
+     {
+      "nasa_id": "KSC-20230826-PH-KMO02_0004",
+      "title": "NASA’s SpaceX Crew-7 Live Launch Coverage",
+      "date_created": "2023-08-26",
+      "center": "KSC",
+      "credit": "NASA/Kevin O'Connell & Kevin Dav",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-20230826-PH-KMO02_0004/KSC-20230826-PH-KMO02_0004~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-20230826-PH-KMO02_0004"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-2026-12-moon-base-update-1226",
+   "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+   "url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+   "published": "2026-12-24T20:30:53Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "NASASpaceflight"
+   ],
+   "summary": "To cap off 2026, a year that has seen significant changes to NASA’s human exploration… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com.",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 4,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "outlines Moon Base Mars",
+    "total_hits": 5,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "NHQ202603250004",
+      "title": "NASA Update on Implementation of National Space Policy",
+      "date_created": "2026-03-25",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202603250004/NHQ202603250004~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202603250004"
+     },
+     {
+      "nasa_id": "NHQ202603240037",
+      "title": "NASA Update on Implementation of National Space Policy",
+      "date_created": "2026-03-24",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202603240037/NHQ202603240037~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202603240037"
+     },
+     {
+      "nasa_id": "NHQ202603240074",
+      "title": "NASA Update on Implementation of National Space Policy",
+      "date_created": "2026-03-24",
+      "center": "HQ",
+      "credit": "NASA/Bill Ingalls",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/NHQ202603240074/NHQ202603240074~large.jpg",
+      "page": "https://images.nasa.gov/details/NHQ202603240074"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  },
+  {
+   "id": "spaceflight-news-api-26-12-24-emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump",
+   "title": "Emergency spacewalk begins to replace failed space station coolant pump",
+   "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+   "published": "2026-12-24T13:35:32Z",
+   "source": "Spaceflight News API",
+   "news_release": false,
+   "categories": [
+    "Spaceflight Now"
+   ],
+   "summary": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia pump that failed Monday, shutting down one of two coolant loops that are used to keep the lab's electronics from overheating.",
+   "suggested_series": "How Does That Work",
+   "series_scores": {
+    "By the Numbers": 0,
+    "Just Discovered": 0,
+    "How Does That Work": 4,
+    "Launch Day": 0
+   },
+   "flags": [],
+   "lead_only": true,
+   "images": {
+    "query": "Emergency spacewalk begins",
+    "total_hits": 5,
+    "usable": true,
+    "top": [
+     {
+      "nasa_id": "KSC-2009-2532",
+      "title": "KSC-2009-2532",
+      "date_created": "2009-04-03",
+      "center": "KSC",
+      "credit": "NASA/KSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/KSC-2009-2532/KSC-2009-2532~medium.jpg",
+      "page": "https://images.nasa.gov/details/KSC-2009-2532"
+     },
+     {
+      "nasa_id": "iss006e46364",
+      "title": "View of Flight Engineer Donald R. Pettit emerging from the Quest/Airlock to perform tasks",
+      "date_created": "2003-04-08",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss006e46364/iss006e46364~medium.jpg",
+      "page": "https://images.nasa.gov/details/iss006e46364"
+     },
+     {
+      "nasa_id": "iss006e46365",
+      "title": "View of Flight Engineer Donald R. Pettit emerging from the Quest/Airlock to perform tasks",
+      "date_created": "2003-04-08",
+      "center": "JSC",
+      "credit": "NASA/JSC",
+      "public_domain_likely": true,
+      "note": null,
+      "preview": "https://images-assets.nasa.gov/image/iss006e46365/iss006e46365~medium.jpg",
+      "page": "https://images.nasa.gov/details/iss006e46365"
+     }
+    ],
+    "note": "NASA media are generally not copyrighted in the US; acknowledge NASA, keep third-party credits, no implied endorsement. A hit only means the search matched; check that the image shows what the narration says."
+   }
+  }
+ ]
+}

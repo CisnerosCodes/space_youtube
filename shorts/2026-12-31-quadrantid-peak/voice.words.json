@@ -1,0 +1,487 @@
+{
+ "audio": "voice.mp3",
+ "duration": 31.85,
+ "text": "Want to see up to 200 quadranted meteors in an hour?  The peak night is January 3rd to 4,  and that number needs perfect conditions.  Do not be late, because the peak lasts only a few hours.  Most meteor showers come from comets,  but this one comes from asteroid 2003 EH1.  It is only about two miles across,  and it might be a dead comet.  From the Northern Hemisphere, find a dark spot and lie back with your feet facing northeast.  Give your eyes about 30 minutes to adjust. Dress warm on January 3rd if you...",
+ "words": [
+  {
+   "w": "Want",
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "w": "to",
+   "start": 0.1,
+   "end": 0.22
+  },
+  {
+   "w": "see",
+   "start": 0.22,
+   "end": 0.36
+  },
+  {
+   "w": "up",
+   "start": 0.36,
+   "end": 0.48
+  },
+  {
+   "w": "to",
+   "start": 0.48,
+   "end": 0.6
+  },
+  {
+   "w": "200",
+   "start": 0.6,
+   "end": 1.08
+  },
+  {
+   "w": "quadranted",
+   "start": 1.08,
+   "end": 2.2
+  },
+  {
+   "w": "meteors",
+   "start": 2.2,
+   "end": 2.6
+  },
+  {
+   "w": "in",
+   "start": 2.6,
+   "end": 2.78
+  },
+  {
+   "w": "an",
+   "start": 2.78,
+   "end": 2.92
+  },
+  {
+   "w": "hour?",
+   "start": 2.92,
+   "end": 3.2
+  },
+  {
+   "w": "The",
+   "start": 3.58,
+   "end": 4.04
+  },
+  {
+   "w": "peak",
+   "start": 4.04,
+   "end": 4.18
+  },
+  {
+   "w": "night",
+   "start": 4.18,
+   "end": 4.38
+  },
+  {
+   "w": "is",
+   "start": 4.38,
+   "end": 4.58
+  },
+  {
+   "w": "January",
+   "start": 4.58,
+   "end": 4.92
+  },
+  {
+   "w": "3rd",
+   "start": 4.92,
+   "end": 5.42
+  },
+  {
+   "w": "to",
+   "start": 5.42,
+   "end": 5.52
+  },
+  {
+   "w": "4,",
+   "start": 5.52,
+   "end": 5.9
+  },
+  {
+   "w": "and",
+   "start": 5.9,
+   "end": 6.04
+  },
+  {
+   "w": "that",
+   "start": 6.04,
+   "end": 6.18
+  },
+  {
+   "w": "number",
+   "start": 6.18,
+   "end": 6.44
+  },
+  {
+   "w": "needs",
+   "start": 6.44,
+   "end": 6.68
+  },
+  {
+   "w": "perfect",
+   "start": 6.68,
+   "end": 7.32
+  },
+  {
+   "w": "conditions.",
+   "start": 7.32,
+   "end": 7.82
+  },
+  {
+   "w": "Do",
+   "start": 8.48,
+   "end": 8.92
+  },
+  {
+   "w": "not",
+   "start": 8.92,
+   "end": 9.36
+  },
+  {
+   "w": "be",
+   "start": 9.36,
+   "end": 9.58
+  },
+  {
+   "w": "late,",
+   "start": 9.58,
+   "end": 9.92
+  },
+  {
+   "w": "because",
+   "start": 9.92,
+   "end": 10.14
+  },
+  {
+   "w": "the",
+   "start": 10.14,
+   "end": 10.3
+  },
+  {
+   "w": "peak",
+   "start": 10.3,
+   "end": 10.5
+  },
+  {
+   "w": "lasts",
+   "start": 10.5,
+   "end": 10.72
+  },
+  {
+   "w": "only",
+   "start": 10.72,
+   "end": 11.04
+  },
+  {
+   "w": "a",
+   "start": 11.04,
+   "end": 11.22
+  },
+  {
+   "w": "few",
+   "start": 11.22,
+   "end": 11.44
+  },
+  {
+   "w": "hours.",
+   "start": 11.44,
+   "end": 11.88
+  },
+  {
+   "w": "Most",
+   "start": 12.2,
+   "end": 12.78
+  },
+  {
+   "w": "meteor",
+   "start": 12.78,
+   "end": 13.04
+  },
+  {
+   "w": "showers",
+   "start": 13.04,
+   "end": 13.26
+  },
+  {
+   "w": "come",
+   "start": 13.26,
+   "end": 13.56
+  },
+  {
+   "w": "from",
+   "start": 13.56,
+   "end": 13.78
+  },
+  {
+   "w": "comets,",
+   "start": 13.78,
+   "end": 14.2
+  },
+  {
+   "w": "but",
+   "start": 14.2,
+   "end": 14.42
+  },
+  {
+   "w": "this",
+   "start": 14.42,
+   "end": 14.72
+  },
+  {
+   "w": "one",
+   "start": 14.72,
+   "end": 14.9
+  },
+  {
+   "w": "comes",
+   "start": 14.9,
+   "end": 15.2
+  },
+  {
+   "w": "from",
+   "start": 15.2,
+   "end": 15.38
+  },
+  {
+   "w": "asteroid",
+   "start": 15.38,
+   "end": 15.7
+  },
+  {
+   "w": "2003",
+   "start": 15.7,
+   "end": 16.42
+  },
+  {
+   "w": "EH1.",
+   "start": 16.42,
+   "end": 17.02
+  },
+  {
+   "w": "It",
+   "start": 17.58,
+   "end": 18.12
+  },
+  {
+   "w": "is",
+   "start": 18.12,
+   "end": 18.28
+  },
+  {
+   "w": "only",
+   "start": 18.28,
+   "end": 18.58
+  },
+  {
+   "w": "about",
+   "start": 18.58,
+   "end": 18.82
+  },
+  {
+   "w": "two",
+   "start": 18.82,
+   "end": 19.24
+  },
+  {
+   "w": "miles",
+   "start": 19.24,
+   "end": 19.56
+  },
+  {
+   "w": "across,",
+   "start": 19.56,
+   "end": 20.02
+  },
+  {
+   "w": "and",
+   "start": 20.02,
+   "end": 20.28
+  },
+  {
+   "w": "it",
+   "start": 20.28,
+   "end": 20.34
+  },
+  {
+   "w": "might",
+   "start": 20.34,
+   "end": 20.6
+  },
+  {
+   "w": "be",
+   "start": 20.6,
+   "end": 20.84
+  },
+  {
+   "w": "a",
+   "start": 20.84,
+   "end": 21.04
+  },
+  {
+   "w": "dead",
+   "start": 21.04,
+   "end": 21.36
+  },
+  {
+   "w": "comet.",
+   "start": 21.36,
+   "end": 21.88
+  },
+  {
+   "w": "From",
+   "start": 22.352,
+   "end": 22.512
+  },
+  {
+   "w": "the",
+   "start": 22.512,
+   "end": 22.632
+  },
+  {
+   "w": "Northern",
+   "start": 22.632,
+   "end": 22.852
+  },
+  {
+   "w": "Hemisphere,",
+   "start": 22.852,
+   "end": 23.372
+  },
+  {
+   "w": "find",
+   "start": 23.372,
+   "end": 23.612
+  },
+  {
+   "w": "a",
+   "start": 23.612,
+   "end": 23.752
+  },
+  {
+   "w": "dark",
+   "start": 23.752,
+   "end": 24.052
+  },
+  {
+   "w": "spot",
+   "start": 24.052,
+   "end": 24.292
+  },
+  {
+   "w": "and",
+   "start": 24.292,
+   "end": 24.572
+  },
+  {
+   "w": "lie",
+   "start": 24.572,
+   "end": 24.752
+  },
+  {
+   "w": "back",
+   "start": 24.752,
+   "end": 25.032
+  },
+  {
+   "w": "with",
+   "start": 25.032,
+   "end": 25.272
+  },
+  {
+   "w": "your",
+   "start": 25.272,
+   "end": 25.392
+  },
+  {
+   "w": "feet",
+   "start": 25.392,
+   "end": 25.652
+  },
+  {
+   "w": "facing",
+   "start": 25.652,
+   "end": 25.972
+  },
+  {
+   "w": "northeast.",
+   "start": 25.972,
+   "end": 26.452
+  },
+  {
+   "w": "Give",
+   "start": 26.852,
+   "end": 27.292
+  },
+  {
+   "w": "your",
+   "start": 27.292,
+   "end": 27.392
+  },
+  {
+   "w": "eyes",
+   "start": 27.392,
+   "end": 27.572
+  },
+  {
+   "w": "about",
+   "start": 27.572,
+   "end": 27.712
+  },
+  {
+   "w": "30",
+   "start": 27.712,
+   "end": 28.072
+  },
+  {
+   "w": "minutes",
+   "start": 28.072,
+   "end": 28.292
+  },
+  {
+   "w": "to",
+   "start": 28.292,
+   "end": 28.512
+  },
+  {
+   "w": "adjust.",
+   "start": 28.512,
+   "end": 29.012
+  },
+  {
+   "w": "Dress",
+   "start": 29.012,
+   "end": 29.452
+  },
+  {
+   "w": "warm",
+   "start": 29.452,
+   "end": 29.772
+  },
+  {
+   "w": "on",
+   "start": 29.772,
+   "end": 30.092
+  },
+  {
+   "w": "January",
+   "start": 30.092,
+   "end": 30.392
+  },
+  {
+   "w": "3rd",
+   "start": 30.392,
+   "end": 31.152
+  },
+  {
+   "w": "if",
+   "start": 31.152,
+   "end": 31.332
+  },
+  {
+   "w": "you...",
+   "start": 31.332,
+   "end": 31.632
+  }
+ ]
+}
