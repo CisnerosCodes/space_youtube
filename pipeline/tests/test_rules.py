@@ -223,6 +223,10 @@ def test_style_trial():
     assert rules.packaging_rules(meta, [], day) == []
     assert rules.packaging_rules(dict(meta, trial=None), [], after)              # not a question
     assert rules.packaging_rules(dict(meta, title="It Was Still Calling"), [], day)   # a trial title still names the subject
+    giant = datetime(2027, 1, 1, 17, tzinfo=timezone.utc)                         # from the giant cat on: no question titles
+    gm = {"title": "Opportunity Sent One Last Picture", "subjects": ["Opportunity"], "peg": "evergreen", "title_hook": "number", "trial": "giant-cat"}
+    assert rules.trial_on(giant) == "giant-cat" and rules.packaging_rules(gm, [], giant) == []
+    assert rules.packaging_rules(dict(gm, title="What Was the Last Picture Opportunity Sent?"), [], giant)
 
 
 def test_retention_maths():

@@ -7,15 +7,17 @@ The owner ended the correction test two days early ("We can start now") and set 
 
 | Order | Style | Days |
 |---|---|---|
-| 1 | **Channel 9** (`channel-9`): a local TV station that went off the air in 1987 is still broadcasting, and the cat reads true space stories at 3:07 in the morning | Dec 27, 28, 29 |
-| 2 | Giant cat | only if Channel 9 does not work |
+| 1 | **Channel 9** (`channel-9`): a local TV station that went off the air in 1987 is still broadcasting, and the cat reads true space stories at 3:07 in the morning | Dec 27, 28, 29. **Stopped**: one Short passed, two missed |
+| 2 | **Giant cat** (`giant-cat`): a planet-sized cat hides inside real NASA photos, and each true story ends with it looking back | Jan 1, 2, 3 |
 | 3 | Safety card | only if the giant cat does not work |
 
 - **(gate) On a trial's days only that style goes out.** `rules.TRIALS` holds the days and a trial Short declares `"trial"` in `metadata.json`. **The unattended daily run makes nothing on those days**, even when it finds nothing scheduled: it logs `skipped` and says so.
-- **The decision on Channel 9 is made on Dec 30**, after 17:00 UTC, when the second Short is 48 hours old. A Short passes above 412 views at 48 hours. Two passes: the style stays. Two misses: the giant cat is next. One of each: the third Short decides on Dec 31.
-- Until that decision the regular format fills Dec 30 onward under the rules below, so no day is lost. With only three Shorts this is a rough read, not proof.
+- **Channel 9 was decided on Dec 31.** A Short passes above 412 views at 48 hours. Dec 27 passed (537 at 42 hours), Dec 28 (28) and Dec 29 (26) missed, so the style stops.
+- **The decision on the giant cat is made on Jan 4**, after 17:00 UTC, with the same bar. Two passes: the style stays. Two misses: the next style. One of each: the third Short decides on Jan 5. The regular format fills the days after Jan 3 until then. With only three Shorts this is a rough read, not proof.
+- **(gate) A trial title is a statement, not a question.** On Dec 30 the 6 Shorts with question titles had a median of 39 views, the other 44 had 292.
+- In a giant cat Short the photos are real and credited on screen, the cat is drawn into them, and the description says so.
 - What does not change: the hard rules, the fact-check gate, one Short a day, no repeat stories. The frame (the station, 1987, the warnings) is fiction and says nothing about space; every statement about space is real, quoted in `factcheck.md` and labeled with its source on screen. Never imitate a real emergency alert tone.
-- The trial Shorts are drawn with `lab/channel9/` (three.js, rendered frame by frame). They carry no photos unless credited on screen.
+- The trial Shorts are drawn with `lab/channel9/` (three.js, rendered frame by frame). They carry no photos unless credited on screen. The giant cat is drawn with `lab/giant-cat/`.
 - For a trial Short the news quota and the question-title rule below do not apply, and it does not use up the quota.
 
 ## Correction test, Dec 15 to Dec 26, 2026 (closed early by the owner; its rules stay in force for the regular format)
