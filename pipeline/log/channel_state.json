@@ -1,10 +1,10 @@
 {
- "fetched": "2027-01-01T17:10:48Z",
+ "fetched": "2027-01-02T17:10:58Z",
  "channel_id": "UC30o4V9vQ6ReBOpbCY2_7lg",
  "title": "Downlink Cat",
  "subscribers": 24,
- "views": 20316,
- "video_count": 53,
+ "views": 20448,
+ "video_count": 54,
  "videos": [
   {
    "video_id": "RnfeV1Nu2hU",
@@ -1397,7 +1397,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 38,
-   "views": 214,
+   "views": 215,
    "likes": 1,
    "comments": 0,
    "series": "How Does That Work"
@@ -1426,7 +1426,7 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 33,
-   "views": 335,
+   "views": 352,
    "likes": 4,
    "comments": 0,
    "series": "By the Numbers"
@@ -1455,8 +1455,8 @@
    "privacy": "public",
    "scheduled": false,
    "seconds": 33,
-   "views": 0,
-   "likes": 0,
+   "views": 135,
+   "likes": 3,
    "comments": 0,
    "series": null
   },
@@ -1480,9 +1480,9 @@
     "space horror",
     "true space stories"
    ],
-   "publish_at": "2027-01-02T17:00:00Z",
-   "privacy": "private",
-   "scheduled": true,
+   "publish_at": "2027-01-02T17:00:35Z",
+   "privacy": "public",
+   "scheduled": false,
    "seconds": 37,
    "views": 0,
    "likes": 0,
